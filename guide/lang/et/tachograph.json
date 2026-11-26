@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim (Bluetooth) - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim (Bluetooth)",
+    "intro": "Sõidumeeriku režiimis ühendub TachoMobile nutika sõidumeerikuga Bluetoothi (ITS) kaudu. Tegevused, kaart ja odomeeter tulevad otse sõidumeerikust – sõitu ei pea GPS-i järgi ära arvama. Testitud VDO DTCO 4.1-ga; teised ITS-iga sõidumeerikud võivad töötada, kuid neid pole testitud."
+  },
+  "sections": {
+    "s1": {
+      "title": "Selles jaotises",
+      "content": "<ul><li><a href=\"../tachograph-pairing/\">Sidumine sõidumeerikuga</a> – mida on vaja, nõusolekud sõidumeerikus, sidumisviisard, kui midagi ei tööta.</li><li><a href=\"../tachograph-daily/\">Igapäevane töö</a> – ühendus süüte sisselülitamisel, sõidumeeriku riba, töö alustamine, ühenduse kadu, marsruudi kaart.</li><li><a href=\"../tachograph-entries/\">Kirjed: kaugkirje ja kinnitus</a> – töö algus ja lõpp, riik, praam / rong, OUT, laadimine.</li><li><a href=\"../tachograph-pending-entries/\">Ootel kirjed ⧗</a> – kaardita aeg: rakenduses ettevalmistatud kirjed, mis saadetakse või kinnitatakse järgmisel kaardi sisestamisel.</li><li><a href=\"../tachograph-card-download/\">Kaardi allalaadimine ja kirjete märgised</a> – .ddd fail sõidumeeriku kaudu, arhiiv, import, märgised ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+    },
+    "s2": {
+      "title": "Sõidumeeriku režiim ja GPS-režiim",
+      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Režiimidel on eraldi andmed:</p><ul><li><strong>Sõidumeerik</strong> – tegevused sõidumeerikust Bluetoothi kaudu. Sõidu tuvastamine GPS-iga on välja lülitatud.</li><li><strong>GPS</strong> või <strong>GPS + kaart</strong> – sõitu tuvastab telefon.</li><li><strong>Salvestuseta</strong> – ainult kaardi andmete sirvimine.</li></ul><p>Töö ajal teisele režiimile üleminek jätab töö eelmises režiimis avatuks – soovitatav on töö enne üleminekut lõpetada.</p>"
+    },
+    "s3": {
+      "title": "Tasuta versioon ja Premium",
+      "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste salvestamine sõidumeerikust, sõidumeerikus tehtud kirjete kinnitamine, ootel kirjed ⧗, kaardi allalaadimine sõidumeeriku kaudu arhiivi (.ddd), kaardi kirjete esimene sünkroonimine iga sõiduki jaoks.</li><li><strong>Premium:</strong> kaugkirjed – saadetakse rakendusest sõidumeerikule – ja iga kaardi allalaadimise import rakendusse.</li></ul>"
+    },
+    "s4": {
+      "title": "Tähtis",
+      "content": "<p>Salvestusseadmeks jääb sõidumeerik. Rakendus näitab ja arvutab ajad tema andmete põhjal, kuid erinevuse korral kehtivad sõidumeeriku ja juhikaardi kirjed.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

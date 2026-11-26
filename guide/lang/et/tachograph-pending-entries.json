@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim – ootel kirjed ⧗ - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim – ootel kirjed ⧗",
+    "intro": "Kaardita aeg sõidumeerikus tuleb järgmisel kaardi sisestamisel täiendada käsitsi kirjetega. Rakendus võimaldab need varem ette valmistada – ootel kirjetena ⧗ – ja järgmisel töö alustamisel saata sõidumeerikule või kinnitada käsitsi sisestatuna."
+  },
+  "sections": {
+    "s1": {
+      "title": "Millal ootel kirjed tekivad",
+      "content": "<p>Pärast kaardi väljavõtmist ei võta sõidumeerik kirjeid vastu. Sõidumeeriku ribal on siis nupp <strong>KIRJETE VIISARD</strong>; kirjete aken näitab „Ootel kirjete režiim ⧗“.</p><p>Viisardis lisatakse, mis toimus ilma kaardita – jooksvalt või lõpus:</p><ul><li>tegevused: töö, valmisolek, puhkus, teadmata (?),</li><li>töö algus / lõpp koos riigiga (vaheldumisi – pärast kaardi väljavõtmist kõigepealt algus, seejärel lõpp).</li></ul><p>Igal kirjel on kellaaeg (koos päevaga). Viimane kirje kestab kaardi sisestamiseni. <strong>Salvesta ootel kirjed</strong> salvestab kõik.</p>"
+    },
+    "s2": {
+      "title": "Aja arvestus",
+      "content": "<p>Ootel kirjed arvestatakse kohe töö-, sõidu- ja puhkeaegadesse – rakendus ei oota arvutamisega kaardi sisestamist. Ajateljel ja Logis on neil märgis ⧗.</p><p>Aega pärast kaardi väljavõtmist ilma ühegi kirjeta loeb rakendus puhkuseks, märgituna teadmata perioodiks (?). Seade <strong>Teadmata perioodid (?) puhkusena</strong> (Sõidumeerik → Seaded) otsustab, kas seda arvestatakse.</p>"
+    },
+    "s3": {
+      "title": "Järgmisel kaardi sisestamisel",
+      "content": "<p>Pärast kaardi sisestamist küsib sõidumeerik käsitsi kirjeid kaardi väljavõtmisest möödunud aja kohta, lõpus kinnitusega. Samal ajal avab rakendus viisardi selle kaardi väljavõtmise ootel kirjetega: <strong>„Ootel kirjed ⧗ selle kaardi sisestamise jaoks“</strong>. Viise on kolm:</p><ol><li><strong>Saada sõidumeerikule</strong> (Premium) – sõidumeeriku päringu ajal ei pea midagi valima. Pärast kinnitust rakenduses lähevad kirjed sõidumeerikusse ja seanss sõidumeerikus algab tavapäraselt.</li><li><strong>Spikker käsitsi sisestamiseks</strong> (ka tasuta versioon) – viisard näitab ootel kirjeid ja juht sisestab need päringu ajal sõidumeerikusse. Seejärel <strong>Juba sõidumeerikusse sisestatud</strong> → „Kas sõidumeerikusse sisestati sama?“ → <strong>Jah – kinnita</strong>. Rakenduse kirjed vastavad siis sõidumeeriku kirjetele.</li><li><strong>Kirjed ainult sõidumeerikus</strong> – käsitsi kirjeid saab teha sõidumeerikus ilma rakenduses ettevalmistamata. Kui rakendus ei jõua päringu ajal ühenduda, sisestatakse samad kirjed rakendusse hiljem – kaardita aja viisard avaneb pärast ühendumist.</li></ol><p><strong>Paranda kirjeid</strong> muudab kirjeid enne saatmist või kinnitamist. Lõpus pakub viisard töö alustamist koos riigiga – nagu sõidumeerik pärast käsitsi kirjeid.</p>"
+    },
+    "s4": {
+      "title": "Kaardi sisestamine ühenduseta",
+      "content": "<p>Kui kaardi sisestamisel pole sõidumeerikuga ühendust, näitab riba <strong>KINNITA TOIMING</strong>: <strong>Kinnita kaardi sisestamine</strong> (kellaaeg nagu sõidumeerikus), seejärel kaardita aja viisard – kinnitamist vajavate ootel kirjetega.</p><p>Kui ühendus luuakse alles pärast kaardi sisestamist, on sisestamise kellaaeg ja kirjed ebakindlad. Viisard näitab seda; <strong>Laadi alla kaardi andmed</strong> annab kindluse (valikuline).</p>"
+    },
+    "s5": {
+      "title": "Nõuanded",
+      "content": "<ul><li>Ootel kirjeid saab muuta kuni kaardi sisestamiseni: nupp KIRJETE VIISARD või Logi.</li><li><strong>Kustuta ootel kirjed</strong> kustutab selle kaardi väljavõtmise ettevalmistatud kirjed.</li><li>Viisard ei luba kahte töö algust järjest ega kellaaegu väljaspool kaardita aega.</li></ul>"
+    },
+    "s6": {
+      "title": "Vahelejätmine",
+      "content": "<p>Viisardi sulgemine ilma saatmata ja kinnitamata jätab kirjed kinnitamata. Siis tuleb neid sõidumeerikuga võrrelda – kaardi allalaadimine näitab, mida sõidumeerik tegelikult salvestas.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

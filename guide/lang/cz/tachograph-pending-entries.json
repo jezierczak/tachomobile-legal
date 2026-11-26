@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "Režim tachografu – čekající záznamy ⧗ - TachoMobile 2",
+    "heading": "Režim tachografu – čekající záznamy ⧗",
+    "intro": "Čas bez karty v tachografu je třeba doplnit ručními záznamy při příštím vložení karty. Aplikace je umožňuje připravit předem – jako čekající záznamy ⧗ – a při příštím zahájení práce je odeslat do tachografu nebo potvrdit jako zadané ručně."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kdy vznikají čekající záznamy",
+      "content": "<p>Po vyjmutí karty tachograf nepřijímá záznamy. Na liště tachografu je pak tlačítko <strong>PRŮVODCE ZÁZNAMY</strong>; okno záznamů ukazuje „Režim čekajících záznamů ⧗“.</p><p>V průvodci se doplní, co se dělo bez karty – průběžně nebo na konci:</p><ul><li>činnosti: práce, pohotovost, odpočinek, neznámé (?),</li><li>začátek / konec práce se zemí (střídavě – po vyjmutí karty nejdřív začátek, po něm konec).</li></ul><p>Každý záznam má čas (se dnem). Poslední záznam trvá do vložení karty. <strong>Uložit čekající záznamy</strong> uloží vše.</p>"
+    },
+    "s2": {
+      "title": "Počítání času",
+      "content": "<p>Čekající záznamy se hned započítávají do časů práce, jízdy a odpočinku – aplikace s výpočtem nečeká na vložení karty. Na časové ose a v Deníku mají značku ⧗.</p><p>Čas po vyjmutí karty bez jakéhokoli záznamu aplikace bere jako odpočinek, označený jako neznámé období (?). Nastavení <strong>Neznámá období (?) jako odpočinek</strong> (Tachograf → Nastavení) rozhoduje, zda se počítá.</p>"
+    },
+    "s3": {
+      "title": "Při příštím vložení karty",
+      "content": "<p>Po vložení karty tachograf vyzve k ručním záznamům za dobu od vyjmutí karty, na konci s potvrzením. V té době aplikace otevře průvodce s čekajícími záznamy tohoto vyjmutí karty: <strong>„Čekající záznamy ⧗ pro toto vložení karty“</strong>. Jsou tři způsoby:</p><ol><li><strong>Odeslat do tachografu</strong> (Premium) – během výzvy na tachografu není třeba nic volit. Po potvrzení v aplikaci jdou záznamy do tachografu a relace na tachografu začne normálně.</li><li><strong>Tahák k ručnímu zadání</strong> (i bezplatná verze) – průvodce ukáže čekající záznamy a řidič je během výzvy zadá na tachografu. Potom <strong>Už zadáno na tachografu</strong> → „Bylo na tachografu zadáno totéž?“ → <strong>Ano – potvrdit</strong>. Záznamy v aplikaci pak odpovídají záznamům na tachografu.</li><li><strong>Záznamy jen na tachografu</strong> – ruční záznamy lze udělat na tachografu bez přípravy v aplikaci. Pokud se aplikace během výzvy nestihne připojit, stejné záznamy se zadají v aplikaci později – průvodce za čas bez karty se otevře po připojení.</li></ol><p><strong>Opravit záznamy</strong> změní záznamy před odesláním nebo potvrzením. Na konci průvodce navrhne zahájení práce se zemí – stejně jako tachograf po ručních záznamech.</p>"
+    },
+    "s4": {
+      "title": "Vložení karty bez připojení",
+      "content": "<p>Pokud při vložení karty není připojení k tachografu, lišta ukazuje <strong>POTVRDIT AKCI</strong>: <strong>Potvrdit vložení karty</strong> (čas podle tachografu) a potom průvodce za čas bez karty – s čekajícími záznamy k potvrzení.</p><p>Když se připojení naváže až po vložení karty, čas vložení a záznamy jsou nejisté. Průvodce to ukáže; <strong>Stáhnout data karty</strong> dá jistotu (volitelně).</p>"
+    },
+    "s5": {
+      "title": "Tipy",
+      "content": "<ul><li>Čekající záznamy lze upravovat až do vložení karty: tlačítko PRŮVODCE ZÁZNAMY nebo Deník.</li><li><strong>Smazat čekající záznamy</strong> smaže připravené záznamy tohoto vyjmutí karty.</li><li>Průvodce nedovolí dva začátky práce za sebou ani časy mimo dobu bez karty.</li></ul>"
+    },
+    "s6": {
+      "title": "Vynechání",
+      "content": "<p>Zavření průvodce bez odeslání a bez potvrzení nechá záznamy nepotvrzené. Je pak třeba je porovnat s tachografem – stažení karty ukáže, co tachograf skutečně uložil.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "Menetíró mód – párosítás - TachoMobile 2",
+    "heading": "Menetíró mód – párosítás",
+    "intro": "A párosítást egy adott menetíróhoz és kártyához egyszer kell elvégezni. A varázsló lépésről lépésre vezet; ugyanez a leírás az alkalmazásban: Menetíró → Menetíró párosítása."
+  },
+  "sections": {
+    "s1": {
+      "title": "Mi kell hozzá",
+      "content": "<ul><li>Bluetooth-os intelligens menetíró (tesztelve: VDO DTCO 4.1).</li><li>A jármű áll, a gyújtás be van kapcsolva.</li><li>Érvényes járművezetői kártya az 1. nyílásban, a kártyabehelyezési párbeszéd befejezve.</li><li>Bekapcsolt Bluetooth a telefonon és a <strong>Közeli eszközök</strong> engedély a TachoMobile számára.</li></ul>"
+    },
+    "s2": {
+      "title": "Hozzájárulások a menetírón",
+      "content": "<p>A menetírón (1. járművezető = a kártyát tartalmazó nyílás):</p><ul><li><strong>ITS-adatok megosztása</strong> – e hozzájárulás nélkül a menetíró nem adja ki a járművezető és a kártya adatait.<br><code>Menü → 1. járművezető bevitel → Beállítások → ITS-adatok megosztása → Igen → OK</code></li><li><strong>Távvezérlés</strong> – csak a telefonról küldött távoli bejegyzésekhez kell.<br><code>Menü → 1. járművezető bevitel → Beállítások → Távvezérlés → Igen → OK</code></li></ul><p>Az útvonalak a VDO DTCO 4.1 menüjéből származnak. Más nyelveken és menetíró-verziókban a nevek kissé eltérhetnek.</p>"
+    },
+    "s3": {
+      "title": "Párosítás lépésről lépésre",
+      "content": "<ol><li>Az alkalmazásban: <strong>Menetíró → Menetíróim → Menetíró hozzáadása</strong>.</li><li>A menetírón a párosítási mód: <code>Menü → 1. járművezető bevitel → Bluetooth → Párosítás</code>. Párosítási mód nélkül a menetíró látszik a listán, de elutasítja a kapcsolatot.</li><li>Az alkalmazásban: <strong>Menetíró keresése</strong> és választás a listából. Ha több menetíró van hatótávolságon belül – az egyező számú; a legerősebb jel a legközelebbiként van jelölve.</li><li>Párosítókód: ugyanaz a 6 jegyű kód a telefonon és a menetírón – megerősítés mindkettőn („Igen” a menetírón) néhány másodpercen belül.</li><li>Kilépés a menetíró menüjéből a főképernyőre.</li><li>Bekapcsolt távvezérlésnél a menetíró azonnal mutat egy 8 jegyű kódot – ennek beírása az alkalmazásba bekapcsolja a távoli bejegyzéseket. Távvezérlés nélkül: <strong>Kihagyás – távoli bejegyzések nélkül</strong>; az élő adatok és a kártyaletöltés működnek.</li><li>A kártya és a jármű ellenőrzése: járművezető, kártyaszám, rendszám. A jármű bekerül a járművek listájába.</li><li>Bejegyzések szinkronizálása: a teljes kártya letöltése a menetírón keresztül (kb. 4 perc). Ezalatt ne vegye ki a kártyát, és ne kapcsolja le a gyújtást. Kihagyható és később elvégezhető.</li></ol>"
+    },
+    "s4": {
+      "title": "Párosítás után",
+      "content": "<ul><li>A főképernyőn a mód <strong>Menetíró</strong>-ra vált.</li><li>A kapcsolat gyújtásra adáskor magától helyreáll – újabb párosítás nélkül.</li><li>A távoli bejegyzések később is bekapcsolhatók: <strong>Távvezérlés</strong> hozzájárulás a menetírón, majd <strong>Menetíróim → Távoli bejegyzések</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Ha valami nem működik",
+      "content": "<ul><li><strong>A menetíró nincs a listán</strong> – gyújtás bekapcsolva, a telefon a fülke közelében, új keresés.</li><li><strong>„A menetíró megszakította a párosítást”</strong> – párosítási mód a menetírón, majd új próbálkozás; a kódot néhány másodpercen belül meg kell erősíteni.</li><li><strong>„Nincs ITS-hozzájárulás”</strong> – ITS-adatok megosztása hozzájárulás, majd „Újra”.</li><li><strong>„Távoli hozzáférés elutasítva”</strong> – Távvezérlés hozzájárulás vagy „Kihagyás – távoli bejegyzések nélkül”.</li><li><strong>„A menetírón nyitva van egy menü”</strong> – vissza gomb a menetírón a főképernyőig; a varázsló magától folytatja.</li><li><strong>„A menetíró most nem engedélyezi a távoli hozzáférést”</strong> – a járműnek állnia kell, és a kártyabehelyezési párbeszédnek befejezve kell lennie.</li><li><strong>„A menetíró nem fogadta el a kulcsot”</strong> – új próbálkozás; a 8 jegyű kód csak erre a kártyára és erre a telefonra érvényes.</li><li><strong>Másik menetíró vagy járműcsere</strong> – Menetíróim → Menetíró hozzáadása; a régi: ⋮ menü → Menetíró elfelejtése.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Tachograph mode (Bluetooth) - TachoMobile 2",
+    "heading": "Tachograph mode (Bluetooth)",
+    "intro": "In tachograph mode TachoMobile connects to a smart tachograph over Bluetooth (ITS). Activities, the card and the odometer come straight from the tachograph – no guessing the driving from GPS. Tested on the VDO DTCO 4.1; other tachographs with ITS may work but have not been tested."
+  },
+  "sections": {
+    "s1": {
+      "title": "In this section",
+      "content": "<ul><li><a href=\"../tachograph-pairing/\">Pairing with the tachograph</a> – what is needed, consents on the tachograph, the pairing wizard, when something does not work.</li><li><a href=\"../tachograph-daily/\">Daily work</a> – connection when the ignition is on, the tachograph bar, starting work, losing the connection, the route map.</li><li><a href=\"../tachograph-entries/\">Entries: remote and confirmation</a> – start and end of work, country, ferry / train, OUT, loading.</li><li><a href=\"../tachograph-pending-entries/\">Pending entries ⧗</a> – time without the card: entries prepared in the app and sent or confirmed at the next card insertion.</li><li><a href=\"../tachograph-card-download/\">Card download and entry marks</a> – .ddd file through the tachograph, archive, import, marks ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+    },
+    "s2": {
+      "title": "Tachograph mode and GPS mode",
+      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. The modes keep separate data:</p><ul><li><strong>Tachograph</strong> – activities from the tachograph over Bluetooth. GPS driving detection is off.</li><li><strong>GPS</strong> or <strong>GPS + Card</strong> – the phone detects the driving.</li><li><strong>No recording</strong> – card data browsing only.</li></ul><p>Switching to another mode during work leaves the work open in the previous mode – ending work before switching is recommended.</p>"
+    },
+    "s3": {
+      "title": "Free version and Premium",
+      "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, card download through the tachograph to the archive (.ddd), the first sync of the card entries for each vehicle.</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and import of every card download into the app.</li></ul>"
+    },
+    "s4": {
+      "title": "Important",
+      "content": "<p>The tachograph remains the recording equipment. The app shows and calculates the times from its data, but in case of a difference the records of the tachograph and the driver card prevail.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

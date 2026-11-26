@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Modalità tachigrafo – abbinamento - TachoMobile 2",
+    "heading": "Modalità tachigrafo – abbinamento",
+    "intro": "L'abbinamento si fa una sola volta per un tachigrafo e una carta. La procedura guida passo per passo; la stessa descrizione è nell'app: Tachigrafo → Come abbinare un tachigrafo."
+  },
+  "sections": {
+    "s1": {
+      "title": "Cosa serve",
+      "content": "<ul><li>Un tachigrafo intelligente con Bluetooth (provato: VDO DTCO 4.1).</li><li>Veicolo fermo, quadro acceso.</li><li>Una carta conducente valida nello slot 1, dialogo di inserimento della carta concluso.</li><li>Bluetooth attivo sul telefono e il permesso <strong>Dispositivi nelle vicinanze</strong> per TachoMobile.</li></ul>"
+    },
+    "s2": {
+      "title": "Consensi sul tachigrafo",
+      "content": "<p>Sul tachigrafo (Conducente 1 = slot con la carta):</p><ul><li><strong>Condividere dati ITS</strong> – senza questo consenso il tachigrafo non fornisce i dati del conducente né della carta.<br><code>Menu → Inserimento conducente 1 → Impostazioni → Condividere dati ITS → Sì → OK</code></li><li><strong>Comando remoto</strong> – serve solo per le registrazioni remote dal telefono.<br><code>Menu → Inserimento conducente 1 → Impostazioni → Comando remoto → Sì → OK</code></li></ul><p>I percorsi provengono dal menu del VDO DTCO 4.1. In altre lingue e versioni del tachigrafo i nomi possono differire leggermente.</p>"
+    },
+    "s3": {
+      "title": "Abbinamento passo per passo",
+      "content": "<ol><li>Nell'app: <strong>Tachigrafo → I miei tachigrafi → Aggiungi tachigrafo</strong>.</li><li>Sul tachigrafo, la modalità di abbinamento: <code>Menu → Inserimento conducente 1 → Bluetooth → Abbinamento</code>. Senza la modalità di abbinamento il tachigrafo è visibile nell'elenco ma rifiuta il collegamento.</li><li>Nell'app: <strong>Cerca tachigrafo</strong> e scelta dall'elenco. Con più tachigrafi nel raggio – quello con il numero corrispondente; il segnale più forte è indicato come il più vicino.</li><li>Codice di abbinamento: lo stesso codice a 6 cifre sul telefono e sul tachigrafo – conferma su entrambi («Sì» sul tachigrafo) entro pochi secondi.</li><li>Uscita dal menu del tachigrafo fino alla schermata principale.</li><li>Con il comando remoto attivo, il tachigrafo mostra subito un codice a 8 cifre: inserirlo nell'app attiva le registrazioni remote. Senza comando remoto: <strong>Salta – senza registrazioni remote</strong>; dati in tempo reale e scaricamento della carta funzionano.</li><li>Verifica di carta e veicolo: conducente, numero della carta, targa. Il veicolo viene aggiunto all'elenco dei veicoli.</li><li>Sincronizzazione delle registrazioni: scaricamento dell'intera carta tramite il tachigrafo (circa 4 minuti). Nel frattempo non estrarre la carta e non spegnere il quadro. Si può saltare e fare più tardi.</li></ol>"
+    },
+    "s4": {
+      "title": "Dopo l'abbinamento",
+      "content": "<ul><li>La modalità nella schermata principale passa a <strong>Tachigrafo</strong>.</li><li>Il collegamento torna da solo all'accensione del quadro, senza un nuovo abbinamento.</li><li>Le registrazioni remote si possono attivare in seguito: consenso <strong>Comando remoto</strong> sul tachigrafo, poi <strong>I miei tachigrafi → Registrazioni remote</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Quando qualcosa non funziona",
+      "content": "<ul><li><strong>Il tachigrafo non è nell'elenco</strong> – quadro acceso, telefono vicino alla cabina, nuova ricerca.</li><li><strong>«Il tachigrafo ha interrotto l'abbinamento»</strong> – modalità di abbinamento sul tachigrafo, poi nuovo tentativo; il codice va confermato entro pochi secondi.</li><li><strong>«Nessun consenso ITS»</strong> – consenso Condividere dati ITS, poi «Riprova».</li><li><strong>«Accesso remoto rifiutato»</strong> – consenso Comando remoto oppure «Salta – senza registrazioni remote».</li><li><strong>«Il tachigrafo ha un menu aperto»</strong> – tasto indietro sul tachigrafo fino alla schermata principale; la procedura prosegue da sola.</li><li><strong>«Il tachigrafo ora non consente l'accesso remoto»</strong> – il veicolo deve essere fermo e il dialogo di inserimento della carta concluso.</li><li><strong>«Il tachigrafo non ha accettato la chiave»</strong> – nuovo tentativo; il codice a 8 cifre vale solo per questa carta e questo telefono.</li><li><strong>Altro tachigrafo o cambio di veicolo</strong> – I miei tachigrafi → Aggiungi tachigrafo; il vecchio: menu ⋮ → Dimentica tachigrafo.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

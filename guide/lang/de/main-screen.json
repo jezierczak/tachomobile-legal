@@ -3,82 +3,62 @@
     "htmlLang": "de"
   },
   "page": {
-    "title": "TachoMobile 2 — Hauptbildschirm",
-    "heading": "TachoMobile 2 — Hauptbildschirm",
-    "intro": "Eine Übersicht über Informationen, Karten, Zähler und Aktionen auf dem Hauptbildschirm der App."
+    "title": "Hauptbildschirm - TachoMobile 2",
+    "heading": "Hauptbildschirm",
+    "intro": "Der Hauptbildschirm zeigt, was aufgezeichnet wird, die aktuelle Tätigkeit und die wichtigsten Limits. Das Aussehen hängt vom Modus ab: Fahrtenschreiber oder GPS."
   },
   "sections": {
-    "header": {
-      "title": "Anwendungs-Kopfzeile",
-      "content": "<p>Die Kopfzeile enthält das TachoMobile-Logo, die App-Version, den Status Standard oder Premium sowie den Zugang zu den Programmoptionen.Sie bietet jederzeit Zugriff auf grundlegende Informationen und Einstellungen.</p>"
+    "s1": {
+      "title": "Kopfzeile",
+      "content": "<p>Logo, App-Name und Kontotyp (BASIC / PREMIUM). Das Menü ⋮ führt zu: Einstellungen, App-Status, Konto & Cloud, Speicher und Daten, Karte lesen (USB), Fahrtenschreiber (Bluetooth), Fahrzeuge, Fahrer, Über.</p>"
     },
-    "dataSource": {
-      "title": "Datenquelle",
-      "content": "<p>Dieser Bereich erscheint nach dem Einlesen der Fahrerkartendaten.</p><ul><li><strong>GPS</strong> zeigt die laufende <strong>GPS</strong>-Überwachung und die von der App aufgezeichneten Aktivitäten.</li><li><strong>MIX</strong> verbindet Kartendaten und <strong>GPS</strong>; fehlende Kartendaten werden durch <strong>GPS</strong> ergänzt.</li><li><strong>KARTA</strong> verwendet ausschließlich die DDD-Datei der Fahrerkarte.<strong>GPS</strong>, <strong>MIX</strong> und <strong>KARTA</strong> sind Datenquellen, keine Erkennungsmodi.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> und <strong>AUTO</strong> werden im Modul Fahrerkennung erklärt.Dieser Bereich erscheint nach dem Einlesen der Fahrerkartendaten.<strong>GPS</strong> zeigt die laufende <strong>GPS</strong>-Überwachung und die von der App aufgezeichneten Aktivitäten.<strong>MIX</strong> verbindet Kartendaten und <strong>GPS</strong>; fehlende Kartendaten werden durch</li></ul><p>GPS ergänzt.KARTA verwendet ausschließlich die DDD-Datei der Fahrerkarte.GPS, MIX und KARTA sind Datenquellen, keine Erkennungsmodi.OFF, MANUAL, STANDBY und AUTO werden im Modul Fahrerkennung erklärt.</p>"
+    "s2": {
+      "title": "Quellleiste: Modus und Karte",
+      "content": "<p>Unter der Kopfzeile steht eine Leiste mit dem, was der Bildschirm zeigt (z. B. „Fahrtenschreiber: Fahrer“ oder „GPS: Fahrer“), und zwei Schaltflächen:</p><ul><li><strong>Modus</strong> – was live aufzeichnet: <strong>Fahrtenschreiber (Bluetooth)</strong>, <strong>Nur GPS</strong>, <strong>GPS + Karte</strong> oder <strong>Keine Aufzeichnung (nur Karte)</strong>. Ein Moduswechsel fragt nach Bestätigung – die Modi haben getrennte Daten, und in einem Modus offene Arbeit bleibt dort offen.</li><li><strong>Karte</strong> – Ansicht der Daten einer gelesenen Fahrerkarte. Die Leiste zeigt dann „Ansicht: …“ und „● Aufzeichnung: …“ (die Aufzeichnung läuft im Hintergrund weiter); <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück.</li></ul><p>Im GPS-Modus ohne gewählten Fahrer fragt die Leiste „Wer fährt?“.</p>"
     },
-    "detection": {
-      "title": "Erkennungsstatus",
-      "content": "<p>Der Erkennungsstatus zeigt den aktuellen Zustand der automatischen Fahrerkennung und ermöglicht die Änderung des Erkennungsmodus.Ohne eingelesene Kartendaten wird die Auswahl <strong>GPS</strong>/<strong>MIX</strong>/<strong>KARTA</strong> nicht angezeigt.Details zu <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> und <strong>AUTO</strong> stehen im Modul Fahrerkennung.</p>"
+    "s3": {
+      "title": "Fahrtenschreiber-Modus: Fahrtenschreiber-Leiste",
+      "content": "<p>Im Fahrtenschreiber-Modus steht unter der Quellleiste die Fahrtenschreiber-Leiste: Stromversorgung, Verbindungsstatus mit Kennzeichen (Verbunden / Verbinden… / Getrennt, Schaltfläche Verbinden), Karte im Steckplatz (z. B. Karte gesteckt) und Arbeitsstatus (Bei der Arbeit / Außer Dienst). Die große Schaltfläche ändert sich mit der Situation:</p><ul><li>außer Dienst – <strong>ARBEIT BEGINNEN</strong>, bei der Arbeit – <strong>ARBEIT BEENDEN</strong>,</li><li>Karte entnommen – <strong>EINTRAGS-ASSISTENT</strong> (wartende Einträge ⧗),</li><li>keine Verbindung – <strong>AKTION BESTÄTIGEN</strong>.</li></ul><p>Details: <a href=\"../tachograph-daily/\">Fahrtenschreiber-Modus – tägliche Arbeit</a>.</p>"
     },
-    "work": {
-      "title": "▶️ Arbeit beginnen und beenden",
-      "content": "<p>Die Schaltfläche führt abhängig vom aktuellen Zustand durch den Arbeitsbeginn und das Einlegen der Karte oder durch das Arbeitsende und die Entnahme der Karte.Zwei getrennte Vorgänge sind nicht erforderlich.</p>"
+    "s4": {
+      "title": "GPS-Modus: Fahrterkennung und Arbeit",
+      "content": "<p>Im GPS-Modus zeigt die Leiste die GPS-Geschwindigkeit und den Modus der Fahrterkennung – <strong>AUTO</strong>, <strong>MANUAL</strong> oder <strong>OFF</strong> (Tippen auf den Pfeil ändert den Modus, Tippen auf den Status erklärt, was die App gerade tut). Darunter die Arbeitsschaltfläche: Status <strong>ARBEIT</strong> / <strong>FREIZEIT</strong> und die Aktion <strong>KARTE AUSWERFEN</strong> (Arbeitsende) / <strong>KARTE EINFÜHREN</strong> (Arbeitsbeginn). Details der Modi: <a href=\"../driving-detection/\">Fahrterkennung</a>.</p>"
     },
-    "currentActivity": {
-      "title": "Aktuelle Aktivität",
-      "content": "<p>Die Karte zeigt <strong>Fahren</strong>, <strong>Arbeit</strong>, <strong>Verfügbarkeit</strong> oder <strong>Ruhe</strong>.Durch Antippen kann die Aktivität geändert werden.Außerhalb der Arbeit öffnet das Antippen Informationen zu Ruhezeitenzielen; diese Funktion wird in einem eigenen GUIDE-Modul erklärt.</p>"
+    "s5": {
+      "title": "Kartendaten",
+      "content": "<p>Bei der Ansicht einer Karte (oder wenn die Daten von einer Karte stammen) steht über den Zählern ein Kartenkopf:</p><ul><li><strong>Kartendaten bis</strong> – Ende der Daten aus dem letzten Auslesen,</li><li><strong>Letzter Kartendownload</strong> – das auf der Karte gespeicherte Downloaddatum; nach 28 Tagen eine Terminwarnung,</li><li><strong>Letzter Eintrag</strong>,</li><li><strong>Aktuelle Daten herunterladen</strong> – über den Fahrtenschreiber (Bluetooth), einen Kartenleser (USB) oder Import einer .ddd-Datei.</li></ul><p>Bei alten Daten erinnert der Bildschirm daran, dass die Zeiten ab dem letzten Eintrag weiterlaufen.</p>"
     },
-    "breaks": {
-      "title": "☕ Pausen und Ruhezeiten",
-      "content": "<p>Die Hauptkarte zeigt unter anderem, ob die erste 15-minütige Pause für eine vollständige 45-minütige Pause und die 3-stündige Ruhe für eine 9-stündige Ruhe ohne Abzug des Limits angerechnet wurden.Hier wird nur die Funktion erklärt, nicht das gesamte Ruhezeitrecht.Die Hauptkarte zeigt unter anderem, ob die erste 15-minütige Pause für eine vollständige 45-minütige Pause und die 3-stündige Ruhe für eine 9-stündige Ruhe ohne Abzug des Limits angerechnet wurden.Hier wird nur die Funktion erklärt, nicht das gesamte Ruhezeitrecht.</p><ul></ul><p>Die Hauptkarte zeigt unter anderem, ob die erste 15-minütige Pause für eine vollständige 45-minütige Pause und die 3-stündige Ruhe für eine 9-stündige Ruhe ohne Abzug des Limits angerechnet wurden.Hier wird nur die Funktion erklärt, nicht das gesamte Ruhezeitrecht.Die Hauptkarte zeigt unter anderem, ob die erste 15-minütige Pause für eine vollständige 45-minütige Pause und die 3-stündige Ruhe für eine 9-stündige Ruhe ohne Abzug des Limits angerechnet wurden.Hier wird nur die Funktion erklärt, nicht das gesamte Ruhezeitrecht.</p>"
+    "s6": {
+      "title": "Aktuelle Tätigkeit",
+      "content": "<p>Die große Karte zeigt die aktuelle Tätigkeit (Lenken, Arbeit, Bereitschaft, Ruhezeit – im GPS-Modus mit REC-Markierung während der Aufzeichnung), seit wann sie läuft und ihre Dauer. Die Symbole daneben zeigen u. a. Nachtarbeit und Limitverstöße (Tippen zeigt Details).</p><ul><li><strong>Bei der Arbeit</strong> – Tippen auf die Tätigkeit öffnet das Eintragsfenster: Tätigkeitswechsel und punktuelle Einträge (im Fahrtenschreiber-Modus – Ferneintrag oder Bestätigung).</li><li><strong>Außer Dienst</strong> – Tippen öffnet <a href=\"../rest-options/\">Ruhezeit-Ziele</a>.</li></ul><p>Unter der Tätigkeit steht die Leiste des nächsten Limits (z. B. ununterbrochene Lenkzeit, Nachtarbeit, verbleibende Ruhezeit) mit der Uhrzeit, zu der es erreicht wird.</p>"
     },
-    "drivingCounter": {
-      "title": "Fahrzeit-Zähler",
-      "content": "<p>Der Zähler zeigt die in der aktuellen Schicht verwendete Fahrzeit.</p>"
+    "s7": {
+      "title": "Pausen und Schichtzähler",
+      "content": "<ul><li><strong>15m / 3h</strong> – erster Teil der Pause genommen (15 Min. von 45 Min.) und 3 Std. aufgeteilte Ruhezeit (Bedingung für eine 9-Std.-Ruhezeit ohne Abzug).</li><li><strong>Kontinuierliche Lenkzeit</strong> – bei der Arbeit: Lenken seit der letzten genommenen Pause.</li><li><strong>Tägliche Lenkzeit</strong> – Lenken seit der letzten täglichen Ruhezeit.</li><li><strong>Schicht</strong> – Länge der aktuellen Schicht.</li><li><strong>Arbeit + Fahrt (WTD)</strong> – optional, in den Einstellungen einschaltbar.</li></ul><p>Tippen auf einen Zähler erklärt, was er zählt. Langes Drücken wechselt zwischen genutzter und verbleibender Zeit. Die Balken zeigen die Ausnutzung des Limits.</p>"
     },
-    "shiftCounter": {
-      "title": "⏱️ Gesamtdauer der Schicht",
-      "content": "<p>Der zweite Zähler zeigt die gesamte Dauer der aktuellen Schicht.Zusammen mit dem Fahrzeit-Zähler zeigt er schnell, wie lange die Schicht dauert und wie viel davon gefahren wurde.</p>"
+    "s8": {
+      "title": "Wöchentliche Limits",
+      "content": "<p>Die Zeile <strong>Wöchentliche Limits</strong> zeigt, wie viele Verlängerungen der Lenkzeit auf 10 Std. (<strong>10h: n</strong>) und verkürzte 9-Std.-Ruhezeiten (<strong>9h: n</strong>) in dieser Woche übrig sind. Tippen öffnet eine Zwei-Wochen-Ansicht: wöchentliche und zweiwöchentliche Lenkzeit sowie die wöchentliche Ruhezeit mit Frist.</p>"
     },
-    "progress": {
-      "title": "Fortschrittsbalken",
-      "content": "<p>Die Fortschrittsbalken zeigen die maximal verfügbare Zeit.Antippen erklärt den Zweck des Zählers; Gedrückthalten wechselt zwischen bereits verwendeter und verbleibender Zeit.Ein Zähler kann beispielsweise 2 verwendete oder 8 verbleibende Stunden anzeigen.</p>"
+    "s9": {
+      "title": "Fahrzeug",
+      "content": "<p>Kennzeichen, Kilometerstand und Strecke in der Schicht. Im Fahrtenschreiber-Modus kommt der Kilometerstand vom Fahrtenschreiber (mit einer Nachkommastelle), von Karte und GPS – in ganzen Kilometern. Ein Fahrzeugwechsel während der Schicht fügt „Vorherige Fahrzeuge (+n)“ hinzu.</p>"
     },
-    "wdt": {
-      "title": "⚒️ WDT",
-      "content": "<p>Der optionale WDT-Bereich kann in den Programmoptionen aktiviert werden.Dort können auch Warnungen vor dem Überschreiten von WDT-Limits aktiviert werden.Wenn WDT ausgeschaltet ist, wird der Bereich nicht angezeigt.</p>"
+    "s10": {
+      "title": "Außerhalb des Geltungsbereichs (OUT)",
+      "content": "<p>Solange OUT läuft, zeigt der Bildschirm es als Status mit Dauer und Berechnungsart:</p><ul><li>bei der Arbeit – Lenken als andere Arbeit gezählt,</li><li>außer Dienst – Zeit nicht gezählt; unterbricht die Ruhezeit.</li></ul>"
     },
-    "rests": {
-      "title": "Ruhezeiten",
-      "content": "<p>Der Hauptbildschirm zeigt die Anzahl der bereits angerechneten und der derzeit erforderlichen Ruhezeiten.Dies ist ein schneller Status der aktuellen Situation; die detaillierten Regeln werden separat erklärt.</p>"
+    "s11": {
+      "title": "Zeitachse der Schicht",
+      "content": "<p>Unten auf dem Bildschirm ist ein ausziehbares Blatt mit den Tätigkeiten der aktuellen Schicht (ab SCHICHTBEGINN). Wischen nach oben zeigt die ganze Liste, Tippen auf eine Zeile – die Details. Einträge des Fahrers haben Statusmarkierungen (⧗ ↑ ✎ ≈ ? !) – Beschreibung unter <a href=\"../tachograph-card-download/\">Eintragsmarkierungen</a>.</p>"
     },
-    "workAndDriving": {
-      "title": "Arbeit + Fahren",
-      "content": "<p>Der Zähler <strong>Arbeit + Fahren</strong> zeigt die gesamte Arbeits- und Fahrzeit der aktuellen Schicht.</p>"
+    "s12": {
+      "title": "Untere Leiste",
+      "content": "<ul><li><strong>Hauptmenü</strong> – dieser Bildschirm.</li><li><strong>Vorschriften</strong> – Limits und Anforderungen in der aktuellen Situation.</li><li><strong>Analyse</strong> – Schichten, Wochen und Verstöße im Verlauf.</li><li><strong>Protokoll</strong> – alle Einträge in zeitlicher Reihenfolge, Hinzufügen und Korrigieren.</li></ul>"
     },
-    "continuous": {
-      "title": "Kontinuierliche Arbeit + Fahren",
-      "content": "<p>Dieser Zähler zeigt die ununterbrochene Arbeits- und Fahrzeit: einen Zeitraum, der vor Ablauf von sechs Stunden nicht durch eine 15-minütige Ruhe unterbrochen wurde.Er erklärt die Funktion des Zählers, nicht alle Vorschriften.</p>"
-    },
-    "weekly": {
-      "title": "Wöchentliche Nutzung",
-      "content": "<p>Der Wochenzähler zeigt die Nutzung von 9 Stunden Ruhe und 10 Stunden Fahrzeit.Durch Antippen öffnet sich eine Übersicht der Fahrzeit über zwei Wochen sowie des Wochenend- oder Wochenruhezustands.</p>"
-    },
-    "vehicle": {
-      "title": "Aktuelles Fahrzeug",
-      "content": "<p>Angezeigt werden das aktuelle Fahrzeug, der Kilometerstand und die gefahrene Strecke.Bei einem Fahrzeugwechsel erscheinen weitere Einträge, zum Beispiel Fahrzeug A und danach Fahrzeug B.Eine Schicht kann mehrere Fahrzeuge umfassen.Angezeigt werden das aktuelle Fahrzeug, der Kilometerstand und die gefahrene Strecke.Bei einem Fahrzeugwechsel erscheinen weitere Einträge, zum Beispiel Fahrzeug A und danach Fahrzeug B.Eine Schicht kann mehrere Fahrzeuge umfassen.</p><ul></ul><p>Angezeigt werden das aktuelle Fahrzeug, der Kilometerstand und die gefahrene Strecke.Bei einem Fahrzeugwechsel erscheinen weitere Einträge, zum Beispiel Fahrzeug A und danach Fahrzeug B.Eine Schicht kann mehrere Fahrzeuge umfassen.Angezeigt werden das aktuelle Fahrzeug, der Kilometerstand und die gefahrene Strecke.Bei einem Fahrzeugwechsel erscheinen weitere Einträge, zum Beispiel Fahrzeug A und danach Fahrzeug B.Eine Schicht kann mehrere Fahrzeuge umfassen.</p>"
-    },
-    "timeline": {
-      "title": "Aktivitäten der aktuellen Schicht",
-      "content": "<p>Die Liste enthält die Aktivitäten der aktuellen Schicht.Durch Antippen oder Hochwischen werden weitere gespeicherte Aktivitäten angezeigt.In den Optionen kann die aktuelle Aktivität an dieser Stelle eingeblendet werden; die Bearbeitung wird separat erklärt.</p>"
-    },
-    "bottomMenu": {
-      "title": "Unteres Menü",
-      "content": "<ul><li><strong>Main</strong> — öffnet den Hauptbildschirm.</li><li><strong>Vorschriften</strong> — prüft die aktuelle Situation anhand von Limits und Anforderungen.</li><li><strong>Analyse</strong> — untersucht Arbeitszeit, Schichten und aufgezeichnete Arbeitszeiten.</li><li><strong>Log</strong> — zeigt die chronologische Liste der Aktivitäten. Dort können Aktivitäten geändert und neue Einträge hinzugefügt werden.</li></ul><p>Detaillierte Anweisungen zur Bearbeitung des Logs werden in einem eigenen Modul beschrieben.</p>"
-    },
-    "distinction": {
-      "title": "⚠️ Wichtige Unterscheidungen",
-      "content": "<p><strong>GPS</strong>, <strong>MIX</strong> und <strong>KARTA</strong> sind Datenquellen.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> und <strong>AUTO</strong> sind Erkennungsmodi.Fahren, Arbeit, Verfügbarkeit und Ruhe sind aktuelle Aktivitäten.Diese drei Gruppen dürfen nicht verwechselt werden.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</p><h3>GPS / MIX / KARTA</h3><ul><li><strong>GPS</strong></li><li><strong>MIX</strong></li><li><strong>KARTA</strong></li></ul><h3>OFF / MANUAL / STANDBY / AUTO</h3><ul><li><strong>OFF</strong></li><li><strong>MANUAL</strong></li><li><strong>STANDBY</strong></li><li><strong>AUTO</strong></li></ul><h3><strong>GPS</strong>, <strong>MIX</strong> und <strong>KARTA</strong> sind Datenquellen.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> und <strong>AUTO</strong> sind Erkennungsmodi.Fahren, Arbeit, Verfügbarkeit und Ruhe sind aktuelle Aktivitäten.Diese drei Gruppen dürfen nicht verwechselt werden.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</h3>"
+    "s13": {
+      "title": "Drei verschiedene Dinge",
+      "content": "<ul><li><strong>Modus</strong> (Fahrtenschreiber / GPS / GPS + Karte / Keine Aufzeichnung) – woher die Daten kommen.</li><li><strong>Modus der Fahrterkennung</strong> (AUTO / MANUAL / OFF) – nur im GPS-Modus.</li><li><strong>Tätigkeit</strong> (Lenken / Arbeit / Bereitschaft / Ruhezeit) – was der Fahrer gerade tut.</li></ul>"
     }
   },
   "navigation": {

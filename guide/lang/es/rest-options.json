@@ -3,14 +3,14 @@
     "htmlLang": "es"
   },
   "page": {
-    "title": "Hoja de Opciones de Descanso - TachoMobile 2",
-    "heading": "Hoja de opciones de descanso",
-    "intro": "La hoja de opciones de descanso aparece cuando estás <strong>fuera de servicio</strong> y tu actividad actual/principal es <strong>Descanso</strong>. Te permite ver los objetivos de descanso disponibles y gestionar cómo se utilizan."
+    "title": "Hoja de objetivos de descanso - TachoMobile 2",
+    "heading": "Hoja de objetivos de descanso",
+    "intro": "La hoja de objetivos de descanso aparece cuando estás <strong>fuera de servicio</strong> y tu actividad actual/principal es <strong>Descanso</strong>. Te permite ver los objetivos de descanso disponibles y gestionar cómo se utilizan."
   },
   "sections": {
     "when": {
       "title": "Cuando se abre la hoja",
-      "text": "La hoja está disponible solo cuando no está trabajando. En esta situación, al tocar la actividad Descanso actual no se abre la ventana Agregar actividad normal. En su lugar, abre la hoja de opciones de descanso."
+      "text": "La hoja está disponible solo cuando está fuera de servicio. En esta situación, al tocar la actividad Descanso actual no se abre la ventana Agregar actividad normal. En su lugar, abre la hoja de objetivos de descanso."
     },
     "contents": {
       "title": "Lo que muestra la hoja",

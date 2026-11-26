@@ -3,125 +3,38 @@
     "htmlLang": "fr"
   },
   "page": {
-    "title": "Commencer le travail et saisir les activités en cours - TachoMobile 2",
-    "heading": "Commencer le travail et saisir les activités en cours",
-    "intro": "Au début et à la fin du travail, TachoMobile 2 affiche un formulaire dans lequel vous pouvez compléter les informations les plus importantes concernant le quart de travail.<br><br>L'application peut compléter automatiquement la plupart des données, mais vous pouvez toujours les vérifier et les corriger avant de sauvegarder l'entrée."
+    "title": "Début et fin du travail, changement d'activité (mode GPS) - TachoMobile 2",
+    "heading": "Début et fin du travail, changement d'activité (mode GPS)",
+    "intro": "En mode GPS, le travail commence avec le bouton INSÉRER CARTE et se termine avec ÉJECTER CARTE. Toucher l'activité en cours change l'activité. En mode tachygraphe, les saisies sont décrites sur la page Mode tachygraphe – saisies."
   },
   "sections": {
-    "start": {
-      "title": "Commencer",
-      "intro": "Après avoir sélectionné<strong>\"Commencer / Insérer la carte de conducteur\"</strong>un formulaire de démarrage apparaîtra.",
-      "initialActivity": {
-        "title": "Activité initiale",
-        "text": "Choisissez une activité pour commencer votre journée. La valeur par défaut est celle-ci<strong>Travail</strong>, mais vous pouvez choisir une activité différente si votre journée commence différemment."
-      },
-      "vehicle": {
-        "title": "Numéro d'enregistrement",
-        "text": "Sélectionnez le véhicule avec lequel vous commencez à travailler.<br><br>Après la première utilisation, le numéro d'immatriculation sera mémorisé dans la liste des véhicules, vous n'aurez donc pas à le saisir à nouveau les jours suivants."
-      },
-      "location": {
-        "title": "Pays et ville de départ",
-        "text": "Le pays et la ville sont automatiquement déterminés en fonction de l'emplacement actuel du téléphone.<br><br>Si les données sont incorrectes, vous pouvez les corriger avant de sauvegarder l'entrée."
-      },
-      "odometer": {
-        "title": "État du compteur",
-        "text": "Entrez la lecture actuelle du compteur kilométrique du véhicule.<br><br>La valeur saisie sera ensuite utilisée comme point de référence pour les activités ultérieures et pourra être automatiquement complétée en fonction du dernier état enregistré."
-      },
-      "dateTime": {
-        "title": "Date et heure de début",
-        "text": "Par défaut, la date et l'heure actuelles sont définies.<br><br>Vous pouvez le modifier si vous avez commencé à travailler plus tôt, par ex. quelques ou une douzaine de minutes avant d'ouvrir l'application."
-      },
-      "notes": {
-        "title": "Commentaires",
-        "text": "Ici, vous pouvez ajouter des informations supplémentaires sur la façon de commencer.<br><br>Le champ est facultatif."
-      }
+    "s1": {
+      "title": "Fenêtre de saisie",
+      "content": "<p>Une saisie s'ouvre dans une petite fenêtre avec ce dont on a le plus souvent besoin :</p><ul><li><strong>Pays et localité</strong> – proposés d'après la localisation du téléphone ; le bouton à côté récupère la position actuelle,</li><li><strong>ID du véhicule</strong> et <strong>Compteur</strong> (au début et à la fin du travail),</li><li><strong>Date & Heure</strong> – maintenant par défaut ; on peut revenir en arrière, p. ex. quand le travail a commencé avant l'ouverture de l'application,</li><li><strong>Plus</strong> – moins utilisé : véhicule et compteur (quand ils ne sont pas visibles plus haut), correction précise de l'heure, ferry, notes,</li><li><strong>Enregistrer</strong> / <strong>Annuler</strong>.</li></ul>"
     },
-    "transport": {
-      "title": "⚙️ Paramètres concernant la façon dont le transport est effectué",
-      "intro": "Le formulaire de démarrage de travail comprend également trois options qui affectent la façon dont les entrées sont interprétées et les règles appropriées sont appliquées.",
-      "crew": {
-        "title": "Rouler en équipage",
-        "text": "L'activation de cette option signifie que l'ensemble du quart de travail sera interprété comme du travail en équipe.<br><br>Cela affecte le mode de calcul du temps de travail, du temps de conduite, des périodes de repos et d'autres limites résultant de la réglementation relative à la conduite en équipe."
-      },
-      "international": {
-        "title": "Transports internationaux",
-        "text": "L'activation de cette option vous permet d'appliquer les règles d'expédition internationales appropriées.<br><br>Ceci est important, entre autres, pour l'interprétation des périodes de repos hebdomadaire et le retour du conducteur à la base."
-      },
-      "passenger": {
-        "title": "Transport occasionnel de personnes",
-        "text": "L'option doit être activée lors d'un transport occasionnel de passagers, par ex. transport en autocar.<br><br>Cela permet d'appliquer des règles appropriées concernant les temps de conduite et de repos pour ce type de transport."
-      },
-      "warning": {
-        "title": "Important",
-        "text": "Ces options doivent correspondre à la nature réelle du transport effectué. Ils affectent la manière dont le module de conformité interprète les données."
-      },
-      "actions": {
-        "title": "✅ Confirmer/Annuler",
-        "text": "<strong>Confirmer</strong>enregistre le début du travail.<br><br><strong>Annuler</strong>ferme le formulaire sans enregistrer les modifications."
-      }
+    "s2": {
+      "title": "Début du travail",
+      "content": "<p>Le bouton <strong>INSÉRER CARTE</strong> enregistre le début du travail avec l'insertion de la carte. Dans la fenêtre :</p><ul><li><strong>Activité après le début du travail</strong> – travail par défaut,</li><li>lieu, véhicule, compteur, date et heure,</li><li><strong>Actions spéciales</strong> : <strong>Conduite en équipe</strong> (règles de l'équipage : 21 h de poste / 30 h de fenêtre) et <strong>Service occasionnel de bus</strong> (règles autocar).</li></ul><p>Le véhicule est retenu dans la liste des véhicules ; le compteur est proposé d'après le dernier enregistrement. Le transport international se règle dans le récapitulatif du poste.</p>"
     },
-    "finish": {
-      "title": "Achèvement des travaux",
-      "intro": "Après avoir sélectionné<strong>\"Supprimer la carte/Fin du travail\"</strong>un formulaire de fin de travail apparaîtra.<br><br>Son fonctionnement est similaire au formulaire de démarrage.",
-      "vehicle": {
-        "title": "Véhicule",
-        "text": "Le numéro d'enregistrement sera automatiquement complété en fonction du changement initié."
-      },
-      "location": {
-        "title": "Pays et ville",
-        "text": "Les données sont automatiquement complétées en fonction de votre emplacement actuel.<br><br>Vous pouvez les corriger si nécessaire."
-      },
-      "odometer": {
-        "title": "État du compteur",
-        "text": "L'application utilise le dernier relevé de compteur connu. Vous pouvez le vérifier et le corriger avant de sauvegarder."
-      },
-      "dateTime": {
-        "title": "Date et heure de fin",
-        "text": "Par défaut, la date et l'heure actuelles sont définies.<br><br>Vous pouvez le modifier si le travail réel a été terminé plus tôt ou si vous souhaitez corriger l'enregistrement."
-      },
-      "notes": {
-        "title": "Commentaires",
-        "text": "Champ facultatif pour des informations supplémentaires concernant l’achèvement du travail."
-      },
-      "actions": {
-        "title": "✅ Confirmer/Annuler",
-        "text": "<strong>Confirmer</strong>termine la modification et enregistre les données.<br><br><strong>Annuler</strong>ferme le formulaire sans enregistrer les modifications.<br><br>Une fois terminé, TachoMobile 2 commence également à fonctionner<strong>accumulation de repos</strong>. À ce stade, vous pouvez déterminer ou vérifier<strong>le but du repos</strong>, si vous utilisez cette fonctionnalité."
-      }
+    "s3": {
+      "title": "Fin du travail",
+      "content": "<p>Le bouton <strong>ÉJECTER CARTE</strong> ouvre <strong>Fin du travail</strong> : lieu, véhicule, compteur, date et heure. L'enregistrement termine le poste et retire la carte ; à partir de ce moment le repos compte, et toucher l'activité ouvre <a href=\"../rest-options/\">Objectifs de repos</a>.</p>"
     },
-    "quickChange": {
-      "title": "Changement d'activité rapide",
-      "intro": "Pendant que vous travaillez, vous n'êtes pas obligé d'ouvrir le formulaire complet à chaque fois.<br><br>Sur l'écran d'accueil, vous pouvez appuyer sur votre activité en cours pour sélectionner rapidement la suivante.",
-      "available": {
-        "title": "Activités disponibles",
-        "items": [
-          "🚗 Conduite",
-          "Travail",
-          "⏱️ Disponibilité",
-          "Repos"
-        ]
-      },
-      "special": {
-        "title": "Entrées spéciales",
-        "items": [
-          "⛴️ Entrée du ferry / Sortie du ferry",
-          "Chargement / Déchargement"
-        ]
-      },
-      "quickSave": {
-        "title": "⚡ Sauvegarde rapide",
-        "text": "S'il est activé<strong>sauvegarde rapide</strong>, l'activité sélectionnée sera immédiatement enregistrée.<br><br>Si l'enregistrement rapide est désactivé, après avoir sélectionné une activité, un formulaire apparaîtra dans lequel vous pourrez vérifier ou compléter les détails de l'entrée.",
-        "fields": "Le formulaire contient les mêmes informations de base :",
-        "summary": "<strong>véhicule → pays → ville → compteur kilométrique → date et heure → commentaires</strong><br><br>Grâce à cela, vous pouvez à la fois modifier rapidement votre activité et déterminer précisément le moment et le lieu de son début."
-      }
+    "s4": {
+      "title": "Changement d'activité",
+      "content": "<p>Toucher l'activité en cours ouvre <strong>Choisir l'activité</strong> :</p><ul><li><strong>Conduite</strong>, <strong>Travail</strong>, <strong>Disponibilité</strong>, <strong>Repos</strong>,</li><li><strong>Actions spéciales</strong> : Embarquement ferry/train, Hors champ – début, Chargement, Déchargement.</li></ul><p><strong>Confirmation rapide</strong> (interrupteur dans la fenêtre) enregistre aussitôt l'activité choisie, à l'heure actuelle. Désactivée, elle ouvre la fenêtre de saisie pour vérifier les détails.</p>"
     },
-    "important": {
-      "title": "Ça vaut la peine de le savoir",
-      "text1": "TachoMobile 2 essaie de compléter automatiquement les données déjà connues des enregistrements précédents. Mais cela ne veut pas dire que vous ne pouvez pas les améliorer.",
-      "text2": "<strong>Si le dossier ne correspond pas à la réalité, vérifiez les données et corrigez-les avant approbation.</strong>"
+    "s5": {
+      "title": "Hors champ (OUT)",
+      "content": "<p>OUT est un état : de « Hors champ – début » à « Hors champ – fin ». Au travail, la conduite pendant ce temps compte comme autre travail ; après la fin du travail, le temps n'est pas compté et interrompt le repos.</p>"
+    },
+    "s6": {
+      "title": "Bon à savoir",
+      "content": "<p>L'application complète les données déjà connues (véhicule, compteur, lieu), mais tout peut être corrigé avant l'enregistrement ou plus tard dans le Journal.</p>"
     }
   },
   "navigation": {
-    "back": "← Retour au guide"
+    "back": "← Retour au Guide"
   },
-  "footer": "© TachoMobile2"
+  "footer": "© TachoMobile 2"
 }

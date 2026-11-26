@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "sk"
+  },
+  "page": {
+    "title": "Režim tachografu – každodenná práca - TachoMobile 2",
+    "heading": "Režim tachografu – každodenná práca",
+    "intro": "Po spárovaní sa aplikácia sama pripája k tachografu a ukladá činnosti, ktoré tachograf zaznamenáva na kartu."
+  },
+  "sections": {
+    "s1": {
+      "title": "Pripojenie",
+      "content": "<p>Po zapnutí zapaľovania sa aplikácia pripojí k tachografu na pozadí – netreba ju otvárať. Stav pripojenia ukazuje lišta tachografu na hlavnej obrazovke (Pripojené / Pripájanie… / Odpojené) a oznámenie s aktuálnou činnosťou.</p><p>Po vybratí karty sa pripojenie obnoví až po vložení karty.</p>"
+    },
+    "s2": {
+      "title": "Lišta tachografu",
+      "content": "<p>Lišta na hlavnej obrazovke ukazuje: napájanie, stav pripojenia s evidenčným číslom, kartu v slote, aktuálnu činnosť a rýchlosť z tachografu. Tlačidlo na lište vedie k záznamom podľa situácie:</p><ul><li>karta v tachografe, pripojené – začiatok / koniec práce a ďalšie záznamy,</li><li>karta vybratá – <strong>SPRIEVODCA ZÁZNAMAMI</strong> (čakajúce záznamy ⧗),</li><li>bez pripojenia – <strong>POTVRDIŤ AKCIU</strong> (záznam toho, čo sa urobilo na tachografe).</li></ul><p>Ťuknutie na aktuálnu činnosť otvorí rovnaké záznamy.</p>"
+    },
+    "s3": {
+      "title": "Začatie práce",
+      "content": "<p>Keď je vodič mimo služby a pripojenie k tachografu sa nadviaže, aplikácia sa spýta: <strong>„Pripojené k tachografu – začať prácu?“</strong>. Začiatok práce sa uloží s krajinou; krajinu navrhne poloha telefónu.</p><p>Ak bola karta vybratá, pri vložení karty sa otvorí sprievodca ručnými záznamami za čas bez karty – pozri <a href=\"../tachograph-pending-entries/\">Čakajúce záznamy ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Činnosti",
+      "content": "<p>Jazda, práca, pohotovosť a odpočinok prichádzajú z tachografu. Zmena činnosti na tachografe (tlačidlo na tachografe alebo vzdialený záznam) je v aplikácii vidieť hneď. Záznamy tachografu sú uzamknuté proti úpravám – rovnako ako údaje z karty.</p>"
+    },
+    "s5": {
+      "title": "Strata pripojenia a vypnutie zapaľovania",
+      "content": "<ul><li><strong>Pri státí:</strong> niekoľko sekúnd po strate pripojenia sa aplikácia spýta <strong>„Odpojené od tachografu“</strong> – odpočinok, práca, koniec práce, alebo koniec práce a vybratie karty.</li><li><strong>Nastavenie „Odpočinok po vypnutí zapaľovania“</strong> (Tachograf → Nastavenia): keď pripojenie zmizne pri státí spolu s nabíjačkou, odpočinok sa uloží sám. Oznámenie umožní zmeniť ho na prácu alebo koniec práce.</li><li><strong>Počas jazdy:</strong> lišta oznámi, že záznam bude doplnený. Čas bez pripojenia je označený ako neistý (?), kým tachograf neposkytne svoje údaje.</li></ul>"
+    },
+    "s6": {
+      "title": "Mapa trasy (GPS)",
+      "content": "<p>Voľba <strong>Mapa trasy</strong> kreslí trasu podľa GPS telefónu, ale len keď tachograf zaznamenáva jazdu. Mimo jazdy je GPS vypnuté. Voľba zvyšuje spotrebu batérie a dát; vypnutá – GPS vôbec nebeží.</p>"
+    },
+    "s7": {
+      "title": "Tip",
+      "content": "<p>Telefón pripojený k nabíjačke v kabíne zlepšuje rozpoznanie vypnutia zapaľovania a šetrí batériu.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Späť na Sprievodca"
+  },
+  "footer": "© TachoMobile 2"
+}

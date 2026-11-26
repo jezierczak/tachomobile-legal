@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "Tachografo režimas – susiejimas - TachoMobile 2",
+    "heading": "Tachografo režimas – susiejimas",
+    "intro": "Susiejimas atliekamas vieną kartą konkrečiam tachografui ir kortelei. Vedlys veda žingsnis po žingsnio; tas pats aprašymas yra programėlėje: Tachografas → Kaip susieti tachografą."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ko reikia",
+      "content": "<ul><li>Išmanusis tachografas su Bluetooth (išbandyta: VDO DTCO 4.1).</li><li>Transporto priemonė stovi, degimas įjungtas.</li><li>Galiojanti vairuotojo kortelė 1 lizde, kortelės įdėjimo dialogas baigtas.</li><li>Telefone įjungtas Bluetooth ir TachoMobile leidimas <strong>Netoliese esantys įrenginiai</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Sutikimai tachografe",
+      "content": "<p>Tachografe (Vairuotojas 1 = lizdas su kortele):</p><ul><li><strong>Bendrinti ITS duomenis</strong> – be šio sutikimo tachografas nepateikia vairuotojo ir kortelės duomenų.<br><code>Meniu → Įvestis vairuotojas 1 → Nustatymai → Bendrinti ITS duomenis → Taip → OK</code></li><li><strong>Nuotolinis valdymas</strong> – reikalingas tik nuotoliniams įrašams iš telefono.<br><code>Meniu → Įvestis vairuotojas 1 → Nustatymai → Nuotolinis valdymas → Taip → OK</code></li></ul><p>Keliai paimti iš VDO DTCO 4.1 meniu. Kitomis kalbomis ir kitose tachografo versijose pavadinimai gali šiek tiek skirtis.</p>"
+    },
+    "s3": {
+      "title": "Susiejimas žingsnis po žingsnio",
+      "content": "<ol><li>Programėlėje: <strong>Tachografas → Mano tachografai → Pridėti tachografą</strong>.</li><li>Tachografe susiejimo režimas: <code>Meniu → Įvestis vairuotojas 1 → Bluetooth → Susiejimas</code>. Be susiejimo režimo tachografas matomas sąraše, bet atmeta ryšį.</li><li>Programėlėje: <strong>Ieškoti tachografo</strong> ir pasirinkimas iš sąrašo. Kai pasiekiami keli tachografai – tas, kurio numeris atitinka; stipriausias signalas pažymimas kaip artimiausias.</li><li>Susiejimo kodas: tas pats 6 skaitmenų kodas telefone ir tachografe – patvirtinimas abiejuose („Taip“ tachografe) per kelias sekundes.</li><li>Išėjimas iš tachografo meniu į pagrindinį ekraną.</li><li>Kai nuotolinis valdymas įjungtas, tachografas iš karto parodo 8 skaitmenų kodą – jį įvedus programėlėje įjungiami nuotoliniai įrašai. Be nuotolinio valdymo: <strong>Praleisti – be nuotolinių įrašų</strong>; tiesioginiai duomenys ir kortelės atsisiuntimas veikia.</li><li>Kortelės ir transporto priemonės patikra: vairuotojas, kortelės numeris, valstybinis numeris. Transporto priemonė pridedama į sąrašą.</li><li>Įrašų sinchronizavimas: visos kortelės atsisiuntimas per tachografą (apie 4 minutes). Tuo metu neištraukite kortelės ir neišjunkite degimo. Galima praleisti ir atlikti vėliau.</li></ol>"
+    },
+    "s4": {
+      "title": "Po susiejimo",
+      "content": "<ul><li>Pagrindinio ekrano režimas persijungia į <strong>Tachografas</strong>.</li><li>Ryšys atsistato pats įjungus degimą – be naujo susiejimo.</li><li>Nuotolinius įrašus galima įjungti vėliau: sutikimas <strong>Nuotolinis valdymas</strong> tachografe, tada <strong>Mano tachografai → Nuotoliniai įrašai</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Kai kas nors neveikia",
+      "content": "<ul><li><strong>Tachografo nėra sąraše</strong> – degimas įjungtas, telefonas arti kabinos, nauja paieška.</li><li><strong>„Tachografas nutraukė susiejimą“</strong> – susiejimo režimas tachografe, tada naujas bandymas; kodą reikia patvirtinti per kelias sekundes.</li><li><strong>„Nėra ITS sutikimo“</strong> – sutikimas Bendrinti ITS duomenis, tada „Bandyti dar kartą“.</li><li><strong>„Nuotolinė prieiga atmesta“</strong> – sutikimas Nuotolinis valdymas arba „Praleisti – be nuotolinių įrašų“.</li><li><strong>„Tachografe atidarytas meniu“</strong> – tachografo mygtukas atgal iki pagrindinio ekrano; vedlys tęsia pats.</li><li><strong>„Tachografas dabar neleidžia nuotolinės prieigos“</strong> – transporto priemonė turi stovėti, o kortelės įdėjimo dialogas turi būti baigtas.</li><li><strong>„Tachografas nepriėmė rakto“</strong> – naujas bandymas; 8 skaitmenų kodas galioja tik šiai kortelei ir šiam telefonui.</li><li><strong>Kitas tachografas arba transporto priemonės keitimas</strong> – Mano tachografai → Pridėti tachografą; senasis: meniu ⋮ → Pamiršti tachografą.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Tachograph mode – daily work - TachoMobile 2",
+    "heading": "Tachograph mode – daily work",
+    "intro": "After pairing, the app connects to the tachograph by itself and stores the activities that the tachograph records on the card."
+  },
+  "sections": {
+    "s1": {
+      "title": "Connection",
+      "content": "<p>When the ignition is on, the app connects to the tachograph in the background – it does not need to be opened. The connection state is shown by the tachograph bar on the main screen (Connected / Connecting… / Disconnected) and by a notification with the current activity.</p><p>After the card is removed, the connection comes back only when the card is inserted.</p>"
+    },
+    "s2": {
+      "title": "The tachograph bar",
+      "content": "<p>The bar on the main screen shows: power, the connection state with the vehicle registration, the card in the slot, the current activity and the speed from the tachograph. The button on the bar leads to the entries depending on the situation:</p><ul><li>card in the tachograph, connected – start / end of work and other entries,</li><li>card removed – <strong>ENTRY WIZARD</strong> (pending entries ⧗),</li><li>no connection – <strong>CONFIRM ACTION</strong> (a record of what was done on the tachograph).</li></ul><p>Tapping the current activity opens the same entries.</p>"
+    },
+    "s3": {
+      "title": "Start of work",
+      "content": "<p>When the driver is off work and the connection with the tachograph is made, the app asks: <strong>“Connected to the tachograph – start work?”</strong>. The start of work is stored with the country; the phone location suggests the country.</p><p>If the card was removed, at the card insertion the manual entries wizard for the time without the card opens – see <a href=\"../tachograph-pending-entries/\">Pending entries ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Activities",
+      "content": "<p>Driving, work, availability and rest come from the tachograph. An activity change on the tachograph (the tachograph button or a remote entry) shows in the app at once. Tachograph records are locked for editing – just like card data.</p>"
+    },
+    "s5": {
+      "title": "Connection loss and ignition off",
+      "content": "<ul><li><strong>At a standstill:</strong> a few seconds after the connection is lost the app asks <strong>“Disconnected from the tachograph”</strong> – rest, work, end of work, or end of work and card removal.</li><li><strong>The “Rest after ignition off” setting</strong> (Tachograph → Settings): when the connection disappears at a standstill together with the charger, rest is stored by itself. The notification lets you change it to work or end of work.</li><li><strong>While driving:</strong> the bar says the record will be completed. The time without connection is marked uncertain (?) until the tachograph gives its data.</li></ul>"
+    },
+    "s6": {
+      "title": "Route map (GPS)",
+      "content": "<p>The <strong>Route map</strong> option draws the route from the phone GPS, but only while the tachograph records driving. Outside driving the GPS is off. The option increases battery and data use; when it is off, the GPS does not run at all.</p>"
+    },
+    "s7": {
+      "title": "Tip",
+      "content": "<p>A phone connected to the charger in the cab improves the detection of the ignition off and protects the battery.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

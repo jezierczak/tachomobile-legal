@@ -3,109 +3,47 @@
     "htmlLang": "de"
   },
   "page": {
-    "title": "Fahrerkartendaten aus einer .ddd-Datei importieren – TachoMobile 2",
-    "heading": "Fahrerkartendaten aus einer .ddd-Datei importieren",
-    "intro": "TachoMobile kann reale Daten von einer digitalen Fahrerkarte importieren, die in einer .ddd-Datei gespeichert ist."
+    "title": "Fahrerkarte: Auslesen und Import (.ddd) - TachoMobile 2",
+    "heading": "Fahrerkarte: Auslesen und Import (.ddd)",
+    "intro": "Die Daten der Fahrerkarte kommen als .ddd-Datei in die App: von einem USB-Kartenleser, über den Fahrtenschreiber (Bluetooth) oder aus einer Datei eines anderen Programms."
   },
   "sections": {
-    "limit": {
-      "title": "Die Karte wird von einem anderen Gerät gelesen",
-      "text": "Zu diesem Zeitpunkt liest TachoMobile die Fahrerkarte nicht direkt. Laden Sie die Karte zunächst mit einem anderen Gerät, Lesegerät oder Programm herunter, das das Lesen der Fahrerkarte unterstützt. TachoMobile empfängt die fertige .ddd-Datei und importiert die darin gespeicherten Daten."
+    "s1": {
+      "title": "Drei Wege",
+      "content": "<ul><li><strong>Kartenleser (USB)</strong> – Menü ⋮ → Karte lesen (USB). Leser über OTG-Adapter, Karte im Leser, <strong>Karte auslesen</strong>.</li><li><strong>Über den Fahrtenschreiber (Bluetooth)</strong> – Fahrtenschreiber → Kartendownload → Auslesen starten (ca. 4 Min.). Siehe <a href=\"../tachograph-card-download/\">Kartendownload über den Fahrtenschreiber</a>.</li><li><strong>.ddd-Datei</strong> – Menü ⋮ → Konto & Cloud → Dateien → Importieren → <strong>Fahrerkartendatei (.ddd)</strong>.</li></ul><p>Auf dem Hauptbildschirm stehen dieselben Wege unter <strong>Aktuelle Daten herunterladen</strong> im Kartenkopf.</p>"
     },
-    "readers": {
-      "title": "Unterstützte Kartenleser (USB-C OTG)",
-      "text": "Das Auslesen der Karte über einen USB-C-OTG-Leser ist eine experimentelle Funktion, die noch weiterentwickelt wird. Derzeit am besten getestet sind:",
-      "items": [
-        "Alcor Micro AU9540 (sowie Leser, die sich als AU9540 melden, z. B. Zoweetek)",
-        "Rocketek und andere Leser derselben Chipsatz-Familie",
-        "mTacho CR318C / CSCR3"
-      ],
-      "warning": "Auch unterstützte Leser funktionieren möglicherweise nicht auf jedem Telefon — die USB-OTG-Kompatibilität hängt vom jeweiligen Gerätemodell ab. Wenn Ihr Leser nicht auf dieser Liste steht, funktioniert die Funktion möglicherweise noch nicht korrekt — importieren Sie in der Zwischenzeit eine .ddd-Datei, die auf andere Weise heruntergeladen wurde."
+    "s2": {
+      "title": "Unterstützte Leser (USB-C OTG)",
+      "content": "<p>Am besten getestet:</p><ul><li>Alcor Micro AU9540 (und Leser, die sich als AU9540 melden, z. B. Zoweetek),</li><li>Rocketek und ähnliche Leser dieser Familie,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Die USB-OTG-Kompatibilität hängt auch vom Telefon ab. Schlägt das Auslesen fehl, nennt die App eine Support-Adresse – das Lesermodell anzugeben hilft.</p>"
     },
-    "import": {
-      "title": "So importieren Sie eine .ddd-Datei",
-      "text": "Es gibt keine separate Schaltfläche „DDD importieren“. Verwenden Sie den normalen Importpfad für lokale Dateien:",
-      "steps": [
-        "Menü → Sicherung und Synchronisierung → Lokal (Datei) → Importieren",
-        "Wählen Sie die Datei aus.",
-        "Wenn die ausgewählte Datei das .ddd-Format hat, erkennt TachoMobile sie automatisch als Fahrerkartendaten und verarbeitet sie als DDD-Daten."
-      ],
-      "extra": "Der Import erfolgt aus der von Ihnen gewählten Datei."
+    "s3": {
+      "title": "Download-Markierung auf der Karte",
+      "content": "<p>Nach dem Auslesen mit einem Leser fragt die App: <strong>Karte als heruntergeladen markieren?</strong> Die Markierung speichert Datum und Uhrzeit auf der Karte als offiziellen Download-Eintrag (gesetzlich vorgeschrieben, nicht rückgängig zu machen). Ohne Markierung ändert sich das Downloaddatum in der App nicht. Den Termin des nächsten Downloads (alle 28 Tage) zeigt die Fahrerseite.</p>"
     },
-    "safety": {
-      "title": "GPS-Daten werden nicht überschrieben",
-      "text": "Beim Importieren einer .ddd-Datei werden die vom Telefon aufgezeichneten GPS-Daten nicht überschrieben oder entfernt. GPS-Daten und Fahrerkartendaten werden als separate Datenquellen gespeichert, sodass Kartendaten sicher importiert werden können, ohne dass frühere GPS-Daten verloren gehen."
+    "s4": {
+      "title": "Kartenlese-Archiv und Import",
+      "content": "<p>Jedes Auslesen wird im <strong>Kartenlese-Archiv</strong> gespeichert (.ddd-Datei zum Speichern oder Exportieren, auch als ZIP).</p><ul><li><strong>Premium:</strong> die Einträge aus dem Auslesen kommen sofort in die App.</li><li><strong>Kostenlose Version:</strong> die Datei bleibt im Archiv; der Import der Einträge erfordert Premium. Ausnahme: die erste Synchronisierung der Einträge bei der Kopplung mit dem Fahrtenschreiber – einmal pro Fahrzeug.</li></ul><p>Eine Datei aus dem Archiv lässt sich erneut importieren (Erneut importieren). Dieselbe Datei kommt nicht zweimal ins Archiv.</p>"
     },
-    "identify": {
-      "title": "Automatische Erkennung der Fahrerkarte",
-      "text": "Jede .ddd-Datei enthält Informationen zur Identifizierung der Fahrerkarte, einschließlich der Kartennummer sowie des Vor- und Nachnamens des Fahrers.",
-      "items": [
-        "Wenn die Karte noch nicht importiert wurde, erstellt TachoMobile einen neuen Eintrag in den Fahrerkarten.",
-        "Die Kartennummer und der Name des Fahrers werden gespeichert.",
-        "Die Dateidaten werden dieser Karte zugewiesen."
-      ],
-      "extra": "Innerhalb einer Fahrerkarte können Sie auch die zugehörigen Daten und technischen Ereignisse anzeigen."
+    "s5": {
+      "title": "Fahrer",
+      "content": "<p>Das Auslesen einer Karte legt den Fahrer selbst an (Kartennummer, Name). Menü ⋮ → <strong>Fahrer</strong> zeigt die Liste, Tippen – die Fahrerseite:</p><ul><li>Karte (Gültigkeit, Nummer), Termine (Kartendownload alle 28 Tage),</li><li>Daten in der App nach Quelle (Karte, Fahrtenschreiber, GPS, manuell) – <strong>Ansehen</strong>, <strong>Analyse</strong>,</li><li>die .ddd-Auslesungen dieser Karte, auf der Karte gespeicherte Ereignisse und Kontrollen,</li><li>„Als GPS-Fahrer festlegen“ – GPS-Einträge gehören diesem Fahrer.</li></ul>"
     },
-    "many": {
-      "title": "Daten von mehreren Fahrerkarten",
-      "text": "Eine TachoMobile-Installation kann Daten von vielen Fahrerkarten speichern.",
-      "items": [
-        "Durch den Import einer anderen Karte werden die GPS-Daten nicht überschrieben.",
-        "Es werden keine Daten von einer früheren Karte überschrieben.",
-        "TachoMobile erstellt oder aktualisiert einen separaten Datensatz für die passende Fahrerkarte."
-      ]
+    "s6": {
+      "title": "Weitere Auslesungen",
+      "content": "<p>Ein weiteres Auslesen derselben Karte ergänzt und erweitert die Daten – um einen neueren oder älteren Zeitraum. Karteneinträge, die das neue Auslesen im abgedeckten Zeitraum nicht mehr enthält, werden gelöscht, sodass die App zeigt, was die Karte jetzt enthält. Auslesungen alle 28 Tage ergeben einen lückenlosen Verlauf.</p>"
     },
-    "repeat": {
-      "title": "Dieselbe Karte erneut importieren",
-      "text": "Wenn Sie eine weitere .ddd-Datei für dieselbe Karte importieren, aktualisiert und erweitert TachoMobile die vorhandenen Daten. Die Historie kann entweder um einen neueren oder einen älteren Zeitraum erweitert werden. Sie können alle 28 Tage Daten herunterladen und aufeinanderfolgende Dateien importieren; Die Geschichte wird nach und nach zu einer kontinuierlichen Zeitleiste der Karte. Sie müssen nicht jedes Mal den gesamten Verlauf importieren."
+    "s7": {
+      "title": "Kartendaten ansehen",
+      "content": "<p>Auf dem Hauptbildschirm öffnet die Schaltfläche <strong>Karte</strong> die Daten der gewählten Karte („Ansicht: …“); die Aufzeichnung läuft im Hintergrund weiter. <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück. Der Modus <strong>GPS + Karte</strong> verbindet Karte und GPS: wo Kartendaten vorhanden sind, zählt die Karte, in der übrigen Zeit GPS. Kartendaten überschreiben GPS-Daten nicht – es sind getrennte Quellen.</p>"
     },
-    "source": {
-      "title": "Auswahl der Datenquelle",
-      "intro": "Nachdem die Kartendaten importiert wurden, erscheint unterhalb der Haupttitelleiste ein zusätzliches Quellenmenü, wenn sowohl GPS- als auch Kartendaten verfügbar sind. Es gibt genau drei Optionen: „Nur GPS“, „GPS + Karte“ und „Nur Karte“."
+    "s8": {
+      "title": "Analyse",
+      "content": "<p>Kartendaten berechnet dieselbe Engine wie GPS und Fahrtenschreiber: Lenken, Arbeit, Pausen, Ruhezeiten, Wochen und Verstöße. Die Karte kann unbekannte Zeiträume „?“ enthalten – die App zeigt sie als Ruhezeit mit ?; eine Einstellung entscheidet, ob sie gezählt wird.</p>"
     },
-    "gps": {
-      "title": "Nur GPS",
-      "text": "Zeigt von TachoMobile mithilfe des GPS des Telefons aufgezeichnete Daten an. Die Daten der Fahrerkarte bleiben in der App gespeichert, werden in dieser Ansicht jedoch nicht verwendet."
-    },
-    "combined": {
-      "title": "GPS + Karte",
-      "text": "Dies ist die kombinierte Ansicht. Wenn für einen bestimmten Zeitraum echte Kartendaten verfügbar sind, verwendet die App die Kartendaten. Wenn diese nicht verfügbar ist, verwendet die App möglicherweise vom Telefon aufgezeichnete GPS-Daten.",
-      "items": [
-        "echte Fahrtenschreiber-/Fahrerkartendaten",
-        "ungefähre Daten vom GPS des Telefons"
-      ],
-      "note": "GPS-Daten werden nicht in Kartendaten umgewandelt. Die App nutzt einfach die entsprechende Quelle je nach Verfügbarkeit."
-    },
-    "card": {
-      "title": "Nur Karte",
-      "text": "Zeigt nur Daten an, die von einer Fahrerkarte stammen.",
-      "multiple": "Wenn mehr als eine Karte in der App gespeichert ist, wählen Sie die Karte aus, deren Daten Sie anzeigen möchten.",
-      "warning": "Wenn Sie „Nur Karte“ wählen, werden die GPS-Daten nicht gelöscht. Es ändert sich lediglich die Datenquelle, die zur Anzeige und Analyse verwendet wird."
-    },
-    "analysis": {
-      "title": "Analyse von DDD-Daten",
-      "text": "TachoMobile analysiert importierte Kartendaten mit demselben Arbeits- und Ruhezeit-Analysemechanismus wie GPS-Daten. Es analysiert unter anderem erforderliche Aktivitäts-, Arbeits-, Lenk-, Pausen- und Ruhezeiten gemäß den umgesetzten Regeln. Bei den DDD-Daten handelt es sich um reale Daten der Fahrerkarte, keine minderwertige Alternative zur Analyse."
-    },
-    "delete": {
-      "title": "Daten eines Fahrers entfernen",
-      "steps": "Verwendung: Fahrerkarten → Karte auswählen → Fahrereinträge löschen.",
-      "text": "Durch diesen Vorgang werden nur Daten entfernt, die mit der ausgewählten Fahrerkarte verknüpft sind.",
-      "items": [
-        "Die GPS-Daten des Telefons werden nicht entfernt.",
-        "Es werden keine Daten von anderen Fahrerkarten entfernt."
-      ],
-      "final": "Nach dem Entfernen der Daten können Sie auch den Fahrerkarteneintrag selbst entfernen. Das Entfernen von Daten in TachoMobile betrifft nur die in der App gespeicherten Daten; Es werden keine Daten von der physischen Fahrerkarte entfernt."
+    "s9": {
+      "title": "Fahrerdaten löschen",
+      "content": "<p>Fahrer → Fahrerseite → <strong>Karteneinträge löschen</strong>. Der Fahrer und die gespeicherten .ddd-Auslesungen bleiben, die Karte lässt sich erneut importieren. Beim Löschen eines Fahrers können auch die .ddd-Auslesungen gelöscht werden – das sind Dokumente, die gesetzlich aufzubewahren sind, daher vorher exportieren. Das Löschen von Daten in der App ändert nichts auf der Karte.</p>"
     }
-  },
-  "related": {
-    "title": "Verwandte Informationen",
-    "text": "Nutzen Sie diese vorhandenen Guide-Module für den umgebenden Workflow:",
-    "backup": "Sicherung und Synchronisierung",
-    "backupUrl": "../backup-and-sync/",
-    "history": "Aktivitätsverlauf und Tagebuch",
-    "historyUrl": "../log-screen/",
-    "main": "Hauptbildschirm",
-    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Zurück zum Leitfaden"

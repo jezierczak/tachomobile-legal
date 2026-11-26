@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Modalità tachigrafo – lavoro quotidiano - TachoMobile 2",
+    "heading": "Modalità tachigrafo – lavoro quotidiano",
+    "intro": "Dopo l'abbinamento l'app si collega da sola al tachigrafo e salva le attività che il tachigrafo registra sulla carta."
+  },
+  "sections": {
+    "s1": {
+      "title": "Collegamento",
+      "content": "<p>All'accensione del quadro l'app si collega al tachigrafo in background: non serve aprirla. Lo stato del collegamento è mostrato dalla barra del tachigrafo nella schermata principale (Connesso / Connessione… / Disconnesso) e da una notifica con l'attività corrente.</p><p>Dopo l'estrazione della carta il collegamento torna solo con l'inserimento della carta.</p>"
+    },
+    "s2": {
+      "title": "Barra del tachigrafo",
+      "content": "<p>La barra nella schermata principale mostra: alimentazione, stato del collegamento con la targa, carta nello slot, attività corrente e velocità dal tachigrafo. Il pulsante sulla barra porta alle registrazioni secondo la situazione:</p><ul><li>carta nel tachigrafo, collegato – inizio / fine lavoro e altre registrazioni,</li><li>carta estratta – <strong>PROCEDURA REGISTRAZIONI</strong> (registrazioni in attesa ⧗),</li><li>nessun collegamento – <strong>CONFERMA AZIONE</strong> (registrazione di ciò che è stato fatto sul tachigrafo).</li></ul><p>Toccando l'attività corrente si aprono le stesse registrazioni.</p>"
+    },
+    "s3": {
+      "title": "Inizio lavoro",
+      "content": "<p>Quando il conducente è fuori servizio e il collegamento con il tachigrafo si stabilisce, l'app chiede: <strong>«Connesso al tachigrafo – iniziare il lavoro?»</strong>. L'inizio del lavoro si salva con il paese; il paese è suggerito dalla posizione del telefono.</p><p>Se la carta era estratta, all'inserimento della carta si apre la procedura delle registrazioni manuali per il tempo senza carta – vedi <a href=\"../tachograph-pending-entries/\">Registrazioni in attesa ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Attività",
+      "content": "<p>Guida, lavoro, disponibilità e riposo arrivano dal tachigrafo. Un cambio di attività sul tachigrafo (tasto del tachigrafo o registrazione remota) si vede subito nell'app. Le registrazioni del tachigrafo sono bloccate alla modifica, come i dati della carta.</p>"
+    },
+    "s5": {
+      "title": "Perdita del collegamento e quadro spento",
+      "content": "<ul><li><strong>A veicolo fermo:</strong> pochi secondi dopo la perdita del collegamento l'app chiede <strong>«Disconnesso dal tachigrafo»</strong> – riposo, lavoro, fine lavoro oppure fine lavoro ed estrazione della carta.</li><li><strong>Impostazione «Riposo dopo lo spegnimento del quadro»</strong> (Tachigrafo → Impostazioni): quando il collegamento sparisce a veicolo fermo insieme al caricatore, il riposo si salva da solo. La notifica permette di cambiarlo in lavoro o fine lavoro.</li><li><strong>Durante la guida:</strong> la barra avvisa che la registrazione sarà completata. Il tempo senza collegamento è contrassegnato come incerto (?) finché il tachigrafo non fornisce i suoi dati.</li></ul>"
+    },
+    "s6": {
+      "title": "Mappa del percorso (GPS)",
+      "content": "<p>L'opzione <strong>Mappa del percorso</strong> traccia il percorso con il GPS del telefono, ma solo mentre il tachigrafo registra guida. Fuori dalla guida il GPS è spento. L'opzione aumenta il consumo di batteria e dati; disattivata, il GPS non funziona affatto.</p>"
+    },
+    "s7": {
+      "title": "Consiglio",
+      "content": "<p>Un telefono collegato al caricatore in cabina migliora il riconoscimento dello spegnimento del quadro e protegge la batteria.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

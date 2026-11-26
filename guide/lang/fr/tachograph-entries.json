@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Mode tachygraphe – saisies - TachoMobile 2",
+    "heading": "Mode tachygraphe – saisies",
+    "intro": "Avec une connexion au tachygraphe, une saisie peut se faire de deux façons. Le choix est en haut de la fenêtre des saisies : « Choisir le mode de saisie »."
+  },
+  "sections": {
+    "s1": {
+      "title": "Saisie à distance (Premium)",
+      "content": "<p>Une saisie envoyée de l'application au tachygraphe. Le tachygraphe l'enregistre sur la carte à son heure actuelle.</p><ul><li>Uniquement à l'arrêt – pendant la conduite, les saisies ne sont pas disponibles (« Saisies disponibles à l'arrêt »).</li><li>Nécessite l'autorisation <strong>Commande à distance</strong> et le code à 8 chiffres de l'appairage.</li><li>Après l'envoi, la saisie reçoit une marque : envoyée (acceptée par le tachygraphe), refusée (avec la raison) ou incertaine (pas de réponse – à vérifier sur le tachygraphe).</li></ul>"
+    },
+    "s2": {
+      "title": "Confirmer les saisies",
+      "content": "<p>Une saisie faite à la main sur le tachygraphe. L'application ne fait que l'enregistrer – l'heure peut être ajustée à celle du tachygraphe (à la seconde près). Rien n'est envoyé au tachygraphe. Ce mode est aussi disponible dans la version gratuite.</p>"
+    },
+    "s3": {
+      "title": "Saisies disponibles",
+      "content": "<ul><li>Changement d'activité : repos, disponibilité, travail (le tachygraphe enregistre seul la conduite).</li><li><strong>Début du travail</strong> et <strong>Fin du travail</strong> – avec le pays ; la localisation du téléphone propose le pays, choix dans la liste des pays.</li><li><strong>Ferry / train</strong> – début et fin.</li><li><strong>Hors champ (OUT)</strong> – début et fin.</li><li><strong>Chargement et déchargement</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "Fin du travail",
+      "content": "<p>D'abord le choix du mode (saisie à distance ou confirmation), puis :</p><ul><li><strong>Terminer le travail</strong> – la carte reste dans le tachygraphe,</li><li><strong>Fin du travail et retrait de la carte</strong> – avec une saisie à distance, le tachygraphe enregistre le pays de fin et éjecte la carte ; avec une confirmation, la carte est retirée sur le tachygraphe, et l'application détecte le retrait et demande une confirmation,</li><li><strong>Télécharger d'abord les données de la carte</strong> – option : téléchargement de la carte avant son éjection.</li></ul>"
+    },
+    "s5": {
+      "title": "Retrait de la carte",
+      "content": "<p>L'application détecte d'elle-même le retrait de la carte sur le tachygraphe : <strong>« Retrait de carte détecté »</strong> avec l'heure du tachygraphe et une question sur le pays de fin du travail – le même que celui saisi sur le tachygraphe.</p>"
+    },
+    "s6": {
+      "title": "Sans connexion",
+      "content": "<p>Sans connexion, le bouton de la barre est <strong>CONFIRMER L'ACTION</strong>. Il enregistre une action faite sur le tachygraphe (aussi le retrait et l'insertion de la carte) avec une heure à ajuster. Quand la connexion revient, les données du tachygraphe corrigent l'enregistrement.</p>"
+    },
+    "s7": {
+      "title": "Journal en mode tachygraphe",
+      "content": "<p>Dans le Journal, <strong>+</strong> ouvre la même fenêtre des saisies que l'écran principal. <strong>Insérer une saisie</strong> après une saisie propre du conducteur permet d'ajouter une saisie du tachygraphe oubliée ou une saisie en attente. Les enregistrements du tachygraphe et de la carte ne peuvent être ni modifiés ni supprimés.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

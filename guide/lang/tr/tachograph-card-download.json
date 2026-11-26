@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Takograf modu – kart indirme ve kayıt işaretleri - TachoMobile 2",
+    "heading": "Takograf modu – kart indirme ve kayıt işaretleri",
+    "intro": "Sürücü kartı, okuyucu olmadan takograf üzerinden indirilebilir. Sonuç bir .ddd dosyasıdır – kart okuyucudan alınanla aynı."
+  },
+  "sections": {
+    "s1": {
+      "title": "Takograf üzerinden kart indirme",
+      "content": "<ol><li>Takograf → <strong>Kart indirme</strong> → <strong>Okumayı başlat</strong> (düğme bağlantı varken etkindir).</li><li>İndirme yaklaşık 4 dakika sürer. Bu sırada kartı çıkarmayın ve kontağı kapatmayın.</li><li>.ddd dosyası okuma arşivine (Takograf → Kart Okuma Arşivi), kartta kayıtlı indirme tarihiyle gider.</li></ol><p>İndirme iş bitiminde de seçilebilir: <strong>Önce kart verilerini indir</strong>.</p>"
+    },
+    "s2": {
+      "title": "Uygulamaya aktarma",
+      "content": "<ul><li><strong>Premium:</strong> her indirme hemen içe aktarılır – kart kayıtları takograf kaydını tamamlar ve onaylar.</li><li><strong>Ücretsiz sürüm:</strong> dosya arşivde kalır. Her araç için kayıtların ilk senkronizasyonu (eşleştirmede) ücretsiz içe aktarılır.</li></ul><p>Bir sonraki kart indirmenin son tarihi (28 gün) sürücü sayfasında görünür: menü → Sürücüler.</p>"
+    },
+    "s3": {
+      "title": "Kayıt işaretleri",
+      "content": "<p>Takograftan canlı veya karttan okunan kayıtlar kesindir ve işaretleri yoktur. Sürücünün kayıtları ve uygulamanın çıkardığı kayıtlar, kaynak harfinin önünde yuvarlak bir işarete sahiptir. İşarete dokunmak adını ve anlamını gösterir; kayıt ayrıntıları tüm işaretlerini açıklar.</p><ul><li><strong>⧗ Bekliyor</strong> – takografa gönderilmeyi veya kartın takılmasını bekler. Sürelere sayılır.</li><li><strong>↑ Gönderildi</strong> – takograf uzaktan kaydı kabul etti.</li><li><strong>✎ Aktarıldı</strong> – sürücü takografta yapılan bir kaydı onayladı. Kart indirme bunu doğrular.</li><li><strong>≈ Tahmini</strong> – uygulama tarafından çıkarıldı, örn. kartın çıkarılması veya kontak kapatıldıktan sonra dinlenme. Kesin verileri takograf verir, kart indirme bunları doğrular.</li><li><strong>? Belirsiz</strong> – takograftan yanıt yok veya bağlantı kesintisi. Takografta veya kart indirerek kontrol edilmeli.</li><li><strong>! Reddedildi</strong> – takograf kaydı kabul etmedi. Kayıt düzeltilmek üzere uygulamada kalır.</li><li><strong>? ile dinlenme</strong> – bilinmeyen süre: kartın çıkarılması / iş bitiminden sonra kayıt yok veya kartta kayıtlı bir „?“. Dinlenme olarak sayılır; denetim bunu kabul etmeyebilir.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

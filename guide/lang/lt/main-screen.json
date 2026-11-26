@@ -3,86 +3,66 @@
     "htmlLang": "lt"
   },
   "page": {
-    "title": "„TachoMobile 2“ — Pagrindinis ekranas",
-    "heading": "„TachoMobile 2“ — Pagrindinis ekranas",
-    "intro": "Informacija apie programos pagrindiniame ekrane rodomus duomenis, korteles, skaitiklius ir veiksmus."
+    "title": "Pagrindinis ekranas - TachoMobile 2",
+    "heading": "Pagrindinis ekranas",
+    "intro": "Pagrindinis ekranas rodo, kas registruojama, dabartinę veiklą ir svarbiausius limitus. Išvaizda priklauso nuo režimo: tachografas arba GPS."
   },
   "sections": {
-    "header": {
-      "title": "Programos antraštė",
-      "content": "<p>Antraštėje pateikiamas „TachoMobile“ logotipas, programos versija, „Standard“ arba „Premium“ būsena ir prieiga prie parinkčių.Tai nuolatinė prieiga prie pagrindinės informacijos ir nustatymų.</p>"
+    "s1": {
+      "title": "Antraštė",
+      "content": "<p>Logotipas, programėlės pavadinimas ir paskyros tipas (BASIC / PREMIUM). Meniu ⋮ veda į: Nustatymai, Programėlės būsena, Paskyra ir debesis, Saugykla ir duomenys, Skaityti kortelę (USB), Tachografas (Bluetooth), Transporto priemonės, Vairuotojai, Apie.</p>"
     },
-    "dataSource": {
-      "title": "Duomenų šaltinis",
-      "content": "<p>Šis elementas rodomas įkėlus vairuotojo kortelės duomenis.</p><ul><li><strong>GPS</strong> rodo dabartinį <strong>GPS</strong> stebėjimą ir programos įrašytas veiklas.</li><li><strong>MIX</strong> sujungia kortelės ir <strong>GPS</strong> duomenis, o trūkstamus duomenis papildo <strong>GPS</strong>.</li><li><strong>KARTA</strong> naudoja tik kortelės DDD failą.<strong>GPS</strong>, <strong>MIX</strong> ir <strong>KARTA</strong> yra duomenų šaltiniai, ne aptikimo režimai.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> ir <strong>AUTO</strong> paaiškinti važiavimo aptikimo modulyje.Šis elementas rodomas įkėlus vairuotojo kortelės duomenis.<strong>GPS</strong> rodo dabartinį <strong>GPS</strong> stebėjimą ir programos įrašytas veiklas.<strong>MIX</strong> sujungia kortelės ir <strong>GPS</strong> duomenis, o trūkstamus duomenis papildo</li></ul><p>GPS.KARTA naudoja tik kortelės DDD failą.GPS, MIX ir KARTA yra duomenų šaltiniai, ne aptikimo režimai.OFF, MANUAL, STANDBY ir AUTO paaiškinti važiavimo aptikimo modulyje.</p>"
+    "s2": {
+      "title": "Šaltinio juosta: Režimas ir Kortelė",
+      "content": "<p>Po antrašte yra juosta su tuo, ką rodo ekranas (pvz., „Tachografas: vairuotojas“ arba „GPS: vairuotojas“), ir du mygtukai:</p><ul><li><strong>Režimas</strong> – kas registruoja tiesiogiai: <strong>Tachografas (Bluetooth)</strong>, <strong>Tik GPS</strong>, <strong>GPS + Kortelė</strong> arba <strong>Be registravimo (tik kortelė)</strong>. Režimo keitimas prašo patvirtinimo – režimų duomenys atskiri, o viename režime atviras darbas jame ir lieka atviras.</li><li><strong>Kortelė</strong> – nuskaitytos vairuotojo kortelės duomenų peržiūra. Juosta tada rodo „Peržiūra: …“ ir „● registruoja: …“ (registravimas tęsiasi fone); <strong>Grįžti į tiesioginį</strong> grąžina į dabartinį registravimą.</li></ul><p>GPS režimu, kai vairuotojas nepasirinktas, juosta klausia „Kas vairuoja?“.</p>"
     },
-    "detection": {
-      "title": "Aptikimo būsena",
-      "content": "<p>Aptikimo būsena rodo dabartinę automatinio važiavimo atpažinimo būseną ir leidžia pakeisti režimą.Jei kortelės duomenys neįkelti, <strong>GPS</strong>/<strong>MIX</strong>/<strong>KARTA</strong> pasirinkimas nerodomas.Režimai paaiškinti važiavimo aptikimo modulyje.</p>"
+    "s3": {
+      "title": "Tachografo režimas: tachografo juosta",
+      "content": "<p>Tachografo režimu po šaltinio juosta yra tachografo juosta: maitinimas, ryšio būsena su valstybiniu numeriu (Prisijungta / Jungiamasi… / Atjungta, mygtukas Prisijungti), kortelė lizde (pvz., Kortelė įdėta) ir darbo būsena (Darbe / Ne darbo metu). Didelis mygtukas keičiasi pagal situaciją:</p><ul><li>ne darbo metu – <strong>PRADĖTI DARBĄ</strong>, darbe – <strong>BAIGTI DARBĄ</strong>,</li><li>kortelė ištraukta – <strong>ĮRAŠŲ VEDLYS</strong> (laukiantys įrašai ⧗),</li><li>ryšio nėra – <strong>PATVIRTINTI VEIKSMĄ</strong>.</li></ul><p>Išsamiau: <a href=\"../tachograph-daily/\">Tachografo režimas – kasdienis darbas</a>.</p>"
     },
-    "work": {
-      "title": "▶️ Darbo pradžia ir pabaiga",
-      "content": "<p>Mygtukas pagal dabartinę būseną padeda pradėti darbą ir įdėti kortelę arba baigti darbą ir išimti kortelę.Dviejų atskirų veiksmų nereikia.</p>"
+    "s4": {
+      "title": "GPS režimas: vairavimo aptikimas ir darbas",
+      "content": "<p>GPS režimu juosta rodo GPS greitį ir vairavimo aptikimo režimą – <strong>AUTO</strong>, <strong>MANUAL</strong> arba <strong>OFF</strong> (palietus rodyklę keičiamas režimas, palietus būseną paaiškinama, ką programėlė dabar daro). Po ja – darbo mygtukas: būsena <strong>DARBAS</strong> / <strong>ILSIMASI</strong> ir veiksmas <strong>IŠIMTI KORTELĘ</strong> (darbo pabaiga) / <strong>ĮDĖTI KORTELĘ</strong> (darbo pradžia). Režimų informacija: <a href=\"../driving-detection/\">Važiavimo aptikimas</a>.</p>"
     },
-    "currentActivity": {
+    "s5": {
+      "title": "Kortelės duomenys",
+      "content": "<p>Peržiūrint kortelę (arba kai duomenys gauti iš kortelės) virš skaitiklių yra kortelės antraštė:</p><ul><li><strong>Kortelės duomenys iki</strong> – paskutinio nuskaitymo duomenų pabaiga,</li><li><strong>Paskutinis kortelės atsisiuntimas</strong> – kortelėje įrašyta atsisiuntimo data; po 28 dienų įspėjimas apie terminą,</li><li><strong>Paskutinis įrašas</strong>,</li><li><strong>Atsisiųsti naujausius duomenis</strong> – per tachografą (Bluetooth), kortelių skaitytuvą (USB) arba importuojant .ddd failą.</li></ul><p>Esant seniems duomenims, ekranas primena, kad laikai skaičiuojami toliau nuo paskutinio įrašo.</p>"
+    },
+    "s6": {
       "title": "Dabartinė veikla",
-      "content": "<p>Kortelėje rodoma <strong>Važiavimo</strong>, <strong>Darbo</strong>, <strong>Prieinamumo</strong> arba <strong>Poilsio</strong> veikla.Spustelėjus ją galima pakeisti.Ne darbo metu paspaudimas atveria informaciją apie poilsio tikslus, kurie bus aprašyti kitame GUIDE modulyje.</p>"
+      "content": "<p>Didelė kortelė rodo dabartinę veiklą (vairavimas, darbas, pasiruošimas, poilsis – GPS režimu su žyma REC registravimo metu), nuo kada ji trunka ir jos laiką. Šalia esančios piktogramos rodo, be kita ko, naktinį darbą ir limitų pažeidimus (palietus – išsamiau).</p><ul><li><strong>Darbe</strong> – palietus veiklą atidaromas įrašų langas: veiklos keitimas ir taškiniai įrašai (tachografo režimu – nuotolinis įrašas arba patvirtinimas).</li><li><strong>Ne darbo metu</strong> – palietus atidaromi <a href=\"../rest-options/\">Poilsio tikslai</a>.</li></ul><p>Po veikla yra artimiausio limito juosta (pvz., nepertraukiamas vairavimas, naktinis darbas, likęs poilsis) su laiku, kada jis bus pasiektas.</p>"
     },
-    "breaks": {
-      "title": "☕ Pertraukų ir poilsio kontrolė",
-      "content": "<p>Pagrindinėje kortelėje rodoma, ar įskaityta pirmoji 15 minučių pertrauka, reikalinga pilnai 45 minučių pertraukai, ir 3 valandų poilsis, leidžiantis pasinaudoti 9 valandų poilsiu nesumažinant limito.Čia aprašoma tik informacinė funkcija.Pagrindinėje kortelėje rodoma, ar įskaityta pirmoji 15 minučių pertrauka, reikalinga pilnai 45 minučių pertraukai, ir 3 valandų poilsis, leidžiantis pasinaudoti 9 valandų poilsiu nesumažinant limito.Čia aprašoma tik informacinė funkcija.</p><ul></ul><p>Pagrindinėje kortelėje rodoma, ar įskaityta pirmoji 15 minučių pertrauka, reikalinga pilnai 45 minučių pertraukai, ir 3 valandų poilsis, leidžiantis pasinaudoti 9 valandų poilsiu nesumažinant limito.Čia aprašoma tik informacinė funkcija.Pagrindinėje kortelėje rodoma, ar įskaityta pirmoji 15 minučių pertrauka, reikalinga pilnai 45 minučių pertraukai, ir 3 valandų poilsis, leidžiantis pasinaudoti 9 valandų poilsiu nesumažinant limito.Čia aprašoma tik informacinė funkcija.</p>"
+    "s7": {
+      "title": "Pertraukos ir pamainos skaitikliai",
+      "content": "<ul><li><strong>15m / 3h</strong> – pirmoji pertraukos dalis įvykdyta (15 min iš 45 min) ir 3 val. padalyto poilsio (9 val. poilsio be atskaitymo sąlyga).</li><li><strong>Nepertraukiamas vairavimas</strong> – darbe: vairavimas nuo paskutinės įvykdytos pertraukos.</li><li><strong>Dienos vairavimas</strong> – vairavimas nuo paskutinio kasdienio poilsio.</li><li><strong>Pamaina</strong> – dabartinės pamainos trukmė.</li><li><strong>Darbas + Vairavimas (WTD)</strong> – neprivaloma, įjungiama nustatymuose.</li></ul><p>Palietus skaitiklį paaiškinama, ką jis skaičiuoja. Ilgas paspaudimas perjungia sunaudotą ir likusį laiką. Juostos rodo limito panaudojimą.</p>"
     },
-    "drivingCounter": {
-      "title": "Vairavimo laiko skaitiklis",
-      "content": "<p>Skaitiklis rodo einamojoje pamainoje panaudotą vairavimo laiką.</p>"
+    "s8": {
+      "title": "Savaitės limitai",
+      "content": "<p>Eilutė <strong>Savaitės limitai</strong> rodo, kiek šią savaitę liko vairavimo pratęsimų iki 10 val. (<strong>10h: n</strong>) ir sutrumpintų 9 val. poilsių (<strong>9h: n</strong>). Palietus atidaromas dviejų savaičių vaizdas: savaitės ir dviejų savaičių vairavimas bei savaitės poilsis su terminu.</p>"
     },
-    "shiftCounter": {
-      "title": "⏱️ Bendra pamainos trukmė",
-      "content": "<p>Antrasis skaitiklis rodo bendrą einamosios pamainos trukmę.Kartu su vairavimo skaitikliu leidžia greitai įvertinti pamainos trukmę ir vairavimo laiką.</p>"
+    "s9": {
+      "title": "Transporto priemonė",
+      "content": "<p>Valstybinis numeris, odometras ir nuvažiuotas atstumas pamainoje. Tachografo režimu odometras gaunamas iš tachografo (su vienu skaitmeniu po kablelio), iš kortelės ir GPS – sveikais kilometrais. Pakeitus transporto priemonę pamainos metu pridedama „Ankstesnės transporto priemonės (+n)“.</p>"
     },
-    "progress": {
-      "title": "Eigos juostos",
-      "content": "<p>Eigos juostos rodo didžiausią galimą laiką.Paspaudus skaitiklį rodoma, ką jis matuoja; palaikius galima perjungti panaudotą ir likusį laiką.Pavyzdžiui, galima rodyti 2 panaudotas arba 8 likusias valandas.</p>"
+    "s10": {
+      "title": "Už taikymo srities (OUT)",
+      "content": "<p>Kol trunka OUT, ekranas rodo jį kaip būseną su laiku ir skaičiavimo būdu:</p><ul><li>darbe – vairavimas skaičiuojamas kaip kitas darbas,</li><li>ne darbo metu – laikas neskaičiuojamas; nutraukia poilsį.</li></ul>"
     },
-    "wdt": {
-      "title": "⚒️ WDT",
-      "content": "<p>WDT skiltis yra pasirenkama ir įjungiama programos parinktyse.Ten galima įjungti įspėjimus prieš viršijant WDT ribas.Išjungus WDT skiltis nerodoma.</p>"
+    "s11": {
+      "title": "Pamainos laiko juosta",
+      "content": "<p>Ekrano apačioje yra ištraukiamas lapas su dabartinės pamainos veikla (nuo PAMAINOS PRADŽIA). Patraukus aukštyn matomas visas sąrašas, palietus eilutę – išsami informacija. Vairuotojo įrašai turi būsenos žymas (⧗ ↑ ✎ ≈ ? !) – aprašymas <a href=\"../tachograph-card-download/\">Įrašų žymos</a>.</p>"
     },
-    "rests": {
-      "title": "Poilsiai",
-      "content": "<p>Pagrindiniame ekrane rodoma jau įskaitytų ir tuo metu reikalingų poilsio laikotarpių suma.Tai greita vairuotojo situacijos apžvalga; išsamios taisyklės bus aprašytos atskirai.</p>"
-    },
-    "workAndDriving": {
-      "title": "Darbas + vairavimas",
-      "content": "<p>Darbo + vairavimo skaitiklis rodo bendrą darbo ir vairavimo laiką einamojoje pamainoje.</p>"
-    },
-    "continuous": {
-      "title": "Nepertraukiamas darbas + vairavimas",
-      "content": "<p>Šis skaitiklis rodo nepertraukiamą darbo ir vairavimo laiką — laikotarpį, kurio iki šešių valandų neperskyrė 15 minučių poilsis.Tai skaitiklio funkcijos paaiškinimas, o ne visos taisyklės.</p>"
-    },
-    "weekly": {
-      "title": "Savaitės naudojimas",
-      "content": "<p>Savaitinis skaitiklis rodo 9 valandų poilsio ir 10 valandų vairavimo panaudojimą.Paspaudus atveriama dviejų savaičių vairavimo bei savaitgalio ar savaitinio poilsio būsena.</p>"
-    },
-    "vehicle": {
-      "title": "Dabartinė transporto priemonė",
-      "content": "<p>Rodoma dabartinė transporto priemonė, odometro rodmuo ir nuvažiuotas atstumas.Pakeitus transporto priemonę atsiranda nauji įrašai, pavyzdžiui, A ir B transporto priemonės.Vienoje pamainoje gali būti keli automobiliai.Rodoma dabartinė transporto priemonė, odometro rodmuo ir nuvažiuotas atstumas.Pakeitus transporto priemonę atsiranda nauji įrašai, pavyzdžiui, A ir B transporto priemonės.Vienoje pamainoje gali būti keli automobiliai.</p><ul></ul><p>Rodoma dabartinė transporto priemonė, odometro rodmuo ir nuvažiuotas atstumas.Pakeitus transporto priemonę atsiranda nauji įrašai, pavyzdžiui, A ir B transporto priemonės.Vienoje pamainoje gali būti keli automobiliai.Rodoma dabartinė transporto priemonė, odometro rodmuo ir nuvažiuotas atstumas.Pakeitus transporto priemonę atsiranda nauji įrašai, pavyzdžiui, A ir B transporto priemonės.Vienoje pamainoje gali būti keli automobiliai.</p>"
-    },
-    "timeline": {
-      "title": "Dabartinės pamainos veiklos",
-      "content": "<p>Sąraše pateikiamos dabartinės pamainos veiklos.Paspaudus arba slenkant vaizdą aukštyn rodomos kitos veiklos.Parinktyse galima įjungti dabartinės veiklos rodymą šioje vietoje; redagavimas bus aprašytas atskirai.</p>"
-    },
-    "bottomMenu": {
+    "s12": {
       "title": "Apatinis meniu",
-      "content": "<ul><li><strong>Main</strong> — atveria pagrindinį programos ekraną.</li><li><strong>Taisyklės</strong> — tikrina dabartinę situaciją pagal ribas ir reikalavimus.</li><li><strong>Analizė</strong> — leidžia analizuoti darbo laiką, pamainas ir įrašytus darbo laikotarpius.</li><li><strong>Žurnalas</strong> — rodo chronologinį veiklų sąrašą. Žurnale galima keisti veiklas ir pridėti naujų įrašų.</li></ul><p>Išsamios Žurnalo redagavimo instrukcijos bus aprašytos atskirame modulyje.</p>"
+      "content": "<ul><li><strong>Pagrindinis</strong> – šis ekranas.</li><li><strong>Atitiktis</strong> – limitai ir reikalavimai dabartinėje situacijoje.</li><li><strong>Analizė</strong> – pamainos, savaitės ir pažeidimai istorijoje.</li><li><strong>Žurnalas</strong> – visi įrašai laiko tvarka, pridėjimas ir taisymas.</li></ul>"
     },
-    "distinction": {
-      "title": "⚠️ Svarbūs skirtumai",
-      "content": "<p><strong>GPS</strong>, <strong>MIX</strong> ir <strong>KARTA</strong> yra duomenų šaltiniai.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> ir <strong>AUTO</strong> yra aptikimo režimai.Važiavimas, Darbas, Prieinamumas ir Poilsis yra veiklos.Šių grupių negalima painioti.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</p><h3>GPS / MIX / KARTA</h3><ul><li><strong>GPS</strong></li><li><strong>MIX</strong></li><li><strong>KARTA</strong></li></ul><h3>OFF / MANUAL / STANDBY / AUTO</h3><ul><li><strong>OFF</strong></li><li><strong>MANUAL</strong></li><li><strong>STANDBY</strong></li><li><strong>AUTO</strong></li></ul><h3><strong>GPS</strong>, <strong>MIX</strong> ir <strong>KARTA</strong> yra duomenų šaltiniai.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> ir <strong>AUTO</strong> yra aptikimo režimai.Važiavimas, Darbas, Prieinamumas ir Poilsis yra veiklos.Šių grupių negalima painioti.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</h3>"
+    "s13": {
+      "title": "Trys skirtingi dalykai",
+      "content": "<ul><li><strong>Režimas</strong> (Tachografas / GPS / GPS + Kortelė / Be registravimo) – iš kur gaunami duomenys.</li><li><strong>Vairavimo aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Veikla</strong> (vairavimas / darbas / pasiruošimas / poilsis) – ką vairuotojas daro dabar.</li></ul>"
     }
   },
   "navigation": {
-    "back": "← Grįžti į vadovą"
+    "back": "← Atgal į vadovą"
   },
   "footer": "© TachoMobile 2"
 }

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "Menetíró mód – napi munka - TachoMobile 2",
+    "heading": "Menetíró mód – napi munka",
+    "intro": "Párosítás után az alkalmazás magától csatlakozik a menetíróhoz, és elmenti azokat a tevékenységeket, amelyeket a menetíró a kártyára rögzít."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kapcsolat",
+      "content": "<p>Gyújtásra adás után az alkalmazás a háttérben csatlakozik a menetíróhoz – nem kell megnyitni. A kapcsolat állapotát a főképernyő menetíró-sávja (Csatlakozva / Csatlakozás… / Leválasztva) és egy értesítés mutatja az aktuális tevékenységgel.</p><p>A kártya kivétele után a kapcsolat csak a kártya behelyezésekor áll helyre.</p>"
+    },
+    "s2": {
+      "title": "A menetíró-sáv",
+      "content": "<p>A főképernyő sávja mutatja: a tápellátást, a kapcsolat állapotát a rendszámmal, a kártyát a nyílásban, az aktuális tevékenységet és a sebességet a menetíróról. A sáv gombja a helyzettől függően a bejegyzésekhez vezet:</p><ul><li>kártya a menetíróban, kapcsolat van – munka kezdete / vége és egyéb bejegyzések,</li><li>kártya kivéve – <strong>BEJEGYZÉS-VARÁZSLÓ</strong> (várakozó bejegyzések ⧗),</li><li>nincs kapcsolat – <strong>MŰVELET MEGERŐSÍTÉSE</strong> (annak rögzítése, amit a menetírón végeztek).</li></ul><p>Az aktuális tevékenység megérintése ugyanezeket a bejegyzéseket nyitja meg.</p>"
+    },
+    "s3": {
+      "title": "Munkakezdés",
+      "content": "<p>Ha a járművezető szolgálaton kívül van, és létrejön a kapcsolat a menetíróval, az alkalmazás megkérdezi: <strong>„Csatlakozva a menetíróhoz – kezdi a munkát?”</strong>. A munka kezdete az országgal együtt mentődik; az országot a telefon helyzete javasolja.</p><p>Ha a kártya ki volt véve, a kártya behelyezésekor megnyílik a kártya nélküli időre vonatkozó kézi bejegyzések varázslója – lásd <a href=\"../tachograph-pending-entries/\">Várakozó bejegyzések ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Tevékenységek",
+      "content": "<p>A vezetés, a munka, a készenlét és a pihenő a menetíróról érkezik. A menetírón végzett tevékenységváltás (a menetíró gombja vagy távoli bejegyzés) azonnal látszik az alkalmazásban. A menetíró bejegyzései szerkesztés ellen zároltak – akárcsak a kártyaadatok.</p>"
+    },
+    "s5": {
+      "title": "Kapcsolatvesztés és a gyújtás levétele",
+      "content": "<ul><li><strong>Álló helyzetben:</strong> néhány másodperccel a kapcsolat megszakadása után az alkalmazás megkérdezi: <strong>„Kapcsolat megszakadt a menetíróval”</strong> – pihenő, munka, munka vége, vagy munka vége és kártya kivétele.</li><li><strong>„Pihenő a gyújtás levétele után” beállítás</strong> (Menetíró → Beállítások): ha álló helyzetben a kapcsolat a töltővel együtt megszűnik, a pihenő magától mentődik. Az értesítésben munkára vagy munka végére módosítható.</li><li><strong>Vezetés közben:</strong> a sáv jelzi, hogy a rögzítés ki lesz egészítve. A kapcsolat nélküli idő bizonytalanként (?) van jelölve, amíg a menetíró meg nem adja az adatait.</li></ul>"
+    },
+    "s6": {
+      "title": "Útvonaltérkép (GPS)",
+      "content": "<p>Az <strong>Útvonaltérkép</strong> opció a telefon GPS-ével rajzolja meg az útvonalat, de csak akkor, amikor a menetíró vezetést rögzít. Vezetésen kívül a GPS ki van kapcsolva. Az opció növeli az akkumulátor- és adatfogyasztást; kikapcsolva a GPS egyáltalán nem működik.</p>"
+    },
+    "s7": {
+      "title": "Tipp",
+      "content": "<p>A fülkében töltőre kötött telefon jobban felismeri a gyújtás levételét, és kíméli az akkumulátort.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

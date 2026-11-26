@@ -1,74 +1,48 @@
 {
-    "meta":  {
-                 "htmlLang":  "ro"
-             },
-    "page":  {
-                 "title":  "Cum funcționează TachoMobile 2?",
-                 "heading":  "📖 Cum funcționează TachoMobile 2?"
-             },
-    "intro":  {
-                  "1":  "TachoMobile 2 este un asistent inteligent pentru șoferi, care ajută la monitorizarea timpului de conducere, a pauzelor, a perioadelor de odihnă și a respectării legislației.",
-                  "2":  "Aplicația funcționează similar unui tahograf – detectează automat activitatea șoferului pe baza datelor GPS și păstrează o evidență electronică a zilei de lucru."
-              },
-    "sections":  {
-                     "start":  {
-                                   "title":  "🚀 1. Primii pași",
-                                   "text1":  "Acordați toate permisiunile necesare și verificați ecranul \u003cb\u003eStarea aplicației\u003c/b\u003e.",
-                                   "text2":  "Apoi selectați \u003cb\u003eÎncepeți munca / Introduceți cardul șoferului\u003c/b\u003e. Din acest moment, aplicația va funcționa automat în fundal.",
-                                   "tip":  {
-                                               "title":  "💡 Sfat",
-                                               "text":  "În timpul utilizării este recomandat să conectați telefonul la încărcător. Utilizarea continuă a GPS-ului crește consumul bateriei."
-                                           }
-                               },
-                     "detection":  {
-                                       "title":  "🚚 2. Detectarea automată a condusului",
-                                       "text1":  "TachoMobile detectează automat începutul și sfârșitul condusului și schimbă activitatea șoferului.",
-                                       "text2":  "Algoritmul analizează datele GPS și comportamentul dispozitivului pentru a identifica deplasarea cât mai precis posibil."
-                                   },
-                     "breaks":  {
-                                    "title":  "☕ 3. Pauze",
-                                    "text1":  "În timpul pauzelor mai lungi este recomandat să dezactivați funcția de detectare a condusului.",
-                                    "text2":  "Astfel se evită înregistrările accidentale cauzate de mersul pe jos, deplasarea în afara vehiculului sau pierderea temporară a semnalului GPS.",
-                                    "text3":  "Totuși, acest lucru nu este obligatoriu – aplicația utilizează algoritmi care reduc detectările eronate."
-                                },
-                     "edit":  {
-                                  "title":  "✏️ 4. Editarea activităților",
-                                  "text1":  "Fiecare înregistrare poate fi editată, ștearsă sau îi poate fi schimbat tipul. Dacă o activitate este detectată incorect, aceasta poate fi corectată cu ușurință manual.",
-                                  "text2":  ""
-                              },
-                     "finish":  {
-                                    "title":  "🏁 5. Încheierea programului",
-                                    "text1":  "La sfârșitul zilei selectați \u003cb\u003eScoateți cardul / Încheiați munca\u003c/b\u003e. Aplicația va opri monitorizarea GPS pentru a reduce consumul de energie.",
-                                    "text2":  ""
-                                },
-                     "premium":  {
-                                     "title":  "📊 6. Analiză și funcții Premium",
-                                     "text1":  "Pe baza datelor colectate, aplicația analizează timpul de conducere, pauzele, perioadele de odihnă, limitele și posibilele încălcări ale regulilor.",
-                                     "items":  [
-
-                                               ],
-                                     "free":  "\u003cb\u003eVersiunea gratuită\u003c/b\u003e utilizează același motor de calcul ca versiunea Premium. Detectarea automată a condusului și monitorizarea de bază funcționează identic.",
-                                     "premium":  "\u003cb\u003ePremium\u003c/b\u003e și \u003cb\u003eperioada de probă\u003c/b\u003e deblochează toate funcțiile avansate, inclusiv analize detaliate, istoric complet, statistici, rapoarte și avertizări privind apropierea limitelor și posibile încălcări."
-                                 },
-                     "done":  {
-                                  "title":  "✅ Atât!",
-                                  "automatic":  "În utilizarea de zi cu zi, șoferul trebuie doar să:",
-                                  "daily":  "De toate celelalte se ocupă TachoMobile 2.",
-                                  "items":  {
-                                                "1":  "Înceapă munca.",
-                                                "2":  "Încheie munca la sfârșitul zilei."
-                                            },
-                                  "text":  "De toate celelalte se ocupă TachoMobile 2."
-                              },
-                     "warning":  {
-                                     "title":  "⚠️ Informații importante",
-                                     "text1":  "\u003cb\u003eTachoMobile 2 este un instrument de asistență pentru șoferi.\u003c/b\u003e Nu înlocuiește tahograful și nici echipamentele impuse de legislația în vigoare.",
-                                     "text2":  "Aplicația utilizează date GPS și algoritmi proprii pentru recunoașterea activităților. În ciuda dezvoltării continue, uneori poate identifica incorect o activitate din cauza limitărilor semnalului GPS, ale sistemului Android sau ale dispozitivului utilizat.",
-                                     "text3":  "Șoferul trebuie să verifice întotdeauna datele înregistrate. În cazul unor diferențe, au prioritate înregistrările tahografului și prevederile legale aplicabile."
-                                 }
-                 },
-    "navigation":  {
-                       "back":  "← Înapoi la pagina principală"
-                   },
-    "footer":  "© TachoMobile 2"
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Primii pași - TachoMobile 2",
+    "heading": "Primii pași",
+    "intro": "La prima pornire, ghidul întreabă ce înregistrează activitățile și cine conduce și cere doar permisiunile necesare pentru varianta aleasă."
+  },
+  "sections": {
+    "s1": {
+      "title": "1. Ce înregistrează?",
+      "content": "<p>Se poate alege între două moduri de înregistrare sau doar analiza cardului:</p><ul><li><strong>GPS</strong> – telefonul detectează singur condusul. Orice vehicul, fără echipament suplimentar.</li><li><strong>Tahograf (Bluetooth)</strong> – activități direct de la tahograf, înregistrări de la distanță și descărcarea cardului. Tahograf inteligent cu Bluetooth, testat pe VDO DTCO 4.1.</li><li><strong>Doar cardul de conducător</strong> – analiza datelor citite de pe card sau dintr-un fișier .ddd, fără înregistrare.</li></ul><p>Modul se poate schimba oricând cu butonul <strong>Mod</strong> de pe ecranul principal.</p>"
+    },
+    "s2": {
+      "title": "2. Cine conduce?",
+      "content": "<p>Înregistrările GPS aparțin conducătorului ales (nume, număr de card opțional). Conducătorul poate fi adăugat mai târziu sau la prima citire a cardului – atunci se adaugă singur. În modul tahograf, conducătorul este dat de cardul din tahograf.</p>"
+    },
+    "s3": {
+      "title": "3. Permisiunile",
+      "content": "<p>Ghidul cere doar ce are nevoie modul ales și explică fiecare permisiune. În modul GPS, cea mai importantă este <strong>locația tot timpul</strong> – pe pagina sistemului trebuie aleasă opțiunea „Permite tot timpul”, altfel condusul nu se înregistrează când aplicația este în fundal. Detalii: <a href=\"../permissions/\">Permisiuni și Starea aplicației</a>.</p>"
+    },
+    "s4": {
+      "title": "4. Gata – ce urmează",
+      "content": "<ul><li><strong>GPS:</strong> detectarea condusului este pornită. Lucrul începe cu butonul <strong>INTRODU CARDUL</strong> de pe ecranul principal și se încheie cu <strong>SCOATE CARDUL</strong>. Condusul și opririle se înregistrează singure.</li><li><strong>Tahograf:</strong> următorul pas este asocierea – vehiculul stă, contactul pornit. Vezi <a href=\"../tachograph-pairing/\">Modul tahograf – asociere</a>.</li><li><strong>Doar card:</strong> citirea cardului cu un cititor USB sau importul unui fișier .ddd. Vezi <a href=\"../import-ddd/\">Cardul de conducător: citire și import</a>.</li></ul>"
+    },
+    "s5": {
+      "title": "Sfat",
+      "content": "<p>Telefon conectat la încărcătorul din cabină: GPS-ul și Bluetooth-ul funcționează toată ziua, iar aplicația recunoaște mai bine vehiculul și oprirea contactului.</p>"
+    },
+    "s6": {
+      "title": "Zi de zi",
+      "content": "<ul><li>Începutul și sfârșitul lucrului – cu butonul de pe ecranul principal (în modul tahograf, aplicația întreabă singură după conectare).</li><li>Înregistrări de corectat – atingerea activității curente sau Jurnalul.</li><li>Limite, pauze și odihne – calculate în timp real pe ecranul principal; detalii pe ecranele Conformitate și Analiză.</li></ul>"
+    },
+    "s7": {
+      "title": "Versiunea gratuită și Premium",
+      "content": "<p>Versiunea gratuită folosește același motor de calcul ca Premium: detectarea condusului, modul tahograf și contoarele de bază funcționează la fel. Premium (și perioada de probă) adaugă, printre altele, înregistrări de la distanță la tahograf, importul descărcărilor cardului, istoricul și analizele complete, rapoarte și avertismente despre limitele care se apropie.</p>"
+    },
+    "s8": {
+      "title": "Informație importantă",
+      "content": "<p>TachoMobile 2 sprijină munca conducătorului. Nu înlocuiește tahograful sau dispozitivele cerute de reglementări. În modul GPS, activitățile sunt recunoscute de telefon, care se poate înșela (semnal GPS, limitările Android). Înregistrările trebuie verificate; în caz de diferență prevalează înregistrările tahografului și reglementările.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
 }

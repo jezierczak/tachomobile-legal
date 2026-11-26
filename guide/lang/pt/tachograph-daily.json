@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "pt"
+  },
+  "page": {
+    "title": "Modo tacógrafo – trabalho diário - TachoMobile 2",
+    "heading": "Modo tacógrafo – trabalho diário",
+    "intro": "Depois do emparelhamento, a app liga-se sozinha ao tacógrafo e guarda as atividades que o tacógrafo regista no cartão."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ligação",
+      "content": "<p>Ao ligar a ignição, a app liga-se ao tacógrafo em segundo plano – não é preciso abri-la. O estado da ligação é mostrado pela barra do tacógrafo no ecrã principal (Ligado / A ligar… / Desligado) e por uma notificação com a atividade atual.</p><p>Depois de retirar o cartão, a ligação só volta com a inserção do cartão.</p>"
+    },
+    "s2": {
+      "title": "Barra do tacógrafo",
+      "content": "<p>A barra no ecrã principal mostra: alimentação, estado da ligação com a matrícula, cartão na ranhura, atividade atual e velocidade do tacógrafo. O botão da barra leva aos registos conforme a situação:</p><ul><li>cartão no tacógrafo, ligado – início / fim do trabalho e outros registos,</li><li>cartão retirado – <strong>ASSISTENTE DE REGISTOS</strong> (registos pendentes ⧗),</li><li>sem ligação – <strong>CONFIRMAR AÇÃO</strong> (registo do que foi feito no tacógrafo).</li></ul><p>Tocar na atividade atual abre os mesmos registos.</p>"
+    },
+    "s3": {
+      "title": "Início do trabalho",
+      "content": "<p>Quando o condutor está fora de serviço e a ligação com o tacógrafo se estabelece, a app pergunta: <strong>«Ligado ao tacógrafo – iniciar o trabalho?»</strong>. O início do trabalho é guardado com o país; a localização do telemóvel sugere o país.</p><p>Se o cartão estava retirado, na inserção do cartão abre-se o assistente de registos manuais para o tempo sem cartão – ver <a href=\"../tachograph-pending-entries/\">Registos pendentes ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Atividades",
+      "content": "<p>Condução, trabalho, disponibilidade e repouso vêm do tacógrafo. Uma mudança de atividade no tacógrafo (botão do tacógrafo ou registo remoto) vê-se de imediato na app. Os registos do tacógrafo estão bloqueados para edição – tal como os dados do cartão.</p>"
+    },
+    "s5": {
+      "title": "Perda de ligação e ignição desligada",
+      "content": "<ul><li><strong>Com o veículo parado:</strong> alguns segundos após a perda de ligação, a app pergunta <strong>«Desligado do tacógrafo»</strong> – repouso, trabalho, fim do trabalho, ou fim do trabalho e retirada do cartão.</li><li><strong>Definição «Repouso após desligar a ignição»</strong> (Tacógrafo → Definições): quando a ligação desaparece com o veículo parado juntamente com o carregador, o repouso é guardado sozinho. A notificação permite mudá-lo para trabalho ou fim do trabalho.</li><li><strong>Durante a condução:</strong> a barra informa que o registo será completado. O tempo sem ligação fica marcado como incerto (?) até o tacógrafo fornecer os seus dados.</li></ul>"
+    },
+    "s6": {
+      "title": "Mapa da rota (GPS)",
+      "content": "<p>A opção <strong>Mapa da rota</strong> desenha a rota com o GPS do telemóvel, mas só enquanto o tacógrafo regista condução. Fora da condução o GPS está desligado. A opção aumenta o consumo de bateria e de dados; desligada, o GPS não funciona de todo.</p>"
+    },
+    "s7": {
+      "title": "Dica",
+      "content": "<p>Um telemóvel ligado ao carregador na cabina melhora a deteção da ignição desligada e protege a bateria.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Voltar ao Guia"
+  },
+  "footer": "© TachoMobile 2"
+}

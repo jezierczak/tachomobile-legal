@@ -3,109 +3,47 @@
     "htmlLang": "lt"
   },
   "page": {
-    "title": "Vairuotojo kortelės duomenų importavimas iš .ddd failo – „TachoMobile 2“.",
-    "heading": "Vairuotojo kortelės duomenų importavimas iš .ddd failo",
-    "intro": "„TachoMobile“ gali importuoti tikrus duomenis iš skaitmeninės vairuotojo kortelės, išsaugotos .ddd faile."
+    "title": "Vairuotojo kortelė: nuskaitymas ir importas (.ddd) - TachoMobile 2",
+    "heading": "Vairuotojo kortelė: nuskaitymas ir importas (.ddd)",
+    "intro": "Vairuotojo kortelės duomenys patenka į programėlę kaip .ddd failas: iš USB kortelių skaitytuvo, per tachografą (Bluetooth) arba iš kita programa sukurto failo."
   },
   "sections": {
-    "limit": {
-      "title": "Kortelę nuskaito kitas įrenginys",
-      "text": "Šiame etape TachoMobile tiesiogiai neskaito vairuotojo kortelės. Pirmiausia atsisiųskite kortelę naudodami kitą įrenginį, skaitytuvą ar programą, kuri palaiko vairuotojo kortelės skaitymą. TachoMobile gauna paruoštą .ddd failą ir importuoja jame saugomus duomenis."
+    "s1": {
+      "title": "Trys būdai",
+      "content": "<ul><li><strong>Kortelių skaitytuvas (USB)</strong> – meniu ⋮ → Skaityti kortelę (USB). Skaitytuvas per OTG adapterį, kortelė skaitytuve, <strong>Nuskaityti kortelę</strong>.</li><li><strong>Per tachografą (Bluetooth)</strong> – Tachografas → Kortelės atsisiuntimas → Pradėti nuskaitymą (apie 4 min). Žr. <a href=\"../tachograph-card-download/\">kortelės atsisiuntimas per tachografą</a>.</li><li><strong>.ddd failas</strong> – meniu ⋮ → Paskyra ir debesis → Failai → Importuoti → <strong>Vairuotojo kortelės failas (.ddd)</strong>.</li></ul><p>Pagrindiniame ekrane tie patys būdai yra kortelės antraštėje po <strong>Atsisiųsti naujausius duomenis</strong>.</p>"
     },
-    "readers": {
-      "title": "Palaikomi kortelių skaitytuvai (USB-C OTG)",
-      "text": "Kortelės nuskaitymas naudojant USB-C OTG skaitytuvą yra eksperimentinė, vis dar kuriama funkcija. Šiuo metu geriausiai išbandyti yra:",
-      "items": [
-        "Alcor Micro AU9540 (ir skaitytuvai, kurie prisistato kaip AU9540, pvz., Zoweetek)",
-        "Rocketek ir kiti tos pačios lustų šeimos skaitytuvai",
-        "mTacho CR318C / CSCR3"
-      ],
-      "warning": "Net ir palaikomi skaitytuvai gali neveikti kiekviename telefone — USB OTG suderinamumas priklauso nuo konkretaus įrenginio modelio. Jei jūsų skaitytuvo nėra šiame sąraše, funkcija dar gali veikti netinkamai — kol kas rekomenduojame importuoti kitu būdu atsisiųstą .ddd failą."
+    "s2": {
+      "title": "Palaikomi skaitytuvai (USB-C OTG)",
+      "content": "<p>Geriausiai išbandyti:</p><ul><li>Alcor Micro AU9540 (ir skaitytuvai, prisistatantys kaip AU9540, pvz., Zoweetek),</li><li>Rocketek ir panašūs šios šeimos skaitytuvai,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG suderinamumas priklauso ir nuo telefono. Jei nuskaityti nepavyksta, programėlė nurodo pagalbos adresą – verta nurodyti skaitytuvo modelį.</p>"
     },
-    "import": {
-      "title": "Kaip importuoti .ddd failą",
-      "text": "Nėra atskiro mygtuko „Importuoti DDD“. Naudokite įprastą vietinio failo importavimo kelią:",
-      "steps": [
-        "Meniu → Atsarginė kopija ir sinchronizavimas → Vietinis (failas) → Importuoti",
-        "Pasirinkite failą.",
-        "Kai pasirinktas failas yra .ddd formato, „TachoMobile“ automatiškai atpažįsta jį kaip vairuotojo kortelės duomenis ir apdoroja kaip DDD duomenis."
-      ],
-      "extra": "Importavimas atliekamas iš pasirinkto failo."
+    "s3": {
+      "title": "Atsisiuntimo žyma kortelėje",
+      "content": "<p>Nuskaičius skaitytuvu programėlė klausia: <strong>Pažymėti kortelę kaip nuskaitytą?</strong> Žyma įrašo į kortelę datą ir laiką kaip oficialų atsisiuntimo įrašą (reikalaujama teisės aktų, atšaukti negalima). Be žymos atsisiuntimo data programėlėje nesikeičia. Kito atsisiuntimo terminas (kas 28 dienas) matomas vairuotojo kortelėje.</p>"
     },
-    "safety": {
-      "title": "GPS duomenys neperrašomi",
-      "text": "Importuojant .ddd failą, telefono įrašyti GPS duomenys neperrašomi ir nepašalinami. GPS duomenys ir vairuotojo kortelės duomenys saugomi kaip atskiri duomenų šaltiniai, todėl kortelės duomenis galima saugiai importuoti neprarandant ankstesnių GPS duomenų."
+    "s4": {
+      "title": "Nuskaitymų archyvas ir importas",
+      "content": "<p>Kiekvienas nuskaitymas išsaugomas <strong>Kortelių nuskaitymų archyve</strong> (.ddd failas išsaugoti ar eksportuoti, taip pat ZIP).</p><ul><li><strong>Premium:</strong> nuskaitymo įrašai iš karto patenka į programėlę.</li><li><strong>Nemokama versija:</strong> failas lieka archyve; įrašų importui reikia Premium. Išimtis: pirmasis įrašų sinchronizavimas susiejant su tachografu – vieną kartą kiekvienai transporto priemonei.</li></ul><p>Failą iš archyvo galima importuoti dar kartą (Importuoti dar kartą). Tas pats failas į archyvą nepatenka du kartus.</p>"
     },
-    "identify": {
-      "title": "Automatinis vairuotojo kortelės atpažinimas",
-      "text": "Kiekviename .ddd faile yra informacija, identifikuojanti vairuotojo kortelę, įskaitant kortelės numerį ir vairuotojo vardą bei pavardę.",
-      "items": [
-        "Jei kortelė anksčiau nebuvo importuota, TachoMobile sukuria naują įrašą Vairuotojo kortelėse.",
-        "Išsaugomas kortelės numeris ir vairuotojo vardas.",
-        "Failo duomenys priskiriami tai kortelei."
-      ],
-      "extra": "Vairuotojo kortelėje taip pat galite peržiūrėti susijusius duomenis ir techninius įvykius."
+    "s5": {
+      "title": "Vairuotojai",
+      "content": "<p>Nuskaičius kortelę vairuotojas pridedamas pats (kortelės numeris, vardas ir pavardė). Meniu ⋮ → <strong>Vairuotojai</strong> rodo sąrašą, o palietus – vairuotojo kortelę:</p><ul><li>kortelė (galiojimas, numeris), terminai (kortelės atsisiuntimas kas 28 dienas),</li><li>duomenys programėlėje pagal šaltinius (kortelė, tachografas, GPS, rankiniai) – <strong>Naršyti</strong>, <strong>Analizė</strong>,</li><li>šios kortelės .ddd nuskaitymai, kortelėje įrašyti įvykiai ir patikrinimai,</li><li>„Nustatyti GPS vairuotoju“ – GPS įrašai priklauso šiam vairuotojui.</li></ul>"
     },
-    "many": {
-      "title": "Duomenys iš kelių vairuotojo kortelių",
-      "text": "Vienas „TachoMobile“ diegimas gali saugoti duomenis iš daugelio vairuotojo kortelių.",
-      "items": [
-        "Importuojant kitą kortelę GPS duomenys neperrašomi.",
-        "Ji neperrašo duomenų iš ankstesnės kortelės.",
-        "TachoMobile sukuria arba atnaujina atskirą atitinkamos vairuotojo kortelės duomenų rinkinį."
-      ]
+    "s6": {
+      "title": "Kiti nuskaitymai",
+      "content": "<p>Kitas tos pačios kortelės nuskaitymas papildo ir išplečia duomenis – naujesniu arba senesniu laikotarpiu. Kortelės įrašai, kurių naujas nuskaitymas jo apimamu laiku nebeturi, ištrinami, todėl programėlė rodo tai, ką kortelė turi dabar. Nuskaitymai kas 28 dienas sudaro nenutrūkstamą istoriją.</p>"
     },
-    "repeat": {
-      "title": "Vėl importuojama ta pati kortelė",
-      "text": "Kai importuojate kitą tos pačios kortelės .ddd failą, TachoMobile atnaujina ir išplečia esamus duomenis. Istoriją galima pratęsti naujesniu arba senesniu laikotarpiu. Galite atsisiųsti duomenis kas 28 dienas ir importuoti nuoseklius failus; istorija palaipsniui tampa nuolatine kortos laiko juosta. Nereikia kiekvieną kartą importuoti visos istorijos."
+    "s7": {
+      "title": "Kortelės duomenų peržiūra",
+      "content": "<p>Pagrindiniame ekrane mygtukas <strong>Kortelė</strong> atidaro pasirinktos kortelės duomenis („Peržiūra: …“); registravimas tęsiasi fone. <strong>Grįžti į tiesioginį</strong> grąžina į dabartinį registravimą. Režimas <strong>GPS + Kortelė</strong> sujungia kortelę su GPS: kur yra kortelės duomenys, galioja kortelė, likusiu laiku – GPS. Kortelės duomenys neperrašo GPS duomenų – tai atskiri šaltiniai.</p>"
     },
-    "source": {
-      "title": "Duomenų šaltinio pasirinkimas",
-      "intro": "Importavus kortelės duomenis, po pagrindine pavadinimo juosta pasirodo papildomas šaltinio meniu, kai pasiekiami ir GPS, ir kortelės duomenys. Jis turi tiksliai tris parinktis: „tik GPS“, „GPS + kortelė“ ir „Tik kortelė“."
+    "s8": {
+      "title": "Analizė",
+      "content": "<p>Kortelės duomenis skaičiuoja tas pats variklis kaip GPS ir tachografo: vairavimas, darbas, pertraukos, poilsis, savaitės ir pažeidimai. Kortelėje gali būti nežinomų laikotarpių „?“ – programėlė rodo juos kaip poilsį su ?; nustatymas lemia, ar jis įskaičiuojamas.</p>"
     },
-    "gps": {
-      "title": "Tik GPS",
-      "text": "Rodo duomenis, įrašytus TachoMobile naudojant telefono GPS. Vairuotojo kortelės duomenys lieka saugomi programoje, bet nėra naudojami šiame rodinyje."
-    },
-    "combined": {
-      "title": "GPS + kortelė",
-      "text": "Tai yra kombinuotas vaizdas. Kai tam tikrą laikotarpį pasiekiami tikri kortelės duomenys, programa naudoja kortelės duomenis. Kai ji nepasiekiama, programa gali naudoti telefono įrašytus GPS duomenis.",
-      "items": [
-        "tikri tachografo/vairuotojo kortelės duomenys",
-        "apytikslius duomenis iš telefono GPS"
-      ],
-      "note": "GPS duomenys nėra konvertuojami į kortelės duomenis. Programa tiesiog naudoja atitinkamą šaltinį pagal prieinamumą."
-    },
-    "card": {
-      "title": "Tik kortelė",
-      "text": "Rodomi tik duomenys, gauti iš vairuotojo kortelės.",
-      "multiple": "Jei programėlėje saugoma daugiau nei viena kortelė, pasirinkite kortelę, kurios duomenis norite rodyti.",
-      "warning": "Pasirinkus „Tik kortelė“, GPS duomenys neištrinami. Tai tik pakeičia duomenų šaltinį, naudojamą rodymui ir analizei."
-    },
-    "analysis": {
-      "title": "DDD duomenų analizė",
-      "text": "TachoMobile analizuoja importuotus kortelės duomenis naudodama tą patį darbo ir poilsio laiko analizės mechanizmą kaip ir GPS duomenis. Joje, be kita ko, analizuojami būtini aktyvumo, darbo, vairavimo, pertraukų ir poilsio laikotarpiai pagal įdiegtas taisykles. DDD duomenys yra tikri duomenys iš vairuotojo kortelės, o ne prastesnė analizės alternatyva."
-    },
-    "delete": {
-      "title": "Vairuotojo duomenų pašalinimas",
-      "steps": "Naudokite: Vairuotojo kortelės → pasirinkite kortelę → Ištrinkite vairuotojo įrašus.",
-      "text": "Ši operacija pašalina tik su pasirinkta vairuotojo kortele susietus duomenis.",
-      "items": [
-        "Tai nepašalina telefono GPS duomenų.",
-        "Ji nepašalina duomenų iš kitų vairuotojo kortelių."
-      ],
-      "final": "Pašalinę duomenis galite pašalinti ir patį vairuotojo kortelės įrašą. Duomenų pašalinimas iš „TachoMobile“ turi įtakos tik programoje saugomiems duomenims; jis nepašalina duomenų iš fizinės vairuotojo kortelės."
+    "s9": {
+      "title": "Vairuotojo duomenų trynimas",
+      "content": "<p>Vairuotojai → vairuotojo kortelė → <strong>Ištrinti kortelės įrašus</strong>. Vairuotojas ir išsaugoti .ddd nuskaitymai lieka, kortelę galima importuoti dar kartą. Trinant vairuotoją galima ištrinti ir .ddd nuskaitymus – tai dokumentai, kuriuos teisės aktai reikalauja saugoti, todėl verta juos pirmiau eksportuoti. Duomenų ištrynimas programėlėje nieko nekeičia kortelėje.</p>"
     }
-  },
-  "related": {
-    "title": "Susijusi informacija",
-    "text": "Aplinkinei darbo eigai naudokite šiuos esamus vadovo modulius:",
-    "backup": "Atsarginė kopija ir sinchronizavimas",
-    "backupUrl": "../backup-and-sync/",
-    "history": "Veiklos istorija ir žurnalas",
-    "historyUrl": "../log-screen/",
-    "main": "Pagrindinis ekranas",
-    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Atgal į vadovą"

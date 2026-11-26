@@ -3,62 +3,46 @@
     "htmlLang": "tr"
   },
   "page": {
-    "title": "Sürüş algılama",
-    "heading": "Sürüş algılama"
-  },
-  "intro": {
-    "1": "TachoMobile, sürüşü otomatik olarak algılamak için çeşitli bilgi kaynaklarını kullanır.",
-    "2": "Telefonun GPS'si aracın hareketi ve hızı hakkında bilgi sağlar. Google Etkinlik Tanıma, telefonun aracın içinde mi yoksa dışında mı olduğunu belirlemeye yardımcı olur.",
-    "3": "Bu kaynaklar, telefonun mevcut durumunu belirlemek ve otomatik sürüş algılamayı uygun şekilde kontrol etmek için birlikte analiz edilir."
+    "title": "Sürüş algılama (GPS modu) - TachoMobile 2",
+    "heading": "Sürüş algılama (GPS modu)",
+    "intro": "GPS modunda telefon sürüşü ve duruşları kendisi algılar. Takograf modunda GPS ile algılama kapalıdır – faaliyetleri takograf verir."
   },
   "sections": {
-    "how": {
-      "title": "Sürüş algılama nasıl çalışır?",
-      "content": "<p>TachoMobile'ın takografla doğrudan bağlantısı yoktur. Sürüş etkinliğini otomatik olarak algılamak için telefonun GPS'sini ve Google Etkinlik Tanıma özelliğini kullanır.</p><p>Telefonun GPS'si aracın hareketi ve hızı hakkında bilgi sağlar. Google Etkinlik Tanıma, telefonun aracın içinde mi yoksa dışında mı olduğunu belirlemeye yardımcı olur.</p><p>Bu kaynaklar, telefonun mevcut durumunu belirlemek ve otomatik sürüş algılamayı uygun şekilde kontrol etmek için birlikte analiz edilir.</p>"
+    "s1": {
+      "title": "Nasıl çalışır",
+      "content": "<p>Uygulama GPS'i (hız, yer değiştirme), Android'in aktivite tanımasını (telefonun bir araçta olup olmadığı) ve – isteğe bağlı olarak – aracın Bluetooth sesini birleştirir. Sürüşün başlangıcı önce doğrulanır („Hareket algılandı – doğrulanıyor…“), bu yüzden bildirim kısa bir gecikmeyle gelebilir; sürüşün başlangıcı doğru saatle kaydedilir. Duruş da aynı şekilde doğrulanır.</p>"
     },
-    "workModes": {
-      "title": "⚙️ Algılama çalışma modları",
-      "content": "<p>Bunlar algılamanın dört çalışma modudur:</p><h3>⛔ KAPALI — devre dışı</h3><p>Otomatik sürüş algılama tamamen devre dışı bırakıldı.</p><ul><li>GPS algılama için kullanılmaz.</li><li>Google Etkinlik Tanıma algılama için kullanılmaz.</li><li>Etkinlikler yalnızca manuel olarak girilir.</li></ul><p>OFF, tamamen manuel etkinlik yönetimi anlamına gelir.</p><h3>✋ MANUEL — manuel</h3><p>Etkinlikler yalnızca manuel olarak girilir.</p><p>Aşağıdaki aktiviteler sırasında rotayı takip etmek ve kilometreleri saymak için GPS kullanılır:</p><ul><li>Sürüş</li><li>Mürettebatta kullanılabilirlik</li></ul><p><strong>Önemli:</strong> MANUAL GPS'in tamamen devre dışı bırakıldığı anlamına gelmez. GPS, bir ekipte Sürüş veya Uygunluk Durumunun izlenmesi gerektiğinde çalışır.</p><h3>BEKLEME — bekleme</h3><p>Bekleme, esas olarak sürücünün mola verdiği durumlara yönelik özel bir moddur. Zayıf veya dengesiz GPS sinyali gibi olağandışı durumlarda uygulama, araç hareketsiz olsa bile sürüşü algılayabilir.</p><ol><li>Uygulama olası sürüşü tespit edebilir.</li><li>Bir mesaj size sürüşün tespit edildiğini bildirir.</li><li>Uygulama onay için 30 saniye bekler.</li><li>Sürüş onaylanmazsa algılama iptal edilir.</li><li>Sürüş onaylanırsa sürüş girişi korunur.</li><li>Çalışma modu OTOMATİK olarak değişir.</li></ol><p>Mola sırasında Bekleme modunun kullanılması önerilir.</p><h3>OTOMATİK — otomatik</h3><p>AUTO, tam otomatik sürüş algılama modudur.</p><ul><li>Sürücü etkinlikleri algoritmaya göre otomatik olarak değiştirilir.</li><li>GPS iş sırasında çalışır.</li><li>Otomatik algılama çalışma sırasında çalışır.</li></ul><p>İş bittikten ve sürücü kartı çıkarıldıktan sonra otomatik sürüş algılaması askıya alınır.</p><p>İş bittikten sonraki dinlenme sırasında, otomatik sürüş tespiti için GPS kullanılmaz.</p>"
-    },
-    "vehicleStates": {
-      "title": "Araç tanıma durumları",
-      "content": "<p>TachoMobile, Uygulama Durumu'ndaki bir simgeyle mevcut tanıma durumunu gösterir.</p><p><strong>Önemli:</strong> Araç tanıma durumu sürücünün etkinliğiyle aynı değil. Etkinliğin değiştirilip değiştirilmeyeceğine karar verirken algılama motorunun kullandığı öğelerden biridir.</p><h3>⏸️ Kesinlikle aracın dışında</h3><p>Uygulama, telefonun araç dışında olduğundan oldukça emin. Pil tasarrufu modlarında GPS bu durumda çok nadiren kullanılabilir; hatta her 60 saniyede bir örnek bile kullanılabilir.</p><h3>Aracın dışında</h3><p>Telefonun aracın dışında olduğu algılandı.</p><h3>Kesinlikle araçta</h3><p>Uygulama, telefonun araç içerisinde olduğundan oldukça emin. Bu durumda daha düşük bir sürüş aktivasyon hızı eşiği kullanılabilir.</p><h3>Araçta</h3><p>Uygulama telefonun aracın içinde olduğunu algıladı.</p><h3>Araç İçi Kilit</h3><p><strong>Araç İçi Kilit kullanıcının kullanabileceği bir ayar değildir.</strong> Algılama işlemini koruyan otomatik bir mekanizmadır.</p><p>Uygulama, telefonun araçta olduğundan ve şarj cihazına bağlı olduğundan son derece eminse Araç İçi Kilidi etkinleştirebilir.</p><p>Bu durumda uygulama, telefonun araçta kaldığını ve kısa veya geçici sinyal değişiklikleri nedeniyle diğer tanıma durumlarına geçmediğini varsayar.</p><p>Araç İçi Kilit şu tarihten sonra piyasaya sürülür:</p><ul><li>şarj cihazının bağlantısı kesilmiş,</li><li>veya en az 2 dakika süren bir durma algılandı.</li></ul><p>Araç İçi Kilitlemede en düşük sürüş etkinleştirme hızı eşiği kullanılır.</p><p>Araç İçi Kilit otomatiktir. Kullanıcı bunu manuel olarak açmaz.</p>"
-    },
-    "power": {
-      "title": "Güç kaybından sonra dinlenmeye geç",
-      "content": "<p>Bu, sürüş algılama ayarlarında bulunan bir seçenektir.</p><p>Etkinleştirildiğinde, durduktan sonra veya çok düşük bir hızda güç kaybı, etkinliği otomatik olarak dinlenme moduna geçirebilir.</p><p>Örneğin:</p><p><strong>sürüş → durma → kontak kapalı → dinlenme</strong></p><p>Bu fonksiyon Araç İçi Kilitten ayrıdır.</p>"
-    },
-    "detectionModes": {
+    "s2": {
       "title": "Algılama modları",
-      "content": "<p>Bu, dört çalışma modundan ayrı bir ayardır: KAPALI / MANUEL / BEKLEME / OTOMATİK.</p><h3>⛔ Devre Dışı</h3><p>Algılama için otomatik GPS örnekleme devre dışı.</p><h3>Yüksek doğruluk</h3><ul><li>Hızlı GPS örnekleme.</li><li>Hızlı algılama yanıtı.</li><li>Tespit edilen durma sırasında da hızlı örnekleme.</li><li>Yüksek doğruluk ve yanıt verme hızı.</li><li>Artan pil tüketimi.</li></ul><h3>⚖️ Dengeli</h3><ul><li>Hız ve pil tüketimi arasında bir uzlaşma.</li><li>Durma tespit edildikten sonra toplu örnekleme kullanılır.</li><li>Bu, varsayılan moddur.</li></ul><h3>Pil tasarrufu</h3><p>Bu, günlük işler için önerilen ekonomik bir moddur.</p><ul><li>Durma tespit edildikten sonra GPS çok nadiren kullanılır: her 60 saniyede bir örnek.</li><li>50 km/saatin üzerinde örnekleme her 8 saniyede bir gruplandırılır.</li></ul><p>Pil tasarrufu yine de otomatik sürüş tespitine olanak tanır. Esas olarak GPS'in nasıl kullanıldığını değiştirir.</p><p>Yüksek doğruluk, Dengeli ve Pil tasarrufu varsayılan algılama modlarıdır ve her birinin kendi sürüş etkinleştirme ve devre dışı bırakma hızları vardır.</p>"
+      "content": "<p>Mod ana ekran çubuğunda görünür (AUTO ▾); oka dokunmak onu değiştirir, algılama durumuna dokunmak uygulamanın şu anda ne yaptığını açıklar.</p><ul><li><strong>AUTO</strong> – çalışma sırasında tam otomatik algılama. İş bitiminden sonra algılama duraklatılır ve GPS kapanır.</li><li><strong>MANUAL</strong> – faaliyetleri sürücü girer; GPS yalnızca sürüş sırasında çalışır (rota ve kilometre).</li><li><strong>OFF</strong> – algılama yok, GPS yok.</li></ul><p>Mola için hiçbir şeyi değiştirmek gerekmez – motor sürüşün başlangıcını doğrular, bu yüzden bir yürüyüş veya kısa bir GPS hatası sürüş kaydetmez.</p>"
     },
-    "custom": {
-      "title": "Özel mod",
-      "content": "<p>Özel mod bir Premium özelliktir. Kullanıcının algılamayı kendi ihtiyaçlarına göre uyarlamasına olanak tanır.</p><p>Bu bölüm aynı zamanda kullanıcının ayarlanabilir sürüş etkinleştirme ve devre dışı bırakma hızlarını ve dururken kullanılan izleme modunu da içerir.</p><h3>Örnekleme hassasiyeti</h3><p>Bu, bir ortalamayı hesaplamak için kullanılan GPS örneklerinin sayısını belirler.</p><p>Varsayılan değer: 3 örnek.</p><h3>Numuneler arasındaki aralık</h3><p>Bu, ardışık GPS örnekleri arasındaki süreyi belirler.</p><p>Varsayılan değer: 4 saniye.</p><p>Varsayılan konfigürasyon her 4 saniyede bir alınan 3 örnek anlamına gelir. Bu örneklerden bir ortalama hesaplanır ve daha sonra algoritma tarafından sürüş etkinleştirme ve devre dışı bırakma hızını belirlerken kullanılır.</p>"
+    "s3": {
+      "title": "Algılama durumu",
+      "content": "<p>Algılama durumuna dokunmak uygulamanın şu anda ne yaptığını gösterir, örn.:</p><ul><li><strong>Araç İçinde</strong> – GPS açık, sürüş izleniyor,</li><li><strong>Kontrol</strong> – GPS kısa bir süre açık, uygulama telefonun araçta olup olmadığını kontrol ediyor,</li><li><strong>Araç Dışında</strong> – GPS kapalı, uygulama araca binme belirtilerini bekliyor,</li><li><strong>Otomatik Algılama Duraklatıldı</strong> – örn. çalışma saatleri dışında,</li><li><strong>GPS sinyali yok</strong> / <strong>GPS sinyali aranıyor</strong>.</li></ul><p>Ek işaretler: <strong>Araçta kilitli</strong> (sürüş sırasında şarj cihazı takılı – duruş araçta olmayı bitirmez), <strong>Araç ses sistemi (Bluetooth)</strong> (kesinlikle araçta), <strong>Kesin</strong>, <strong>Şarj oluyor</strong>. Aktivite tanıma olmadan uygulama yalnızca GPS ile çalışır – daha yavaş tepki verir ve daha fazla pil tüketir.</p>"
     },
-    "thresholds": {
-      "title": "Etkinleştirme ve devre dışı bırakma hızları",
-      "content": "<p>Özel modda kullanıcı hız eşiklerini ayarlayabilir.</p><p>Algoritma, araç tanıma bilgilerini ortalama GPS hızıyla birlikte kullanır.</p><p>Varsayılan tanıma seviyeleri:</p><ul><li>Kesinlikle araçta — 3 km/saat</li><li>Muhtemelen araçta — 6 km/saat</li><li>Muhtemelen aracın dışında — 12 km/s</li><li>Aracın dışında — 15 km/s</li></ul><p>Bu değerler basit bir “X km/saatin üzerinde = sürüş” sistemi değildir. Algoritma tarafından araç tanıma durumuyla birlikte kullanılan parametrelerdir.</p><p>Varsayılan algılama modlarının ayrıca kendi etkinleştirme ve devre dışı bırakma hızları vardır. Özel mod, kullanıcının bu eşikleri ayarlamasına olanak tanır.</p>"
+    "s4": {
+      "title": "Bluetooth sesiyle araç",
+      "content": "<p>Yakındaki cihazlar izniyle uygulama aracı Bluetooth radyosundan tanır. Bilinen bir araç ses sistemi „kesinlikle araçta“ anlamına gelir – duruş bunu bitirmez. Başka bir Bluetooth ses cihazı yalnızca telefonun araçta olup olmadığına dair kısa bir kontrol sağlar.</p>"
     },
-    "stoppedTracking": {
-      "title": "Duraklama sırasında izleme modu",
-      "content": "<p>Durma tespit edildikten sonra kullanıcı GPS takibinin nasıl devam etmesi gerektiğini seçebilir.</p><h3>Gerçek zamanlı</h3><p>GPS örnekleri yapılandırılmış şemaya göre alınır. Örneğin 4 saniyelik aralıklarla her 4 saniyede bir numune alınır. Bu, Yüksek doğruluğa karşılık gelir.</p><h3>Toplu İşleme</h3><p>Örnekler daha büyük aralıklarla gruplandırılır. Örneğin: 16 saniye. Bu Dengeli'ye karşılık gelir.</p><h3>Eco</h3><p>GPS çok daha az sıklıkla kullanılır. Örneğin: 60 saniye. Bu, Pil tasarrufuna karşılık gelir.</p><p>Bu, dururken pil tüketimini azaltmanın bir yoludur.</p>"
+    "s5": {
+      "title": "Algılama doğruluğu",
+      "content": "<ul><li><strong>Yüksek Doğruluk</strong> – en hızlı tepki, daha yüksek pil tüketimi.</li><li><strong>Dengeli</strong> – önerilen: hızlı tepki, düşük pil tüketimi.</li><li><strong>Pil Tasarrufu</strong> – en düşük pil tüketimi, daha yavaş tepki.</li><li><strong>Özel</strong> (Premium) – kendi örnek sayısı, aralık, hızlar ve duruşta izleme modu.</li></ul>"
     },
-    "switching": {
-      "title": "⏱️ Geçiş mantığı",
-      "content": "<p>Bu seçenek, uygulamanın bir durma tespit ettikten sonra etkinliği değiştirmeden önce ne kadar bekleyeceğini belirler.</p><p>Mevcut değerler:</p><ul><li>Hemen</li><li>10 saniye</li><li>30 saniye</li><li>1 dakika</li><li>2 dakika</li><li>5 dakika</li></ul><p>Örneğin 1 dakika seçilirse ve o dakika içinde araç tekrar hareket ederse durma etkinliği iptal edilir ve sürüşe devam edilir. Hemen seçeneğinde, bir durma algılandığı anda geçiş gerçekleşir.</p>"
+    "s6": {
+      "title": "Özel ayarlar",
+      "content": "<p><strong>Hassasiyet (Örnekler)</strong> ve <strong>örnekleme aralığı</strong> – varsayılan olarak her 4 sn'de 3 örnek; hız bunların ortalamasından hesaplanır. <strong>Hızlar</strong>, telefonun araçta olduğundan ne kadar emin olunduğuna bağlıdır: Kesinlikle araç içinde, Araç İçinde, Muhtemelen dışarıda, Araç Dışında. Bunlar algoritma parametreleridir, basit bir „X km/s üzeri = sürüş“ kuralı değildir. <strong>Duraklatılmış izleme modu</strong>: Gerçek zamanlı (4 sn), Gruplama (16 sn), Eko (60 sn).</p>"
     },
-    "defaultActivity": {
-      "title": "Durduktan sonra varsayılan faaliyet",
-      "content": "<p>Bu seçenek, bir durma algılandıktan sonra hangi etkinliğin kaydedileceğini belirler.</p><p>Mevcut program aktiviteleri arasında örneğin:</p><ul><li>Dinlenme</li><li>Çalışması</li></ul>"
+    "s7": {
+      "title": "Diğer ayarlar (Ayarlar → Otomatik Algılama)",
+      "content": "<ul><li><strong>Geçiş Mantığı</strong> – durduktan sonra faaliyet değişmeden önce ne kadar beklenecek: hemen, 10 sn, 30 sn, 1, 2 veya 5 dk. Bu sürede hareket etmek duruşu iptal eder.</li><li><strong>Duruştan sonraki varsayılan aktivite</strong> – örn. dinlenme veya çalışma.</li><li><strong>Kontak kapatıldıktan sonra dinlenme</strong> – GPS: duruşta şarj cihazının gücü kesildikten sonra dinlenme (yalnızca iş başında); takograf: araç dururken kontak kapatıldıktan sonra dinlenme.</li><li><strong>GPS kaybından sonra otomatik durma</strong> – GPS sinyali ayarlanan süre boyunca kaybolduğunda çalışmaya geçiş.</li><li><strong>Faaliyet kaydı</strong> – saniyesine kadar veya takograf gibi (10.2011'den itibaren ya da 10.2011 öncesi bir dakika kuralı).</li></ul>"
     },
-    "distinction": {
-      "title": "⚠️ Önemli ayrım",
-      "content": "<p>Bu üç ayrı kavramı karıştırmayın:</p><h3>Algılama çalışma modu</h3><ul><li>KAPALI</li><li>KILAVUZU</li><li>BEKLEME</li><li>OTOMATİK</li></ul><h3>Algılama modu / örnekleme yöntemi</h3><ul><li>Devre Dışı</li><li>Yüksek doğruluk</li><li>Dengeli</li><li>Pil tasarrufu</li><li>Özel</li></ul><h3>Araç tanıma durumu</h3><ul><li>Aracın dışında</li><li>Kesinlikle aracın dışında</li><li>Araçta</li><li>Kesinlikle araçta</li><li>Araç İçi Kilit</li></ul>"
+    "s8": {
+      "title": "Karıştırmayın",
+      "content": "<ul><li><strong>Kayıt modu</strong> (Takograf / GPS / GPS + Kart / Kayıt yok) – Mod düğmesi.</li><li><strong>Algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Algılama doğruluğu</strong> (Yüksek / Dengeli / Pil Tasarrufu / Özel) – GPS'in kullanılma şekli.</li><li><strong>Algılama durumu</strong> (araç içinde, araç dışında…) – uygulamanın o an bildiği.</li></ul>"
     }
   },
   "navigation": {
-    "back": "← Ana sayfaya dön"
+    "back": "← Rehber'e geri dön"
   },
   "footer": "© TachoMobile 2"
 }

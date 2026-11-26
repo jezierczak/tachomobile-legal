@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Modul tahograf – descărcarea cardului și marcajele înregistrărilor - TachoMobile 2",
+    "heading": "Modul tahograf – descărcarea cardului și marcajele înregistrărilor",
+    "intro": "Cardul de conducător poate fi descărcat prin tahograf, fără cititor. Rezultatul este un fișier .ddd – același ca de la un cititor de carduri."
+  },
+  "sections": {
+    "s1": {
+      "title": "Descărcarea cardului prin tahograf",
+      "content": "<ol><li>Tahograf → <strong>Descărcarea cardului</strong> → <strong>Pornește citirea</strong> (butonul este activ cu conexiune).</li><li>Descărcarea durează aproximativ 4 minute. Între timp, nu scoateți cardul și nu opriți contactul.</li><li>Fișierul .ddd ajunge în arhiva citirilor (Tahograf → Arhivă citiri card), cu data descărcării scrisă pe card.</li></ol><p>Descărcarea poate fi aleasă și la sfârșitul lucrului: <strong>Descarcă mai întâi datele cardului</strong>.</p>"
+    },
+    "s2": {
+      "title": "Importul în aplicație",
+      "content": "<ul><li><strong>Premium:</strong> fiecare descărcare se importă imediat – înregistrările cardului completează și confirmă înregistrarea tahografului.</li><li><strong>Versiunea gratuită:</strong> fișierul rămâne în arhivă. Prima sincronizare a înregistrărilor pentru fiecare vehicul (la asociere) se importă gratuit.</li></ul><p>Termenul următoarei descărcări a cardului (28 de zile) se vede pe fișa conducătorului: meniu → Șoferi.</p>"
+    },
+    "s3": {
+      "title": "Marcajele înregistrărilor",
+      "content": "<p>Înregistrările citite live de la tahograf sau de pe card sunt sigure și nu au marcaj. Înregistrările conducătorului și cele deduse de aplicație au un marcaj rotund înaintea literei sursei. Atingerea marcajului afișează numele și semnificația sa; detaliile înregistrării explică toate marcajele ei.</p><ul><li><strong>⧗ În așteptare</strong> – așteaptă trimiterea la tahograf sau introducerea cardului. Se ia în calcul la timpi.</li><li><strong>↑ Trimis</strong> – tahograful a acceptat înregistrarea de la distanță.</li><li><strong>✎ Copiat</strong> – conducătorul a confirmat o înregistrare făcută pe tahograf. O descărcare a cardului o va confirma.</li><li><strong>≈ Estimat</strong> – dedus de aplicație, de ex. o scoatere a cardului sau odihnă după oprirea contactului. Datele exacte le oferă tahograful, iar o descărcare a cardului le confirmă.</li><li><strong>? Incert</strong> – fără răspuns de la tahograf sau întrerupere a conexiunii. De verificat pe tahograf sau printr-o descărcare a cardului.</li><li><strong>! Respins</strong> – tahograful nu a acceptat înregistrarea. Înregistrarea rămâne în aplicație pentru corectare.</li><li><strong>Odihnă cu ?</strong> – perioadă necunoscută: nicio înregistrare după scoaterea cardului / sfârșitul lucrului sau un „?” salvat pe card. Se ia în calcul ca odihnă; un control s-ar putea să nu o accepte.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

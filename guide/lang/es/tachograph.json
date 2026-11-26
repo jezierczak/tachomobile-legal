@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Modo tacógrafo (Bluetooth) - TachoMobile 2",
+    "heading": "Modo tacógrafo (Bluetooth)",
+    "intro": "En el modo tacógrafo, TachoMobile se conecta a un tacógrafo inteligente por Bluetooth (ITS). Las actividades, la tarjeta y el cuentakilómetros vienen directamente del tacógrafo, sin adivinar la conducción por GPS. Probado en el VDO DTCO 4.1; otros tacógrafos con ITS pueden funcionar, pero no se han probado."
+  },
+  "sections": {
+    "s1": {
+      "title": "En esta sección",
+      "content": "<ul><li><a href=\"../tachograph-pairing/\">Emparejamiento con el tacógrafo</a> – qué se necesita, consentimientos en el tacógrafo, asistente de emparejamiento, cuando algo no funciona.</li><li><a href=\"../tachograph-daily/\">Trabajo diario</a> – conexión con el contacto puesto, barra del tacógrafo, inicio del trabajo, pérdida de conexión, mapa de ruta.</li><li><a href=\"../tachograph-entries/\">Registros: remoto y confirmación</a> – inicio y fin del trabajo, país, ferry / tren, OUT, carga.</li><li><a href=\"../tachograph-pending-entries/\">Registros pendientes ⧗</a> – tiempo sin tarjeta: registros preparados en la aplicación y enviados o confirmados en la siguiente inserción de la tarjeta.</li><li><a href=\"../tachograph-card-download/\">Descarga de la tarjeta y marcas de los registros</a> – archivo .ddd a través del tacógrafo, archivo, importación, marcas ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+    },
+    "s2": {
+      "title": "Modo tacógrafo y modo GPS",
+      "content": "<p>El modo se elige en la pantalla principal con el botón <strong>Modo</strong>. Los modos tienen datos separados:</p><ul><li><strong>Tacógrafo</strong> – actividades del tacógrafo por Bluetooth. La detección de conducción por GPS está desactivada.</li><li><strong>GPS</strong> o <strong>GPS + Tarjeta</strong> – el teléfono detecta la conducción.</li><li><strong>Sin registro</strong> – solo consulta de los datos de la tarjeta.</li></ul><p>Cambiar a otro modo durante el trabajo deja el trabajo abierto en el modo anterior; se recomienda terminar el trabajo antes de cambiar.</p>"
+    },
+    "s3": {
+      "title": "Versión gratuita y Premium",
+      "content": "<ul><li><strong>Gratis:</strong> emparejamiento, registro de actividades del tacógrafo, confirmación de registros hechos en el tacógrafo, registros pendientes ⧗, descarga de la tarjeta a través del tacógrafo al archivo (.ddd), primera sincronización de los registros de la tarjeta para cada vehículo.</li><li><strong>Premium:</strong> registros remotos – enviados desde la aplicación al tacógrafo – e importación de cada descarga de la tarjeta en la aplicación.</li></ul>"
+    },
+    "s4": {
+      "title": "Importante",
+      "content": "<p>El tacógrafo sigue siendo el aparato de control. La aplicación muestra y calcula los tiempos a partir de sus datos, pero en caso de diferencia prevalecen los registros del tacógrafo y de la tarjeta de conductor.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

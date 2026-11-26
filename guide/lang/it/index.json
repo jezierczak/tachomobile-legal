@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Schermata del registro",
+      "title": "Registro",
       "description": "Visualizza e gestisci le voci delle attività nella cronologia.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Opzioni di riposo",
+      "title": "Obiettivi di riposo",
       "description": "Scopri come visualizzare e gestire gli obiettivi di riposo giornaliero e settimanale quando sei fuori servizio.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Inizio del lavoro e inserimento delle attività correnti",
+      "title": "Inizio e fine lavoro, cambio di attività (modalità GPS)",
       "description": "Scopri come iniziare e terminare il lavoro e inserire rapidamente le attività del conducente.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Rilevamento della guida",
+      "title": "Rilevamento della guida (modalità GPS)",
       "description": "Scopri come funziona il rilevamento automatico della guida e come adattarlo alle tue esigenze.",
       "url": "driving-detection/"
     },
@@ -57,8 +57,17 @@
       "title": "Schermata principale",
       "description": "Scopri gli elementi, le informazioni e le azioni disponibili nella schermata principale di TachoMobile 2.",
       "url": "main-screen/"
+    },
+    "importDdd": {
+      "title": "Carta conducente: lettura e importazione (.ddd)",
+      "description": "Lettura della carta con lettore USB o tramite il tachigrafo, importazione di file .ddd, archivio letture, conducenti.",
+      "url": "import-ddd/"
+    },
+    "tachograph": {
+      "title": "Modalità tachigrafo (Bluetooth)",
+      "description": "Collegamento al tachigrafo via Bluetooth: abbinamento, lavoro quotidiano, registrazioni remote e conferme, registrazioni in attesa, scaricamento della carta.",
+      "url": "tachograph/"
     }
-    ,"importDdd": { "title": "Importare dati della carta (.ddd)", "description": "Importa i dati reali della carta del conducente.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Torna alla pagina principale",

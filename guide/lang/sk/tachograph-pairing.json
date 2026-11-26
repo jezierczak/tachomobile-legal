@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "sk"
+  },
+  "page": {
+    "title": "Režim tachografu – párovanie - TachoMobile 2",
+    "heading": "Režim tachografu – párovanie",
+    "intro": "Párovanie sa robí raz pre daný tachograf a kartu. Sprievodca vedie krok za krokom; rovnaký opis je v aplikácii: Tachograf → Ako spárovať tachograf."
+  },
+  "sections": {
+    "s1": {
+      "title": "Čo je potrebné",
+      "content": "<ul><li>Inteligentný tachograf s Bluetooth (overené: VDO DTCO 4.1).</li><li>Vozidlo stojí, zapaľovanie zapnuté.</li><li>Platná karta vodiča v slote 1, dialóg vloženia karty dokončený.</li><li>Bluetooth zapnutý v telefóne a oprávnenie <strong>Zariadenia v okolí</strong> pre TachoMobile.</li></ul>"
+    },
+    "s2": {
+      "title": "Súhlasy na tachografe",
+      "content": "<p>Na tachografe (Vodič 1 = slot s kartou):</p><ul><li><strong>Zdieľať údaje ITS</strong> – bez tohto súhlasu tachograf neposkytne údaje vodiča ani karty.<br><code>Menu → Zadanie vodič 1 → Nastavenia → Zdieľať údaje ITS → Áno → OK</code></li><li><strong>Diaľkové ovládanie</strong> – potrebné len pre vzdialené záznamy z telefónu.<br><code>Menu → Zadanie vodič 1 → Nastavenia → Diaľkové ovládanie → Áno → OK</code></li></ul><p>Cesty pochádzajú z menu VDO DTCO 4.1. V iných jazykoch a verziách tachografu sa názvy môžu mierne líšiť.</p>"
+    },
+    "s3": {
+      "title": "Párovanie krok za krokom",
+      "content": "<ol><li>V aplikácii: <strong>Tachograf → Moje tachografy → Pridať tachograf</strong>.</li><li>Na tachografe režim párovania: <code>Menu → Zadanie vodič 1 → Bluetooth → Párovanie</code>. Bez režimu párovania je tachograf viditeľný v zozname, ale pripojenie odmietne.</li><li>V aplikácii: <strong>Hľadať tachograf</strong> a výber zo zoznamu. Pri viacerých tachografoch v dosahu – ten so zodpovedajúcim číslom; najsilnejší signál je označený ako najbližší.</li><li>Párovací kód: rovnaký 6-miestny kód na telefóne aj na tachografe – potvrdenie na oboch („Áno“ na tachografe) do niekoľkých sekúnd.</li><li>Odchod z menu tachografu na hlavnú obrazovku.</li><li>Pri zapnutom diaľkovom ovládaní tachograf hneď ukáže 8-miestny kód – jeho zadanie v aplikácii zapne vzdialené záznamy. Bez diaľkového ovládania: <strong>Preskočiť – bez vzdialených záznamov</strong>; živé údaje a stiahnutie karty fungujú.</li><li>Kontrola karty a vozidla: vodič, číslo karty, evidenčné číslo. Vozidlo sa pridá do zoznamu vozidiel.</li><li>Synchronizácia záznamov: stiahnutie celej karty cez tachograf (asi 4 minúty). Medzitým kartu nevyberať a zapaľovanie nevypínať. Dá sa preskočiť a urobiť neskôr.</li></ol>"
+    },
+    "s4": {
+      "title": "Po spárovaní",
+      "content": "<ul><li>Režim na hlavnej obrazovke sa prepne na <strong>Tachograf</strong>.</li><li>Pripojenie sa po zapnutí zapaľovania obnoví samo – bez nového párovania.</li><li>Vzdialené záznamy sa dajú zapnúť neskôr: súhlas <strong>Diaľkové ovládanie</strong> na tachografe, potom <strong>Moje tachografy → Vzdialené záznamy</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Keď niečo nefunguje",
+      "content": "<ul><li><strong>Tachograf nie je v zozname</strong> – zapaľovanie zapnuté, telefón blízko kabíny, nové hľadanie.</li><li><strong>„Tachograf prerušil párovanie“</strong> – režim párovania na tachografe, potom nový pokus; kód treba potvrdiť do niekoľkých sekúnd.</li><li><strong>„Chýba súhlas ITS“</strong> – súhlas Zdieľať údaje ITS, potom „Skúsiť znova“.</li><li><strong>„Vzdialený prístup odmietnutý“</strong> – súhlas Diaľkové ovládanie alebo „Preskočiť – bez vzdialených záznamov“.</li><li><strong>„Tachograf má otvorené menu“</strong> – tlačidlo späť na tachografe až na hlavnú obrazovku; sprievodca pokračuje sám.</li><li><strong>„Tachograf teraz nepovoľuje vzdialený prístup“</strong> – vozidlo musí stáť a dialóg vloženia karty musí byť dokončený.</li><li><strong>„Tachograf neprijal kľúč“</strong> – nový pokus; 8-miestny kód platí len pre túto kartu a tento telefón.</li><li><strong>Iný tachograf alebo výmena vozidla</strong> – Moje tachografy → Pridať tachograf; starý: menu ⋮ → Zabudnúť tachograf.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Späť na Sprievodca"
+  },
+  "footer": "© TachoMobile 2"
+}

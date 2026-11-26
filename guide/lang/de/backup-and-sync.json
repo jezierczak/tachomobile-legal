@@ -3,125 +3,50 @@
     "htmlLang": "de"
   },
   "page": {
-    "title": "Backup and synchronization - TachoMobile 2",
-    "heading": "Backup and synchronization",
-    "intro": "Öffnen Sie diese Funktion über Hauptmenü -> Sicherung und Synchronisierung. Es hilft Ihnen, die auf Ihrem Gerät gespeicherten Daten zu schützen und mit Premium wiederherzustellen."
+    "title": "Sicherung und Synchronisierung - TachoMobile 2",
+    "heading": "Sicherung und Synchronisierung",
+    "intro": "Menü ⋮ → Konto & Cloud. Zwei Reiter: Dateien (.tacho-Sicherung, Import) und Cloud (verschlüsselte Sicherung im Google-Konto)."
   },
   "sections": {
-    "version": {
-      "title": "Standard und Premium",
-      "text": "Mit der kostenlosen Standardversion können Sie alle Ihre Daten in eine lokale verschlüsselte Datei exportieren und eine manuelle Synchronisierung mit der Cloud durchführen. Dadurch können auch Nutzer der kostenlosen Version ihre Daten schützen. Premium umfasst alle Standardfunktionen und ermöglicht Ihnen zusätzlich das Importieren und Wiederherstellen von Daten aus einer Sicherungsdatei. Mit Standard können Sie Ihre Daten sichern, für den Import oder die Wiederherstellung von Daten aus einem Backup ist jedoch Premium erforderlich.",
-      "items": [
-        "Standard: Exportieren Sie alle Daten in eine lokale verschlüsselte Datei und führen Sie eine manuelle Synchronisierung mit der Cloud durch.",
-        "Premium: alle Standardfunktionen sowie das Importieren und Wiederherstellen von Daten aus einer Sicherungsdatei.",
-        "Wichtig: Mit Standard können Sie Ihre Daten schützen, Premium ist jedoch erforderlich, um Daten aus einem Backup zu importieren oder wiederherzustellen."
-      ]
+    "s1": {
+      "title": "Dateien: Sicherung (.tacho)",
+      "content": "<p><strong>Exportieren</strong> speichert alle Daten – Fahrer, Fahrzeuge, Einträge, Karten – in einer mit Passwort verschlüsselten .tacho-Datei. Der Export ist kostenlos.</p><ul><li><strong>Fahrerkartendateien (.ddd) einschließen</strong> – die Sicherung enthält auch das Kartenlese-Archiv. Ältere App-Versionen öffnen keine Sicherung mit Kartendateien.</li><li>Das Passwort muss man sich merken – ohne es lässt sich die Datei nicht lesen.</li></ul>"
     },
-    "local": {
-      "title": "Lokale Datei",
-      "text": "Der Abschnitt „Lokale Datei“ wird verwendet, um eine Sicherungsdatei zu erstellen oder Daten daraus wiederherzustellen."
+    "s2": {
+      "title": "Dateien: Import",
+      "content": "<p><strong>Importieren</strong> fragt, was importiert wird:</p><ul><li><strong>Programmsicherung (.tacho)</strong> – Daten von einem anderen Telefon oder von vor einer Neuinstallation (Premium). Nach dem Passwort: hat das Telefon schon Daten, die Wahl – <strong>Priorität für Datei</strong> oder <strong>Telefondaten behalten</strong> bei überlappender Zeit. Von den Kartendateien der Sicherung kommen nur die fehlenden ins Archiv.</li><li><strong>Fahrerkartendatei (.ddd)</strong> – siehe <a href=\"../import-ddd/\">Fahrerkarte: Auslesen und Import</a>.</li></ul>"
     },
-    "export": {
-      "title": "Export",
-      "text": "Beim Exportieren wird jeder aktuell in der Gerätedatenbank gespeicherte Eintrag gespeichert. Geben Sie vor dem Exportieren ein Schutzpasswort ein. Mit diesem Passwort wird die Datei verschlüsselt. Ohne das Passwort kann der Inhalt nicht gelesen werden. Bewahren Sie das Passwort an einem sicheren Ort auf. Der Export umfasst folgende Daten:",
-      "items": [
-        "Fahrtenschreibereinträge, einschließlich GPS-Daten",
-        "Kartendaten",
-        "Fahrereinträge, einschließlich von Fahrerkarten ausgelesener Daten",
-        "Fahrzeugeinträge"
-      ]
+    "s3": {
+      "title": "Cloud",
+      "content": "<ol><li><strong>Mit Google anmelden</strong>.</li><li><strong>Synchronisierung</strong> einschalten.</li><li>Das <strong>Verschlüsselungspasswort</strong> festlegen (erweiterte Optionen). Ohne Passwort funktioniert die Synchronisierung nicht.</li></ol><p>Alle Daten werden vor dem Senden mit diesem Passwort verschlüsselt: Einträge, Zeiten, Orte, Karten und auch die .ddd-Kartendateien (einmal gesendet, am Fingerabdruck erkannt). Auf dem Server bleiben nur technische Daten, die für die Synchronisierung nötig sind (z. B. Sendezeit, Eintragskennung, Löschmarkierung, Kartennummer zur Zuordnung der Daten).</p>"
     },
-    "import": {
-      "title": "Import",
-      "text": "Der Import wird hauptsächlich zum Wiederherstellen von Daten aus einer zuvor erstellten Exportdatei verwendet.",
-      "steps": [
-        "Wählen Sie die Datei aus.",
-        "Geben Sie das Verschlüsselungskennwort ein.",
-        "Wählen Sie aus, wie Datenkonflikte gelöst werden sollen."
-      ],
-      "conflicts": "Wenn sich vorhandene Daten zeitlich mit importierten Daten überschneiden, wählen Sie eine dieser Optionen:",
-      "options": [
-        "Vorhandene Daten beibehalten: Vorhandene Daten bleiben erhalten und es werden nur nicht widersprüchliche importierte Daten hinzugefügt.",
-        "Importierte Daten haben Priorität – wenn ein Konflikt auftritt, werden die Daten aus der importierten Datei beibehalten."
-      ],
-      "extra": "Wenn der Import abgeschlossen ist, sind die Daten in der App verfügbar. Der Import kann auch einen Export aus einer älteren Version der App oder Fahrerkartendaten aus einer .DDD-Datei laden. Der .DDD-Import verwendet einen anderen Mechanismus und wird in einem separaten Artikel beschrieben."
+    "s4": {
+      "title": "Verschlüsselungspasswort",
+      "content": "<ul><li>Ein neues Passwort muss zweimal eingegeben werden – es lässt sich nicht wiederherstellen.</li><li>Hat die Cloud bereits mit einem anderen Passwort verschlüsselte Daten, erkennt die App das („Anderes Passwort in der Cloud“) – dann ist jenes Passwort einzugeben. Ein neues Passwort erfordert zuerst das Löschen der Cloud-Sicherung.</li><li>Ohne Verbindung zur Cloud wird das Passwort nicht geändert.</li></ul>"
     },
-    "cloud": {
-      "title": "Wolke",
-      "text": "So nutzen Sie die Cloud:",
-      "steps": [
-        "Melden Sie sich mit einem Google-Konto an.",
-        "Schalten Sie die Synchronisierung ein.",
-        "Legen Sie ein Passwort für die Datenverschlüsselung fest."
-      ],
-      "encryption": "Das Verschlüsselungspasswort ist obligatorisch. Ohne sie läuft die Synchronisierung nicht. Mit diesem Passwort werden die an den Remote-Server von Google gesendeten Daten verschlüsselt. Der eigentliche Dateninhalt wird verschlüsselt, einschließlich:",
-      "data": [
-        "Karten",
-        "Arbeitszeiten",
-        "Standorte",
-        "Einträge und andere App-Daten"
-      ],
-      "metadata": "Auf dem Server verbleiben nur technische Informationen und Metadaten, die für die Synchronisierung benötigt werden, zum Beispiel:",
-      "metadataItems": [
-        "Zeitpunkt des Absendens",
-        "ob ein Eintrag gelöscht wurde",
-        "die Eintrags-ID in der lokalen Datenbank",
-        "die Fahrerkartennummer, wird unter anderem zur korrekten Datenzuordnung beim .DDD-Import benötigt"
-      ],
-      "password": "Bewahren Sie das Verschlüsselungskennwort sicher auf. Ohne sie können verschlüsselte Daten nicht gelesen oder wiederhergestellt werden."
+    "s5": {
+      "title": "Erweiterte Optionen",
+      "content": "<ul><li><strong>Nur WLAN</strong>.</li><li><strong>Bei Änderungen synchronisieren</strong> – Senden direkt nach dem Hinzufügen oder Bearbeiten eines Eintrags.</li><li><strong>Synchronisationshäufigkeit</strong> (Premium): keine (nur manuell), alle 10 Minuten, stündlich, alle 6 Std., alle 12 Std., einmal täglich.</li><li><strong>Hauptgerät (Master)</strong> – seine Einträge haben Vorrang; Einträge eines anderen Telefons, die sich mit seiner Zeit überschneiden, werden abgelehnt.</li></ul>"
     },
-    "advanced": {
-      "title": "Erweiterte Cloud-Optionen",
-      "wifiTitle": "Nur WLAN",
-      "wifi": "Die automatische Synchronisierung kann nur ausgeführt werden, wenn das Gerät mit WLAN verbunden ist.",
-      "masterTitle": "Master-Gerät",
-      "master": "Es sollte nur ein Gerät als Master markiert sein. Im Konfliktfall haben die Master-Gerätedaten Vorrang. Daten von anderen Geräten werden nur innerhalb des Konfliktteils entfernt. Daten, die sich zeitlich nicht überschneiden, bleiben alle erhalten.",
-      "warning": "Dabei handelt es sich nicht um eine klassische Vollsynchronisation mehrerer gleichzeitig genutzter Geräte. Die empfohlene Arbeitsweise nennt sich Übergabe: Ein Gerät verwenden, synchronisieren und erst dann das nächste Gerät verwenden. Wenn zwei Geräte gleichzeitig synchronisiert werden, kann es sein, dass einige Daten auf einem von ihnen nicht korrekt eingebunden werden. Die Daten gehen nicht dauerhaft verloren. In dieser Situation müssen Sie möglicherweise die Daten erneut vom Remote-Server laden.",
-      "frequencyTitle": "Automatische Synchronisationsfrequenz",
-      "frequency": "Wählen Sie aus, wie oft die automatische Synchronisierung ausgeführt werden soll:",
-      "frequencyItems": [
-        "keine – nur manuelle Synchronisierung",
-        "alle 10 Minuten",
-        "stündlich",
-        "alle 6 Stunden",
-        "alle 12 Stunden",
-        "einmal am Tag"
-      ],
-      "next": "Mit der nächsten Synchronisierung können Sie festlegen, wann der nächste Zyklus beginnen soll."
+    "s6": {
+      "title": "Die Cloud ist eine Sicherung, keine Arbeit auf zwei Telefonen gleichzeitig",
+      "content": "<p>Die automatische Synchronisierung sendet Daten. Neuere Daten aus der Cloud werden manuell geholt: beim Öffnen des Bildschirms erscheint <strong>Daten herunterladen</strong> (Wiederherstellung – Premium). Zwei Telefone – abwechselnd: eines, Synchronisierung, dann das andere.</p>"
     },
-    "status": {
-      "title": "Status und manuelle Synchronisierung",
-      "text": "Im Cloud-Bereich finden Sie:",
-      "items": [
-        "Sicherungsstatus – zeigt den Status der Sicherung oder Synchronisierung an.",
-        "Jetzt synchronisieren – startet die Synchronisierung sofort."
-      ]
+    "s7": {
+      "title": "Cloud-Sicherung löschen",
+      "content": "<p><strong>Remote-Backup löschen</strong> löscht alle Daten in der Cloud und <strong>schaltet die Synchronisierung aus</strong>. Die Daten im Telefon bleiben; erneutes Einschalten der Synchronisierung sendet sie neu. Ein weiteres Löschen ist nach der in der App angegebenen Zeit möglich.</p>"
     },
-    "backup": {
-      "title": "Wichtig: Die Synchronisierung ist ein Backup",
-      "text": "Beim Cloud-Mechanismus handelt es sich in erster Linie um ein Backup, nicht um eine automatische bidirektionale Synchronisierung. Durch die automatische Synchronisierung werden Daten an den Server gesendet.",
-      "manual": "Wenn Sie den Bildschirm „Sichern und Synchronisieren“ öffnen, prüft die App, ob neuere Daten auf dem Server verfügbar sind. Wenn neuere Daten gefunden werden, erscheint die Schaltfläche „Wiederherstellen“. Der Download erfolgt nicht automatisch. Die fehlenden, von einem anderen Gerät synchronisierten Daten werden erst heruntergeladen, nachdem Sie explizit auf „Wiederherstellen“ geklickt haben."
+    "s8": {
+      "title": "Speicher und Daten",
+      "content": "<p>Menü ⋮ → Speicher und Daten: Datenbankgröße, Anzahl der Einträge und wie viele auf das Senden warten. Vom Telefon lassen sich bereits synchronisierte Daten (sie bleiben in der Cloud), nicht gesendete Daten oder alles löschen – die Kartendateien im Archiv bleiben. Vor dem Löschen empfiehlt sich eine Sicherung.</p>"
     },
-    "delete": {
-      "title": "Remote-Backup löschen",
-      "text": "Mit der Funktion „Remote-Backup löschen“ können Sie alle synchronisierten Daten vollständig vom Remote-Server entfernen.",
-      "items": [
-        "Sie können diesen Vorgang höchstens einmal alle 24 Stunden durchführen.",
-        "Das Löschen kann einige Zeit dauern; warte, bis es fertig ist."
-      ],
-      "important": "Durch das Löschen des Remote-Backups wird nichts von Ihrem Gerät gelöscht. Lokale Daten bleiben unverändert."
-    },
-    "journal": {
-      "title": "Synchronisierungssymbol im Journal",
-      "text": "Nachdem die Synchronisierung aktiviert wurde, erscheint im Journal ein Wolkensymbol und zeigt den Synchronisierungsstatus einzelner Einträge an. Vor der Synchronisierung werden zum Löschen markierte Einträge grau angezeigt. Nach Abschluss der Synchronisierung verschwinden sie aus dem Journal."
+    "s9": {
+      "title": "Cloud-Symbol im Protokoll",
+      "content": "<p>Bei eingeschalteter Synchronisierung haben die Einträge im Protokoll ein Symbol für den Sendestatus. Gelöschte Einträge sind bis zur Synchronisierung grau, dann verschwinden sie.</p>"
     }
   },
-  "related": {
-    "title": "Verwandte Informationen",
-    "text": "Das Importieren einer .DDD-Datei wird in einem separaten Artikel behandelt."
-  },
   "navigation": {
-    "back": "<- Zurück zum Leitfaden"
+    "back": "← Zurück zum Leitfaden"
   },
   "footer": "© TachoMobile 2"
 }

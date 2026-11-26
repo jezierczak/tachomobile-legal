@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Takograf modu – kayıtlar - TachoMobile 2",
+    "heading": "Takograf modu – kayıtlar",
+    "intro": "Takografla bağlantı varken kayıt iki şekilde yapılabilir. Seçim kayıt penceresinin üstündedir: „Veri girme yöntemini seçin“."
+  },
+  "sections": {
+    "s1": {
+      "title": "Uzaktan kayıt (Premium)",
+      "content": "<p>Uygulamadan takografa gönderilen kayıt. Takograf bunu kendi mevcut saatiyle karta kaydeder.</p><ul><li>Yalnızca dururken – sürüş sırasında kayıtlar kullanılamaz („Kayıtlar durağan halde kullanılabilir“).</li><li><strong>Uzaktan kumanda</strong> onayı ve eşleştirmeden gelen 8 haneli kod gerekir.</li><li>Gönderdikten sonra kayıt bir işaret alır: gönderildi (takograf kabul etti), reddedildi (nedeniyle) veya belirsiz (yanıt yok – takografta kontrol edilmeli).</li></ul>"
+    },
+    "s2": {
+      "title": "Kayıtları onayla",
+      "content": "<p>Takografta elle yapılan kayıt. Uygulama yalnızca kaydeder – saat takograftakine eşitlenebilir (saniyesine kadar). Takografa hiçbir şey gönderilmez. Bu yöntem ücretsiz sürümde de kullanılabilir.</p>"
+    },
+    "s3": {
+      "title": "Kullanılabilir kayıtlar",
+      "content": "<ul><li>Faaliyet değişikliği: dinlenme, hazır bulunma, çalışma (sürüşü takograf kendisi kaydeder).</li><li><strong>İş başlangıcı</strong> ve <strong>İş bitimi</strong> – ülkeyle; ülkeyi telefonun konumu önerir, ülke listesinden seçim.</li><li><strong>Feribot / tren</strong> – başlangıç ve bitiş.</li><li><strong>Kapsam dışı (OUT)</strong> – başlangıç ve bitiş.</li><li><strong>Yükleme ve boşaltma</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "İş bitimi",
+      "content": "<p>Önce yöntem seçimi (uzaktan kayıt veya onay), sonra:</p><ul><li><strong>İşi bitir</strong> – kart takografta kalır,</li><li><strong>İş bitimi ve kartın çıkarılması</strong> – uzaktan kayıtta takograf bitiş ülkesini kaydeder ve kartı çıkarır; onayda kart takografta çıkarılır, uygulama çıkarmayı algılar ve onay ister,</li><li><strong>Önce kart verilerini indir</strong> – seçenek: kart çıkarılmadan önce kartın indirilmesi.</li></ul>"
+    },
+    "s5": {
+      "title": "Kartın çıkarılması",
+      "content": "<p>Takografta kartın çıkarılmasını uygulama kendisi algılar: takograftan gelen saatle <strong>„Kartın çıkarılması algılandı“</strong> ve iş bitimi ülkesi sorusu – takografa girilenle aynı.</p>"
+    },
+    "s6": {
+      "title": "Bağlantı olmadan",
+      "content": "<p>Bağlantı yokken çubuktaki düğme <strong>İŞLEMİ ONAYLA</strong> olur. Takografta yapılan bir işlemi (kartın çıkarılması ve takılması dahil) eşitlenecek bir saatle kaydeder. Bağlantı geri geldiğinde takograf verileri kaydı düzeltir.</p>"
+    },
+    "s7": {
+      "title": "Takograf modunda Günlük",
+      "content": "<p>Günlükte <strong>+</strong>, ana ekrandakiyle aynı kayıt penceresini açar. Sürücünün kendi kaydından sonra <strong>Kayıt ekle</strong>, atlanmış bir takograf kaydını veya bekleyen bir kaydı eklemeye olanak tanır. Takograf ve kart kayıtları düzenlenemez ve silinemez.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

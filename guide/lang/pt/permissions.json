@@ -3,63 +3,34 @@
     "htmlLang": "pt"
   },
   "page": {
-    "title": "Permissões e estado da aplicação",
-    "heading": "Permissões e estado da aplicação"
-  },
-  "intro": {
-    "1": "O TachoMobile utiliza o GPS do telemóvel e o Google Activity Recognition para detetar automaticamente a condução.",
-    "2": "O GPS permite determinar o movimento, a velocidade e o percurso do veículo, enquanto o reconhecimento de atividade ajuda a determinar se o telemóvel está dentro ou fora do veículo. Desta forma, a aplicação também pode adaptar a amostragem do GPS às condições atuais.",
-    "3": "Para que a monitorização funcione corretamente quando o TachoMobile não está apresentado no ecrã, são necessárias as permissões e definições adequadas do telemóvel."
+    "title": "Permissões e Estado da App - TachoMobile 2",
+    "heading": "Permissões e Estado da App",
+    "intro": "Estado das permissões e definições do telemóvel: menu ⋮ → Estado da App. Cada elemento tem um estado (OK / EM FALTA / LIMITADO / DESLIGADO); CORRIGIR abre as definições certas do telemóvel."
   },
   "sections": {
-    "status": {
-      "title": "Estado da aplicação",
-      "text1": "Pode verificar o estado de todas as permissões e definições necessárias na aplicação:",
-      "text2": "A secção Estado da aplicação contém os seguintes elementos:",
-      "items": [
-        "Localização precisa",
-        "Localização em segundo plano",
-        "Reconhecimento de atividade",
-        "Notificações",
-        "Otimização da bateria",
-        "Sinal GPS"
-      ]
+    "s1": {
+      "title": "Permissões",
+      "content": "<ul><li><strong>Localização Precisa</strong> – velocidade e distância da condução (GPS), local de um registo no modo tacógrafo.</li><li><strong>Localização em Segundo Plano</strong> – deteção de condução com a app fechada. Necessária no modo GPS (opção «Permitir sempre»).</li><li><strong>Reconhecimento de Atividade</strong> – reconhece o movimento do veículo antes de ligar o GPS e poupa bateria.</li><li><strong>Dispositivos próximos (Bluetooth)</strong> – necessário para a ligação ao tacógrafo. No modo GPS é opcional: reconhece o veículo pelo seu áudio Bluetooth, assim uma paragem não termina a condução.</li><li><strong>Notificações</strong> – limites, infrações, estado do registo e perguntas do tacógrafo.</li></ul>"
     },
-    "location": {
-      "title": "Localização precisa",
-      "text": "O TachoMobile utiliza a localização precisa para determinar a velocidade e o percurso do veículo e para garantir o funcionamento correto da monitorização GPS."
+    "s2": {
+      "title": "Bateria",
+      "content": "<p><strong>Otimização de Bateria</strong> – com restrições, o sistema pode parar o registo em segundo plano (GPS e tacógrafo). Em alguns telemóveis é preciso também pôr o modo de bateria da app em «Sem restrições». Em telemóveis de alguns fabricantes a app mostra indicações adicionais.</p>"
     },
-    "backgroundLocation": {
-      "title": "Localização em segundo plano",
-      "text1": "A localização em segundo plano permite que a aplicação continue a acompanhar o GPS quando o TachoMobile está a funcionar em segundo plano.",
-      "text2": "Sem esta permissão, o acompanhamento pode parar quando a aplicação não está no ecrã principal."
-    },
-    "activityRecognition": {
-      "title": "Reconhecimento de atividade",
-      "text1": "O TachoMobile utiliza o Google Activity Recognition para determinar se o telemóvel está dentro ou fora do veículo.",
-      "text2": "Esta informação ajuda a aplicação a adaptar corretamente a frequência de amostragem do GPS."
-    },
-    "notifications": {
-      "title": "Notificações",
-      "text": "As notificações são necessárias para o funcionamento correto do serviço de localização em segundo plano."
-    },
-    "battery": {
-      "title": "Otimização da bateria",
-      "text1": "Alguns dispositivos podem limitar as aplicações em segundo plano para poupar bateria. Isto pode limitar ou interromper o funcionamento do GPS e, consequentemente, causar a perda do acompanhamento.",
-      "text2": "Por isso, certifique-se de que o TachoMobile não é limitado pela otimização da bateria."
-    },
-    "gps": {
+    "s3": {
       "title": "Sinal GPS",
-      "text": "O estado do sinal GPS permite verificar rapidamente se o telemóvel está atualmente a receber dados de localização corretos."
+      "content": "<p>Qualidade do sinal: excelente, bom, fraco, muito fraco. No modo tacógrafo o GPS não serve para o registo – o estado «NÃO USADO» é então correto.</p>"
     },
-    "troubleshooting": {
-      "title": "⚠️ O que fazer se algo não funcionar?",
-      "text1": "Se alguma das definições necessárias não estiver configurada corretamente, o Estado da aplicação apresentará o estado correspondente.",
-      "text2": "Ao tocar no elemento, acede às definições adequadas do telemóvel, onde pode verificar ou alterar a definição necessária."
+    "s4": {
+      "title": "O que é preciso em cada modo",
+      "content": "<ul><li><strong>GPS:</strong> localização precisa, localização em segundo plano, reconhecimento de atividade, notificações, sem otimização de bateria; Bluetooth opcional.</li><li><strong>Tacógrafo:</strong> Dispositivos próximos (Bluetooth), notificações, sem otimização de bateria; localização durante a utilização da app (sugere o país do registo), em segundo plano – só para o mapa da rota.</li></ul>"
+    },
+    "s5": {
+      "title": "Quando algo não funciona",
+      "content": "<p>O Estado da App mostra cada elemento em falta. Tocar no elemento (CORRIGIR) leva às definições do telemóvel. A partir do ecrã Estado da App também se pode enviar um relatório de diagnóstico.</p>"
     }
   },
   "navigation": {
-    "back": "← Voltar à página inicial"
+    "back": "← Voltar ao Guia"
   },
   "footer": "© TachoMobile 2"
 }

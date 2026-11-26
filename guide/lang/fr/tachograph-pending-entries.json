@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Mode tachygraphe – saisies en attente ⧗ - TachoMobile 2",
+    "heading": "Mode tachygraphe – saisies en attente ⧗",
+    "intro": "Le temps sans carte dans le tachygraphe doit être complété par des saisies manuelles à l'insertion suivante de la carte. L'application permet de les préparer à l'avance – comme saisies en attente ⧗ – et, au début du travail suivant, de les envoyer au tachygraphe ou de les confirmer saisies à la main."
+  },
+  "sections": {
+    "s1": {
+      "title": "Quand naissent les saisies en attente",
+      "content": "<p>Après le retrait de la carte, le tachygraphe n'accepte aucune saisie. La barre du tachygraphe affiche alors le bouton <strong>ASSISTANT DE SAISIE</strong> ; la fenêtre des saisies indique « Mode enregistrements en attente ⧗ ».</p><p>Dans l'assistant, on ajoute ce qui s'est passé sans carte – au fil du temps ou à la fin :</p><ul><li>activités : travail, disponibilité, repos, inconnu (?),</li><li>début / fin du travail avec le pays (en alternance – après le retrait de la carte d'abord un début, ensuite une fin).</li></ul><p>Chaque saisie a une heure (avec le jour). La dernière saisie dure jusqu'à l'insertion de la carte. <strong>Enregistrer les saisies en attente</strong> enregistre l'ensemble.</p>"
+    },
+    "s2": {
+      "title": "Calcul des temps",
+      "content": "<p>Les saisies en attente comptent tout de suite dans les temps de travail, de conduite et de repos – l'application n'attend pas l'insertion de la carte pour calculer. Sur la chronologie et dans le Journal, elles portent la marque ⧗.</p><p>Le temps après le retrait de la carte sans aucune saisie est considéré par l'application comme du repos, marqué période inconnue (?). Le réglage <strong>Périodes inconnues (?) comme repos</strong> (Tachygraphe → Paramètres) décide s'il est compté.</p>"
+    },
+    "s3": {
+      "title": "À l'insertion suivante de la carte",
+      "content": "<p>Après l'insertion de la carte, le tachygraphe demande les saisies manuelles pour le temps écoulé depuis le retrait de la carte, avec une validation à la fin. Pendant ce temps, l'application ouvre l'assistant avec les saisies en attente de ce retrait de carte : <strong>« Saisies en attente ⧗ pour cette insertion de carte »</strong>. Il y a trois façons :</p><ol><li><strong>Envoyer au tachygraphe</strong> (Premium) – pendant la demande sur le tachygraphe, rien à sélectionner. Après la confirmation dans l'application, les saisies vont au tachygraphe et la session sur le tachygraphe démarre normalement.</li><li><strong>Aide-mémoire pour la saisie à la main</strong> (aussi la version gratuite) – l'assistant affiche les saisies en attente et le conducteur les saisit sur le tachygraphe pendant la demande. Ensuite <strong>Déjà saisi sur le tachygraphe</strong> → « La même chose a-t-elle été saisie sur le tachygraphe ? » → <strong>Oui – confirmer</strong>. Les saisies de l'application reflètent alors celles du tachygraphe.</li><li><strong>Saisies uniquement sur le tachygraphe</strong> – les saisies manuelles peuvent se faire sur le tachygraphe sans préparation dans l'application. Si l'application n'a pas le temps de se connecter pendant la demande, les mêmes saisies sont entrées plus tard dans l'application – l'assistant du temps sans carte s'ouvre après la connexion.</li></ol><p><strong>Corriger les saisies</strong> modifie les saisies avant l'envoi ou la confirmation. À la fin, l'assistant propose le début du travail avec le pays – comme le tachygraphe après les saisies manuelles.</p>"
+    },
+    "s4": {
+      "title": "Insertion de la carte sans connexion",
+      "content": "<p>S'il n'y a pas de connexion avec le tachygraphe à l'insertion de la carte, la barre affiche <strong>CONFIRMER L'ACTION</strong> : <strong>Confirmer l'insertion de la carte</strong> (heure comme sur le tachygraphe), puis l'assistant du temps sans carte – avec les saisies en attente à confirmer.</p><p>Quand la connexion ne s'établit qu'après l'insertion de la carte, l'heure d'insertion et les saisies sont incertaines. L'assistant l'indique ; <strong>Télécharger les données de la carte</strong> donne la certitude (facultatif).</p>"
+    },
+    "s5": {
+      "title": "Conseils",
+      "content": "<ul><li>Les saisies en attente sont modifiables jusqu'à l'insertion de la carte : bouton ASSISTANT DE SAISIE ou Journal.</li><li><strong>Supprimer les saisies en attente</strong> supprime les saisies préparées de ce retrait de carte.</li><li>L'assistant n'autorise ni deux débuts du travail d'affilée ni des heures en dehors du temps sans carte.</li></ul>"
+    },
+    "s6": {
+      "title": "Omission",
+      "content": "<p>Fermer l'assistant sans envoi et sans confirmation laisse les saisies non confirmées. Il faut alors les vérifier avec le tachygraphe – un téléchargement de la carte montre ce que le tachygraphe a réellement enregistré.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

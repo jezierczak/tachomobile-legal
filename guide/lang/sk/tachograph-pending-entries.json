@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "sk"
+  },
+  "page": {
+    "title": "Režim tachografu – čakajúce záznamy ⧗ - TachoMobile 2",
+    "heading": "Režim tachografu – čakajúce záznamy ⧗",
+    "intro": "Čas bez karty v tachografe treba doplniť ručnými záznamami pri ďalšom vložení karty. Aplikácia ich umožňuje pripraviť vopred – ako čakajúce záznamy ⧗ – a pri ďalšom začatí práce ich odoslať do tachografu alebo potvrdiť ako zadané ručne."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kedy vznikajú čakajúce záznamy",
+      "content": "<p>Po vybratí karty tachograf neprijíma záznamy. Na lište tachografu je potom tlačidlo <strong>SPRIEVODCA ZÁZNAMAMI</strong>; okno záznamov ukazuje „Režim čakajúcich záznamov ⧗“.</p><p>V sprievodcovi sa doplní, čo sa dialo bez karty – priebežne alebo na konci:</p><ul><li>činnosti: práca, pohotovosť, odpočinok, neznáme (?),</li><li>začiatok / koniec práce s krajinou (striedavo – po vybratí karty najprv začiatok, po ňom koniec).</li></ul><p>Každý záznam má čas (s dňom). Posledný záznam trvá do vloženia karty. <strong>Uložiť čakajúce záznamy</strong> uloží všetko.</p>"
+    },
+    "s2": {
+      "title": "Počítanie času",
+      "content": "<p>Čakajúce záznamy sa hneď započítavajú do časov práce, jazdy a odpočinku – aplikácia s výpočtom nečaká na vloženie karty. Na časovej osi a v Denníku majú značku ⧗.</p><p>Čas po vybratí karty bez akéhokoľvek záznamu aplikácia berie ako odpočinok, označený ako neznáme obdobie (?). Nastavenie <strong>Neznáme obdobia (?) ako odpočinok</strong> (Tachograf → Nastavenia) rozhoduje, či sa počíta.</p>"
+    },
+    "s3": {
+      "title": "Pri ďalšom vložení karty",
+      "content": "<p>Po vložení karty tachograf vyzve na ručné záznamy za čas od vybratia karty, na konci s potvrdením. V tom čase aplikácia otvorí sprievodcu s čakajúcimi záznamami tohto vybratia karty: <strong>„Čakajúce záznamy ⧗ pre toto vloženie karty“</strong>. Sú tri spôsoby:</p><ol><li><strong>Odoslať do tachografu</strong> (Premium) – počas výzvy na tachografe netreba nič voliť. Po potvrdení v aplikácii idú záznamy do tachografu a relácia na tachografe sa začne normálne.</li><li><strong>Ťahák na ručné zadanie</strong> (aj bezplatná verzia) – sprievodca ukáže čakajúce záznamy a vodič ich počas výzvy zadá na tachografe. Potom <strong>Už zadané na tachografe</strong> → „Bolo na tachografe zadané to isté?“ → <strong>Áno – potvrdiť</strong>. Záznamy v aplikácii potom zodpovedajú záznamom na tachografe.</li><li><strong>Záznamy len na tachografe</strong> – ručné záznamy sa dajú urobiť na tachografe bez prípravy v aplikácii. Ak sa aplikácia počas výzvy nestihne pripojiť, rovnaké záznamy sa zadajú v aplikácii neskôr – sprievodca za čas bez karty sa otvorí po pripojení.</li></ol><p><strong>Opraviť záznamy</strong> zmení záznamy pred odoslaním alebo potvrdením. Na konci sprievodca navrhne začatie práce s krajinou – rovnako ako tachograf po ručných záznamoch.</p>"
+    },
+    "s4": {
+      "title": "Vloženie karty bez pripojenia",
+      "content": "<p>Ak pri vložení karty nie je pripojenie k tachografu, lišta ukazuje <strong>POTVRDIŤ AKCIU</strong>: <strong>Potvrdiť vloženie karty</strong> (čas podľa tachografu) a potom sprievodca za čas bez karty – s čakajúcimi záznamami na potvrdenie.</p><p>Keď sa pripojenie nadviaže až po vložení karty, čas vloženia a záznamy sú neisté. Sprievodca to ukáže; <strong>Stiahnuť údaje karty</strong> dá istotu (voliteľne).</p>"
+    },
+    "s5": {
+      "title": "Tipy",
+      "content": "<ul><li>Čakajúce záznamy sa dajú upravovať až do vloženia karty: tlačidlo SPRIEVODCA ZÁZNAMAMI alebo Denník.</li><li><strong>Vymazať čakajúce záznamy</strong> vymaže pripravené záznamy tohto vybratia karty.</li><li>Sprievodca nedovolí dva začiatky práce za sebou ani časy mimo času bez karty.</li></ul>"
+    },
+    "s6": {
+      "title": "Vynechanie",
+      "content": "<p>Zatvorenie sprievodcu bez odoslania a bez potvrdenia nechá záznamy nepotvrdené. Treba ich potom porovnať s tachografom – stiahnutie karty ukáže, čo tachograf skutočne uložil.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Späť na Sprievodca"
+  },
+  "footer": "© TachoMobile 2"
+}

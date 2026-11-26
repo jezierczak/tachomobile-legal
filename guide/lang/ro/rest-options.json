@@ -3,14 +3,14 @@
     "htmlLang": "ro"
   },
   "page": {
-    "title": "Fișa Opțiuni de odihnă - TachoMobile 2",
-    "heading": "Fișa Opțiuni de odihnă",
-    "intro": "Foaia de opțiuni de odihnă apare când sunteți <strong>în afara programului de lucru</strong>, iar activitatea dvs. curentă/principală este <strong>Odihnă</strong>. Vă permite să vedeți obiectivele de odihnă disponibile și să gestionați modul în care sunt utilizate."
+    "title": "Fișa Obiective de odihnă - TachoMobile 2",
+    "heading": "Fișa Obiective de odihnă",
+    "intro": "Fișa obiectivelor de odihnă apare când sunteți <strong>în afara serviciului</strong>, iar activitatea dvs. curentă/principală este <strong>Odihnă</strong>. Vă permite să vedeți obiectivele de odihnă disponibile și să gestionați modul în care sunt utilizate."
   },
   "sections": {
     "when": {
       "title": "Când foaia se deschide",
-      "text": "Fișa este disponibilă numai când sunteți în afara serviciului. În această situație, atingerea activității de odihnă curentă nu deschide fereastra normală Adăugare activitate. În schimb, deschide foaia de opțiuni de odihnă."
+      "text": "Fișa este disponibilă numai când sunteți în afara serviciului. În această situație, atingerea activității de odihnă curentă nu deschide fereastra normală Adăugare activitate. În schimb, deschide fișa obiectivelor de odihnă."
     },
     "contents": {
       "title": "Ce arată foaia",
