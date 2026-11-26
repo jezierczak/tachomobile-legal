@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Tryb tachografu – praca na co dzień - TachoMobile 2",
+    "heading": "Tryb tachografu – praca na co dzień",
+    "intro": "Po sparowaniu aplikacja sama łączy się z tachografem i zapisuje czynności, które tachograf rejestruje na karcie."
+  },
+  "sections": {
+    "s1": {
+      "title": "Połączenie",
+      "content": "<p>Po włączeniu zapłonu aplikacja łączy się z tachografem w tle – nie trzeba jej otwierać. Stan połączenia pokazuje pasek tachografu na ekranie głównym (Połączono / Łączenie… / Rozłączony) oraz powiadomienie z bieżącą czynnością.</p><p>Po wyjęciu karty połączenie wraca dopiero po włożeniu karty.</p>"
+    },
+    "s2": {
+      "title": "Pasek tachografu",
+      "content": "<p>Pasek na ekranie głównym pokazuje: zasilanie, stan połączenia z rejestracją pojazdu, kartę w slocie, bieżącą czynność i prędkość z tachografu. Przycisk na pasku prowadzi do wpisów zależnie od sytuacji:</p><ul><li>karta w tachografie, połączenie – rozpoczęcie / zakończenie pracy i inne wpisy,</li><li>karta wyjęta – <strong>KREATOR WPISÓW</strong> (wpisy oczekujące ⧗),</li><li>brak połączenia – <strong>POTWIERDŹ CZYNNOŚĆ</strong> (zapis tego, co zrobiono na tachografie).</li></ul><p>Stuknięcie bieżącej czynności otwiera te same wpisy.</p>"
+    },
+    "s3": {
+      "title": "Rozpoczęcie pracy",
+      "content": "<p>Gdy kierowca jest poza pracą, a połączenie z tachografem się nawiąże, aplikacja pyta: <strong>„Połączono z tachografem – rozpocząć pracę?”</strong>. Rozpoczęcie pracy zapisuje się z krajem; kraj podpowiada lokalizacja telefonu.</p><p>Jeśli karta była wyjęta, przy włożeniu karty otwiera się kreator wpisów manualnych za czas bez karty – patrz <a href=\"../tachograph-pending-entries/\">Wpisy oczekujące ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Czynności",
+      "content": "<p>Jazda, praca, dyspozycyjność i odpoczynek przychodzą z tachografu. Zmiana czynności na tachografie (przycisk na tachografie albo wpis zdalny) od razu widać w aplikacji. Zapisy tachografu są zablokowane do edycji – tak jak dane z karty.</p>"
+    },
+    "s5": {
+      "title": "Utrata połączenia i wyłączenie zapłonu",
+      "content": "<ul><li><strong>Na postoju:</strong> kilka sekund po utracie połączenia aplikacja pyta <strong>„Rozłączono z tachografem”</strong> – odpoczynek, praca, zakończenie pracy albo zakończenie pracy i wyjęcie karty.</li><li><strong>Ustawienie „Odpoczynek po wyłączeniu zapłonu”</strong> (Tachograf → Ustawienia): gdy połączenie zniknie na postoju razem z ładowarką, odpoczynek zapisuje się sam. Powiadomienie pozwala zmienić go na pracę lub zakończenie pracy.</li><li><strong>Podczas jazdy:</strong> pasek informuje, że zapis zostanie uzupełniony. Czas bez połączenia ma oznaczenie niepewne (?) do czasu, aż tachograf poda swoje dane.</li></ul>"
+    },
+    "s6": {
+      "title": "Mapa trasy (GPS)",
+      "content": "<p>Opcja <strong>Mapa trasy</strong> rysuje trasę z GPS telefonu, ale tylko wtedy, gdy tachograf rejestruje jazdę. Poza jazdą GPS jest wyłączony. Opcja zwiększa zużycie baterii i danych; wyłączona – GPS nie działa wcale.</p>"
+    },
+    "s7": {
+      "title": "Wskazówka",
+      "content": "<p>Telefon podłączony do ładowarki w kabinie poprawia rozpoznanie wyłączenia zapłonu i chroni baterię.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

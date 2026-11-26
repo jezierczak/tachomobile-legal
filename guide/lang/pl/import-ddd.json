@@ -3,109 +3,47 @@
     "htmlLang": "pl"
   },
   "page": {
-    "title": "Import danych karty kierowcy z pliku .ddd - TachoMobile 2",
-    "heading": "Import danych karty kierowcy z pliku .ddd",
-    "intro": "TachoMobile umożliwia import rzeczywistych danych z cyfrowej karty kierowcy zapisanej w pliku .ddd."
+    "title": "Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2",
+    "heading": "Karta kierowcy: odczyt i import (.ddd)",
+    "intro": "Dane karty kierowcy trafiają do aplikacji jako plik .ddd: z czytnika kart USB, przez tachograf (Bluetooth) albo z pliku zrobionego innym programem."
   },
   "sections": {
-    "limit": {
-      "title": "Karta jest odczytywana przez inne urządzenie",
-      "text": "Na tym etapie TachoMobile nie czyta bezpośrednio karty kierowcy. Najpierw pobierz kartę za pomocą innego urządzenia, czytnika lub programu obsługującego odczyt karty kierowcy. TachoMobile otrzymuje gotowy plik .ddd i importuje zapisane w nim dane."
+    "s1": {
+      "title": "Trzy drogi",
+      "content": "<ul><li><strong>Czytnik kart (USB)</strong> – menu ⋮ → Odczyt karty (USB). Czytnik przez adapter OTG, karta w czytniku, <strong>Odczytaj kartę</strong>.</li><li><strong>Przez tachograf (Bluetooth)</strong> – Tachograf → Pobieranie karty → Rozpocznij odczyt (ok. 4 min). Zobacz <a href=\"../tachograph-card-download/\">pobieranie karty przez tachograf</a>.</li><li><strong>Plik .ddd</strong> – menu ⋮ → Kopia i synchronizacja → Pliki → Import → <strong>Plik karty kierowcy (.ddd)</strong>.</li></ul><p>Na ekranie głównym te same drogi są pod <strong>Pobierz świeże dane</strong> w nagłówku karty.</p>"
     },
-    "readers": {
-      "title": "Obsługiwane czytniki kart (USB-C OTG)",
-      "text": "Funkcja odczytu karty przez czytnik USB-C OTG jest eksperymentalna i wciąż rozwijana. Obecnie najlepiej przetestowane są:",
-      "items": [
-        "Alcor Micro AU9540 (oraz czytniki zgłaszające się jako AU9540, np. Zoweetek)",
-        "Rocketek i podobne czytniki tej samej rodziny chipsetu",
-        "mTacho CR318C / CSCR3"
-      ],
-      "warning": "Nawet obsługiwane czytniki mogą nie działać na każdym telefonie — zgodność USB OTG zależy od konkretnego modelu urządzenia. Jeśli Twojego czytnika nie ma na liście, funkcja może jeszcze nie działać poprawnie — w międzyczasie zalecamy import pliku .ddd pobranego inną metodą."
+    "s2": {
+      "title": "Obsługiwane czytniki (USB-C OTG)",
+      "content": "<p>Najlepiej sprawdzone:</p><ul><li>Alcor Micro AU9540 (oraz czytniki zgłaszające się jako AU9540, np. Zoweetek),</li><li>Rocketek i podobne czytniki tej rodziny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Zgodność USB OTG zależy też od telefonu. Gdy odczyt się nie udaje, aplikacja podaje adres pomocy – warto podać model czytnika.</p>"
     },
-    "import": {
-      "title": "Jak zaimportować plik .ddd",
-      "text": "Nie ma osobnego przycisku „Importuj DDD”. Użyj normalnej ścieżki importu pliku lokalnego:",
-      "steps": [
-        "Menu programu → Kopia i synchronizacja → Lokalna (plik) → Import",
-        "Wybierz plik.",
-        "Jeżeli wybrany plik ma format .ddd, TachoMobile automatycznie rozpoznaje go jako dane karty kierowcy i przetwarza jako dane DDD."
-      ],
-      "extra": "Import odbywa się z wybranego przez Ciebie pliku."
+    "s3": {
+      "title": "Oznaczenie pobrania na karcie",
+      "content": "<p>Po odczycie czytnikiem aplikacja pyta: <strong>Oznaczyć kartę jako pobraną?</strong> Oznaczenie zapisuje na karcie datę i godzinę jako oficjalny wpis pobrania (wymagany przepisami, nie da się go cofnąć). Bez oznaczenia data pobrania w programie się nie zmieni. Termin kolejnego pobrania (co 28 dni) widać na karcie kierowcy.</p>"
     },
-    "safety": {
-      "title": "Dane GPS nie są nadpisywane",
-      "text": "Import pliku .ddd nie powoduje nadpisania ani usunięcia danych GPS zarejestrowanych przez telefon. Dane GPS i dane z karty kierowcy są przechowywane jako oddzielne źródła danych, dzięki czemu dane z karty można bezpiecznie importować bez utraty wcześniejszych danych GPS."
+    "s4": {
+      "title": "Archiwum odczytów i import",
+      "content": "<p>Każdy odczyt zapisuje się w <strong>Archiwum odczytów</strong> (plik .ddd do zapisania lub wyeksportowania, także jako ZIP).</p><ul><li><strong>Premium:</strong> wpisy z odczytu trafiają od razu do programu.</li><li><strong>Wersja darmowa:</strong> plik zostaje w archiwum; import wpisów wymaga Premium. Wyjątek: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Plik z archiwum można zaimportować ponownie (Importuj ponownie). Ten sam plik nie trafia do archiwum dwa razy.</p>"
     },
-    "identify": {
-      "title": "Automatyczne rozpoznawanie karty kierowcy",
-      "text": "Każdy plik .ddd zawiera informacje identyfikujące kartę kierowcy, w tym numer karty oraz imię i nazwisko kierowcy.",
-      "items": [
-        "Jeżeli karta nie była wcześniej importowana, TachoMobile tworzy nowy wpis w Kartach Kierowców.",
-        "Numer karty i nazwisko kierowcy zostają zapisane.",
-        "Dane pliku są przypisane do tej karty."
-      ],
-      "extra": "Na karcie kierowcy możesz także przeglądać powiązane z nią dane i zdarzenia techniczne."
+    "s5": {
+      "title": "Kierowcy",
+      "content": "<p>Odczyt karty dodaje kierowcę sam (numer karty, imię i nazwisko). Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a stuknięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
     },
-    "many": {
-      "title": "Dane z wielu kart kierowców",
-      "text": "Jedna instalacja TachoMobile może przechowywać dane z wielu kart kierowców.",
-      "items": [
-        "Zaimportowanie innej karty nie powoduje nadpisania danych GPS.",
-        "Nie nadpisuje danych z wcześniejszej karty.",
-        "TachoMobile tworzy lub aktualizuje oddzielny zestaw danych dla pasującej karty kierowcy."
-      ]
+    "s6": {
+      "title": "Kolejne odczyty",
+      "content": "<p>Kolejny odczyt tej samej karty uzupełnia i rozszerza dane – o okres nowszy albo starszy. Wpisy karty, których nowy odczyt już nie zawiera w czasie, który obejmuje, są usuwane, więc program pokazuje to, co karta ma teraz. Odczyty co 28 dni składają się w ciągłą historię.</p>"
     },
-    "repeat": {
-      "title": "Ponowny import tej samej karty",
-      "text": "Kiedy importujesz kolejny plik .ddd dla tej samej karty, TachoMobile aktualizuje i rozszerza istniejące dane. Historię można rozszerzyć o okres nowszy lub starszy. Możesz pobierać dane co 28 dni i importować kolejne pliki; historia stopniowo staje się ciągłą osią czasu karty. Nie musisz za każdym razem importować całej historii."
+    "s7": {
+      "title": "Przeglądanie danych karty",
+      "content": "<p>Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji. Tryb <strong>GPS + Karta</strong> łączy kartę z GPS: tam, gdzie są dane karty, liczy się karta, w pozostałym czasie GPS. Dane karty nie nadpisują danych GPS – to osobne źródła.</p>"
     },
-    "source": {
-      "title": "Wybór źródła danych",
-      "intro": "Po zaimportowaniu danych karty, pod głównym paskiem tytułowym pojawia się dodatkowe menu wyboru źródła, jeśli dostępne są zarówno dane GPS, jak i dane karty. Dostępne są dokładnie trzy opcje: „Tylko GPS”, „GPS + karta” i „Tylko karta”."
+    "s8": {
+      "title": "Analiza",
+      "content": "<p>Dane karty liczy ten sam silnik co GPS i tachograf: jazda, praca, przerwy, odpoczynki, tygodnie i naruszenia. Na karcie mogą być okresy nieznane „?” – aplikacja pokazuje je jako odpoczynek z ?; ustawienie decyduje, czy jest liczony.</p>"
     },
-    "gps": {
-      "title": "Tylko GPS",
-      "text": "Pokazuje dane zarejestrowane przez TachoMobile przy użyciu GPS telefonu. Dane karty kierowcy pozostają zapisane w aplikacji, ale nie są wykorzystywane w tym widoku."
-    },
-    "combined": {
-      "title": "GPS + karta",
-      "text": "To jest łączny pogląd. Jeśli przez pewien czas dostępne są prawdziwe dane karty, aplikacja korzysta z danych karty. Gdy nie jest ona dostępna, aplikacja może wykorzystywać dane GPS zapisane przez telefon.",
-      "items": [
-        "prawdziwe dane z tachografu/karty kierowcy",
-        "przybliżone dane z GPS telefonu"
-      ],
-      "note": "Dane GPS nie są konwertowane na dane karty. Aplikacja po prostu korzysta z odpowiedniego źródła w zależności od dostępności."
-    },
-    "card": {
-      "title": "Tylko karta",
-      "text": "Pokazuje tylko dane pochodzące z karty kierowcy.",
-      "multiple": "Jeśli w aplikacji przechowywanych jest więcej niż jedna karta, wybierz kartę, której dane chcesz wyświetlić.",
-      "warning": "Wybranie opcji „Tylko karta” nie powoduje usunięcia danych GPS. Zmienia jedynie źródło danych używane do wyświetlania i analizy."
-    },
-    "analysis": {
-      "title": "Analiza danych DDD",
-      "text": "TachoMobile analizuje zaimportowane dane z kart, korzystając z tego samego mechanizmu analizy czasu pracy i odpoczynku, co dane GPS. Analizuje m.in. wymagane okresy aktywności, pracy, prowadzenia pojazdu, przerw i odpoczynku zgodnie z wprowadzonymi zasadami. Dane DDD to rzeczywiste dane z karty kierowcy, a nie gorsza alternatywa do analizy."
-    },
-    "delete": {
+    "s9": {
       "title": "Usuwanie danych kierowcy",
-      "steps": "Karty kierowców → wybierz kartę → Usuń wpisy kierowcy",
-      "text": "Ta operacja usuwa jedynie dane powiązane z wybraną kartą kierowcy.",
-      "items": [
-        "Nie usuwa danych GPS telefonu.",
-        "Nie usuwa danych z innych kart kierowców."
-      ],
-      "final": "Po usunięciu danych możesz także usunąć sam wpis z karty kierowcy. Usunięcie danych w TachoMobile ma wpływ wyłącznie na dane zapisane w aplikacji; nie usuwa danych z fizycznej karty kierowcy."
+      "content": "<p>Kierowcy → karta kierowcy → <strong>Usuń wpisy karty</strong>. Kierowca i zapisane odczyty .ddd zostają, kartę można zaimportować ponownie. Przy usuwaniu kierowcy można usunąć też odczyty .ddd – to dokumenty, które przepisy każą przechowywać, więc najpierw warto je wyeksportować. Usunięcie danych w aplikacji nie zmienia niczego na karcie.</p>"
     }
-  },
-  "related": {
-    "title": "Powiązane informacje",
-    "text": "Zobacz także powiązane moduły Guide:",
-    "backup": "Kopia zapasowa i synchronizacja",
-    "backupUrl": "../backup-and-sync/",
-    "history": "Historia aktywności i dziennik",
-    "historyUrl": "../log-screen/",
-    "main": "Główny ekran",
-    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Powrót do Przewodnika"

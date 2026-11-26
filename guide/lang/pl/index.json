@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Ekran dziennika",
+      "title": "Dziennik",
       "description": "Przeglądaj i zarządzaj wpisami aktywności w chronologicznej historii.",
       "url": "log-screen/"
     },
@@ -29,7 +29,7 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Opcje odpoczynku",
+      "title": "Cele odpoczynku",
       "description": "Dowiedz się, jak wyświetlać i zarządzać celami odpoczynku dziennego i tygodniowego, gdy jesteś poza pracą.",
       "url": "rest-options/"
     },
@@ -44,7 +44,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Rozpoznawanie jazdy",
+      "title": "Rozpoznawanie jazdy (tryb GPS)",
       "description": "Dowiedz się, jak działa automatyczne rozpoznawanie jazdy oraz jak dostosować jego działanie do własnych potrzeb.",
       "url": "driving-detection/"
     },
@@ -54,11 +54,20 @@
       "url": "main-screen/"
     },
     "activityEntry": {
-      "title": "Rozpoczynanie pracy i wprowadzanie bieżących aktywności",
+      "title": "Rozpoczęcie i zakończenie pracy, zmiana czynności (tryb GPS)",
       "description": "Dowiedz się, jak rozpoczynać i kończyć pracę oraz szybko wprowadzać kolejne aktywności kierowcy.",
       "url": "activity-entry/"
+    },
+    "importDdd": {
+      "title": "Karta kierowcy: odczyt i import (.ddd)",
+      "description": "Odczyt karty czytnikiem USB lub przez tachograf, import pliku .ddd, archiwum odczytów, kierowcy.",
+      "url": "import-ddd/"
+    },
+    "tachograph": {
+      "title": "Tryb tachografu (Bluetooth)",
+      "description": "Połączenie z tachografem przez Bluetooth: parowanie, praca na co dzień, wpisy zdalne i potwierdzenia, wpisy oczekujące, pobieranie karty.",
+      "url": "tachograph/"
     }
-    ,"importDdd": { "title": "Import danych karty kierowcy (.ddd)", "description": "Importuj rzeczywiste dane karty kierowcy z pliku .ddd.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Powrót do strony głównej",

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Tryb tachografu – wpisy oczekujące ⧗ - TachoMobile 2",
+    "heading": "Tryb tachografu – wpisy oczekujące ⧗",
+    "intro": "Czas bez karty w tachografie trzeba uzupełnić wpisami manualnymi przy kolejnym włożeniu karty. Aplikacja pozwala przygotować je wcześniej – jako wpisy oczekujące ⧗ – i przy następnym rozpoczęciu pracy wysłać je do tachografu albo potwierdzić wpisane ręcznie."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kiedy powstają wpisy oczekujące",
+      "content": "<p>Po wyjęciu karty tachograf nie przyjmuje wpisów. Na pasku tachografu jest wtedy przycisk <strong>KREATOR WPISÓW</strong>; okno wpisów pokazuje „Tryb wpisów oczekujących ⧗”.</p><p>W kreatorze dodaje się, co działo się bez karty – na bieżąco albo na koniec:</p><ul><li>czynności: praca, dyspozycyjność, odpoczynek, nieznany (?),</li><li>rozpoczęcie / zakończenie pracy z krajem (na zmianę – po wyjęciu karty najpierw rozpoczęcie, po nim zakończenie).</li></ul><p>Każdy wpis ma godzinę (z dniem). Ostatni wpis trwa do włożenia karty. <strong>Zapisz wpisy oczekujące</strong> zapisuje całość.</p>"
+    },
+    "s2": {
+      "title": "Liczenie czasu",
+      "content": "<p>Wpisy oczekujące liczą się od razu do czasów pracy, jazdy i odpoczynku – aplikacja nie czeka z liczeniem na włożenie karty. Na osi czasu i w Dzienniku mają znacznik ⧗.</p><p>Czas po wyjęciu karty bez żadnego wpisu aplikacja przyjmuje jako odpoczynek, oznaczony jako okres nieznany (?). Ustawienie <strong>Okresy nieznane (?) jako odpoczynek</strong> (Tachograf → Ustawienia) decyduje, czy jest liczony.</p>"
+    },
+    "s3": {
+      "title": "Przy kolejnym włożeniu karty",
+      "content": "<p>Po włożeniu karty tachograf pokazuje monit o wpisy manualne za czas od wyjęcia karty, na końcu z zatwierdzeniem. W tym czasie aplikacja otwiera kreator z wpisami oczekującymi tego wyjęcia karty: <strong>„Wpisy oczekujące ⧗ na to włożenie karty”</strong>. Są trzy sposoby:</p><ol><li><strong>Wyślij do tachografu</strong> (Premium) – w czasie monitu na tachografie nic nie trzeba wybierać. Po potwierdzeniu w aplikacji wpisy trafiają do tachografu, a sesja na tachografie rozpoczyna się normalnie.</li><li><strong>Ściąga do wpisania ręcznie</strong> (także wersja darmowa) – kreator pokazuje wpisy oczekujące, a kierowca wpisuje je na tachografie w czasie monitu. Potem <strong>Wpisane już na tachografie</strong> → „Czy na tachografie wpisano to samo?” → <strong>Tak – potwierdź</strong>. Wpisy w aplikacji odzwierciedlają wtedy wpisy na tachografie.</li><li><strong>Wpisy tylko na tachografie</strong> – wpisy manualne można zrobić na tachografie bez przygotowania w aplikacji. Jeśli aplikacja nie zdąży się połączyć w czasie monitu, te same wpisy wpisuje się w aplikacji później – kreator za czas bez karty otwiera się po połączeniu.</li></ol><p><strong>Popraw wpisy</strong> zmienia wpisy przed wysłaniem lub potwierdzeniem. Na końcu kreator proponuje rozpoczęcie pracy z krajem – tak jak tachograf po wpisach manualnych.</p>"
+    },
+    "s4": {
+      "title": "Włożenie karty bez połączenia",
+      "content": "<p>Jeśli przy włożeniu karty nie ma połączenia z tachografem, pasek pokazuje <strong>POTWIERDŹ CZYNNOŚĆ</strong>: <strong>Potwierdź włożenie karty</strong> (godzina zgodna z tachografem), a potem kreator za czas bez karty – z wpisami oczekującymi do potwierdzenia.</p><p>Gdy połączenie nawiąże się dopiero po włożeniu karty, godzina włożenia i wpisy są niepewne. Kreator to pokazuje; <strong>Pobierz dane z karty</strong> daje pewność (opcjonalnie).</p>"
+    },
+    "s5": {
+      "title": "Wskazówki",
+      "content": "<ul><li>Wpisy oczekujące można edytować do czasu włożenia karty: przycisk KREATOR WPISÓW albo Dziennik.</li><li><strong>Usuń wpisy oczekujące</strong> usuwa przygotowane wpisy tego wyjęcia karty.</li><li>Kreator nie pozwala na dwa rozpoczęcia pracy z rzędu ani na godziny spoza czasu bez karty.</li></ul>"
+    },
+    "s6": {
+      "title": "Pominięcie",
+      "content": "<p>Zamknięcie kreatora bez wysłania i bez potwierdzenia zostawia wpisy bez potwierdzenia. Trzeba je wtedy sprawdzić z tachografem – pobranie karty pokaże, co tachograf faktycznie zapisał.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}
