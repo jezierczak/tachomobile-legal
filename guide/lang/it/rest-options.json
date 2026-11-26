@@ -3,14 +3,14 @@
     "htmlLang": "it"
   },
   "page": {
-    "title": "Foglio degli obiettivi di riposo - TachoMobile 2",
-    "heading": "Foglio degli obiettivi di riposo",
-    "intro": "Il foglio degli obiettivi di riposo viene visualizzato quando sei <strong>fuori servizio</strong> e la tua attività attuale/principale è <strong>Riposo</strong>. Ti consente di visualizzare gli obiettivi di riposo disponibili e gestirne il modo in cui vengono utilizzati."
+    "title": "Scheda Opzioni riposo - TachoMobile 2",
+    "heading": "Foglio delle opzioni di riposo",
+    "intro": "Il foglio delle opzioni di riposo viene visualizzato quando sei <strong>Ofuori dal lavoro</strong> e la tua attività attuale/principale è <strong>Riposo</strong>. Ti consente di visualizzare gli obiettivi di riposo disponibili e gestirne il modo in cui vengono utilizzati."
   },
   "sections": {
     "when": {
       "title": "Quando il foglio si apre",
-      "text": "Il foglio è disponibile solo quando sei fuori servizio. In questa situazione, toccando l'attività Riposo corrente non si apre la normale finestra Aggiungi attività. Apre invece il foglio degli obiettivi di riposo."
+      "text": "Il foglio è disponibile solo quando sei fuori lavoro. In questa situazione, toccando l'attività Riposo corrente non si apre la normale finestra Aggiungi attività. Apre invece il foglio delle opzioni di riposo."
     },
     "contents": {
       "title": "Cosa mostra il foglio",

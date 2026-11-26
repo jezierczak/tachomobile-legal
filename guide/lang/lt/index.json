@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Žurnalas",
+      "title": "Žurnalo ekranas",
       "description": "Peržiūrėkite ir tvarkykite veiklos įrašus chronologinėje istorijoje.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Poilsio tikslai",
+      "title": "Poilsio parinktys",
       "description": "Sužinokite, kaip peržiūrėti ir valdyti kasdienio bei savaitinio poilsio tikslus, kai nedirbate.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Darbo pradžia ir pabaiga, veiklos keitimas (GPS režimas)",
+      "title": "Darbo pradžia ir dabartinės veiklos įvedimas",
       "description": "Sužinokite, kaip pradėti ir baigti darbą bei greitai įvesti vairuotojo veiklą.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Važiavimo aptikimas (GPS režimas)",
+      "title": "Važiavimo aptikimas",
       "description": "Sužinokite, kaip veikia automatinis važiavimo aptikimas ir kaip jį pritaikyti savo poreikiams.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Pagrindinis ekranas",
       "description": "Sužinokite apie „TachoMobile 2“ pagrindiniame ekrane pateikiamus elementus, informaciją ir veiksmus.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Vairuotojo kortelė: nuskaitymas ir importas (.ddd)",
-      "description": "Kortelės nuskaitymas USB skaitytuvu arba per tachografą, .ddd failų importas, nuskaitymų archyvas, vairuotojai.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Tachografo režimas (Bluetooth)",
-      "description": "Ryšys su tachografu per Bluetooth: susiejimas, kasdienis darbas, nuotoliniai įrašai ir patvirtinimai, laukiantys įrašai, kortelės atsisiuntimas.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Kortelės duomenų importavimas (.ddd)", "description": "Importuokite tikrus vairuotojo kortelės duomenis.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Grįžti į pagrindinį puslapį",

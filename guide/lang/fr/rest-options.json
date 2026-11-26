@@ -3,14 +3,14 @@
     "htmlLang": "fr"
   },
   "page": {
-    "title": "Feuille des objectifs de repos - TachoMobile 2",
-    "heading": "Feuille des objectifs de repos",
-    "intro": "La feuille des objectifs de repos apparaît lorsque vous êtes <strong>hors service</strong> et que votre activité actuelle/principale est <strong>Repos</strong>. Elle vous permet de visualiser les objectifs de repos disponibles et de gérer leur utilisation."
+    "title": "Feuille d'options de repos - TachoMobile 2",
+    "heading": "Feuille d'options de repos",
+    "intro": "La feuille d'options de repos apparaît lorsque vous êtes <strong>hors service</strong> et que votre activité actuelle/principale est <strong>Repos</strong>. Elle vous permet de visualiser les objectifs de repos disponibles et de gérer leur utilisation."
   },
   "sections": {
     "when": {
       "title": "Quand la feuille s'ouvre",
-      "text": "La feuille est disponible uniquement lorsque vous êtes hors service. Dans cette situation, appuyer sur l'activité de repos en cours n'ouvre pas la fenêtre normale Ajouter une activité. Il ouvre à la place la feuille des objectifs de repos."
+      "text": "La feuille est disponible uniquement lorsque vous êtes en congé. Dans cette situation, appuyer sur l'activité de repos en cours n'ouvre pas la fenêtre normale Ajouter une activité. Il ouvre à la place la feuille d'options de repos."
     },
     "contents": {
       "title": "Ce que montre la feuille",

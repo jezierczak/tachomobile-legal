@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Denník",
+      "title": "Obrazovka denníka",
       "description": "Prezerajte si a spravujte záznamy aktivít v chronologickej histórii.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Ciele odpočinku",
+      "title": "Možnosti odpočinku",
       "description": "Zistite, ako zobrazovať a spravovať ciele denného a týždenného odpočinku, keď ste mimo práce.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Začiatok a koniec práce, zmena činnosti (režim GPS)",
+      "title": "Začatie práce a zadávanie aktuálnych aktivít",
       "description": "Zistite, ako začať a ukončiť prácu a rýchlo zadávať aktivity vodiča.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Rozpoznávanie jazdy (režim GPS)",
+      "title": "Rozpoznávanie jazdy",
       "description": "Zistite, ako funguje automatické rozpoznávanie jazdy a ako ho prispôsobiť svojim potrebám.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Hlavná obrazovka",
       "description": "Spoznajte prvky, informácie a akcie dostupné na hlavnej obrazovke TachoMobile 2.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Karta vodiča: načítanie a import (.ddd)",
-      "description": "Načítanie karty čítačkou USB alebo cez tachograf, import súborov .ddd, archív čítaní, vodiči.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Režim tachografu (Bluetooth)",
-      "description": "Pripojenie k tachografu cez Bluetooth: párovanie, každodenná práca, vzdialené záznamy a potvrdenia, čakajúce záznamy, stiahnutie karty.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Import údajov karty (.ddd)", "description": "Importujte skutočné údaje z karty vodiča.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Späť na hlavnú stránku",

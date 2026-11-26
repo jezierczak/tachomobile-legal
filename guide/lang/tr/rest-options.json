@@ -3,14 +3,14 @@
     "htmlLang": "tr"
   },
   "page": {
-    "title": "Dinlenme Hedefleri Sayfası - TachoMobile 2",
-    "heading": "Dinlenme Hedefleri Sayfası",
-    "intro": "Dinlenme Hedefleri Sayfası, <strong>iş dışında</strong> olduğunuzda ve mevcut/ana etkinliğiniz <strong>Dinlenme</strong> olduğunda görünür. Mevcut dinlenme hedeflerini görüntülemenize ve bunların nasıl kullanıldığını yönetmenize olanak tanır."
+    "title": "Dinlenme Seçenekleri Sayfası - TachoMobile 2",
+    "heading": "Dinlenme Seçenekleri Sayfası",
+    "intro": "Dinlenme Seçenekleri Sayfası, <strong>iş dışında</strong> olduğunuzda ve mevcut/ana etkinliğiniz <strong>Dinlenme</strong> olduğunda görünür. Mevcut dinlenme hedeflerini görüntülemenize ve bunların nasıl kullanıldığını yönetmenize olanak tanır."
   },
   "sections": {
     "when": {
       "title": "Sayfa açıldığında",
-      "text": "Bu sayfa yalnızca İş Dışında olduğunuzda kullanılabilir. Bu durumda mevcut Dinlenme etkinliğine dokunulduğunda normal Etkinlik Ekle penceresi açılmaz. Bunun yerine Dinlenme Hedefleri Sayfasını açar."
+      "text": "Bu sayfa yalnızca İş Dışında olduğunuzda kullanılabilir. Bu durumda mevcut Dinlenme etkinliğine dokunulduğunda normal Etkinlik Ekle penceresi açılmaz. Bunun yerine Dinlenme Seçenekleri Sayfasını açar."
     },
     "contents": {
       "title": "Sayfada neler gösteriliyor?",

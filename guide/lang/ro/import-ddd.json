@@ -3,47 +3,109 @@
     "htmlLang": "ro"
   },
   "page": {
-    "title": "Cardul de conducător: citire și import (.ddd) - TachoMobile 2",
-    "heading": "Cardul de conducător: citire și import (.ddd)",
-    "intro": "Datele cardului de conducător ajung în aplicație ca fișier .ddd: de la un cititor de carduri USB, prin tahograf (Bluetooth) sau dintr-un fișier creat cu alt program."
+    "title": "Importarea datelor cardului de șofer dintr-un fișier .ddd - TachoMobile 2",
+    "heading": "Importarea datelor cardului de șofer dintr-un fișier .ddd",
+    "intro": "TachoMobile poate importa date reale de pe un card digital de șofer salvat într-un fișier .ddd."
   },
   "sections": {
-    "s1": {
-      "title": "Trei căi",
-      "content": "<ul><li><strong>Cititor de carduri (USB)</strong> – meniul ⋮ → Citește cardul (USB). Cititor prin adaptor OTG, cardul în cititor, <strong>Citește cardul</strong>.</li><li><strong>Prin tahograf (Bluetooth)</strong> – Tahograf → Descărcarea cardului → Pornește citirea (aproximativ 4 min). Vezi <a href=\"../tachograph-card-download/\">descărcarea cardului prin tahograf</a>.</li><li><strong>Fișier .ddd</strong> – meniul ⋮ → Cont și Cloud → Fișiere → Importă → <strong>Fișier de card de conducător (.ddd)</strong>.</li></ul><p>Pe ecranul principal, aceleași căi sunt sub <strong>Descarcă date recente</strong> în antetul cardului.</p>"
+    "limit": {
+      "title": "Cardul este citit de un alt dispozitiv",
+      "text": "În această etapă, TachoMobile nu citește direct cardul șoferului. Mai întâi descărcați cardul folosind un alt dispozitiv, cititor sau program care acceptă citirea cardului de șofer. TachoMobile primește fișierul .ddd gata și importă datele stocate în acesta."
     },
-    "s2": {
-      "title": "Cititoare acceptate (USB-C OTG)",
-      "content": "<p>Cele mai bine testate:</p><ul><li>Alcor Micro AU9540 (și cititoarele care se identifică drept AU9540, de ex. Zoweetek),</li><li>Rocketek și cititoare similare din această familie,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Compatibilitatea USB OTG depinde și de telefon. Când citirea nu reușește, aplicația indică o adresă de asistență – merită indicat modelul cititorului.</p>"
+    "readers": {
+      "title": "Cititoare de card compatibile (USB-C OTG)",
+      "text": "Citirea cardului printr-un cititor USB-C OTG este o funcție experimentală, încă în dezvoltare. În prezent, cele mai bine testate sunt:",
+      "items": [
+        "Alcor Micro AU9540 (și cititoarele care se identifică drept AU9540, de ex. Zoweetek)",
+        "Rocketek și alte cititoare din aceeași familie de chipset",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "Chiar și cititoarele compatibile pot să nu funcționeze pe orice telefon — compatibilitatea USB OTG depinde de modelul concret al dispozitivului. Dacă cititorul tău nu este pe această listă, funcția poate să nu funcționeze încă corect — între timp recomandăm importul unui fișier .ddd descărcat prin altă metodă."
     },
-    "s3": {
-      "title": "Marcarea descărcării pe card",
-      "content": "<p>După o citire cu cititorul, aplicația întreabă: <strong>Marcați cardul ca descărcat?</strong> Marcarea scrie pe card data și ora ca înregistrare oficială de descărcare (cerută de reglementări, nu poate fi anulată). Fără marcare, data descărcării în aplicație nu se schimbă. Termenul următoarei descărcări (la fiecare 28 de zile) se vede pe fișa conducătorului.</p>"
+    "import": {
+      "title": "Cum se importă un fișier .ddd",
+      "text": "Nu există un buton separat „Import DDD”. Utilizați calea normală de import a fișierului local:",
+      "steps": [
+        "Meniu → Backup și sincronizare → Local (fișier) → Import",
+        "Alegeți fișierul.",
+        "Când fișierul selectat are formatul .ddd, TachoMobile îl recunoaște automat ca date de card de șofer și îl procesează ca date DDD."
+      ],
+      "extra": "Importul se face din fișierul pe care îl alegeți."
     },
-    "s4": {
-      "title": "Arhiva citirilor și importul",
-      "content": "<p>Fiecare citire se salvează în <strong>Arhivă citiri card</strong> (fișier .ddd de salvat sau exportat, și ca ZIP).</p><ul><li><strong>Premium:</strong> înregistrările din citire ajung imediat în aplicație.</li><li><strong>Versiunea gratuită:</strong> fișierul rămâne în arhivă; importul înregistrărilor necesită Premium. Excepție: prima sincronizare a înregistrărilor la asocierea cu tahograful – o dată pe vehicul.</li></ul><p>Un fișier din arhivă poate fi importat din nou (Importă din nou). Același fișier nu intră de două ori în arhivă.</p>"
+    "safety": {
+      "title": "Datele GPS nu sunt suprascrise",
+      "text": "Importul unui fișier .ddd nu suprascrie sau elimină datele GPS înregistrate de telefon. Datele GPS și datele cardului șoferului sunt stocate ca surse de date separate, astfel încât datele cardului pot fi importate în siguranță fără a pierde datele GPS anterioare."
     },
-    "s5": {
-      "title": "Șoferi",
-      "content": "<p>Citirea cardului adaugă singură conducătorul (număr de card, nume). Meniul ⋮ → <strong>Șoferi</strong> arată lista, iar o atingere – fișa conducătorului:</p><ul><li>cardul (valabilitate, număr), termene (descărcarea cardului la fiecare 28 de zile),</li><li>datele din aplicație pe surse (card, tahograf, GPS, manual) – <strong>Răsfoiește</strong>, <strong>Analiză</strong>,</li><li>citirile .ddd ale acestui card, evenimentele și controalele salvate pe card,</li><li>„Setează ca conducător GPS” – înregistrările GPS aparțin acestui conducător.</li></ul>"
+    "identify": {
+      "title": "Recunoaștere automată a cardului șoferului",
+      "text": "Fiecare fișier .ddd conține informații care identifică cardul șoferului, inclusiv numărul cardului și numele și prenumele șoferului.",
+      "items": [
+        "Dacă cardul nu a fost importat înainte, TachoMobile creează o nouă intrare în Carduri de șofer.",
+        "Numărul cardului și numele șoferului sunt salvate.",
+        "Datele fișierului sunt alocate cardului respectiv."
+      ],
+      "extra": "În cadrul unui card de șofer puteți vizualiza și datele aferente și evenimentele tehnice."
     },
-    "s6": {
-      "title": "Citirile următoare",
-      "content": "<p>O nouă citire a aceluiași card completează și extinde datele – cu o perioadă mai nouă sau mai veche. Înregistrările cardului pe care noua citire nu le mai conține în perioada acoperită sunt șterse, astfel aplicația arată ce conține cardul acum. Citirile la fiecare 28 de zile formează un istoric continuu.</p>"
+    "many": {
+      "title": "Date de pe mai multe carduri de șofer",
+      "text": "O singură instalare TachoMobile poate stoca date de pe mai multe carduri de șofer.",
+      "items": [
+        "Importul altui card nu suprascrie datele GPS.",
+        "Nu suprascrie datele de pe un card anterior.",
+        "TachoMobile creează sau actualizează un set de date separat pentru cardul de șofer corespunzător."
+      ]
     },
-    "s7": {
-      "title": "Vizualizarea datelor cardului",
-      "content": "<p>Pe ecranul principal, butonul <strong>Card</strong> deschide datele cardului ales („Vizualizare: …”); înregistrarea continuă în fundal. <strong>Înapoi la live</strong> revine la înregistrarea curentă. Modul <strong>GPS + Card</strong> combină cardul cu GPS-ul: unde există date de pe card, contează cardul, în restul timpului GPS-ul. Datele cardului nu suprascriu datele GPS – sunt surse separate.</p>"
+    "repeat": {
+      "title": "Se importă din nou același card",
+      "text": "Când importați un alt fișier .ddd pentru același card, TachoMobile actualizează și extinde datele existente. Istoria poate fi extinsă fie cu o perioadă mai nouă, fie cu o perioadă mai veche. Puteți descărca date la fiecare 28 de zile și puteți importa fișiere succesive; istoria devine treptat o cronologie continuă a cardului. Nu este necesar să importați întregul istoric de fiecare dată."
     },
-    "s8": {
-      "title": "Analiză",
-      "content": "<p>Datele cardului sunt calculate de același motor ca GPS-ul și tahograful: condus, lucru, pauze, odihne, săptămâni și încălcări. Pe card pot exista perioade necunoscute „?” – aplicația le arată ca odihnă cu ?; o setare decide dacă se ia în calcul.</p>"
+    "source": {
+      "title": "Alegerea sursei de date",
+      "intro": "După ce datele cardului sunt importate, un meniu suplimentar sursă apare sub bara de titlu principală atunci când sunt disponibile atât datele GPS, cât și datele cardului. Are exact trei opțiuni: „Numai GPS”, „GPS + card” și „Numai card”."
     },
-    "s9": {
-      "title": "Ștergerea datelor conducătorului",
-      "content": "<p>Șoferi → fișa conducătorului → <strong>Șterge înregistrările cardului</strong>. Conducătorul și citirile .ddd salvate rămân, cardul poate fi importat din nou. La ștergerea unui conducător se pot șterge și citirile .ddd – sunt documente pe care reglementările cer să fie păstrate, deci merită exportate mai întâi. Ștergerea datelor în aplicație nu schimbă nimic pe card.</p>"
+    "gps": {
+      "title": "Doar GPS",
+      "text": "Afișează datele înregistrate de TachoMobile folosind GPS-ul telefonului. Datele cardului de șofer rămân stocate în aplicație, dar nu sunt utilizate în această vizualizare."
+    },
+    "combined": {
+      "title": "GPS + card",
+      "text": "Aceasta este vizualizarea combinată. Când datele reale ale cardului sunt disponibile pentru o perioadă, aplicația folosește datele cardului. Când nu este disponibilă, aplicația poate folosi datele GPS înregistrate de telefon.",
+      "items": [
+        "date reale ale tahografului/cartei șoferului",
+        "date aproximative din GPS-ul telefonului"
+      ],
+      "note": "Datele GPS nu sunt convertite în date de card. Aplicația folosește pur și simplu sursa corespunzătoare în funcție de disponibilitate."
+    },
+    "card": {
+      "title": "Numai card",
+      "text": "Afișează numai datele care provin de pe un card de șofer.",
+      "multiple": "Dacă în aplicație sunt stocate mai multe carduri, alegeți cardul ale cărui date doriți să le afișați.",
+      "warning": "Alegerea „Numai card” nu șterge datele GPS. Schimbă doar sursa de date utilizată pentru afișare și analiză."
+    },
+    "analysis": {
+      "title": "Analiza datelor DDD",
+      "text": "TachoMobile analizează datele de card importate folosind același mecanism de analiză a timpului de lucru și a timpului de odihnă ca și datele GPS. Analizează, printre altele, perioadele necesare de activitate, muncă, conducere, pauze și odihnă conform regulilor implementate. Datele DDD sunt date reale de pe cardul șoferului, nu o alternativă inferioară pentru analiză."
+    },
+    "delete": {
+      "title": "Eliminarea datelor unui șofer",
+      "steps": "Utilizare: Carduri șofer → alegeți un card → Ștergeți intrările șoferului.",
+      "text": "Această operațiune șterge numai datele asociate cu cardul de șofer selectat.",
+      "items": [
+        "Nu elimină datele GPS ale telefonului.",
+        "Nu șterge datele de pe alte carduri de șofer."
+      ],
+      "final": "După ștergerea datelor, puteți, de asemenea, să eliminați în sine intrarea cardului de șofer. Eliminarea datelor din TachoMobile afectează numai datele stocate în aplicație; nu șterge datele de pe cardul fizic de șofer."
     }
+  },
+  "related": {
+    "title": "Informații conexe",
+    "text": "Utilizați aceste module Ghid existente pentru fluxul de lucru din jur:",
+    "backup": "Backup și sincronizare",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Istoricul activității și jurnalul",
+    "historyUrl": "../log-screen/",
+    "main": "Ecranul principal",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Înapoi la Ghid"

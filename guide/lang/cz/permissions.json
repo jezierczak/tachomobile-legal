@@ -3,34 +3,63 @@
     "htmlLang": "cz"
   },
   "page": {
-    "title": "Oprávnění a stav aplikace - TachoMobile 2",
-    "heading": "Oprávnění a stav aplikace",
-    "intro": "Stav oprávnění a nastavení telefonu: menu ⋮ → Stav aplikace. U každé položky je stav (OK / CHYBÍ / OMEZENO / VYPNUTO); OPRAVIT otevře příslušné nastavení telefonu."
+    "title": "Oprávnění a stav aplikace",
+    "heading": "Oprávnění a stav aplikace"
+  },
+  "intro": {
+    "1": "TachoMobile využívá GPS telefonu a Google Activity Recognition k automatickému rozpoznávání jízdy.",
+    "2": "GPS umožňuje určit pohyb vozidla, rychlost a trasu, zatímco rozpoznávání aktivit pomáhá určit, zda se telefon nachází ve vozidle, nebo mimo něj. Díky tomu může aplikace také přizpůsobit vzorkování GPS aktuálním podmínkám.",
+    "3": "Aby monitorování správně fungovalo i v době, kdy TachoMobile není zobrazeno na obrazovce, jsou vyžadována příslušná oprávnění a nastavení telefonu."
   },
   "sections": {
-    "s1": {
-      "title": "Oprávnění",
-      "content": "<ul><li><strong>Přesná poloha</strong> – rychlost a vzdálenost jízdy (GPS), místo záznamu v režimu tachografu.</li><li><strong>Poloha na pozadí</strong> – detekce jízdy, když je aplikace zavřená. Vyžadována v režimu GPS (volba „Povolit vždy“).</li><li><strong>Rozpoznávání aktivity</strong> – rozpozná pohyb vozidla před zapnutím GPS a šetří baterii.</li><li><strong>Zařízení v okolí (Bluetooth)</strong> – nutné pro připojení k tachografu. V režimu GPS volitelné: rozpozná vozidlo podle jeho Bluetooth audia, takže zastávka neukončí jízdu.</li><li><strong>Oznámení</strong> – limity, porušení, stav záznamu a dotazy tachografu.</li></ul>"
+    "status": {
+      "title": "Stav aplikace",
+      "text1": "Stav všech požadovaných oprávnění a nastavení můžete zkontrolovat v aplikaci:",
+      "text2": "V části Stav aplikace se nacházejí následující položky:",
+      "items": [
+        "Přesná poloha",
+        "Poloha na pozadí",
+        "Rozpoznávání aktivit",
+        "Oznámení",
+        "Optimalizace baterie",
+        "Signál GPS"
+      ]
     },
-    "s2": {
-      "title": "Baterie",
-      "content": "<p><strong>Optimalizace baterie</strong> – při omezení může systém zastavit záznam na pozadí (GPS i tachograf). Na některých telefonech je třeba také nastavit režim baterie aplikace na „Neomezeno“. Na telefonech některých výrobců aplikace ukáže další rady.</p>"
+    "location": {
+      "title": "Přesná poloha",
+      "text": "TachoMobile využívá přesnou polohu k určení rychlosti a trasy vozidla a ke správnému fungování monitorování GPS."
     },
-    "s3": {
+    "backgroundLocation": {
+      "title": "Poloha na pozadí",
+      "text1": "Poloha na pozadí umožňuje aplikaci pokračovat ve sledování GPS, když TachoMobile běží na pozadí.",
+      "text2": "Bez tohoto oprávnění se může sledování zastavit, když aplikace není na hlavní obrazovce."
+    },
+    "activityRecognition": {
+      "title": "Rozpoznávání aktivit",
+      "text1": "TachoMobile používá Google Activity Recognition k určení, zda se telefon nachází ve vozidle, nebo mimo něj.",
+      "text2": "Tato informace pomáhá aplikaci vhodně přizpůsobit frekvenci vzorkování GPS."
+    },
+    "notifications": {
+      "title": "Oznámení",
+      "text": "Oznámení jsou vyžadována pro správné fungování služby polohy běžící na pozadí."
+    },
+    "battery": {
+      "title": "Optimalizace baterie",
+      "text1": "Některá zařízení mohou z důvodu úspory baterie omezovat aplikace běžící na pozadí. To může omezit nebo zastavit fungování GPS a následně způsobit ztrátu sledování.",
+      "text2": "Proto se ujistěte, že TachoMobile není omezeno optimalizací baterie."
+    },
+    "gps": {
       "title": "Signál GPS",
-      "content": "<p>Kvalita signálu: výborný, dobrý, slabý, velmi slabý. V režimu tachografu GPS neslouží k záznamu – stav „NEPOUŽÍVÁ SE“ je pak správný.</p>"
+      "text": "Stav signálu GPS umožňuje rychle zkontrolovat, zda telefon právě přijímá správná lokalizační data."
     },
-    "s4": {
-      "title": "Co je potřeba v kterém režimu",
-      "content": "<ul><li><strong>GPS:</strong> přesná poloha, poloha na pozadí, rozpoznávání aktivity, oznámení, bez optimalizace baterie; Bluetooth volitelně.</li><li><strong>Tachograf:</strong> Zařízení v okolí (Bluetooth), oznámení, bez optimalizace baterie; poloha při používání aplikace (navrhne zemi záznamu), na pozadí – jen pro mapu trasy.</li></ul>"
-    },
-    "s5": {
-      "title": "Když něco nefunguje",
-      "content": "<p>Stav aplikace ukáže každou chybějící položku. Klepnutí na položku (OPRAVIT) vede do nastavení telefonu. Z obrazovky Stav aplikace lze také odeslat diagnostický report.</p>"
+    "troubleshooting": {
+      "title": "⚠️ Co dělat, když něco nefunguje?",
+      "text1": "Pokud některé z požadovaných nastavení není správně nakonfigurováno, Stav aplikace zobrazí příslušný stav.",
+      "text2": "Kliknutím na danou položku se dostanete do příslušného nastavení telefonu, kde můžete požadované nastavení zkontrolovat nebo změnit."
     }
   },
   "navigation": {
-    "back": "← Zpět na Průvodce"
+    "back": "← Zpět na hlavní stránku"
   },
   "footer": "© TachoMobile 2"
 }

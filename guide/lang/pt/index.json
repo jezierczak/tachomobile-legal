@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Registo",
+      "title": "Ecrã de registo",
       "description": "Consulte e gira os seus registos de atividade no histórico cronológico.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Objetivos de repouso",
+      "title": "Opções de descanso",
       "description": "Saiba como consultar e gerir os objetivos de descanso diário e semanal quando está fora do trabalho.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Início e fim do trabalho, mudança de atividade (modo GPS)",
+      "title": "Início do trabalho e introdução das atividades atuais",
       "description": "Saiba como iniciar e terminar o trabalho e introduzir rapidamente as atividades do motorista.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Deteção de condução (modo GPS)",
+      "title": "Deteção de condução",
       "description": "Saiba como funciona a deteção automática de condução e como a adaptar às suas necessidades.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Ecrã principal",
       "description": "Conheça os elementos, informações e ações disponíveis no ecrã principal do TachoMobile 2.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Cartão de condutor: leitura e importação (.ddd)",
-      "description": "Leitura do cartão com leitor USB ou através do tacógrafo, importação de ficheiros .ddd, arquivo de leituras, condutores.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Modo tacógrafo (Bluetooth)",
-      "description": "Ligação ao tacógrafo por Bluetooth: emparelhamento, trabalho diário, registos remotos e confirmações, registos pendentes, descarga do cartão.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Importar dados do cartão (.ddd)", "description": "Importe dados reais do cartão de motorista.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Voltar à página inicial",

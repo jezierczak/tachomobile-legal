@@ -3,47 +3,109 @@
     "htmlLang": "fr"
   },
   "page": {
-    "title": "Carte conducteur : lecture et import (.ddd) - TachoMobile 2",
-    "heading": "Carte conducteur : lecture et import (.ddd)",
-    "intro": "Les données de la carte conducteur arrivent dans l'application sous forme de fichier .ddd : depuis un lecteur de cartes USB, par le tachygraphe (Bluetooth) ou depuis un fichier créé par un autre programme."
+    "title": "Importer des données de carte de conducteur à partir d'un fichier .ddd - TachoMobile 2",
+    "heading": "Importation des données de la carte de conducteur à partir d'un fichier .ddd",
+    "intro": "TachoMobile peut importer des données réelles à partir d'une carte de conducteur numérique enregistrée dans un fichier .ddd."
   },
   "sections": {
-    "s1": {
-      "title": "Trois voies",
-      "content": "<ul><li><strong>Lecteur de cartes (USB)</strong> – menu ⋮ → Lire la carte (USB). Lecteur via un adaptateur OTG, carte dans le lecteur, <strong>Lire la carte</strong>.</li><li><strong>Par le tachygraphe (Bluetooth)</strong> – Tachygraphe → Téléchargement de la carte → Démarrer la lecture (environ 4 min). Voir <a href=\"../tachograph-card-download/\">téléchargement de la carte par le tachygraphe</a>.</li><li><strong>Fichier .ddd</strong> – menu ⋮ → Compte & Cloud → Fichiers → Importer → <strong>Fichier de carte conducteur (.ddd)</strong>.</li></ul><p>Sur l'écran principal, les mêmes voies se trouvent sous <strong>Télécharger des données récentes</strong> dans l'en-tête de la carte.</p>"
+    "limit": {
+      "title": "La carte est lue par un autre appareil",
+      "text": "À ce stade, TachoMobile ne lit pas directement la carte du conducteur. Téléchargez d'abord la carte à l'aide d'un autre appareil, lecteur ou programme prenant en charge la lecture de la carte de conducteur. TachoMobile reçoit le fichier .ddd prêt et importe les données qui y sont stockées."
     },
-    "s2": {
-      "title": "Lecteurs pris en charge (USB-C OTG)",
-      "content": "<p>Les mieux testés :</p><ul><li>Alcor Micro AU9540 (et les lecteurs qui se présentent comme AU9540, p. ex. Zoweetek),</li><li>Rocketek et lecteurs similaires de cette famille,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>La compatibilité USB OTG dépend aussi du téléphone. Si la lecture échoue, l'application donne une adresse d'assistance – il est utile d'indiquer le modèle du lecteur.</p>"
+    "readers": {
+      "title": "Lecteurs de carte pris en charge (USB-C OTG)",
+      "text": "La lecture de la carte via un lecteur USB-C OTG est une fonctionnalité expérimentale encore en développement. Les mieux testés actuellement sont :",
+      "items": [
+        "Alcor Micro AU9540 (et les lecteurs qui s'identifient comme AU9540, par ex. Zoweetek)",
+        "Rocketek et autres lecteurs de la même famille de chipset",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "Même les lecteurs pris en charge peuvent ne pas fonctionner sur tous les téléphones — la compatibilité USB OTG dépend du modèle d'appareil. Si votre lecteur ne figure pas dans cette liste, la fonctionnalité peut ne pas encore fonctionner correctement — en attendant, nous recommandons d'importer un fichier .ddd téléchargé par une autre méthode."
     },
-    "s3": {
-      "title": "Marque de téléchargement sur la carte",
-      "content": "<p>Après une lecture avec un lecteur, l'application demande : <strong>Marquer la carte comme téléchargée ?</strong> La marque enregistre la date et l'heure sur la carte comme enregistrement officiel de téléchargement (exigé par la réglementation, irréversible). Sans la marque, la date de téléchargement dans l'application ne change pas. L'échéance du prochain téléchargement (tous les 28 jours) figure sur la fiche du conducteur.</p>"
+    "import": {
+      "title": "Comment importer un fichier .ddd",
+      "text": "Il n’y a pas de bouton « Importer DDD » séparé. Utilisez le chemin d'importation normal du fichier local :",
+      "steps": [
+        "Menu → Sauvegarde et synchronisation → Local (fichier) → Importer",
+        "Choisissez le fichier.",
+        "Lorsque le fichier sélectionné est au format .ddd, TachoMobile le reconnaît automatiquement comme données de carte de conducteur et le traite comme données DDD."
+      ],
+      "extra": "L'import s'effectue à partir du fichier que vous choisissez."
     },
-    "s4": {
-      "title": "Archive des lectures et import",
-      "content": "<p>Chaque lecture est enregistrée dans l'<strong>Archive des lectures de carte</strong> (fichier .ddd à enregistrer ou exporter, aussi en ZIP).</p><ul><li><strong>Premium :</strong> les saisies de la lecture arrivent aussitôt dans l'application.</li><li><strong>Version gratuite :</strong> le fichier reste dans l'archive ; l'import des saisies nécessite Premium. Exception : la première synchronisation des saisies à l'appairage avec le tachygraphe – une fois par véhicule.</li></ul><p>Un fichier de l'archive peut être importé à nouveau (Importer à nouveau). Le même fichier n'entre pas deux fois dans l'archive.</p>"
+    "safety": {
+      "title": "Les données GPS ne sont pas écrasées",
+      "text": "L'importation d'un fichier .ddd n'écrase ni ne supprime les données GPS enregistrées par le téléphone. Les données GPS et les données de la carte de conducteur sont stockées dans des sources de données distinctes, de sorte que les données de la carte peuvent être importées en toute sécurité sans perdre les données GPS antérieures."
     },
-    "s5": {
-      "title": "Conducteurs",
-      "content": "<p>La lecture d'une carte ajoute le conducteur d'elle-même (numéro de carte, nom). Menu ⋮ → <strong>Conducteurs</strong> affiche la liste, et un toucher – la fiche du conducteur :</p><ul><li>carte (validité, numéro), échéances (téléchargement de la carte tous les 28 jours),</li><li>données dans l'application par source (carte, tachygraphe, GPS, manuel) – <strong>Parcourir</strong>, <strong>Analyse</strong>,</li><li>les lectures .ddd de cette carte, événements et contrôles enregistrés sur la carte,</li><li>« Définir comme conducteur GPS » – les saisies GPS appartiennent à ce conducteur.</li></ul>"
+    "identify": {
+      "title": "Reconnaissance automatique de la carte de conducteur",
+      "text": "Chaque fichier .ddd contient des informations identifiant la carte de conducteur, notamment le numéro de carte ainsi que le prénom et le nom du conducteur.",
+      "items": [
+        "Si la carte n'a pas été importée auparavant, TachoMobile crée une nouvelle entrée dans les cartes de conducteur.",
+        "Le numéro de carte et le nom du conducteur sont enregistrés.",
+        "Les données du fichier sont attribuées à cette carte."
+      ],
+      "extra": "Au sein d'une carte de conducteur, vous pouvez également visualiser ses données associées et ses événements techniques."
     },
-    "s6": {
-      "title": "Lectures suivantes",
-      "content": "<p>Une nouvelle lecture de la même carte complète et étend les données – d'une période plus récente ou plus ancienne. Les saisies de carte que la nouvelle lecture ne contient plus dans la période qu'elle couvre sont supprimées, l'application montre donc ce que la carte contient maintenant. Des lectures tous les 28 jours forment un historique continu.</p>"
+    "many": {
+      "title": "Data from multiple driver cards",
+      "text": "Une installation TachoMobile peut stocker les données de plusieurs cartes de conducteur.",
+      "items": [
+        "L'importation d'une autre carte n'écrase pas les données GPS.",
+        "It does not overwrite data from an earlier card.",
+        "TachoMobile crée ou met à jour un ensemble de données distinct pour la carte de conducteur correspondante."
+      ]
     },
-    "s7": {
-      "title": "Consultation des données de la carte",
-      "content": "<p>Sur l'écran principal, le bouton <strong>Carte</strong> ouvre les données de la carte choisie (« Consultation : … ») ; l'enregistrement continue en arrière-plan. <strong>Retour au direct</strong> revient à l'enregistrement en cours. Le mode <strong>GPS + Carte</strong> combine la carte et le GPS : là où il y a des données de carte, la carte compte, le reste du temps le GPS. Les données de la carte n'écrasent pas les données GPS – ce sont des sources séparées.</p>"
+    "repeat": {
+      "title": "Importer à nouveau la même carte",
+      "text": "Lorsque vous importez un autre fichier .ddd pour la même carte, TachoMobile met à jour et étend les données existantes. L'histoire peut être étendue avec une période plus récente ou plus ancienne. Vous pouvez télécharger des données tous les 28 jours et importer des fichiers successifs ; l'histoire devient progressivement une chronologie continue des cartes. Vous n'avez pas besoin d'importer l'intégralité de l'historique à chaque fois."
     },
-    "s8": {
-      "title": "Analyse",
-      "content": "<p>Les données de la carte sont calculées par le même moteur que le GPS et le tachygraphe : conduite, travail, pauses, repos, semaines et infractions. La carte peut contenir des périodes inconnues « ? » – l'application les affiche comme repos avec ? ; un réglage décide s'il est compté.</p>"
+    "source": {
+      "title": "Choisir la source de données",
+      "intro": "Une fois les données de la carte importées, un menu source supplémentaire apparaît sous la barre de titre principale lorsque les données du GPS et de la carte sont disponibles. Il propose exactement trois options : « GPS uniquement », « GPS + carte » et « Carte uniquement »."
     },
-    "s9": {
-      "title": "Suppression des données du conducteur",
-      "content": "<p>Conducteurs → fiche du conducteur → <strong>Supprimer les enregistrements de la carte</strong>. Le conducteur et les lectures .ddd enregistrées restent, la carte peut être importée à nouveau. En supprimant un conducteur, on peut aussi supprimer les lectures .ddd – ce sont des documents que la réglementation impose de conserver, il vaut donc mieux les exporter d'abord. Supprimer des données dans l'application ne change rien sur la carte.</p>"
+    "gps": {
+      "title": "GPS uniquement",
+      "text": "Affiche les données enregistrées par TachoMobile à l'aide du GPS du téléphone. Les données de la carte de conducteur restent stockées dans l'application mais ne sont pas utilisées dans cette vue."
+    },
+    "combined": {
+      "title": "GPS + carte",
+      "text": "C'est la vue combinée. Lorsque les données réelles de la carte sont disponibles pendant une période donnée, l'application utilise les données de la carte. Lorsqu'elle n'est pas disponible, l'application peut utiliser les données GPS enregistrées par le téléphone.",
+      "items": [
+        "données réelles du tachygraphe/de la carte de conducteur",
+        "données approximatives du GPS du téléphone"
+      ],
+      "note": "Les données GPS ne sont pas converties en données de carte. L'application utilise simplement la source appropriée en fonction de la disponibilité."
+    },
+    "card": {
+      "title": "Carte uniquement",
+      "text": "Affiche uniquement les données provenant d'une carte de conducteur.",
+      "multiple": "Si plusieurs cartes sont stockées dans l'application, choisissez celle dont vous souhaitez afficher les données.",
+      "warning": "Choisir « Carte uniquement » ne supprime pas les données GPS. Cela modifie uniquement la source de données utilisée pour l’affichage et l’analyse."
+    },
+    "analysis": {
+      "title": "Analyse des données DDD",
+      "text": "TachoMobile analyse les données de carte importées en utilisant le même mécanisme d'analyse du temps de travail et du temps de repos que les données GPS. Il analyse, entre autres, les périodes d'activité, de travail, de conduite, de pauses et de repos requises selon les règles mises en œuvre. Les données DDD sont des données réelles provenant de la carte du conducteur et ne constituent pas une alternative d'analyse inférieure."
+    },
+    "delete": {
+      "title": "Supprimer les données d'un conducteur",
+      "steps": "Utilisation : Cartes de conducteur → choisir une carte → Supprimer les entrées du conducteur.",
+      "text": "Cette opération supprime uniquement les données associées à la carte de conducteur sélectionnée.",
+      "items": [
+        "Cela ne supprime pas les données GPS du téléphone.",
+        "Il ne supprime pas les données des autres cartes de conducteur."
+      ],
+      "final": "Après avoir supprimé les données, vous pouvez également supprimer l'entrée de la carte de conducteur elle-même. La suppression de données dans TachoMobile affecte uniquement les données stockées dans l'application ; il ne supprime pas les données de la carte de conducteur physique."
     }
+  },
+  "related": {
+    "title": "Informations associées",
+    "text": "Utilisez ces modules Guide existants pour le flux de travail environnant :",
+    "backup": "Sauvegarde et synchronisation",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Historique d'activité et journal",
+    "historyUrl": "../log-screen/",
+    "main": "Écran principal",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Retour au Guide"

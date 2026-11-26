@@ -3,14 +3,14 @@
     "htmlLang": "pt"
   },
   "page": {
-    "title": "Folha de objetivos de repouso - TachoMobile 2",
-    "heading": "Folha de objetivos de repouso",
-    "intro": "A folha de objetivos de repouso aparece quando você está <strong>fora do trabalho</strong> e sua atividade atual/principal é <strong>Descanso</strong>. Ela permite visualizar as metas de descanso disponíveis e gerenciar como são usadas."
+    "title": "Folha de opções de descanso - TachoMobile 2",
+    "heading": "Folha de opções de descanso",
+    "intro": "A Folha de Opções de Descanso aparece quando você está <strong>fora do trabalho</strong> e sua atividade atual/principal é <strong>Descanso</strong>. Ela permite visualizar as metas de descanso disponíveis e gerenciar como são usadas."
   },
   "sections": {
     "when": {
-      "title": "Quando a folha abre",
-      "text": "A folha está disponível somente quando você está fora do trabalho. Nessa situação, tocar na atividade Descanso atual não abre a janela normal Adicionar atividade. Em vez disso, ele abre a folha de objetivos de repouso."
+      "title": "Quando a planilha abre",
+      "text": "A planilha está disponível somente quando você está fora do trabalho. Nessa situação, tocar na atividade Rest atual não abre a janela normal Adicionar atividade. Em vez disso, ele abre a planilha de opções de descanso."
     },
     "contents": {
       "title": "O que a planilha mostra",

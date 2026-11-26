@@ -3,47 +3,109 @@
     "htmlLang": "hu"
   },
   "page": {
-    "title": "Járművezetői kártya: olvasás és importálás (.ddd) - TachoMobile 2",
-    "heading": "Járművezetői kártya: olvasás és importálás (.ddd)",
-    "intro": "A járművezetői kártya adatai .ddd fájlként kerülnek az alkalmazásba: USB-kártyaolvasóból, a menetírón keresztül (Bluetooth) vagy más programmal készített fájlból."
+    "title": "Illesztőprogram-kártya adatok importálása .ddd fájlból – TachoMobile 2",
+    "heading": "Illesztőprogram-kártya adatok importálása .ddd fájlból",
+    "intro": "A TachoMobile valós adatokat tud importálni egy .ddd fájlba mentett digitális illesztőprogram-kártyáról."
   },
   "sections": {
-    "s1": {
-      "title": "Három út",
-      "content": "<ul><li><strong>Kártyaolvasó (USB)</strong> – ⋮ menü → Kártya olvasása (USB). Olvasó OTG-adapteren keresztül, kártya az olvasóban, <strong>Kártya kiolvasása</strong>.</li><li><strong>A menetírón keresztül (Bluetooth)</strong> – Menetíró → Kártyaletöltés → Olvasás indítása (kb. 4 perc). Lásd <a href=\"../tachograph-card-download/\">kártyaletöltés a menetírón keresztül</a>.</li><li><strong>.ddd fájl</strong> – ⋮ menü → Fiók és Felhő → Fájlok → Importálás → <strong>Járművezetői kártyafájl (.ddd)</strong>.</li></ul><p>A főképernyőn ugyanezek az utak a kártyafejléc <strong>Friss adatok letöltése</strong> pontja alatt érhetők el.</p>"
+    "limit": {
+      "title": "A kártyát egy másik eszköz olvassa be",
+      "text": "Ebben a szakaszban a TachoMobile nem olvassa be közvetlenül a járművezetői kártyát. Először töltse le a kártyát egy másik eszközzel, olvasóval vagy programmal, amely támogatja a járművezetői kártya olvasását. A TachoMobile megkapja a kész .ddd fájlt, és importálja a benne tárolt adatokat."
     },
-    "s2": {
-      "title": "Támogatott olvasók (USB-C OTG)",
-      "content": "<p>A legjobban tesztelt:</p><ul><li>Alcor Micro AU9540 (és az AU9540-ként jelentkező olvasók, pl. Zoweetek),</li><li>Rocketek és a család hasonló olvasói,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Az USB OTG kompatibilitás a telefontól is függ. Ha az olvasás nem sikerül, az alkalmazás megad egy támogatási címet – érdemes megadni az olvasó típusát.</p>"
+    "readers": {
+      "title": "Támogatott kártyaolvasók (USB-C OTG)",
+      "text": "A kártya beolvasása USB-C OTG olvasóval kísérleti funkció, amely még fejlesztés alatt áll. Jelenleg a legjobban tesztelt eszközök:",
+      "items": [
+        "Alcor Micro AU9540 (valamint az AU9540-ként azonosított olvasók, pl. Zoweetek)",
+        "Rocketek és az azonos chipkészlet-családba tartozó más olvasók",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "Még a támogatott olvasók sem biztos, hogy minden telefonon működnek — az USB OTG kompatibilitás az adott eszközmodelltől függ. Ha az olvasód nincs ezen a listán, a funkció még nem biztos, hogy megfelelően működik — addig is javasoljuk egy más módszerrel letöltött .ddd fájl importálását."
     },
-    "s3": {
-      "title": "Letöltési jelölés a kártyán",
-      "content": "<p>Olvasóval történő olvasás után az alkalmazás megkérdezi: <strong>Megjelölöd a kártyát letöltöttként?</strong> A jelölés a dátumot és az időt hivatalos letöltési bejegyzésként írja a kártyára (jogszabály írja elő, nem vonható vissza). Jelölés nélkül a letöltés dátuma az alkalmazásban nem változik. A következő letöltés határideje (28 naponta) a járművezető lapján látható.</p>"
+    "import": {
+      "title": ".ddd fájl importálása",
+      "text": "Nincs külön „DDD importálása” gomb. Használja a normál helyi fájl importálási útvonalat:",
+      "steps": [
+        "Menü → Biztonsági mentés és szinkronizálás → Helyi (fájl) → Import",
+        "Válassza ki a fájlt.",
+        "Ha a kiválasztott fájl .ddd formátumú, a TachoMobile automatikusan vezetőkártya adatként ismeri fel, és DDD adatként dolgozza fel."
+      ],
+      "extra": "Az importálás a kiválasztott fájlból történik."
     },
-    "s4": {
-      "title": "Kártyaolvasási archívum és importálás",
-      "content": "<p>Minden olvasás a <strong>Kártyaolvasási archívumba</strong> kerül (.ddd fájl mentéshez vagy exportáláshoz, ZIP-ként is).</p><ul><li><strong>Premium:</strong> az olvasás bejegyzései azonnal bekerülnek az alkalmazásba.</li><li><strong>Ingyenes verzió:</strong> a fájl az archívumban marad; a bejegyzések importálásához Premium kell. Kivétel: a bejegyzések első szinkronizálása a menetíróval való párosításkor – járművenként egyszer.</li></ul><p>Az archívumból egy fájl újra importálható (Importálás újra). Ugyanaz a fájl kétszer nem kerül az archívumba.</p>"
+    "safety": {
+      "title": "A GPS adatok nem íródnak felül",
+      "text": "A .ddd fájl importálása nem írja felül és nem távolítja el a telefon által rögzített GPS-adatokat. A GPS-adatok és a járművezetői kártya adatok külön adatforrásként vannak tárolva, így a kártyaadatok biztonságosan importálhatók anélkül, hogy elveszítenék korábbi GPS-adatokat."
     },
-    "s5": {
-      "title": "Sofőrök",
-      "content": "<p>A kártya olvasása magától hozzáadja a járművezetőt (kártyaszám, név). A ⋮ menü → <strong>Sofőrök</strong> a listát mutatja, egy érintés pedig a járművezető lapját:</p><ul><li>kártya (érvényesség, szám), határidők (kártyaletöltés 28 naponta),</li><li>adatok az alkalmazásban forrásonként (kártya, menetíró, GPS, kézi) – <strong>Böngészés</strong>, <strong>Elemzés</strong>,</li><li>e kártya .ddd olvasásai, a kártyán rögzített események és ellenőrzések,</li><li>„Beállítás GPS-járművezetőként” – a GPS-bejegyzések ehhez a járművezetőhöz tartoznak.</li></ul>"
+    "identify": {
+      "title": "Automatikus járművezetői kártya felismerés",
+      "text": "Minden .ddd fájl tartalmazza a járművezetői kártya azonosítására szolgáló információkat, beleértve a kártya számát, valamint a vezető kereszt- és vezetéknevét.",
+      "items": [
+        "Ha a kártya még nem lett importálva, a TachoMobile új bejegyzést hoz létre a Vezetőkártyák között.",
+        "A kártya száma és a sofőr neve mentésre kerül.",
+        "A fájladatok ehhez a kártyához vannak rendelve."
+      ],
+      "extra": "A járművezetői kártyán belül megtekintheti a kapcsolódó adatokat és műszaki eseményeket is."
     },
-    "s6": {
-      "title": "További olvasások",
-      "content": "<p>Ugyanannak a kártyának egy további olvasása kiegészíti és bővíti az adatokat – újabb vagy régebbi időszakkal. Azokat a kártyabejegyzéseket, amelyeket az új olvasás az általa lefedett időben már nem tartalmaz, a program törli, így az alkalmazás azt mutatja, ami most a kártyán van. A 28 naponkénti olvasások folyamatos előzményt adnak.</p>"
+    "many": {
+      "title": "Adatok több járművezetői kártyáról",
+      "text": "Egy TachoMobile telepítés több illesztőprogram-kártyáról is képes adatokat tárolni.",
+      "items": [
+        "Egy másik kártya importálása nem írja felül a GPS-adatokat.",
+        "Nem írja felül a korábbi kártyáról származó adatokat.",
+        "A TachoMobile külön adatkészletet hoz létre vagy frissít a megfelelő illesztőprogram-kártyához."
+      ]
     },
-    "s7": {
-      "title": "Kártyaadatok böngészése",
-      "content": "<p>A főképernyőn a <strong>Kártya</strong> gomb megnyitja a kiválasztott kártya adatait („Böngészés: …”); a rögzítés a háttérben folytatódik. A <strong>Vissza az élőhöz</strong> visszatér az aktuális rögzítéshez. A <strong>GPS + Kártya</strong> mód összekapcsolja a kártyát a GPS-szel: ahol vannak kártyaadatok, a kártya számít, a többi időben a GPS. A kártyaadatok nem írják felül a GPS-adatokat – ezek külön források.</p>"
+    "repeat": {
+      "title": "Ugyanazon kártya ismételt importálása",
+      "text": "Amikor egy másik .ddd fájlt importál ugyanarra a kártyára, a TachoMobile frissíti és kiterjeszti a meglévő adatokat. A történelem bővíthető akár újabb, akár régebbi korszakkal. 28 naponként letöltheti az adatokat, és importálhatja az egymást követő fájlokat; a történelem fokozatosan egy folyamatos kártya idővonalává válik. Nem kell minden alkalommal importálnia a teljes előzményt."
     },
-    "s8": {
-      "title": "Elemzés",
-      "content": "<p>A kártyaadatokat ugyanaz a motor számolja, mint a GPS-t és a menetírót: vezetés, munka, szünetek, pihenők, hetek és szabálysértések. A kártyán lehetnek ismeretlen „?” időszakok – az alkalmazás ?-lel jelölt pihenőként mutatja őket; egy beállítás dönti el, beszámít-e.</p>"
+    "source": {
+      "title": "Az adatforrás kiválasztása",
+      "intro": "A kártyaadatok importálása után egy további forrásmenü jelenik meg a fő címsor alatt, ha GPS- és kártyaadatok is elérhetők. Pontosan három opciója van: „csak GPS”, „GPS + kártya” és „Csak kártya”."
     },
-    "s9": {
-      "title": "A járművezető adatainak törlése",
-      "content": "<p>Sofőrök → a járművezető lapja → <strong>A kártya bejegyzéseinek törlése</strong>. A járművezető és a mentett .ddd olvasások megmaradnak, a kártya újra importálható. Járművezető törlésekor a .ddd olvasások is törölhetők – ezek olyan dokumentumok, amelyeket a jogszabályok szerint meg kell őrizni, ezért előbb érdemes exportálni őket. Az adatok törlése az alkalmazásban semmit sem változtat a kártyán.</p>"
+    "gps": {
+      "title": "Csak GPS",
+      "text": "A TachoMobile által a telefon GPS-szel rögzített adatokat jeleníti meg. A járművezetői kártya adatai az alkalmazásban maradnak, de ebben a nézetben nem kerülnek felhasználásra."
+    },
+    "combined": {
+      "title": "GPS + kártya",
+      "text": "Ez a kombinált nézet. Ha egy adott időszakra valós kártyaadatok állnak rendelkezésre, az alkalmazás a kártyaadatokat használja. Ha nem érhető el, az alkalmazás használhatja a telefon által rögzített GPS-adatokat.",
+      "items": [
+        "valós tachográf/vezetőkártya adatok",
+        "hozzávetőleges adatok a telefon GPS-éből"
+      ],
+      "note": "A GPS-adatok nem konvertálódnak kártyaadatokká. Az alkalmazás egyszerűen a megfelelő forrást használja a rendelkezésre állás szerint."
+    },
+    "card": {
+      "title": "Csak kártya",
+      "text": "Csak a járművezetői kártyáról származó adatokat jeleníti meg.",
+      "multiple": "Ha egynél több kártya van tárolva az alkalmazásban, válassza ki azt a kártyát, amelynek adatait meg szeretné jeleníteni.",
+      "warning": "A „Csak kártya” választása nem törli a GPS-adatokat. Csak a megjelenítéshez és elemzéshez használt adatforrást változtatja meg."
+    },
+    "analysis": {
+      "title": "DDD adatok elemzése",
+      "text": "A TachoMobile az importált kártyaadatokat ugyanazzal a munkaidő- és pihenőidő-elemző mechanizmussal elemzi, mint a GPS-adatok. Elemezi többek között a szükséges aktivitási, munkavégzési, vezetési, szüneteket és pihenőidőket a végrehajtott szabályok szerint. A DDD adatok valós adatok a járművezetői kártyáról, nem rosszabb alternatíva az elemzéshez."
+    },
+    "delete": {
+      "title": "A járművezetői adatok eltávolítása",
+      "steps": "Használata: Vezetői kártyák → válasszon kártyát → Vezetői bejegyzések törlése.",
+      "text": "Ez a művelet csak a kiválasztott járművezetői kártyához tartozó adatokat távolítja el.",
+      "items": [
+        "Nem távolítja el a telefon GPS-adatait.",
+        "Nem távolítja el az adatokat más járművezetői kártyákról."
+      ],
+      "final": "Az adatok eltávolítása után magát a járművezetői kártya bejegyzést is eltávolíthatja. Az adatok TachoMobile-ból való eltávolítása csak az alkalmazásban tárolt adatokat érinti; nem távolítja el az adatokat a fizikai járművezetői kártyáról."
     }
+  },
+  "related": {
+    "title": "Kapcsolódó információk",
+    "text": "Használja ezeket a meglévő útmutató modulokat a környező munkafolyamatokhoz:",
+    "backup": "Biztonsági mentés és szinkronizálás",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Tevékenységtörténet és napló",
+    "historyUrl": "../log-screen/",
+    "main": "Fő képernyő",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Vissza az útmutatóhoz"

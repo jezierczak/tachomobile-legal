@@ -3,14 +3,14 @@
     "htmlLang": "sk"
   },
   "page": {
-    "title": "Hárok cieľov odpočinku – TachoMobile 2",
-    "heading": "Hárok cieľov odpočinku",
-    "intro": "Hárok cieľov odpočinku sa zobrazí, keď ste <strong>mimo práce</strong> a vaša aktuálna/hlavná aktivita je <strong>Odpočinok</strong>. Umožňuje vám zobraziť dostupné ciele odpočinku a spravovať, ako sa využívajú."
+    "title": "Hárok s možnosťami odpočinku – TachoMobile 2",
+    "heading": "Hárok s možnosťami odpočinku",
+    "intro": "Hárok možností odpočinku sa zobrazí, keď ste <strong>mimo práce</strong> a vaša aktuálna/hlavná aktivita je <strong>Odpočinok</strong>. Umožňuje vám zobraziť dostupné ciele odpočinku a spravovať, ako sa využívajú."
   },
   "sections": {
     "when": {
       "title": "Keď sa list otvorí",
-      "text": "Hárok je k dispozícii iba vtedy, keď ste mimo služby. V takejto situácii sa ťuknutím na aktuálnu oddychovú aktivitu neotvorí normálne okno Pridať aktivitu. Namiesto toho otvorí hárok cieľov odpočinku."
+      "text": "Hárok je k dispozícii iba vtedy, keď nemáte prácu. V takejto situácii sa ťuknutím na aktuálnu oddychovú aktivitu neotvorí normálne okno Pridať aktivitu. Namiesto toho otvorí hárok možností odpočinku."
     },
     "contents": {
       "title": "Čo ukazuje hárok",

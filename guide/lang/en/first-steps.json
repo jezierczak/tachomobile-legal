@@ -1,48 +1,80 @@
 {
-  "meta": {
-    "htmlLang": "en"
-  },
-  "page": {
-    "title": "First steps - TachoMobile 2",
-    "heading": "First steps",
-    "intro": "At the first start, the guide asks what records the activities and who drives, and asks only for the permissions needed for the chosen way."
-  },
-  "sections": {
-    "s1": {
-      "title": "1. What records?",
-      "content": "<p>There are two recording modes or card analysis alone:</p><ul><li><strong>GPS</strong> – the phone detects the driving by itself. Any vehicle, no extra hardware.</li><li><strong>Tachograph (Bluetooth)</strong> – activities straight from the tachograph, remote entries and card download. A smart tachograph with Bluetooth, tested on the VDO DTCO 4.1.</li><li><strong>Driver card only</strong> – analysis of data read from the card or a .ddd file, no recording.</li></ul><p>The mode can be changed at any time with the <strong>Mode</strong> button on the main screen.</p>"
-    },
-    "s2": {
-      "title": "2. Who drives?",
-      "content": "<p>GPS entries belong to the chosen driver (name, card number optional). The driver can be added later or with the first card read – then the driver is added automatically. In tachograph mode the driver comes from the card in the tachograph.</p>"
-    },
-    "s3": {
-      "title": "3. Permissions",
-      "content": "<p>The guide asks only for what the chosen mode needs and explains each permission. In GPS mode the most important one is <strong>location all the time</strong> – on the system page choose “Allow all the time”, otherwise the driving is not recorded while the app is in the background. Details: <a href=\"../permissions/\">Permissions and App Status</a>.</p>"
-    },
-    "s4": {
-      "title": "4. Done – what next",
-      "content": "<ul><li><strong>GPS:</strong> driving detection is on. Work starts with the <strong>INSERT CARD</strong> button on the main screen and ends with <strong>EJECT CARD</strong>. Driving and stops are recorded by themselves.</li><li><strong>Tachograph:</strong> the next step is pairing – the vehicle stands still, ignition on. See <a href=\"../tachograph-pairing/\">Tachograph mode – pairing</a>.</li><li><strong>Card only:</strong> card read with a USB reader or import of a .ddd file. See <a href=\"../import-ddd/\">Driver card: reading and import</a>.</li></ul>"
-    },
-    "s5": {
-      "title": "Tip",
-      "content": "<p>A phone connected to the charger in the cab: GPS and Bluetooth work all day, and the app recognizes the vehicle and the ignition off better.</p>"
-    },
-    "s6": {
-      "title": "Day to day",
-      "content": "<ul><li>Start and end of work – with the button on the main screen (in tachograph mode the app asks by itself after the connection).</li><li>Entries to correct – tap the current activity or open the Log.</li><li>Limits, breaks and rests – calculated live on the main screen; details on the Compliance and Analysis screens.</li></ul>"
-    },
-    "s7": {
-      "title": "Free version and Premium",
-      "content": "<p>The free version uses the same calculation engine as Premium: driving detection, tachograph mode and the basic counters work the same. Premium (and the trial) adds e.g. remote entries to the tachograph, import of card downloads, the full history and analyses, reports and warnings about approaching limits.</p>"
-    },
-    "s8": {
-      "title": "Important information",
-      "content": "<p>TachoMobile 2 supports the driver's work. It does not replace the tachograph or devices required by law. In GPS mode the phone recognizes the activities and can be wrong (GPS signal, Android limits). Records must be checked; in case of a difference the tachograph records and the rules prevail.</p>"
-    }
-  },
-  "navigation": {
-    "back": "← Back to Guide"
-  },
-  "footer": "© TachoMobile 2"
+    "meta":  {
+                 "htmlLang":  "en"
+             },
+    "page":  {
+                 "title":  "How TachoMobile 2 Works",
+                 "heading":  "📖 How TachoMobile 2 Works"
+             },
+    "intro":  {
+                  "1":  "TachoMobile 2 is an intelligent driver assistant that helps monitor driving time, breaks, rest periods and compliance with EU driving regulations.",
+                  "2":  "The application works similarly to a digital tachograph by automatically recognizing driver activities using GPS data and maintaining an electronic record of the working day."
+              },
+    "sections":  {
+                     "start":  {
+                                   "title":  "🚀 1. Starting Your Working Day",
+                                   "text1":  "Grant all required permissions and verify that everything is correctly configured in the \u003cb\u003eApplication Status\u003c/b\u003e screen.",
+                                   "text2":  "Then select \u003cb\u003eStart Work / Insert Driver Card\u003c/b\u003e. From this point on, TachoMobile runs automatically in the background.",
+                                   "tip":  {
+                                               "title":  "💡 Tip",
+                                               "text":  "It is recommended to keep your phone connected to a charger while working, as continuous GPS usage may increase battery consumption."
+                                           }
+                               },
+                     "detection":  {
+                                       "title":  "🚚 2. Automatic Driving Detection",
+                                       "text1":  "TachoMobile automatically detects when driving starts and ends, updating driver activities without requiring manual input.",
+                                       "text2":  "The application analyzes GPS data together with device behavior to recognize driving activity as accurately as possible."
+                                   },
+                     "breaks":  {
+                                    "title":  "☕ 3. Breaks",
+                                    "text1":  "During longer breaks it is recommended to disable automatic driving detection.",
+                                    "text2":  "This helps prevent accidental activity entries caused by walking, moving outside the vehicle or temporary GPS signal loss.",
+                                    "text3":  "However, this is not mandatory. TachoMobile includes intelligent algorithms designed to minimize false driving detections."
+                                },
+                     "edit":  {
+                                  "title":  "✏️ 4. Editing Activities",
+                                  "text1":  "Every activity can be edited, deleted or changed at any time.",
+                                  "text2":  "If an activity has been detected incorrectly, it can easily be corrected manually."
+                              },
+                     "finish":  {
+                                    "title":  "🏁 5. Finishing Your Working Day",
+                                    "text1":  "At the end of your shift select \u003cb\u003eRemove Driver Card / Finish Work\u003c/b\u003e.",
+                                    "text2":  "The application will stop GPS monitoring to reduce unnecessary battery usage."
+                                },
+                     "premium":  {
+                                     "title":  "📊 6. Analysis \u0026 Premium Features",
+                                     "text1":  "Based on collected data, TachoMobile automatically analyzes:",
+                                     "items":  [
+                                                   "Driving time",
+                                                   "Breaks",
+                                                   "Daily rest periods",
+                                                   "Weekly rest periods",
+                                                   "Driving limits",
+                                                   "Potential infringements",
+                                                   "Working time statistics"
+                                               ],
+                                     "free":  "\u003cb\u003eThe Free version\u003c/b\u003e uses exactly the same calculation engine as the Premium version. Automatic driving detection and core monitoring features work identically in both versions.",
+                                     "premium":  "\u003cb\u003ePremium\u003c/b\u003e and the \u003cb\u003eFree Trial\u003c/b\u003e unlock all advanced features, including detailed analysis, complete history, advanced statistics, reports, configurable alerts and notifications before driving limits or possible infringements are reached."
+                                 },
+                     "done":  {
+                                  "title":  "✅ That\u0027s It!",
+                                  "automatic":  "Once configured, almost everything works automatically.",
+                                  "daily":  "In everyday use, the driver only needs to:",
+                                  "items":  {
+                                                "1":  "Start the working day.",
+                                                "2":  "Finish work at the end of the shift."
+                                            },
+                                  "text":  "TachoMobile 2 takes care of everything else."
+                              },
+                     "warning":  {
+                                     "title":  "⚠️ Important Information",
+                                     "text1":  "\u003cb\u003eTachoMobile 2 is a driver assistance tool.\u003c/b\u003e It does not replace a digital tachograph or any recording equipment required by applicable laws and regulations.",
+                                     "text2":  "The application uses GPS data together with proprietary activity recognition algorithms. Although continuously improved, occasional incorrect activity detection may occur due to GPS limitations, Android system restrictions or specific device characteristics.",
+                                     "text3":  "Drivers should always verify recorded activities. In the event of any discrepancy, the official tachograph records and applicable legislation always take precedence."
+                                 }
+                 },
+    "navigation":  {
+                       "back":  "← Back to Home Page"
+                   },
+    "footer":  "© TachoMobile 2"
 }

@@ -1,44 +1,44 @@
 {
-  "meta": {
-    "htmlLang": "et"
-  },
+  "meta": { "htmlLang": "et" },
   "page": {
-    "title": "Logi - TachoMobile 2",
-    "heading": "Logi",
-    "intro": "Logi sisaldab kõiki kirjeid ajalises järjekorras – uusim üleval. Kalendri ikoon viib valitud päevale."
+    "title": "Logi ekraan - TachoMobile 2",
+    "heading": "Logi ekraan",
+    "intro": "Logi ekraan kuvab sinu tegevuskirjeid ning pakub tööriistu tegevuste ajaloo vaatamiseks ja haldamiseks."
   },
   "sections": {
-    "s1": {
-      "title": "Kirje rida",
-      "content": "<p>Iga rida näitab kuupäeva, algusaega, kestust, tegevust või sündmust, rikkumise ikooni (kui on) ja märgiseid.</p>"
+    "entries": {
+      "title": "Tegevuskirjed",
+      "content": "<p>Tegevuskirjed kuvatakse vastupidises kronoloogilises järjekorras, nii et uusim kirje on üleval. Vaikimisi saad sirvida praeguseid kirjeid. Liigu ajas tagasi ja vali konkreetne päev, et sirvida sellest hetkest tagasiulatuvalt kirjeid.</p><p>Iga kirje näitab tegevuse kirjeldust, algusaega, kestust ja asjakohaseid märgiseid.</p>"
     },
-    "s2": {
-      "title": "Kirje allikas",
-      "content": "<ul><li><strong>M</strong> – käsitsi kirje.</li><li><strong>A</strong> – salvestatud automaatselt (GPS-tuvastamine).</li><li><strong>MA</strong> – automaatne, käsitsi parandatud.</li><li>Juhikaardilt ja sõidumeerikust pärit kirjetel on oma allika märgis ja need on muutmise eest kaitstud: „See sündmus pärineb juhikaardilt“ / „Sõidumeeriku kirje“.</li></ul>"
+    "badges": {
+      "title": "Märgised",
+      "content": "<p>Märgised annavad täiendavat teavet tegevuse või selle oleku kohta. Mõned märgised võivad näidata, et tegevus arvestatakse nõutava puhkeperioodi, näiteks 45-tunnise nädalase puhkuse hulka.</p><p>Erimärgised näitavad, kuidas kirje salvestati:</p><ul><li><strong>M</strong> — käsitsi sisestatud tegevus.</li><li><strong>A</strong> — automaatselt salvestatud tegevus.</li><li><strong>MA</strong> — automaatselt salvestatud tegevus, mida hiljem käsitsi parandati.</li><li><strong>Kaart</strong> — tegevus, mis pärineb imporditud juhikaardi andmetest.</li></ul>"
     },
-    "s3": {
-      "title": "Muud märgised",
-      "content": "<ul><li><strong>N / P / B</strong> – kirje kuulub iganädalase puhkuse, igapäevase puhkuse või pausi juurde.</li><li><strong>TM</strong> – topeltmeeskond; <strong>RAHV</strong> – rahvusvaheline vedu.</li><li><strong>Sõit OUT</strong> – sõit reguleerimisalast väljas, arvestatud muu tööna.</li><li>Juhi kirjete olekumärgised: ⧗ ootel, ↑ saadetud, ✎ ümber kirjutatud, ≈ hinnanguline, ? ebakindel, ! tagasi lükatud – kirjeldus lehel <a href=\"../tachograph-card-download/\">Kirjete märgised</a>.</li></ul>"
+    "synchronization": {
+      "title": "Sünkroonimise olek",
+      "content": "<p>Kui sünkroonimine on sisse lülitatud, kuvatakse kirjete juures pilve ikoon. See näitab kirje sünkroonimise olekut.</p>"
     },
-    "s4": {
-      "title": "Kirje üksikasjad ja menüü",
-      "content": "<p>Rea puudutamine avab üksikasjad (tegevus, aeg, koht, sõiduk, kõik märgised koos selgitusega). Rea menüü ⋮: <strong>Lisa</strong>, <strong>Muuda</strong>, <strong>Kustuta</strong> – olenevalt kirje tüübist. Rea pikk vajutus lülitab sisse mitme kirje valimise kustutamiseks.</p>"
+    "viewing": {
+      "title": "Kirje vaatamine",
+      "content": "<p>Puuduta mis tahes kirjet, et avada selle üksikasjad. Üksikasjade vaade näitab rohkem teavet valitud tegevuse kohta.</p><p>Igal kirjel on ka kolme punktiga kontekstimenüü. Saadaolevad toimingud sõltuvad valitud kirje tüübist ja asukohast.</p>"
     },
-    "s5": {
-      "title": "Lisamine: nupp +",
-      "content": "<ul><li><strong>Üksik sissekanne</strong> – üks tegevus või sündmus.</li><li><strong>Käsitsi sisestamine (samm-sammult)</strong> – jada: tegevus → järgmine tegevus…</li><li><strong>Uus vahetus (Vahemik)</strong> – terve vahetus tegevuste kestustest.</li></ul><p>Üksikasjad: <a href=\"../journal-adding-entries/\">Kirjete lisamine</a>, <a href=\"../journal-editing-removing-entries/\">Muutmine ja kustutamine</a>.</p>"
+    "actions": {
+      "title": "Kontekstitoimingud",
+      "addSingle": { "title": "Lisa üksik kirje", "text": "Valitud kirje ja järgmise kirje vahele saab lisada ühe tegevuse. Praeguse kirje kestust lühendatakse vastavalt." },
+      "edit": { "title": "Muuda", "text": "Olemasolevat tegevust saab muuta. Üksikasjalikud muutmise reeglid on kirjeldatud eraldi." },
+      "delete": { "title": "Kustuta", "text": "Tegevuse saab kustutada." },
+      "multiple": { "title": "Mitme valimine kustutamiseks", "text": "Vajuta ja hoia kirjet, et siseneda valikurežiimi ja valida mitu kirjet. See võimaldab mitu kirjet korraga kustutada." }
     },
-    "s6": {
-      "title": "Sõidumeeriku režiim",
-      "content": "<p>Sõidumeeriku režiimis avab <strong>+</strong> sama kirjete akna kui avakuva (kaugkirje, kinnitus või ootel kirjed ⧗). <strong>Lisa kirje</strong> juhi enda kirje järel lisab vahele jäänud kirje. Sõidumeeriku ja kaardi kirjeid ei saa muuta ega kustutada. Vt <a href=\"../tachograph-entries/\">Sõidumeeriku režiim – kirjed</a>.</p>"
+    "workAndShift": {
+      "title": "Täiendavad valikud töö ja vahetuse kirjete kohta",
+      "newShift": { "title": "Uus vahetus", "text": "Uus vahetus on kiire viis lisada pärast tööd valmis vahetus. Selle asemel et iga üksikut tegevust käsitsi uuesti luua, sisesta üksikute tegevuste kestused. Süsteem genereerib seejärel automaatselt vastava vahetuse. See on kasulik, kui täpset tegevuste jada ei ole vaja taastada ja oluline teave on tegevuste kogukestus, näiteks nädalaste arvutuste jaoks." },
+      "sequential": { "title": "Järjestikune kirje", "text": "Järjestikune tegevuse sisestamine järgib pidevat jada: <strong>tegevus → järgmine tegevus → järgmine tegevus</strong>. Iga uue tegevuse algusaeg määratakse automaatselt eelmise tegevuse lõppajaks. See võimaldab luua pideva jada ilma iga algusaega käsitsi sisestamata." }
     },
-    "s7": {
-      "title": "Järjepidevuse hoiatused",
-      "content": "<p>Logi hoiatab lõpetamata vahetuse eest (alustatud ilma lõputa, kaart sisestatud ilma väljavõtmiseta jne); <strong>PARANDA</strong> lisab puuduva kirje.</p>"
+    "global": {
+      "title": "Globaalsed lisamisvalikud",
+      "content": "<p>Tegevusi saab lisada ka globaalselt logi ekraanilt, mitte konkreetse kirje kontekstimenüüst. Saad lisada üksiku tegevuse, tegevuste vahemiku või käsitsi järjestikused kirjed.</p><p>Kui kasutad globaalset lisamisvalikut, küsib rakendus, kas uus tegevus tuleks lisada olemasoleva tegevuste ajaloo algusesse või lõppu. Iga lisamismeetodi üksikasjalikud protseduurid, ajapiirangud ja piirangud on kirjeldatud eraldi.</p>"
     }
   },
-  "navigation": {
-    "back": "← Tagasi juhendisse"
-  },
+  "navigation": { "back": "← Tagasi juhendisse" },
   "footer": "© TachoMobile 2"
 }

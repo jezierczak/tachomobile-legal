@@ -3,47 +3,109 @@
     "htmlLang": "en"
   },
   "page": {
-    "title": "Driver card: reading and import (.ddd) - TachoMobile 2",
-    "heading": "Driver card: reading and import (.ddd)",
-    "intro": "Driver card data reaches the app as a .ddd file: from a USB card reader, through the tachograph (Bluetooth) or from a file made by another program."
+    "title": "Importing driver-card data from a .ddd file - TachoMobile 2",
+    "heading": "Importing driver-card data from a .ddd file",
+    "intro": "TachoMobile can import real data from a digital driver card saved in a .ddd file."
   },
   "sections": {
-    "s1": {
-      "title": "Three ways",
-      "content": "<ul><li><strong>Card reader (USB)</strong> – menu ⋮ → Read card (USB). Reader through an OTG adapter, card in the reader, <strong>Read card</strong>.</li><li><strong>Through the tachograph (Bluetooth)</strong> – Tachograph → Card download → Start reading (about 4 min). See <a href=\"../tachograph-card-download/\">card download through the tachograph</a>.</li><li><strong>.ddd file</strong> – menu ⋮ → Backup & Sync → Files → Import → <strong>Driver card file (.ddd)</strong>.</li></ul><p>On the main screen the same ways are under <strong>Download fresh data</strong> in the card header.</p>"
+    "limit": {
+      "title": "The card is read by another device",
+      "text": "At this stage TachoMobile does not read the driver card directly. First download the card using another device, reader or program that supports driver-card reading. TachoMobile receives the ready .ddd file and imports the data stored in it."
     },
-    "s2": {
-      "title": "Supported readers (USB-C OTG)",
-      "content": "<p>Best tested:</p><ul><li>Alcor Micro AU9540 (and readers that report as AU9540, e.g. Zoweetek),</li><li>Rocketek and similar readers of this family,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG compatibility also depends on the phone. When reading fails, the app gives a support address – it is worth giving the reader model.</p>"
+    "readers": {
+      "title": "Supported card readers (USB-C OTG)",
+      "text": "Reading a card via a USB-C OTG reader is an experimental feature still under development. Currently the best tested readers are:",
+      "items": [
+        "Alcor Micro AU9540 (and readers that identify as AU9540, e.g. Zoweetek)",
+        "Rocketek and other readers from the same chipset family",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "Even supported readers may not work on every phone — USB OTG compatibility depends on the specific device model. If your reader isn't on this list, the feature may not work correctly yet — in the meantime we recommend importing a .ddd file downloaded by another method."
     },
-    "s3": {
-      "title": "Download mark on the card",
-      "content": "<p>After a read with a reader the app asks: <strong>Mark card as downloaded?</strong> The mark stores the date and time on the card as an official download record (required by law, cannot be undone). Without the mark the download date in the app does not change. The due date of the next download (every 28 days) is shown on the driver's page.</p>"
+    "import": {
+      "title": "How to import a .ddd file",
+      "text": "There is no separate “Import DDD” button. Use the normal local-file import path:",
+      "steps": [
+        "Menu → Backup and synchronization → Local (file) → Import",
+        "Choose the file.",
+        "When the selected file has the .ddd format, TachoMobile recognizes it automatically as driver-card data and processes it as DDD data."
+      ],
+      "extra": "The import is performed from the file you choose."
     },
-    "s4": {
-      "title": "Read archive and import",
-      "content": "<p>Every read is saved in the <strong>Read archive</strong> (a .ddd file to save or export, also as ZIP).</p><ul><li><strong>Premium:</strong> the entries from the read go into the app at once.</li><li><strong>Free version:</strong> the file stays in the archive; importing the entries requires Premium. Exception: the first entry sync at pairing with the tachograph – once per vehicle.</li></ul><p>A file from the archive can be imported again (Import again). The same file does not go into the archive twice.</p>"
+    "safety": {
+      "title": "GPS data is not overwritten",
+      "text": "Importing a .ddd file does not overwrite or remove GPS data recorded by the phone. GPS data and driver-card data are stored as separate data sources, so card data can be imported safely without losing earlier GPS data."
     },
-    "s5": {
-      "title": "Drivers",
-      "content": "<p>A card read adds the driver by itself (card number, name). Menu ⋮ → <strong>Drivers</strong> shows the list, and a tap – the driver's page:</p><ul><li>card (validity, number), due dates (card download every 28 days),</li><li>data in the app split by source (card, tachograph, GPS, manual) – <strong>Browse</strong>, <strong>Analysis</strong>,</li><li>the .ddd reads of this card, events and controls stored on the card,</li><li>“Set as the GPS driver” – GPS entries belong to this driver.</li></ul>"
+    "identify": {
+      "title": "Automatic driver-card recognition",
+      "text": "Every .ddd file contains information identifying the driver card, including the card number and the driver's first and last name.",
+      "items": [
+        "If the card has not been imported before, TachoMobile creates a new entry in Driver cards.",
+        "The card number and the driver's name are saved.",
+        "The file data is assigned to that card."
+      ],
+      "extra": "Within a driver card you can also view its related data and technical events."
     },
-    "s6": {
-      "title": "Further reads",
-      "content": "<p>A further read of the same card completes and extends the data – with a newer or older period. Card entries that the new read no longer contains within the time it covers are deleted, so the app shows what the card has now. Reads every 28 days build a continuous history.</p>"
+    "many": {
+      "title": "Data from multiple driver cards",
+      "text": "One TachoMobile installation can store data from many driver cards.",
+      "items": [
+        "Importing another card does not overwrite GPS data.",
+        "It does not overwrite data from an earlier card.",
+        "TachoMobile creates or updates a separate data set for the matching driver card."
+      ]
     },
-    "s7": {
-      "title": "Browsing card data",
-      "content": "<p>On the main screen the <strong>Card</strong> button opens the data of the chosen card (“Browsing: …”); recording goes on in the background. <strong>Back to live</strong> returns to the current recording. The <strong>GPS + Card</strong> mode combines the card with GPS: where card data exists, the card counts, the rest of the time GPS. Card data does not overwrite GPS data – they are separate sources.</p>"
+    "repeat": {
+      "title": "Importing the same card again",
+      "text": "When you import another .ddd file for the same card, TachoMobile updates and extends the existing data. The history can be extended with either a newer or an older period. You can download data every 28 days and import successive files; the history gradually becomes a continuous card timeline. You do not need to import the entire history each time."
     },
-    "s8": {
-      "title": "Analysis",
-      "content": "<p>Card data is calculated by the same engine as GPS and the tachograph: driving, work, breaks, rests, weeks and violations. The card may have unknown periods “?” – the app shows them as rest with ?; a setting decides whether it is counted.</p>"
+    "source": {
+      "title": "Choosing the data source",
+      "intro": "After card data is imported, an additional source menu appears below the main title bar when both GPS and card data are available. It has exactly three options: “GPS only”, “GPS + card” and “Card only”."
     },
-    "s9": {
-      "title": "Deleting driver data",
-      "content": "<p>Drivers → driver's page → <strong>Delete the card entries</strong>. The driver and the saved .ddd reads stay, the card can be imported again. When deleting a driver the .ddd reads can be deleted too – these are documents the law requires to be kept, so it is worth exporting them first. Deleting data in the app changes nothing on the card.</p>"
+    "gps": {
+      "title": "GPS only",
+      "text": "Shows data recorded by TachoMobile using the phone's GPS. Driver-card data remains stored in the app but is not used in this view."
+    },
+    "combined": {
+      "title": "GPS + card",
+      "text": "This is the combined view. When real card data is available for a period, the app uses the card data. When it is not available, the app may use GPS data recorded by the phone.",
+      "items": [
+        "real tachograph/driver-card data",
+        "approximate data from the phone's GPS"
+      ],
+      "note": "GPS data is not converted into card data. The app simply uses the appropriate source according to availability."
+    },
+    "card": {
+      "title": "Card only",
+      "text": "Shows only data originating from a driver card.",
+      "multiple": "If more than one card is stored in the app, choose the card whose data you want to display.",
+      "warning": "Choosing “Card only” does not delete GPS data. It only changes the data source used for display and analysis."
+    },
+    "analysis": {
+      "title": "Analysis of DDD data",
+      "text": "TachoMobile analyzes imported card data using the same working-time and rest-time analysis mechanism as GPS data. It analyzes, among other things, required periods of activity, work, driving, breaks and rest according to the implemented rules. DDD data is real data from the driver card, not an inferior alternative for analysis."
+    },
+    "delete": {
+      "title": "Removing a driver's data",
+      "steps": "Use: Driver cards → choose a card → Delete driver's entries.",
+      "text": "This operation removes only data associated with the selected driver card.",
+      "items": [
+        "It does not remove the phone's GPS data.",
+        "It does not remove data from other driver cards."
+      ],
+      "final": "After removing the data, you can also remove the driver-card entry itself. Removing data in TachoMobile affects only data stored in the app; it does not remove data from the physical driver card."
     }
+  },
+  "related": {
+    "title": "Related information",
+    "text": "Use these existing Guide modules for the surrounding workflow:",
+    "backup": "Backup and synchronization",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Activity history and journal",
+    "historyUrl": "../log-screen/",
+    "main": "Main screen",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Back to Guide"

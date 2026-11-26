@@ -3,47 +3,109 @@
     "htmlLang": "cz"
   },
   "page": {
-    "title": "Karta řidiče: načtení a import (.ddd) - TachoMobile 2",
-    "heading": "Karta řidiče: načtení a import (.ddd)",
-    "intro": "Data karty řidiče se do aplikace dostanou jako soubor .ddd: ze čtečky karet USB, přes tachograf (Bluetooth) nebo ze souboru vytvořeného jiným programem."
+    "title": "Import dat z karty řidiče ze souboru .ddd - TachoMobile 2",
+    "heading": "Import dat z karty řidiče ze souboru .ddd",
+    "intro": "TachoMobile dokáže importovat skutečná data z digitální karty řidiče uložené v souboru .ddd."
   },
   "sections": {
-    "s1": {
-      "title": "Tři cesty",
-      "content": "<ul><li><strong>Čtečka karet (USB)</strong> – menu ⋮ → Načíst kartu (USB). Čtečka přes adaptér OTG, karta ve čtečce, <strong>Načíst kartu</strong>.</li><li><strong>Přes tachograf (Bluetooth)</strong> – Tachograf → Stažení karty → Spustit čtení (asi 4 min). Viz <a href=\"../tachograph-card-download/\">stažení karty přes tachograf</a>.</li><li><strong>Soubor .ddd</strong> – menu ⋮ → Účet a cloud → Soubory → Importovat → <strong>Soubor karty řidiče (.ddd)</strong>.</li></ul><p>Na hlavní obrazovce jsou stejné cesty pod <strong>Stáhnout aktuální data</strong> v záhlaví karty.</p>"
+    "limit": {
+      "title": "Kartu čte jiné zařízení",
+      "text": "V této fázi TachoMobile nečte kartu řidiče přímo. Nejprve si stáhněte kartu pomocí jiného zařízení, čtečky nebo programu, který podporuje čtení karet řidiče. TachoMobile obdrží připravený soubor .ddd a importuje data v něm uložená."
     },
-    "s2": {
-      "title": "Podporované čtečky (USB-C OTG)",
-      "content": "<p>Nejlépe ověřené:</p><ul><li>Alcor Micro AU9540 (a čtečky, které se hlásí jako AU9540, např. Zoweetek),</li><li>Rocketek a podobné čtečky této rodiny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Kompatibilita USB OTG závisí i na telefonu. Když načtení selže, aplikace uvede adresu podpory – je dobré uvést model čtečky.</p>"
+    "readers": {
+      "title": "Podporované čtečky karet (USB-C OTG)",
+      "text": "Čtení karty pomocí čtečky USB-C OTG je experimentální funkce, která se stále vyvíjí. Nejlépe otestované jsou v současnosti:",
+      "items": [
+        "Alcor Micro AU9540 (a čtečky, které se hlásí jako AU9540, např. Zoweetek)",
+        "Rocketek a další čtečky stejné rodiny čipsetů",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "I podporované čtečky nemusí fungovat na každém telefonu — kompatibilita USB OTG závisí na konkrétním modelu zařízení. Pokud vaše čtečka není na tomto seznamu, funkce zatím nemusí fungovat správně — mezitím doporučujeme import souboru .ddd staženého jiným způsobem."
     },
-    "s3": {
-      "title": "Označení stažení na kartě",
-      "content": "<p>Po načtení čtečkou se aplikace zeptá: <strong>Označit kartu jako staženou?</strong> Označení zapíše na kartu datum a čas jako oficiální záznam stažení (vyžadováno předpisy, nelze vrátit). Bez označení se datum stažení v aplikaci nezmění. Termín dalšího stažení (každých 28 dní) je vidět na kartě řidiče.</p>"
+    "import": {
+      "title": "Jak importovat soubor .ddd",
+      "text": "Neexistuje žádné samostatné tlačítko „Importovat DDD“. Použijte normální cestu pro import místního souboru:",
+      "steps": [
+        "Menu → Zálohování a synchronizace → Místní (soubor) → Import",
+        "Vyberte soubor.",
+        "Když má vybraný soubor formát .ddd, TachoMobile jej automaticky rozpozná jako data na kartě řidiče a zpracuje je jako data DDD."
+      ],
+      "extra": "Import se provede ze souboru, který si vyberete."
     },
-    "s4": {
-      "title": "Archiv čtení a import",
-      "content": "<p>Každé načtení se uloží do <strong>Archivu čtení karet</strong> (soubor .ddd k uložení nebo exportu, i jako ZIP).</p><ul><li><strong>Premium:</strong> záznamy z načtení se hned dostanou do aplikace.</li><li><strong>Bezplatná verze:</strong> soubor zůstane v archivu; import záznamů vyžaduje Premium. Výjimka: první synchronizace záznamů při párování s tachografem – jednou na vozidlo.</li></ul><p>Soubor z archivu lze importovat znovu (Importovat znovu). Stejný soubor se do archivu nedostane dvakrát.</p>"
+    "safety": {
+      "title": "Data GPS se nepřepisují",
+      "text": "Import souboru .ddd nepřepíše ani neodstraní data GPS zaznamenaná telefonem. Data GPS a data z karty řidiče jsou uložena jako samostatné zdroje dat, takže data z karty lze bezpečně importovat bez ztráty dřívějších dat GPS."
     },
-    "s5": {
-      "title": "Řidiči",
-      "content": "<p>Načtení karty přidá řidiče samo (číslo karty, jméno). Menu ⋮ → <strong>Řidiči</strong> ukáže seznam a klepnutí – kartu řidiče:</p><ul><li>karta (platnost, číslo), termíny (stažení karty každých 28 dní),</li><li>data v aplikaci podle zdroje (karta, tachograf, GPS, ruční) – <strong>Procházet</strong>, <strong>Analýza</strong>,</li><li>čtení .ddd této karty, události a kontroly uložené na kartě,</li><li>„Nastavit jako řidiče GPS“ – záznamy z GPS patří tomuto řidiči.</li></ul>"
+    "identify": {
+      "title": "Automatické rozpoznání karty řidiče",
+      "text": "Každý soubor .ddd obsahuje informace identifikující kartu řidiče, včetně čísla karty a jména a příjmení řidiče.",
+      "items": [
+        "Pokud karta nebyla dříve importována, TachoMobile vytvoří nový záznam v Kartách řidičů.",
+        "Číslo karty a jméno řidiče jsou uloženy.",
+        "Data souboru jsou přiřazena této kartě."
+      ],
+      "extra": "Na kartě řidiče můžete také zobrazit související data a technické události."
     },
-    "s6": {
-      "title": "Další načtení",
-      "content": "<p>Další načtení téže karty doplní a rozšíří data – o novější nebo starší období. Záznamy karty, které nové načtení v období, které pokrývá, už neobsahuje, se smažou, takže aplikace ukazuje to, co karta obsahuje teď. Načtení každých 28 dní tvoří souvislou historii.</p>"
+    "many": {
+      "title": "Data z více karet řidičů",
+      "text": "Jedna instalace TachoMobile může ukládat data z mnoha karet řidičů.",
+      "items": [
+        "Import jiné karty nepřepíše data GPS.",
+        "Nepřepíše data z dřívější karty.",
+        "TachoMobile vytvoří nebo aktualizuje samostatnou datovou sadu pro odpovídající kartu řidiče."
+      ]
     },
-    "s7": {
-      "title": "Prohlížení dat karty",
-      "content": "<p>Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam běží dál na pozadí. <strong>Zpět na živě</strong> vrátí k aktuálnímu záznamu. Režim <strong>GPS + karta</strong> spojuje kartu s GPS: kde jsou data karty, platí karta, ve zbývajícím čase GPS. Data karty nepřepisují data GPS – jsou to oddělené zdroje.</p>"
+    "repeat": {
+      "title": "Importing the same card again",
+      "text": "Když importujete další soubor .ddd pro stejnou kartu, TachoMobile aktualizuje a rozšíří stávající data. Historii lze rozšířit buď o novější nebo starší období. Můžete stahovat data každých 28 dní a importovat po sobě jdoucí soubory; historie se postupně stává souvislou časovou osou karty. Nemusíte pokaždé importovat celou historii."
     },
-    "s8": {
-      "title": "Analýza",
-      "content": "<p>Data karty počítá stejný engine jako GPS a tachograf: jízda, práce, přestávky, odpočinky, týdny a porušení. Na kartě mohou být neznámá období „?“ – aplikace je ukazuje jako odpočinek s ?; nastavení rozhoduje, zda se počítá.</p>"
+    "source": {
+      "title": "Výběr zdroje dat",
+      "intro": "Po importu dat karty se pod hlavním záhlavím zobrazí další nabídka zdroje, pokud jsou k dispozici data GPS i karty. Má přesně tři možnosti: „Pouze GPS“, „GPS + karta“ a „Pouze karta“."
     },
-    "s9": {
-      "title": "Mazání dat řidiče",
-      "content": "<p>Řidiči → karta řidiče → <strong>Smazat záznamy karty</strong>. Řidič a uložená čtení .ddd zůstanou, kartu lze importovat znovu. Při mazání řidiče lze smazat i čtení .ddd – jsou to dokumenty, které předpisy ukládají uchovávat, proto je vhodné je nejprve exportovat. Smazání dat v aplikaci nic na kartě nemění.</p>"
+    "gps": {
+      "title": "Pouze GPS",
+      "text": "Zobrazuje data zaznamenaná TachoMobile pomocí GPS telefonu. Data karty řidiče zůstávají uložena v aplikaci, ale v tomto zobrazení se nepoužívají."
+    },
+    "combined": {
+      "title": "GPS + karta",
+      "text": "Toto je kombinovaný pohled. Když jsou po určitou dobu k dispozici skutečná data karty, aplikace použije data karty. Pokud není k dispozici, může aplikace používat data GPS zaznamenaná telefonem.",
+      "items": [
+        "skutečná data tachografu/karty řidiče",
+        "přibližné údaje z GPS telefonu"
+      ],
+      "note": "Data GPS se nepřevádějí na data karty. Aplikace jednoduše používá vhodný zdroj podle dostupnosti."
+    },
+    "card": {
+      "title": "Pouze karta",
+      "text": "Zobrazuje pouze data pocházející z karty řidiče.",
+      "multiple": "Pokud je v aplikaci uloženo více karet, vyberte kartu, jejíž data chcete zobrazit.",
+      "warning": "Výběrem „Pouze karta“ se data GPS neodstraní. Změní pouze zdroj dat používaný pro zobrazení a analýzu."
+    },
+    "analysis": {
+      "title": "Analýza dat DDD",
+      "text": "TachoMobile analyzuje importovaná data karet pomocí stejného mechanismu analýzy pracovní doby a doby odpočinku jako data GPS. Analyzuje mimo jiné požadované doby činnosti, práce, řízení, přestávek a odpočinku podle zavedených pravidel. Data DDD jsou skutečná data z karty řidiče, nikoli podřadná alternativa pro analýzu."
+    },
+    "delete": {
+      "title": "Odstranění dat řidiče",
+      "steps": "Použití: Karty řidiče → vyberte kartu → Smazat záznamy řidiče.",
+      "text": "Tato operace odstraní pouze data spojená s vybranou kartou řidiče.",
+      "items": [
+        "Neodstraní data GPS telefonu.",
+        "Neodstraňuje data z jiných karet řidičů."
+      ],
+      "final": "Po odstranění dat můžete odstranit i samotný záznam na kartě řidiče. Odstranění dat v TachoMobile ovlivní pouze data uložená v aplikaci; neodstraní data z fyzické karty řidiče."
     }
+  },
+  "related": {
+    "title": "Související informace",
+    "text": "Použijte tyto existující moduly Průvodce pro okolní pracovní postup:",
+    "backup": "Zálohování a synchronizace",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Historie činnosti a deník",
+    "historyUrl": "../log-screen/",
+    "main": "Hlavní obrazovka",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Zpět na Průvodce"

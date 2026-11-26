@@ -8,13 +8,9 @@
     "description": "This guide contains information to help you configure and use TachoMobile 2 correctly."
   },
   "modules": {
-    "backupAndSync": {
-      "title": "Backup and Synchronization",
-      "description": "Protect your app data with an encrypted local file or cloud backup.",
-      "url": "backup-and-sync/"
-    },
+    "backupAndSync": { "title": "Backup and Synchronization", "description": "Protect your app data with an encrypted local file or cloud backup.", "url": "backup-and-sync/" },
     "logScreen": {
-      "title": "Log",
+      "title": "Log Screen",
       "description": "View and manage your activity entries from the chronological activity history.",
       "url": "log-screen/"
     },
@@ -28,16 +24,8 @@
       "description": "Learn how to edit and remove entries from the Journal.",
       "url": "journal-editing-removing-entries/"
     },
-    "activityEntry": {
-      "title": "Start and end of work, activity change (GPS mode)",
-      "description": "Learn how to start and finish work and quickly enter driver activities.",
-      "url": "activity-entry/"
-    },
-    "restOptions": {
-      "title": "Rest goals",
-      "description": "Learn how to view and manage daily and weekly rest goals when you are Off Work.",
-      "url": "rest-options/"
-    },
+    "activityEntry": { "title": "Starting work and entering current activities", "description": "Learn how to start and finish work and quickly enter driver activities.", "url": "activity-entry/" },
+    "restOptions": { "title": "Rest Options Sheet", "description": "Learn how to view and manage daily and weekly rest goals when you are Off Work.", "url": "rest-options/" },
     "firstSteps": {
       "title": "First Steps",
       "description": "A quick introduction to getting started with TachoMobile 2.",
@@ -49,7 +37,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Driving detection (GPS mode)",
+      "title": "Driving Detection",
       "description": "Learn how automatic driving detection works and how to adjust it to your needs.",
       "url": "driving-detection/"
     },
@@ -57,17 +45,8 @@
       "title": "Main screen",
       "description": "Learn about the elements, information and actions available on the TachoMobile 2 main screen.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Driver card: reading and import (.ddd)",
-      "description": "Card read with a USB reader or through the tachograph, .ddd file import, read archive, drivers.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Tachograph mode (Bluetooth)",
-      "description": "Connection to the tachograph over Bluetooth: pairing, daily work, remote entries and confirmations, pending entries, card download.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Import driver-card data (.ddd)", "description": "Import real driver-card data from a .ddd file.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Back to Home Page",

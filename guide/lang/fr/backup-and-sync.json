@@ -5,48 +5,123 @@
   "page": {
     "title": "Sauvegarde et synchronisation - TachoMobile 2",
     "heading": "Sauvegarde et synchronisation",
-    "intro": "Menu ⋮ → Compte & Cloud. Deux onglets : Fichiers (sauvegarde .tacho, import) et Cloud (sauvegarde chiffrée sur le compte Google)."
+    "intro": "Ouvrez cette fonctionnalité depuis le menu principal -> Sauvegarde et synchronisation. Il vous aide à protéger les données stockées sur votre appareil et, avec Premium, à les restaurer."
   },
   "sections": {
-    "s1": {
-      "title": "Fichiers : sauvegarde (.tacho)",
-      "content": "<p><strong>Exporter</strong> enregistre toutes les données – conducteurs, véhicules, saisies, cartes – dans un fichier .tacho chiffré par mot de passe. L'export est gratuit.</p><ul><li><strong>Inclure les fichiers de carte conducteur (.ddd)</strong> – la sauvegarde contient aussi l'archive des lectures. Les anciennes versions de l'application n'ouvrent pas une sauvegarde avec des fichiers de carte.</li><li>Il faut retenir le mot de passe – sans lui, le fichier est illisible.</li></ul>"
+    "version": {
+      "title": "Standard et Premium",
+      "text": "La version Standard gratuite vous permet d'exporter toutes vos données vers un fichier crypté local et d'effectuer une synchronisation manuelle avec le cloud. Cela signifie que même les utilisateurs de la version gratuite peuvent protéger leurs données. Premium inclut toutes les fonctionnalités standard et vous permet en outre d'importer et de restaurer des données à partir d'un fichier de sauvegarde. Standard vous permet de sécuriser vos données, mais l'importation ou la restauration de données à partir d'une sauvegarde nécessite Premium.",
+      "items": [
+        "Standard : exportez toutes les données vers un fichier crypté local et effectuez une synchronisation manuelle avec le cloud.",
+        "Premium : toutes les fonctionnalités standard ainsi que l'importation et la restauration de données à partir d'un fichier de sauvegarde.",
+        "Important : Standard vous permet de protéger vos données, mais Premium est requis pour importer ou restaurer des données à partir d'une sauvegarde."
+      ]
     },
-    "s2": {
-      "title": "Fichiers : import",
-      "content": "<p><strong>Importer</strong> demande ce qui est importé :</p><ul><li><strong>Sauvegarde du programme (.tacho)</strong> – données d'un autre téléphone ou d'avant une réinstallation (Premium). Après le mot de passe : si le téléphone a déjà des données, le choix – <strong>Priorité au fichier</strong> ou <strong>Conserver les données du téléphone</strong> là où le temps se chevauche. Des fichiers de carte de la sauvegarde, seuls les manquants sont ajoutés à l'archive.</li><li><strong>Fichier de carte conducteur (.ddd)</strong> – voir <a href=\"../import-ddd/\">Carte conducteur : lecture et import</a>.</li></ul>"
+    "local": {
+      "title": "Fichier local",
+      "text": "La section Fichier local est utilisée pour créer un fichier de sauvegarde ou restaurer les données à partir d'un fichier."
     },
-    "s3": {
-      "title": "Cloud",
-      "content": "<ol><li><strong>Se connecter avec Google</strong>.</li><li>Activer la <strong>Synchronisation</strong>.</li><li>Définir le <strong>mot de passe de chiffrement</strong> (options avancées). Sans mot de passe, la synchronisation ne fonctionne pas.</li></ol><p>Toutes les données sont chiffrées avec ce mot de passe avant l'envoi : saisies, temps, lieux, cartes, ainsi que les fichiers de carte .ddd (envoyés une fois, reconnus par leur empreinte). Sur le serveur ne restent que les données techniques nécessaires à la synchronisation (p. ex. heure d'envoi, identifiant de la saisie, marque de suppression, numéro de carte pour attribuer les données).</p>"
+    "export": {
+      "title": "Exporter",
+      "text": "L'exportation enregistre chaque entrée actuellement stockée dans la base de données de l'appareil. Avant d'exporter, entrez un mot de passe de protection. Le fichier est crypté avec ce mot de passe. Sans le mot de passe, son contenu ne peut pas être lu. Conservez le mot de passe dans un endroit sûr. L'export comprend les données suivantes :",
+      "items": [
+        "entrées du tachygraphe, y compris les données GPS",
+        "données cartographiques",
+        "entrées du conducteur, y compris les données lues à partir des cartes de conducteur",
+        "entrées de véhicules"
+      ]
     },
-    "s4": {
-      "title": "Mot de passe de chiffrement",
-      "content": "<ul><li>Un nouveau mot de passe doit être saisi deux fois – il est impossible de le récupérer.</li><li>Si le cloud contient déjà des données chiffrées avec un autre mot de passe, l'application le détecte (« Autre mot de passe dans le cloud ») – il faut saisir cet autre mot de passe. Un nouveau mot de passe exige d'abord de supprimer la sauvegarde du cloud.</li><li>Sans connexion au cloud, le mot de passe n'est pas changé.</li></ul>"
+    "import": {
+      "title": "Importer",
+      "text": "L'importation est principalement utilisée pour restaurer les données d'un fichier d'exportation créé précédemment.",
+      "steps": [
+        "Choisissez le fichier.",
+        "Saisissez son mot de passe de cryptage.",
+        "Choisissez comment les conflits de données doivent être résolus."
+      ],
+      "conflicts": "Si les données existantes chevauchent dans le temps les données importées, choisissez l'une de ces options :",
+      "options": [
+        "Conserver les données existantes : les données existantes sont conservées et seules les données importées non conflictuelles sont ajoutées.",
+        "Les données importées sont prioritaires : en cas de conflit, les données du fichier importé sont conservées."
+      ],
+      "extra": "Une fois l'importation terminée, les données sont disponibles dans l'application. L'importation peut également charger une exportation à partir d'une ancienne version de l'application ou des données de la carte de conducteur à partir d'un fichier .DDD. L'importation .DDD utilise un mécanisme différent et est décrite dans un article séparé."
     },
-    "s5": {
-      "title": "Options avancées",
-      "content": "<ul><li><strong>Wi-Fi uniquement</strong>.</li><li><strong>Synchro lors de modifications</strong> – envoi juste après l'ajout ou la modification d'une saisie.</li><li><strong>Fréquence de synchro</strong> (Premium) : aucune (manuelle uniquement), toutes les 10 minutes, toutes les heures, toutes les 6 h, toutes les 12 h, une fois par jour.</li><li><strong>Appareil maître (Master)</strong> – ses saisies ont la priorité ; les saisies d'un autre téléphone qui chevauchent son temps sont refusées.</li></ul>"
+    "cloud": {
+      "title": "Nuage",
+      "text": "Pour utiliser le cloud :",
+      "steps": [
+        "Connectez-vous avec un compte Google.",
+        "Activez la synchronisation.",
+        "Définissez un mot de passe de cryptage des données."
+      ],
+      "encryption": "Le mot de passe de cryptage est obligatoire. La synchronisation ne fonctionnera pas sans cela. Les données envoyées au serveur distant de Google sont cryptées avec ce mot de passe ; le contenu réel des données est crypté, notamment :",
+      "data": [
+        "cartes",
+        "temps de travail",
+        "emplacements",
+        "entrées et autres données d'application"
+      ],
+      "metadata": "Seules les informations techniques et métadonnées nécessaires à la synchronisation restent sur le serveur, par exemple :",
+      "metadataItems": [
+        "heure d'envoi",
+        "si une entrée a été supprimée",
+        "l'ID d'entrée dans la base de données locale",
+        "le numéro de carte de conducteur, nécessaire entre autres pour attribuer correctement les données lors de l'importation de .DDD"
+      ],
+      "password": "Conservez le mot de passe de cryptage en sécurité. Sans cela, les données cryptées ne peuvent pas être lues ou restaurées."
     },
-    "s6": {
-      "title": "Le cloud est une sauvegarde, pas un travail sur deux téléphones à la fois",
-      "content": "<p>La synchronisation automatique envoie les données. Les données plus récentes du cloud se récupèrent à la main : à l'ouverture de l'écran apparaît <strong>Télécharger les données</strong> (restauration – Premium). Deux téléphones – à tour de rôle : l'un, synchronisation, puis l'autre.</p>"
+    "advanced": {
+      "title": "Options cloud avancées",
+      "wifiTitle": "Wi-Fi uniquement",
+      "wifi": "La synchronisation automatique ne peut s'exécuter que lorsque l'appareil est connecté au Wi-Fi.",
+      "masterTitle": "Appareil maître",
+      "master": "Un seul appareil doit être marqué comme maître. En cas de conflit, les données de l'appareil maître sont prioritaires. Les données des autres appareils sont supprimées uniquement dans la partie en conflit. Les données qui ne se chevauchent pas dans le temps sont toutes conservées.",
+      "warning": "Il ne s’agit pas d’une synchronisation complète classique de plusieurs appareils utilisés en même temps. La méthode de travail recommandée s'appelle le transfert : utilisez un appareil, synchronisez-le, puis utilisez ensuite l'appareil suivant. Si deux appareils se synchronisent en même temps, certaines données peuvent ne pas être incluses correctement sur l'un d'entre eux. Les données ne sont pas définitivement perdues. Dans cette situation, vous devrez peut-être charger à nouveau les données depuis le serveur distant.",
+      "frequencyTitle": "Fréquence de synchronisation automatique",
+      "frequency": "Choisissez la fréquence à laquelle la synchronisation automatique doit s'exécuter :",
+      "frequencyItems": [
+        "aucun — synchronisation manuelle uniquement",
+        "toutes les 10 minutes",
+        "toutes les heures",
+        "toutes les 6 heures",
+        "toutes les 12 heures",
+        "une fois par jour"
+      ],
+      "next": "La prochaine synchronisation vous permet de définir quand le prochain cycle doit commencer."
     },
-    "s7": {
-      "title": "Suppression de la sauvegarde du cloud",
-      "content": "<p><strong>Supprimer la sauvegarde distante</strong> supprime toutes les données du cloud et <strong>désactive la synchronisation</strong>. Les données du téléphone restent ; réactiver la synchronisation les renvoie entièrement. Une nouvelle suppression est possible après le délai indiqué dans l'application.</p>"
+    "status": {
+      "title": "Statut et synchronisation manuelle",
+      "text": "Dans la section Cloud, vous trouverez :",
+      "items": [
+        "État de la sauvegarde : affiche l'état de la sauvegarde ou de la synchronisation.",
+        "Synchroniser maintenant : démarre la synchronisation immédiatement."
+      ]
     },
-    "s8": {
-      "title": "Stockage et données",
-      "content": "<p>Menu ⋮ → Stockage et données : taille de la base, nombre de saisies et combien attendent l'envoi. On peut supprimer du téléphone les données déjà synchronisées (elles restent dans le cloud), les données non envoyées ou tout – les fichiers de carte de l'archive restent. Il est conseillé de faire une sauvegarde avant de supprimer.</p>"
+    "backup": {
+      "title": "Important : la synchronisation est une sauvegarde",
+      "text": "Le mécanisme cloud est avant tout une sauvegarde et non une synchronisation bidirectionnelle automatique. La synchronisation automatique envoie les données au serveur.",
+      "manual": "Lorsque vous ouvrez l'écran Sauvegarde et synchronisation, l'application vérifie si des données plus récentes sont disponibles sur le serveur. S'il trouve des données plus récentes, un bouton Restaurer apparaît. Le téléchargement n'est pas automatique. Les données manquantes, synchronisées depuis un autre appareil, ne sont téléchargées qu'après avoir explicitement appuyé sur Restaurer."
     },
-    "s9": {
-      "title": "Icône du cloud dans le Journal",
-      "content": "<p>Avec la synchronisation activée, les saisies du Journal ont une icône d'état d'envoi. Les saisies supprimées sont grises jusqu'à la synchronisation, puis disparaissent.</p>"
+    "delete": {
+      "title": "Supprimer la sauvegarde à distance",
+      "text": "La fonction Supprimer la sauvegarde à distance vous permet de supprimer complètement toutes les données synchronisées du serveur distant.",
+      "items": [
+        "Vous pouvez effectuer cette opération au maximum une fois toutes les 24 heures.",
+        "La suppression peut prendre un certain temps ; attendez que ça finisse."
+      ],
+      "important": "La suppression de la sauvegarde à distance ne supprime rien de votre appareil. Les données locales restent inchangées."
+    },
+    "journal": {
+      "title": "Icône de synchronisation dans le Journal",
+      "text": "Une fois la synchronisation activée, une icône en forme de nuage apparaît dans le journal et affiche l'état de synchronisation des entrées individuelles. Avant la synchronisation, les entrées marquées pour suppression sont affichées en gris. Une fois la synchronisation terminée, ils disparaissent du Journal."
     }
   },
-  "navigation": {
-    "back": "← Retour au Guide"
+  "related": {
+    "title": "Informations associées",
+    "text": "L'importation d'un fichier .DDD est traitée dans un article séparé."
   },
-  "footer": "© TachoMobile 2"
+  "navigation": {
+    "back": "<- Retour au guide"
+  },
+  "footer": "© TachoMobile2"
 }

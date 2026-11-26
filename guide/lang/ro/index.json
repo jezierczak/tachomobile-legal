@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Jurnal",
+      "title": "Ecranul jurnalului",
       "description": "Vizualizați și gestionați intrările de activitate din istoricul cronologic.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Obiective de odihnă",
+      "title": "Opțiuni de odihnă",
       "description": "Află cum să vezi și să gestionezi obiectivele de odihnă zilnică și săptămânală când nu lucrezi.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Începutul și sfârșitul lucrului, schimbarea activității (modul GPS)",
+      "title": "Începerea lucrului și introducerea activităților curente",
       "description": "Află cum să începi și să închei lucrul și să introduci rapid activitățile șoferului.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Detectarea condusului (modul GPS)",
+      "title": "Detectarea condusului",
       "description": "Aflați cum funcționează detectarea automată a condusului și cum o puteți adapta nevoilor dumneavoastră.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Ecran principal",
       "description": "Aflați despre elementele, informațiile și acțiunile disponibile pe ecranul principal TachoMobile 2.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Cardul de conducător: citire și import (.ddd)",
-      "description": "Citirea cardului cu cititor USB sau prin tahograf, importul fișierelor .ddd, arhiva citirilor, șoferi.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Modul tahograf (Bluetooth)",
-      "description": "Conectare la tahograf prin Bluetooth: asociere, lucrul zilnic, înregistrări de la distanță și confirmări, înregistrări în așteptare, descărcarea cardului.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Import date card șofer (.ddd)", "description": "Importați date reale de pe cardul șoferului.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Înapoi la pagina principală",

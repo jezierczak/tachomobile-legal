@@ -3,50 +3,125 @@
     "htmlLang": "et"
   },
   "page": {
-    "title": "Varukoopia ja sünkroonimine - TachoMobile 2",
-    "heading": "Varukoopia ja sünkroonimine",
-    "intro": "Menüü ⋮ → Varundamine ja sünroonimine. Kaks vahekaarti: Failid (.tacho varukoopia, import) ja Pilv (krüpteeritud varukoopia Google'i kontol)."
+    "title": "Varundamine ja sünkroonimine - TachoMobile 2",
+    "heading": "Varundamine ja sünkroonimine",
+    "intro": "Ava see funktsioon peamenüüst -> Varundamine ja sünkroonimine. See aitab kaitsta sinu seadmesse salvestatud andmeid ja Premiumiga need taastada."
   },
   "sections": {
-    "s1": {
-      "title": "Failid: varukoopia (.tacho)",
-      "content": "<p><strong>Ekspordi</strong> salvestab kõik andmed – juhid, sõidukid, kirjed, kaardid – parooliga krüpteeritud .tacho faili. Eksport on tasuta.</p><ul><li><strong>Lisa juhikaardi failid (.ddd)</strong> – varukoopia sisaldab ka lugemiste arhiivi. Rakenduse vanemad versioonid ei ava kaardifailidega varukoopiat.</li><li>Parool tuleb meeles pidada – ilma selleta faili lugeda ei saa.</li></ul>"
+    "version": {
+      "title": "Standard ja Premium",
+      "text": "Tasuta Standard-versioon võimaldab eksportida kõik andmed kohalikku krüptitud faili ja teha käsitsi sünkroonimist pilvega. See tähendab, et ka tasuta versiooni kasutajad saavad oma andmeid kaitsta. Premium sisaldab kõiki Standard-funktsioone ja võimaldab lisaks andmeid varundusfailist importida ja taastada. Standard võimaldab andmeid kaitsta, kuid andmete importimiseks või varundusest taastamiseks on vaja Premiumit.",
+      "items": [
+        "Standard: ekspordi kõik andmed kohalikku krüptitud faili ja tee käsitsi sünkroonimist pilvega.",
+        "Premium: kõik Standard-funktsioonid pluss andmete importimine ja taastamine varundusfailist.",
+        "Tähtis: Standard võimaldab andmeid kaitsta, kuid andmete importimiseks või varundusest taastamiseks on vajalik Premium."
+      ]
     },
-    "s2": {
-      "title": "Failid: import",
-      "content": "<p><strong>Impordi</strong> küsib, mida imporditakse:</p><ul><li><strong>Programmi varukoopia (.tacho)</strong> – andmed teisest telefonist või enne uuesti installimist (Premium). Pärast parooli, kui telefonis on juba andmeid, valik: kattuva aja korral <strong>Prioriteet failile</strong> või <strong>Säilita telefoni andmed</strong>. Varukoopia kaardifailidest lisatakse arhiivi ainult puuduvad.</li><li><strong>Juhikaardi fail (.ddd)</strong> – vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import</a>.</li></ul>"
+    "local": {
+      "title": "Kohalik fail",
+      "text": "Jaotist Kohalik fail kasutatakse varundusfaili loomiseks või sellest andmete taastamiseks."
     },
-    "s3": {
+    "export": {
+      "title": "Eksport",
+      "text": "Eksport salvestab iga seadme andmebaasis hetkel oleva kirje. Enne eksportimist sisesta kaitseparool. Fail krüptitakse selle parooliga. Ilma paroolita ei saa selle sisu lugeda. Hoia parooli turvalises kohas. Eksport sisaldab järgmisi andmeid:",
+      "items": [
+        "sõidumeeriku kirjed, sealhulgas GPS-andmed",
+        "kaardiandmed",
+        "juhi kirjed, sealhulgas juhikaartidelt loetud andmed",
+        "sõiduki kirjed"
+      ]
+    },
+    "import": {
+      "title": "Import",
+      "text": "Importi kasutatakse peamiselt varem loodud eksportfailist andmete taastamiseks.",
+      "steps": [
+        "Vali fail.",
+        "Sisesta selle krüpteerimisparool.",
+        "Vali, kuidas tuleks andmekonfliktid lahendada."
+      ],
+      "conflicts": "Kui olemasolevad andmed kattuvad ajaliselt imporditud andmetega, vali üks järgmistest valikutest:",
+      "options": [
+        "Säilita olemasolevad andmed — olemasolevad andmed säilitatakse ja lisatakse ainult mittekonfliktsed imporditud andmed.",
+        "Imporditud andmetel on prioriteet — konflikti korral säilitatakse imporditud failist pärit andmed."
+      ],
+      "extra": "Kui import on valmis, on andmed rakenduses saadaval. Import saab laadida ka vanemast rakenduse versioonist pärit ekspordi või juhikaardi andmed .DDD failist. .DDD importimine kasutab teistsugust mehhanismi ja on kirjeldatud eraldi artiklis."
+    },
+    "cloud": {
       "title": "Pilv",
-      "content": "<ol><li><strong>Logi sisse Google'iga</strong>.</li><li>Lülita sisse <strong>Sünkroonimine</strong>.</li><li>Määra <strong>krüpteerimisparool</strong> (täpsemad valikud). Ilma paroolita sünkroonimine ei tööta.</li></ol><p>Kõik andmed krüpteeritakse enne saatmist selle parooliga: kirjed, ajad, kohad, kaardid ja ka .ddd kaardifailid (saadetakse üks kord, tuvastatakse sõrmejälje järgi). Serverisse jäävad ainult sünkroonimiseks vajalikud tehnilised andmed (nt saatmisaeg, kirje identifikaator, kustutamismärge, kaardi number andmete sidumiseks).</p>"
+      "text": "Pilve kasutamiseks:",
+      "steps": [
+        "Logi sisse Google'i kontoga.",
+        "Lülita sünkroonimine sisse.",
+        "Määra andmete krüpteerimisparool."
+      ],
+      "encryption": "Krüpteerimisparool on kohustuslik. Ilma selleta sünkroonimine ei tööta. Google'i kaugserverisse saadetud andmed krüpteeritakse selle parooliga; krüpteeritud on andmete tegelik sisu, sealhulgas:",
+      "data": [
+        "kaardid",
+        "tööajad",
+        "asukohad",
+        "kirjed ja muud rakenduse andmed"
+      ],
+      "metadata": "Serverisse jääb ainult sünkroonimiseks vajalik tehniline teave ja metaandmed, näiteks:",
+      "metadataItems": [
+        "saatmise aeg",
+        "kas kirje on kustutatud",
+        "kirje ID kohalikus andmebaasis",
+        "juhikaardi number, mida on muu hulgas vaja andmete õigeks määramiseks .DDD importimisel"
+      ],
+      "password": "Hoia krüpteerimisparool turvalisena. Ilma selleta ei saa krüptitud andmeid lugeda ega taastada."
     },
-    "s4": {
-      "title": "Krüpteerimisparool",
-      "content": "<ul><li>Uus parool tuleb sisestada kaks korda – parooli ei saa taastada.</li><li>Kui pilves on juba teise parooliga krüpteeritud andmed, tuvastab rakendus selle („Pilves on teine parool“) – tuleb sisestada see parool. Uus parool nõuab esmalt pilve varukoopia kustutamist.</li><li>Ilma pilveühenduseta parool ei muutu.</li></ul>"
+    "advanced": {
+      "title": "Pilve täpsemad valikud",
+      "wifiTitle": "Ainult Wi-Fi",
+      "wifi": "Automaatne sünkroonimine saab töötada ainult siis, kui seade on ühendatud Wi-Fi-ga.",
+      "masterTitle": "Peaseade",
+      "master": "Ainult üks seade tuleks märkida Peaseadmeks. Konflikti korral on prioriteet Peaseadme andmetel. Teiste seadmete andmed eemaldatakse ainult konfliktse osa ulatuses. Kõik ajaliselt mittekattuvad andmed säilitatakse.",
+      "warning": "See ei ole klassikaline mitme samaaegselt kasutatava seadme täielik sünkroonimine. Soovitatav töömeetod on nn üleandmine: kasuta üht seadet, sünkrooni see ja alles seejärel kasuta järgmist seadet. Kui kaks seadet sünkroonivad samaaegselt, ei pruugi osa andmeid ühes neist õigesti kajastuda. Andmed ei lähe jäädavalt kaotsi. Sellises olukorras võib olla vaja andmed kaugserverist uuesti laadida.",
+      "frequencyTitle": "Automaatse sünkroonimise sagedus",
+      "frequency": "Vali, kui sageli automaatne sünkroonimine peaks toimuma:",
+      "frequencyItems": [
+        "mitte kunagi — ainult käsitsi sünkroonimine",
+        "iga 10 minuti järel",
+        "iga tunni järel",
+        "iga 6 tunni järel",
+        "iga 12 tunni järel",
+        "üks kord päevas"
+      ],
+      "next": "Järgmine sünkroonimine võimaldab määrata, millal järgmine tsükkel peaks algama."
     },
-    "s5": {
-      "title": "Täpsemad valikud",
-      "content": "<ul><li><strong>Ainult Wi-Fi</strong>.</li><li><strong>Sünkrooni muudatusel</strong> – saatmine kohe pärast kirje lisamist või muutmist.</li><li><strong>Sünkroonimise sagedus</strong> (Premium): puudub (ainult käsitsi), iga 10 minuti järel, iga tund, iga 6 h, iga 12 h, kord päevas.</li><li><strong>Põhiseade</strong> – selle kirjetel on eelis; teise telefoni kirjed, mis kattuvad selle ajaga, lükatakse tagasi.</li></ul>"
+    "status": {
+      "title": "Olek ja käsitsi sünkroonimine",
+      "text": "Jaotises Pilv leiad:",
+      "items": [
+        "Varunduse olek — näitab varunduse või sünkroonimise olekut.",
+        "Sünkrooni kohe — käivitab sünkroonimise koheselt."
+      ]
     },
-    "s6": {
-      "title": "Pilv on varukoopia, mitte töö kahes telefonis korraga",
-      "content": "<p>Automaatne sünkroonimine saadab andmeid. Uuemad andmed pilvest laaditakse alla käsitsi: kuvale sisenemisel ilmub <strong>Andmete allalaadimine</strong> (andmete taastamine – Premium). Kaks telefoni – kordamööda: üks, sünkroonimine, seejärel teine.</p>"
+    "backup": {
+      "title": "Tähtis: sünkroonimine on varundus",
+      "text": "Pilvemehhanism on eelkõige varundus, mitte automaatne kahesuunaline sünkroonimine. Automaatne sünkroonimine saadab andmed serverisse.",
+      "manual": "Kui avad ekraani Varundamine ja sünkroonimine, kontrollib rakendus, kas serveris on uuemaid andmeid. Kui leitakse uuemaid andmeid, ilmub nupp Taasta. Allalaadimine ei toimu automaatselt. Puuduvad, teisest seadmest sünkroonitud andmed laaditakse alla alles pärast seda, kui vajutad selgelt nuppu Taasta."
     },
-    "s7": {
-      "title": "Pilve varukoopia kustutamine",
-      "content": "<p><strong>Kustuta kaughoidla varukoopia</strong> kustutab kõik pilves olevad andmed ja <strong>lülitab sünkroonimise välja</strong>. Telefonis olevad andmed jäävad; sünkroonimise uuesti sisselülitamine saadab need uuesti. Järgmine kustutamine on võimalik pärast rakenduses näidatud aega.</p>"
+    "delete": {
+      "title": "Kustuta kaugvarundus",
+      "text": "Funktsioon Kustuta kaugvarundus võimaldab kaugserverist täielikult eemaldada kõik sünkroonitud andmed.",
+      "items": [
+        "Seda toimingut saab teha maksimaalselt üks kord iga 24 tunni jooksul.",
+        "Kustutamine võib võtta aega; oota, kuni see lõpeb."
+      ],
+      "important": "Kaugvarunduse kustutamine ei kustuta midagi sinu seadmest. Kohalikud andmed jäävad muutumatuks."
     },
-    "s8": {
-      "title": "Mälu ja andmed",
-      "content": "<p>Menüü ⋮ → Mälu ja andmed: andmebaasi suurus, kirjete arv ja kui palju ootab saatmist. Telefonist saab kustutada juba sünkroonitud andmed (jäävad pilve), saatmata andmed või kõik – arhiivi kaardifailid jäävad alles. Enne kustutamist tasub teha varukoopia.</p>"
-    },
-    "s9": {
-      "title": "Pilve ikoon Logis",
-      "content": "<p>Sisselülitatud sünkroonimise korral on Logi kirjetel saatmise oleku ikoon. Kustutatud kirjed on kuni sünkroonimiseni hallid, seejärel kaovad.</p>"
+    "journal": {
+      "title": "Sünkroonimise ikoon logiraamatus",
+      "text": "Pärast sünkroonimise sisselülitamist ilmub logiraamatus pilve ikoon, mis näitab üksikute kirjete sünkroonimise olekut. Enne sünkroonimist kuvatakse kustutamiseks märgitud kirjed halli värviga. Pärast sünkroonimise lõppu kaovad need logiraamatust."
     }
   },
+  "related": {
+    "title": "Seotud teave",
+    "text": ".DDD faili importimist käsitletakse eraldi artiklis."
+  },
   "navigation": {
-    "back": "← Tagasi juhendisse"
+    "back": "<- Tagasi juhendisse"
   },
   "footer": "© TachoMobile 2"
 }

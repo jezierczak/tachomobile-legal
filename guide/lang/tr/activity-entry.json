@@ -3,38 +3,125 @@
     "htmlLang": "tr"
   },
   "page": {
-    "title": "İş başlangıcı ve bitimi, faaliyet değişikliği (GPS modu) - TachoMobile 2",
-    "heading": "İş başlangıcı ve bitimi, faaliyet değişikliği (GPS modu)",
-    "intro": "GPS modunda iş KARTI TAK düğmesiyle başlar, KARTI ÇIKAR ile biter. Faaliyet, mevcut faaliyete dokunularak değiştirilir. Takograf modunda kayıtlar Takograf modu – kayıtlar sayfasında açıklanır."
+    "title": "Çalışmaya başlama ve mevcut etkinlikleri girme - TachoMobile 2",
+    "heading": "Çalışmaya başlama ve mevcut etkinlikleri girme",
+    "intro": "İşe başlarken ve bitirirken TachoMobile 2, vardiyayla ilgili en önemli bilgileri doldurabileceğiniz bir form görüntüler.<br><br>Uygulama verilerin çoğunu otomatik olarak tamamlayabilir ancak girişi kaydetmeden önce her zaman kontrol edip düzeltebilirsiniz."
   },
   "sections": {
-    "s1": {
-      "title": "Kayıt penceresi",
-      "content": "<p>Kayıt, en sık gerekenleri içeren küçük bir pencerede açılır:</p><ul><li><strong>Ülke ve yer</strong> – telefonun konumundan önerilir; yanındaki düğme mevcut konumu alır,</li><li><strong>Araç Kimliği</strong> ve <strong>Kilometre sayacı</strong> (iş başlangıcında ve bitiminde),</li><li><strong>Tarih ve Saat</strong> – varsayılan olarak şimdi; geri alınabilir, örn. iş uygulama açılmadan önce başladıysa,</li><li><strong>Daha fazla</strong> – daha az kullanılanlar: araç ve kilometre sayacı (yukarıda görünmüyorsa), hassas saat düzeltmesi, feribot, notlar,</li><li><strong>Kaydı kaydet</strong> / <strong>İptal</strong>.</li></ul>"
+    "start": {
+      "title": "Başlarken",
+      "intro": "Seçtikten sonra<strong>\"Başlayın / Sürücü kartını takın\"</strong>bir başlangıç ​​​​formu görünecektir.",
+      "initialActivity": {
+        "title": "İlk aktivite",
+        "text": "Güne başlamak için bir aktivite seçin. Varsayılan şudur<strong>İş</strong>, ancak gününüz farklı başlıyorsa farklı bir etkinlik seçebilirsiniz."
+      },
+      "vehicle": {
+        "title": "Kayıt numarası",
+        "text": "Çalışmaya başlayacağınız aracı seçin.<br><br>İlk kullanımdan sonra plaka numarası araç listesinde hatırlanacağından sonraki günlerde tekrar girmenize gerek kalmayacaktır."
+      },
+      "location": {
+        "title": "Başlangıç ​​ülkesi ve şehri",
+        "text": "Ülke ve şehir, telefonun mevcut konumuna göre otomatik olarak belirlenir.<br><br>Veriler hatalıysa girişi kaydetmeden önce düzeltebilirsiniz."
+      },
+      "odometer": {
+        "title": "Sayaç durumu",
+        "text": "Mevcut araç kilometre sayacı okumasını girin.<br><br>Girilen değer daha sonra sonraki aktiviteler için referans noktası olarak kullanılacak ve son kaydedilen duruma göre otomatik olarak tamamlanabilecektir."
+      },
+      "dateTime": {
+        "title": "Başlangıç ​​tarihi ve saati",
+        "text": "Varsayılan olarak geçerli tarih ve saat ayarlıdır.<br><br>Daha önce çalışmaya başladıysanız bunu değiştirebilirsiniz; uygulamayı açmadan birkaç veya bir düzine kadar dakika önce."
+      },
+      "notes": {
+        "title": "Yorumlar",
+        "text": "Buraya başlangıçla ilgili ek bilgiler ekleyebilirsiniz.<br><br>Alan isteğe bağlıdır."
+      }
     },
-    "s2": {
-      "title": "İş başlangıcı",
-      "content": "<p><strong>KARTI TAK</strong> düğmesi, iş başlangıcını kartın takılmasıyla birlikte kaydeder. Pencerede:</p><ul><li><strong>İş başlangıcından sonraki faaliyet</strong> – varsayılan olarak çalışma,</li><li>yer, araç, kilometre sayacı, tarih ve saat,</li><li><strong>Özel Eylemler</strong>: <strong>Ekip Sürüşü</strong> (ekip kuralları: 21 saat mesai / 30 saat pencere) ve <strong>Arızi otobüs hizmeti</strong> (otobüs kuralları).</li></ul><p>Araç, araç listesinde hatırlanır; kilometre sayacı son kayıttan önerilir. Uluslararası taşımacılık mesai özetinde ayarlanır.</p>"
+    "transport": {
+      "title": "⚙️ Aktarımın nasıl gerçekleştirileceğine ilişkin ayarlar",
+      "intro": "İşe başlama formu ayrıca girişlerin nasıl yorumlanacağını ve uygun kuralların nasıl uygulanacağını etkileyen üç seçenek içerir.",
+      "crew": {
+        "title": "Ekip halinde sürüş",
+        "text": "Bu seçeneğin etkinleştirilmesi, tüm vardiyanın ekip işi olarak yorumlanacağı anlamına gelir.<br><br>Bu, ekip sürüşüne ilişkin düzenlemelerden kaynaklanan çalışma süresinin, sürüş süresinin, dinlenme sürelerinin ve diğer sınırların hesaplanması yöntemini etkiler."
+      },
+      "international": {
+        "title": "Uluslararası taşımacılık",
+        "text": "Bu seçeneğin etkinleştirilmesi, uygun uluslararası gönderi kurallarını uygulamanıza olanak tanır.<br><br>Bu, diğer şeylerin yanı sıra, haftalık dinlenme sürelerinin ve sürücünün üsse dönüşünün yorumlanması açısından önemlidir."
+      },
+      "passenger": {
+        "title": "Ara sıra yolcu taşımacılığı",
+        "text": "Ara sıra yolcu taşımacılığı yaparken bu seçenek açılmalıdır; otobüs taşımacılığı.<br><br>Bu, bu tür taşıma için sürüş ve dinlenme sürelerine ilişkin uygun kuralları uygulamanıza olanak tanır."
+      },
+      "warning": {
+        "title": "Önemli",
+        "text": "Bu seçenekler, gerçekleştirilen taşımanın gerçek niteliğine uygun olmalıdır. Uyumluluk modülünün verileri nasıl yorumladığını etkilerler."
+      },
+      "actions": {
+        "title": "✅ Onayla/İptal",
+        "text": "<strong>Onaylamak</strong>işin başlangıcını kaydeder.<br><br><strong>İptal etmek</strong>değişiklikleri kaydetmeden formu kapatır."
+      }
     },
-    "s3": {
-      "title": "İş bitimi",
-      "content": "<p><strong>KARTI ÇIKAR</strong> düğmesi <strong>İş bitimi</strong> penceresini açar: yer, araç, kilometre sayacı, tarih ve saat. Kaydetmek mesaiyi bitirir ve kartı çıkarır; bu andan itibaren dinlenme sayılır ve faaliyete dokunmak <a href=\"../rest-options/\">Dinlenme hedeflerini</a> açar.</p>"
+    "finish": {
+      "title": "İşin tamamlanması",
+      "intro": "Seçtikten sonra<strong>\"Kartı Kaldır/İşi Sonlandır\"</strong>bir iş tamamlama formu görünecektir.<br><br>Çalışması başlangıç ​​formuna benzer.",
+      "vehicle": {
+        "title": "Araç",
+        "text": "Kayıt numarası, başlatılan değişikliğe göre otomatik olarak tamamlanacaktır."
+      },
+      "location": {
+        "title": "Ülke ve şehir",
+        "text": "Veriler mevcut konumunuza göre otomatik olarak tamamlanır.<br><br>Gerekirse bunları düzeltebilirsiniz."
+      },
+      "odometer": {
+        "title": "Sayaç durumu",
+        "text": "Uygulama bilinen son sayaç okumasını kullanır. Kaydetmeden önce kontrol edip düzeltebilirsiniz."
+      },
+      "dateTime": {
+        "title": "Bitiş tarihi ve saati",
+        "text": "Varsayılan olarak geçerli tarih ve saat ayarlıdır.<br><br>Fiili çalışma daha önce bittiyse veya kaydı düzeltmek istiyorsanız bunu değiştirebilirsiniz."
+      },
+      "notes": {
+        "title": "Yorumlar",
+        "text": "İşin tamamlanmasıyla ilgili ek bilgi için isteğe bağlı alan."
+      },
+      "actions": {
+        "title": "✅ Onayla/İptal",
+        "text": "<strong>Onaylamak</strong>değişikliği sonlandırır ve verileri kaydeder.<br><br><strong>İptal etmek</strong>değişiklikleri kaydetmeden formu kapatır.<br><br>Bittiğinde TachoMobile 2 de çalışmaya başlar<strong>dinlenme tahakkuku</strong>. Bu noktada belirleyebilir veya kontrol edebilirsiniz.<strong>dinlenmenin amacı</strong>, bu özelliği kullanırsanız."
+      }
     },
-    "s4": {
-      "title": "Faaliyet değişikliği",
-      "content": "<p>Mevcut faaliyete dokunmak <strong>Aktivite Seç</strong> penceresini açar:</p><ul><li><strong>Sürüş</strong>, <strong>Çalışma</strong>, <strong>Hazır Bulunma</strong>, <strong>Dinlenme</strong>,</li><li><strong>Özel Eylemler</strong>: Feribot/trene biniş, Kapsam dışı – başlangıç, Yükleme, Boşaltma.</li></ul><p><strong>Hızlı onay</strong> (penceredeki anahtar) seçilen faaliyeti mevcut saatle hemen kaydeder. Kapalıyken ayrıntıları kontrol etmek için kayıt penceresini açar.</p>"
+    "quickChange": {
+      "title": "Hızlı aktivite değişimi",
+      "intro": "Çalışırken her seferinde formun tamamını açmanıza gerek yok.<br><br>Ana ekranda, bir sonraki etkinliği hızlı bir şekilde seçmek için mevcut etkinliğinize dokunabilirsiniz.",
+      "available": {
+        "title": "Mevcut aktiviteler",
+        "items": [
+          "🚗 Sürüş",
+          "İş",
+          "⏱️ Kullanılabilirlik",
+          "Dinlenmek"
+        ]
+      },
+      "special": {
+        "title": "Özel girişler",
+        "items": [
+          "⛴️ Feribota giriş / Feribottan çıkış",
+          "Yükleme / Boşaltma"
+        ]
+      },
+      "quickSave": {
+        "title": "⚡ Hızlı kaydetme",
+        "text": "Etkinleştirilmişse<strong>hızlı kaydet</strong>, seçilen aktivite hemen kaydedilecektir.<br><br>Hızlı kaydetme kapalıysa, bir aktiviteyi seçtikten sonra girişin ayrıntılarını kontrol edebileceğiniz veya tamamlayabileceğiniz bir form görünecektir.",
+        "fields": "Form aynı temel bilgileri içerir:",
+        "summary": "<strong>araç → ülke → şehir → kilometre sayacı → tarih ve saat → yorumlar</strong><br><br>Bu sayede hem aktivitenizi hızlı bir şekilde değiştirebilir hem de başlama anını ve yerini kesin olarak belirleyebilirsiniz."
+      }
     },
-    "s5": {
-      "title": "Kapsam dışı (OUT)",
-      "content": "<p>OUT bir durumdur: „Kapsam dışı – başlangıç“tan „Kapsam dışı – bitiş“e kadar. İş başında bu süredeki sürüş başka iş olarak sayılır; iş bitiminden sonra süre sayılmaz ve dinlenmeyi keser.</p>"
-    },
-    "s6": {
-      "title": "Bilmekte fayda var",
-      "content": "<p>Uygulama zaten bilinen verileri (araç, kilometre sayacı, yer) doldurur, ancak her şey kaydetmeden önce veya daha sonra Günlükte düzeltilebilir.</p>"
+    "important": {
+      "title": "Bilmeye değer",
+      "text1": "TachoMobile 2, önceki kayıtlardan zaten bilinen verileri otomatik olarak tamamlamaya çalışır. Ancak bu onları geliştiremeyeceğiniz anlamına gelmez.",
+      "text2": "<strong>Kayıt gerçeğe uygun değilse, verileri kontrol edin ve onaylanmadan önce düzeltin.</strong>"
     }
   },
   "navigation": {
-    "back": "← Rehber'e geri dön"
+    "back": "← Kılavuza geri dön"
   },
   "footer": "© TachoMobile 2"
 }

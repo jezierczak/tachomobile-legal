@@ -3,34 +3,63 @@
     "htmlLang": "tr"
   },
   "page": {
-    "title": "İzinler ve Uygulama Durumu - TachoMobile 2",
-    "heading": "İzinler ve Uygulama Durumu",
-    "intro": "İzinlerin ve telefon ayarlarının durumu: ⋮ menüsü → Uygulama Durumu. Her öğenin bir durumu vardır (TAMAM / EKSİK / SINIRLI / KAPALI); DÜZELT doğru telefon ayarlarını açar."
+    "title": "İzinler ve Uygulama Durumu",
+    "heading": "İzinler ve Uygulama Durumu"
+  },
+  "intro": {
+    "1": "TachoMobile, sürüşü otomatik olarak algılamak için telefonun GPS'ini ve Google Activity Recognition'ı kullanır.",
+    "2": "GPS aracın hareketini, hızını ve rotasını belirlemeyi sağlarken faaliyet algılama, telefonun aracın içinde mi yoksa dışında mı olduğunu belirlemeye yardımcı olur. Bu sayede uygulama GPS örnekleme sıklığını mevcut koşullara göre de ayarlayabilir.",
+    "3": "İzlemenin TachoMobile ekranda görüntülenmiyorken de düzgün çalışması için uygun izinler ve telefon ayarları gereklidir."
   },
   "sections": {
-    "s1": {
-      "title": "İzinler",
-      "content": "<ul><li><strong>Hassas Konum</strong> – sürüşün hızı ve mesafesi (GPS), takograf modunda kaydın yeri.</li><li><strong>Arka Plan Konumu</strong> – uygulama kapalıyken sürüş algılama. GPS modunda gereklidir („Her zaman izin ver“ seçeneği).</li><li><strong>Aktivite Tanıma</strong> – GPS açılmadan önce aracın hareketini tanır ve pil tasarrufu sağlar.</li><li><strong>Yakındaki cihazlar (Bluetooth)</strong> – takografla bağlantı için gereklidir. GPS modunda isteğe bağlı: aracı Bluetooth sesinden tanır, böylece duruş sürüşü bitirmez.</li><li><strong>Bildirimler</strong> – limitler, ihlaller, kayıt durumu ve takograf soruları.</li></ul>"
+    "status": {
+      "title": "Uygulama Durumu",
+      "text1": "Gerekli tüm izinlerin ve ayarların durumunu uygulama içinde kontrol edebilirsiniz:",
+      "text2": "Uygulama Durumu bölümünde şu öğeler bulunur:",
+      "items": [
+        "Kesin konum",
+        "Arka planda konum",
+        "Faaliyet algılama",
+        "Bildirimler",
+        "Pil optimizasyonu",
+        "GPS sinyali"
+      ]
     },
-    "s2": {
-      "title": "Pil",
-      "content": "<p><strong>Pil Optimizasyonu</strong> – kısıtlama varsa sistem arka plandaki kaydı (GPS ve takograf) durdurabilir. Bazı telefonlarda uygulamanın pil modunu da „Kısıtlamasız“ olarak ayarlamak gerekir. Bazı üreticilerin telefonlarında uygulama ek ipuçları gösterir.</p>"
+    "location": {
+      "title": "Kesin Konum",
+      "text": "TachoMobile, aracın hızını ve rotasını belirlemek ve GPS izlemenin düzgün çalışmasını sağlamak için kesin konumu kullanır."
     },
-    "s3": {
-      "title": "GPS sinyali",
-      "content": "<p>Sinyal kalitesi: mükemmel, iyi, zayıf, çok zayıf. Takograf modunda GPS kayıt için kullanılmaz – „KULLANILMIYOR“ durumu o zaman doğrudur.</p>"
+    "backgroundLocation": {
+      "title": "Arka Planda Konum",
+      "text1": "Arka planda konum, TachoMobile arka planda çalışırken uygulamanın GPS izlemeye devam etmesini sağlar.",
+      "text2": "Bu izin olmadan uygulama ana ekranda değilken izleme durabilir."
     },
-    "s4": {
-      "title": "Hangi modda ne gerekir",
-      "content": "<ul><li><strong>GPS:</strong> hassas konum, arka plan konumu, aktivite tanıma, bildirimler, pil optimizasyonu olmadan; Bluetooth isteğe bağlı.</li><li><strong>Takograf:</strong> Yakındaki cihazlar (Bluetooth), bildirimler, pil optimizasyonu olmadan; uygulama kullanılırken konum (kaydın ülkesini önerir), arka planda – yalnızca rota haritası için.</li></ul>"
+    "activityRecognition": {
+      "title": "Faaliyet Algılama",
+      "text1": "TachoMobile, telefonun aracın içinde mi yoksa dışında mı olduğunu belirlemek için Google Activity Recognition'ı kullanır.",
+      "text2": "Bu bilgi, uygulamanın GPS örnekleme sıklığını uygun şekilde ayarlamasına yardımcı olur."
     },
-    "s5": {
-      "title": "Bir şey çalışmadığında",
-      "content": "<p>Uygulama Durumu her eksik öğeyi gösterir. Öğeye dokunmak (DÜZELT) telefon ayarlarına götürür. Uygulama Durumu ekranından tanılama raporu da gönderilebilir.</p>"
+    "notifications": {
+      "title": "Bildirimler",
+      "text": "Bildirimler, arka planda çalışan konum hizmetinin düzgün çalışması için gereklidir."
+    },
+    "battery": {
+      "title": "Pil Optimizasyonu",
+      "text1": "Bazı cihazlar pil tasarrufu amacıyla arka plandaki uygulamaları kısıtlayabilir. Bu durum GPS'in çalışmasını sınırlayabilir veya durdurabilir ve bunun sonucunda izleme kaybolabilir.",
+      "text2": "Bu nedenle TachoMobile'ın pil optimizasyonu tarafından kısıtlanmadığından emin olun."
+    },
+    "gps": {
+      "title": "GPS Sinyali",
+      "text": "GPS sinyali durumu, telefonun o anda doğru konum verilerini alıp almadığını hızlıca kontrol etmenizi sağlar."
+    },
+    "troubleshooting": {
+      "title": "⚠️ Bir şey çalışmıyorsa ne yapmalı?",
+      "text1": "Gerekli ayarlardan herhangi biri doğru yapılandırılmamışsa Uygulama Durumu ilgili durumu gösterir.",
+      "text2": "Öğeye dokunduğunuzda gerekli ayarı kontrol edebileceğiniz veya değiştirebileceğiniz uygun telefon ayarlarına yönlendirilirsiniz."
     }
   },
   "navigation": {
-    "back": "← Rehber'e geri dön"
+    "back": "← Ana sayfaya dön"
   },
   "footer": "© TachoMobile 2"
 }

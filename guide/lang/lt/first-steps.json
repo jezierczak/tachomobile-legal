@@ -1,48 +1,74 @@
 {
-  "meta": {
-    "htmlLang": "lt"
-  },
-  "page": {
-    "title": "Pirmieji žingsniai - TachoMobile 2",
-    "heading": "Pirmieji žingsniai",
-    "intro": "Pirmą kartą paleidus, vedlys klausia, iš kur registruoti veiklą ir kas vairuoja, ir prašo tik pasirinktam būdui reikalingų leidimų."
-  },
-  "sections": {
-    "s1": {
-      "title": "1. Iš kur registruoti veiklą?",
-      "content": "<p>Galima rinktis iš dviejų registravimo režimų arba tik kortelės analizės:</p><ul><li><strong>GPS</strong> – telefonas pats aptinka vairavimą. Bet kuri transporto priemonė, be papildomos įrangos.</li><li><strong>Tachografas (Bluetooth)</strong> – veikla tiesiai iš tachografo, nuotoliniai įrašai ir kortelės atsisiuntimas. Išmanusis tachografas su Bluetooth, išbandyta su VDO DTCO 4.1.</li><li><strong>Tik vairuotojo kortelė</strong> – iš kortelės arba .ddd failo nuskaitytų duomenų analizė, be registravimo.</li></ul><p>Režimą galima bet kada pakeisti pagrindinio ekrano mygtuku <strong>Režimas</strong>.</p>"
-    },
-    "s2": {
-      "title": "2. Kas vairuoja?",
-      "content": "<p>GPS įrašai priklauso pasirinktam vairuotojui (vardas ir pavardė, kortelės numeris neprivalomas). Vairuotoją galima pridėti vėliau arba kartu su pirmuoju kortelės nuskaitymu – tada jis pridedamas pats. Tachografo režimu vairuotoją nurodo kortelė tachografe.</p>"
-    },
-    "s3": {
-      "title": "3. Leidimai",
-      "content": "<p>Vedlys prašo tik to, ko reikia pasirinktam režimui, ir paaiškina kiekvieną leidimą. GPS režimu svarbiausia yra <strong>vietovė visada</strong> – sistemos puslapyje reikia pasirinkti „Leisti visada“, kitaip vairavimas neregistruojamas, kai programėlė veikia fone. Išsamiau: <a href=\"../permissions/\">Leidimai ir programėlės būsena</a>.</p>"
-    },
-    "s4": {
-      "title": "4. Paruošta – kas toliau",
-      "content": "<ul><li><strong>GPS:</strong> vairavimo aptikimas įjungtas. Darbą pradeda pagrindinio ekrano mygtukas <strong>ĮDĖTI KORTELĘ</strong>, baigia <strong>IŠIMTI KORTELĘ</strong>. Vairavimas ir sustojimai registruojami patys.</li><li><strong>Tachografas:</strong> kitas žingsnis – susiejimas; transporto priemonė stovi, degimas įjungtas. Žr. <a href=\"../tachograph-pairing/\">Tachografo režimas – susiejimas</a>.</li><li><strong>Tik kortelė:</strong> kortelės nuskaitymas USB skaitytuvu arba .ddd failo importas. Žr. <a href=\"../import-ddd/\">Vairuotojo kortelė: nuskaitymas ir importas</a>.</li></ul>"
-    },
-    "s5": {
-      "title": "Patarimas",
-      "content": "<p>Telefonas, prijungtas prie kroviklio kabinoje: GPS ir Bluetooth veikia visą dieną, o programėlė geriau atpažįsta transporto priemonę ir degimo išjungimą.</p>"
-    },
-    "s6": {
-      "title": "Kasdien",
-      "content": "<ul><li>Darbo pradžia ir pabaiga – pagrindinio ekrano mygtuku (tachografo režimu programėlė po prisijungimo klausia pati).</li><li>Taisytini įrašai – palieskite dabartinę veiklą arba atidarykite Žurnalą.</li><li>Limitai, pertraukos ir poilsis – skaičiuojami tiesiogiai pagrindiniame ekrane; išsamiau ekranuose Atitiktis ir Analizė.</li></ul>"
-    },
-    "s7": {
-      "title": "Nemokama versija ir Premium",
-      "content": "<p>Nemokama versija naudoja tą patį skaičiavimo variklį kaip Premium: vairavimo aptikimas, tachografo režimas ir pagrindiniai skaitikliai veikia vienodai. Premium (ir bandomasis laikotarpis) prideda, be kita ko, nuotolinius įrašus į tachografą, kortelių atsisiuntimų importą, visą istoriją ir analizes, ataskaitas bei įspėjimus apie artėjančius limitus.</p>"
-    },
-    "s8": {
-      "title": "Svarbi informacija",
-      "content": "<p>TachoMobile 2 padeda vairuotojo darbui. Jis nepakeičia tachografo ir teisės aktais reikalaujamų įrenginių. GPS režimu veiklą atpažįsta telefonas ir jis gali suklysti (GPS signalas, Android apribojimai). Įrašus reikia tikrinti; esant neatitikimui galioja tachografo įrašai ir teisės aktai.</p>"
-    }
-  },
-  "navigation": {
-    "back": "← Atgal į vadovą"
-  },
-  "footer": "© TachoMobile 2"
+    "meta":  {
+                 "htmlLang":  "lt"
+             },
+    "page":  {
+                 "title":  "Kaip veikia „TachoMobile 2“?",
+                 "heading":  "📖 Kaip veikia „TachoMobile 2“?"
+             },
+    "intro":  {
+                  "1":  "„TachoMobile 2“ – tai išmanus vairuotojo pagalbininkas, padedantis stebėti vairavimo laiką, pertraukas, poilsio laikotarpius ir teisės aktų reikalavimų laikymąsi.",
+                  "2":  "Programa veikia panašiai kaip tachografas – ji automatiškai atpažįsta vairuotojo veiklą pagal GPS duomenis ir elektroniniu būdu registruoja darbo dieną."
+              },
+    "sections":  {
+                     "start":  {
+                                   "title":  "🚀 1. Pirmieji žingsniai",
+                                   "text1":  "Suteikite visus reikiamus leidimus ir patikrinkite ekraną \u003cb\u003eProgramos būsena\u003c/b\u003e.",
+                                   "text2":  "Tada pasirinkite \u003cb\u003ePradėti darbą / Įdėti vairuotojo kortelę\u003c/b\u003e. Nuo šio momento programa automatiškai veiks fone.",
+                                   "tip":  {
+                                               "title":  "💡 Patarimas",
+                                               "text":  "Dirbant rekomenduojama prijungti telefoną prie įkroviklio. Nuolatinis GPS naudojimas didina akumuliatoriaus energijos sąnaudas."
+                                           }
+                               },
+                     "detection":  {
+                                       "title":  "🚚 2. Automatinis vairavimo aptikimas",
+                                       "text1":  "„TachoMobile“ automatiškai nustato vairavimo pradžią ir pabaigą bei atitinkamai pakeičia vairuotojo veiklą.",
+                                       "text2":  "Algoritmas analizuoja GPS duomenis ir įrenginio veikimą, kad kuo tiksliau atpažintų vairavimą."
+                                   },
+                     "breaks":  {
+                                    "title":  "☕ 3. Pertraukos",
+                                    "text1":  "Ilgesnių pertraukų metu rekomenduojama išjungti vairavimo aptikimo funkciją.",
+                                    "text2":  "Taip išvengsite atsitiktinių įrašų, kuriuos gali sukelti vaikščiojimas, judėjimas už transporto priemonės ribų arba laikinas GPS signalo praradimas.",
+                                    "text3":  "Tačiau tai nėra privaloma – programa naudoja algoritmus, kurie sumažina klaidingų aptikimų skaičių."
+                                },
+                     "edit":  {
+                                  "title":  "✏️ 4. Veiklų redagavimas",
+                                  "text1":  "Kiekvieną įrašą galima redaguoti, ištrinti arba pakeisti jo tipą. Jei veikla buvo atpažinta neteisingai, ją galima lengvai pataisyti rankiniu būdu.",
+                                  "text2":  ""
+                              },
+                     "finish":  {
+                                    "title":  "🏁 5. Darbo pabaiga",
+                                    "text1":  "Baigę darbo dieną pasirinkite \u003cb\u003eIšimti kortelę / Baigti darbą\u003c/b\u003e. Programa sustabdys GPS stebėjimą, kad sumažintų energijos sąnaudas.",
+                                    "text2":  ""
+                                },
+                     "premium":  {
+                                     "title":  "📊 6. Analizė ir Premium funkcijos",
+                                     "text1":  "Remdamasi surinktais duomenimis, programa analizuoja vairavimo laiką, pertraukas, poilsio laikotarpius, limitus ir galimus pažeidimus.",
+                                     "items":  [
+
+                                               ],
+                                     "free":  "\u003cb\u003eNemokama versija\u003c/b\u003e naudoja tą patį skaičiavimo variklį kaip ir Premium. Automatinis vairavimo aptikimas ir pagrindinis stebėjimas veikia identiškai.",
+                                     "premium":  "\u003cb\u003ePremium\u003c/b\u003e ir \u003cb\u003ebandomasis laikotarpis\u003c/b\u003e atrakina visas pažangias funkcijas, įskaitant išsamią analizę, visą istoriją, statistiką, ataskaitas bei įspėjimus apie artėjančius limitus ir galimus pažeidimus."
+                                 },
+                     "done":  {
+                                  "title":  "✅ Viskas!",
+                                  "automatic":  "Kasdien vairuotojui tereikia:",
+                                  "daily":  "Visa kita atliks „TachoMobile 2“.",
+                                  "items":  {
+                                                "1":  "Pradėti darbą.",
+                                                "2":  "Baigti darbą dienos pabaigoje."
+                                            },
+                                  "text":  "Visa kita atliks „TachoMobile 2“."
+                              },
+                     "warning":  {
+                                     "title":  "⚠️ Svarbi informacija",
+                                     "text1":  "\u003cb\u003e„TachoMobile 2“ yra pagalbinė priemonė vairuotojui.\u003c/b\u003e Ji nepakeičia tachografo ar kitų teisės aktuose numatytų privalomų įrenginių.",
+                                     "text2":  "Programa naudoja GPS duomenis ir savo veiklos atpažinimo algoritmus. Nepaisant nuolatinio tobulinimo, kartais veikla gali būti atpažinta neteisingai dėl GPS signalo apribojimų, „Android“ sistemos ar konkretaus įrenginio ypatumų.",
+                                     "text3":  "Vairuotojas visada turėtų patikrinti užregistruotus duomenis. Jei atsiranda neatitikimų, pirmenybė teikiama tachografo įrašams ir galiojantiems teisės aktams."
+                                 }
+                 },
+    "navigation":  {
+                       "back":  "← Grįžti į pagrindinį puslapį"
+                   },
+    "footer":  "© TachoMobile 2"
 }

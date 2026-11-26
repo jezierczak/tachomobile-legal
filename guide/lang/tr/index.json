@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Günlük",
+      "title": "Günlük ekranı",
       "description": "Etkinlik kayıtlarınızı kronolojik geçmişte görüntüleyin ve yönetin.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Dinlenme hedefleri",
+      "title": "Dinlenme seçenekleri",
       "description": "İş dışında olduğunuzda günlük ve haftalık dinlenme hedeflerini görüntülemeyi ve yönetmeyi öğrenin.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "İş başlangıcı ve bitimi, faaliyet değişikliği (GPS modu)",
+      "title": "Çalışmaya başlama ve mevcut etkinlikleri girme",
       "description": "Çalışmayı nasıl başlatıp bitireceğinizi ve sürücü aktivitelerini hızlıca gireceğinizi öğrenin.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Sürüş algılama (GPS modu)",
+      "title": "Sürüş algılama",
       "description": "Otomatik sürüş algılamanın nasıl çalıştığını ve ihtiyaçlarınıza göre nasıl ayarlanacağını öğrenin.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Ana ekran",
       "description": "TachoMobile 2 ana ekranında bulunan öğeleri, bilgileri ve işlemleri öğrenin.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Sürücü kartı: okuma ve içe aktarma (.ddd)",
-      "description": "USB okuyucuyla veya takograf üzerinden kart okuma, .ddd dosyalarını içe aktarma, okuma arşivi, sürücüler.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Takograf modu (Bluetooth)",
-      "description": "Takografa Bluetooth ile bağlantı: eşleştirme, günlük çalışma, uzaktan kayıtlar ve onaylar, bekleyen kayıtlar, kart indirme.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Kart verilerini içe aktarma (.ddd)", "description": "Gerçek sürücü kartı verilerini içe aktarın.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Ana sayfaya dön",

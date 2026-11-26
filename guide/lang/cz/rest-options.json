@@ -3,14 +3,14 @@
     "htmlLang": "cz"
   },
   "page": {
-    "title": "List cílů odpočinku - TachoMobile 2",
-    "heading": "List cílů odpočinku",
-    "intro": "List cílů odpočinku se zobrazí, když jste <strong>mimo práci</strong> a vaše aktuální/hlavní aktivita je <strong>Odpočinek</strong>. Umožňuje vám zobrazit dostupné cíle odpočinku a spravovat, jak jsou využívány."
+    "title": "List možností odpočinku - TachoMobile 2",
+    "heading": "List možností odpočinku",
+    "intro": "List možností odpočinku se zobrazí, když jste <strong>mimo práci</strong> a vaše aktuální/hlavní aktivita je <strong>Odpočinek</strong>. Umožňuje vám zobrazit dostupné cíle odpočinku a spravovat, jak jsou využívány."
   },
   "sections": {
     "when": {
       "title": "Když se list otevře",
-      "text": "List je k dispozici pouze tehdy, když jste mimo službu. V této situaci se klepnutím na aktuální odpočinkovou aktivitu neotevře normální okno Přidat aktivitu. Místo toho otevře list cílů odpočinku."
+      "text": "List je k dispozici pouze tehdy, když nemáte práci. V této situaci se klepnutím na aktuální odpočinkovou aktivitu neotevře normální okno Přidat aktivitu. Místo toho otevře list možností odpočinku."
     },
     "contents": {
       "title": "Co ukazuje list",

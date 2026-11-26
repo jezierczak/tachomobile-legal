@@ -3,47 +3,109 @@
     "htmlLang": "et"
   },
   "page": {
-    "title": "Juhikaart: lugemine ja import (.ddd) - TachoMobile 2",
-    "heading": "Juhikaart: lugemine ja import (.ddd)",
-    "intro": "Juhikaardi andmed jõuavad rakendusse .ddd failina: USB-kaardilugejast, sõidumeeriku kaudu (Bluetooth) või teise programmiga tehtud failist."
+    "title": "Juhikaardi andmete importimine .ddd failist - TachoMobile 2",
+    "heading": "Juhikaardi andmete importimine .ddd failist",
+    "intro": "TachoMobile saab importida tegelikke andmeid digitaalselt juhikaardilt, mis on salvestatud .ddd failina."
   },
   "sections": {
-    "s1": {
-      "title": "Kolm teed",
-      "content": "<ul><li><strong>Kaardilugeja (USB)</strong> – menüü ⋮ → Loe kaarti (USB). Lugeja OTG-adapteri kaudu, kaart lugejas, <strong>Loe kaarti</strong>.</li><li><strong>Sõidumeeriku kaudu (Bluetooth)</strong> – Sõidumeerik → Kaardi allalaadimine → Alusta lugemist (umbes 4 min). Vt <a href=\"../tachograph-card-download/\">kaardi allalaadimine sõidumeeriku kaudu</a>.</li><li><strong>.ddd fail</strong> – menüü ⋮ → Varundamine ja sünroonimine → Failid → Impordi → <strong>Juhikaardi fail (.ddd)</strong>.</li></ul><p>Avakuval on samad teed kaardi päises nupu <strong>Laadi alla värsked andmed</strong> all.</p>"
+    "limit": {
+      "title": "Kaarti loeb teine seade",
+      "text": "Selles etapis ei loe TachoMobile juhikaarti otse. Laadi kaart esmalt alla teise seadme, lugeja või juhikaardi lugemist toetava programmiga. TachoMobile saab valmis .ddd faili ja impordib sinna salvestatud andmed."
     },
-    "s2": {
-      "title": "Toetatud lugejad (USB-C OTG)",
-      "content": "<p>Kõige paremini testitud:</p><ul><li>Alcor Micro AU9540 (ja lugejad, mis esitlevad end kui AU9540, nt Zoweetek),</li><li>Rocketek ja selle perekonna sarnased lugejad,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG ühilduvus sõltub ka telefonist. Kui lugemine ebaõnnestub, annab rakendus toe aadressi – tasub märkida lugeja mudel.</p>"
+    "readers": {
+      "title": "Toetatud kaardilugejad (USB-C OTG)",
+      "text": "Kaardi lugemine USB-C OTG lugeja kaudu on eksperimentaalne funktsioon, mida alles arendatakse. Praegu on kõige paremini testitud:",
+      "items": [
+        "Alcor Micro AU9540 (samuti lugejad, mis tuvastavad end AU9540-na, nt Zoweetek)",
+        "Rocketek ja teised sama kiibikomplekti perekonna lugejad",
+        "mTacho CR318C / CSCR3"
+      ],
+      "warning": "Isegi toetatud lugejad ei pruugi igas telefonis töötada — USB OTG ühilduvus sõltub konkreetsest seadme mudelist. Kui sinu lugejat selles loendis ei ole, ei pruugi funktsioon veel korrektselt töötada — vahepeal soovitame importida teisel viisil alla laaditud .ddd faili."
     },
-    "s3": {
-      "title": "Allalaadimise märge kaardil",
-      "content": "<p>Pärast lugejaga lugemist küsib rakendus: <strong>Märkida kaart allalaadituks?</strong> Märge kirjutab kaardile kuupäeva ja kellaaja ametliku allalaadimise kirjena (õigusaktidega nõutud, tagasivõetamatu). Ilma märketa allalaadimise kuupäev rakenduses ei muutu. Järgmise allalaadimise tähtaeg (iga 28 päeva järel) on näha juhi lehel.</p>"
+    "import": {
+      "title": "Kuidas .ddd faili importida",
+      "text": "Eraldi nuppu „Impordi DDD” ei ole. Kasuta tavalist kohaliku faili importimise rada:",
+      "steps": [
+        "Menüü → Varundamine ja sünkroonimine → Kohalik (fail) → Import",
+        "Vali fail.",
+        "Kui valitud failil on .ddd vorming, tuvastab TachoMobile selle automaatselt juhikaardi andmetena ja töötleb seda DDD-andmetena."
+      ],
+      "extra": "Import tehakse failist, mille valid."
     },
-    "s4": {
-      "title": "Lugemiste arhiiv ja import",
-      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> (.ddd fail salvestamiseks või eksportimiseks, ka ZIP-ina).</p><ul><li><strong>Premium:</strong> lugemise kirjed jõuavad rakendusse kohe.</li><li><strong>Tasuta versioon:</strong> fail jääb arhiivi; kirjete import nõuab Premiumi. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (Impordi uuesti). Sama fail ei satu arhiivi kaks korda.</p>"
+    "safety": {
+      "title": "GPS-andmeid ei kirjutata üle",
+      "text": ".ddd faili importimine ei kirjuta üle ega eemalda telefoni salvestatud GPS-andmeid. GPS-andmed ja juhikaardi andmed on salvestatud eraldi andmeallikatena, nii et kaardi andmeid saab turvaliselt importida ilma varasemaid GPS-andmeid kaotamata."
     },
-    "s5": {
-      "title": "Juhid",
-      "content": "<p>Kaardi lugemine lisab juhi ise (kaardi number, nimi). Menüü ⋮ → <strong>Juhid</strong> näitab loendit, puudutus – juhi lehte:</p><ul><li>kaart (kehtivus, number), tähtajad (kaardi allalaadimine iga 28 päeva järel),</li><li>andmed rakenduses allikate kaupa (kaart, sõidumeerik, GPS, käsitsi) – <strong>Sirvi</strong>, <strong>Analüüs</strong>,</li><li>selle kaardi .ddd lugemised, kaardile salvestatud sündmused ja kontrollid,</li><li>„Määra GPS-juhiks“ – GPS-kirjed kuuluvad sellele juhile.</li></ul>"
+    "identify": {
+      "title": "Juhikaardi automaatne tuvastamine",
+      "text": "Iga .ddd fail sisaldab teavet, mis tuvastab juhikaardi, sealhulgas kaardi numbri ning juhi ees- ja perekonnanime.",
+      "items": [
+        "Kui kaarti ei ole varem imporditud, loob TachoMobile jaotisesse Juhikaardid uue kirje.",
+        "Kaardi number ja juhi nimi salvestatakse.",
+        "Faili andmed määratakse sellele kaardile."
+      ],
+      "extra": "Juhikaardi sees saad vaadata ka sellega seotud andmeid ja tehnilisi sündmusi."
     },
-    "s6": {
-      "title": "Järgmised lugemised",
-      "content": "<p>Sama kaardi järgmine lugemine täiendab ja laiendab andmeid – uuema või vanema perioodiga. Kaardi kirjed, mida uus lugemine hõlmatud ajal enam ei sisalda, kustutatakse, nii et rakendus näitab, mis kaardil praegu on. Lugemised iga 28 päeva järel moodustavad katkematu ajaloo.</p>"
+    "many": {
+      "title": "Andmed mitmelt juhikaardilt",
+      "text": "Üks TachoMobile'i paigaldus saab salvestada andmeid paljudelt juhikaartidelt.",
+      "items": [
+        "Teise kaardi importimine ei kirjuta üle GPS-andmeid.",
+        "See ei kirjuta üle eelmise kaardi andmeid.",
+        "TachoMobile loob või uuendab vastava juhikaardi jaoks eraldi andmekogumi."
+      ]
     },
-    "s7": {
-      "title": "Kaardi andmete sirvimine",
-      "content": "<p>Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); salvestus jätkub taustal. <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde. Režiim <strong>GPS + kaart</strong> ühendab kaardi GPS-iga: kus on kaardi andmed, kehtib kaart, ülejäänud ajal GPS. Kaardi andmed ei kirjuta GPS-andmeid üle – need on eraldi allikad.</p>"
+    "repeat": {
+      "title": "Sama kaardi uuesti importimine",
+      "text": "Kui impordid sama kaardi jaoks teise .ddd faili, uuendab ja laiendab TachoMobile olemasolevaid andmeid. Ajalugu saab laiendada nii uuema kui ka vanema perioodiga. Andmeid saad alla laadida iga 28 päeva järel ja importida üksteise järel faile; ajalugu muutub järk-järgult kaardi pidevaks ajateljeks. Sul ei ole vaja iga kord kogu ajalugu importida."
     },
-    "s8": {
-      "title": "Analüüs",
-      "content": "<p>Kaardi andmeid arvutab sama mootor nagu GPS-i ja sõidumeeriku omi: sõit, töö, pausid, puhkused, nädalad ja rikkumised. Kaardil võib olla teadmata perioode „?“ – rakendus näitab neid puhkusena ?-ga; seade otsustab, kas seda arvestatakse.</p>"
+    "source": {
+      "title": "Andmeallika valimine",
+      "intro": "Pärast kaardiandmete importimist ilmub peamise pealkirjariba alla täiendav allikamenüü, kui saadaval on nii GPS- kui ka kaardiandmed. Sellel on täpselt kolm valikut: „Ainult GPS”, „GPS + kaart” ja „Ainult kaart”."
     },
-    "s9": {
-      "title": "Juhi andmete kustutamine",
-      "content": "<p>Juhid → juhi leht → <strong>Kustuta kaardi kirjed</strong>. Juht ja salvestatud .ddd lugemised jäävad, kaardi saab uuesti importida. Juhi kustutamisel saab kustutada ka .ddd lugemised – need on dokumendid, mida õigusaktid nõuavad säilitada, seega tasub need enne eksportida. Andmete kustutamine rakenduses ei muuda kaardil midagi.</p>"
+    "gps": {
+      "title": "Ainult GPS",
+      "text": "Näitab andmeid, mille TachoMobile on salvestanud telefoni GPS-i abil. Juhikaardi andmed jäävad rakendusse salvestatuks, kuid neid selles vaates ei kasutata."
+    },
+    "combined": {
+      "title": "GPS + kaart",
+      "text": "See on kombineeritud vaade. Kui perioodi kohta on saadaval tegelikud kaardiandmed, kasutab rakendus kaardiandmeid. Kui need pole saadaval, võib rakendus kasutada telefoni salvestatud GPS-andmeid.",
+      "items": [
+        "tegelikud sõidumeeriku/juhikaardi andmed",
+        "ligikaudsed andmed telefoni GPS-ist"
+      ],
+      "note": "GPS-andmeid ei teisendata kaardiandmeteks. Rakendus lihtsalt kasutab saadavuse järgi sobivat allikat."
+    },
+    "card": {
+      "title": "Ainult kaart",
+      "text": "Näitab ainult juhikaardilt pärinevaid andmeid.",
+      "multiple": "Kui rakendusse on salvestatud rohkem kui üks kaart, vali kaart, mille andmeid soovid kuvada.",
+      "warning": "Valik „Ainult kaart” ei kustuta GPS-andmeid. See muudab ainult kuvamiseks ja analüüsiks kasutatavat andmeallikat."
+    },
+    "analysis": {
+      "title": "DDD-andmete analüüs",
+      "text": "TachoMobile analüüsib imporditud kaardiandmeid sama tööaja ja puhkeaja analüüsimehhanismi abil, mida kasutatakse GPS-andmete puhul. See analüüsib muu hulgas nõutavaid tegevus-, töö-, sõidu-, pausi- ja puhkeperioode vastavalt rakendatud reeglitele. DDD-andmed on juhikaardilt pärit tegelikud andmed, mitte halvem alternatiiv analüüsiks."
+    },
+    "delete": {
+      "title": "Juhi andmete eemaldamine",
+      "steps": "Kasuta: Juhikaardid → vali kaart → Kustuta juhi kirjed.",
+      "text": "See toiming eemaldab ainult valitud juhikaardiga seotud andmed.",
+      "items": [
+        "See ei eemalda telefoni GPS-andmeid.",
+        "See ei eemalda teiste juhikaartide andmeid."
+      ],
+      "final": "Pärast andmete eemaldamist saad eemaldada ka juhikaardi kirje enda. Andmete eemaldamine TachoMobiles mõjutab ainult rakendusse salvestatud andmeid; see ei eemalda andmeid füüsiliselt juhikaardilt."
     }
+  },
+  "related": {
+    "title": "Seotud teave",
+    "text": "Kasuta ümbritseva töövoo jaoks neid olemasolevaid juhendi mooduleid:",
+    "backup": "Varundamine ja sünkroonimine",
+    "backupUrl": "../backup-and-sync/",
+    "history": "Tegevuste ajalugu ja logiraamat",
+    "historyUrl": "../log-screen/",
+    "main": "Põhiekraan",
+    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Tagasi juhendisse"

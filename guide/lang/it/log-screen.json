@@ -3,42 +3,64 @@
     "htmlLang": "it"
   },
   "page": {
-    "title": "Registro - TachoMobile 2",
-    "heading": "Registro",
-    "intro": "Il Registro contiene tutte le registrazioni in ordine di tempo, la più recente in alto. L'icona del calendario porta al giorno scelto."
+    "title": "Schermata di registro - TachoMobile 2",
+    "heading": "Schermata di registro",
+    "intro": "La schermata di registro visualizza le voci delle attività e fornisce strumenti per visualizzare e gestire la cronologia delle attività."
   },
   "sections": {
-    "s1": {
-      "title": "Riga di una registrazione",
-      "content": "<p>Ogni riga mostra data, ora di inizio, durata, attività o evento, un'icona di violazione (se presente) e contrassegni.</p>"
+    "entries": {
+      "title": "Voci di attività",
+      "content": "<p>Le voci delle attività vengono visualizzate in ordine cronologico inverso, quindi la voce più recente viene mostrata in alto. Per impostazione predefinita, puoi sfogliare le voci correnti. Torna indietro nel tempo e seleziona un giorno specifico per sfogliare le voci a partire da quel punto all'indietro.</p><p>Ogni voce mostra la descrizione dell'attività, l'ora di inizio, la durata ed eventuali badge pertinenti.</p>"
     },
-    "s2": {
-      "title": "Fonte della registrazione",
-      "content": "<ul><li><strong>M</strong> – registrazione manuale.</li><li><strong>A</strong> – salvata automaticamente (rilevamento GPS).</li><li><strong>MA</strong> – automatica, corretta a mano.</li><li>Le registrazioni della carta conducente e del tachigrafo hanno un proprio contrassegno di fonte e sono protette dalla modifica: «Questo evento proviene da una carta conducente» / «Registrazione del tachigrafo».</li></ul>"
+    "badges": {
+      "title": "Distintivi",
+      "content": "<p>I badge forniscono informazioni aggiuntive su un'attività o sul suo stato. Alcuni badge possono mostrare che un'attività contribuisce a un periodo di riposo richiesto, ad esempio un riposo settimanale di 45 ore.</p><p>Badge speciali indicano come è stata registrata una voce:</p><ul><li><strong>M</strong> - attività inserita manualmente.</li><li><strong>A</strong> - attività registrata automaticamente.</li><li><strong>MA</strong> - attività registrata automaticamente che è stata successivamente corretta manualmente.</li><li><strong>Card</strong>: attività originata dai dati della carta conducente importati.</li></ul>"
     },
-    "s3": {
-      "title": "Altri contrassegni",
-      "content": "<ul><li><strong>S / G / P</strong> – la registrazione appartiene a un riposo settimanale, a un riposo giornaliero o a una pausa.</li><li><strong>EQ</strong> – guida in equipaggio; <strong>INT</strong> – trasporto internazionale.</li><li><strong>Guida OUT</strong> – guida fuori campo, contata come altro lavoro.</li><li>Contrassegni di stato delle registrazioni del conducente: ⧗ in attesa, ↑ inviato, ✎ ricopiato, ≈ stimato, ? incerto, ! rifiutato – descritti in <a href=\"../tachograph-card-download/\">Contrassegni delle registrazioni</a>.</li></ul>"
+    "synchronization": {
+      "title": "Stato della sincronizzazione",
+      "content": "<p>Quando la sincronizzazione è abilitata, viene mostrata un'icona a forma di nuvola per le voci. Indica lo stato di sincronizzazione della voce.</p>"
     },
-    "s4": {
-      "title": "Dettagli e menu della registrazione",
-      "content": "<p>Toccando una riga si aprono i dettagli (attività, tempo, luogo, veicolo, tutti i contrassegni con spiegazione). Il menu ⋮ della riga: <strong>Aggiungi</strong>, <strong>Modifica</strong>, <strong>Elimina</strong> – secondo il tipo di registrazione. Tenendo premuta una riga si attiva la selezione di più registrazioni da eliminare.</p>"
+    "viewing": {
+      "title": "Visualizzazione di una voce",
+      "content": "<p>Tocca qualsiasi voce per aprirne i dettagli. La visualizzazione dei dettagli mostra ulteriori informazioni sull'attività selezionata.</p><p>Ogni voce ha anche un menu contestuale a tre punti. Le azioni disponibili dipendono dal tipo e dalla posizione della voce selezionata.</p>"
     },
-    "s5": {
-      "title": "Aggiunta: il pulsante +",
-      "content": "<ul><li><strong>Voce singola</strong> – un'attività o un evento.</li><li><strong>Procedura guidata sequenza</strong> – una sequenza: attività → attività successiva…</li><li><strong>Nuovo turno (Intervallo)</strong> – un turno intero dalle durate delle attività.</li></ul><p>Dettagli: <a href=\"../journal-adding-entries/\">Aggiunta di registrazioni</a>, <a href=\"../journal-editing-removing-entries/\">Modifica ed eliminazione</a>.</p>"
+    "actions": {
+      "title": "Azioni contestuali",
+      "addSingle": {
+        "title": "Aggiungi una singola voce",
+        "text": "È possibile inserire una singola attività tra la voce selezionata e la voce successiva. La durata della registrazione attuale viene ridotta di conseguenza."
+      },
+      "edit": {
+        "title": "Modificare",
+        "text": "È possibile modificare un'attività esistente. Le regole di modifica dettagliate sono descritte separatamente."
+      },
+      "delete": {
+        "title": "Eliminare",
+        "text": "È possibile eliminare un'attività."
+      },
+      "multiple": {
+        "title": "Selezione multipla per la cancellazione",
+        "text": "Premere a lungo una voce per accedere alla modalità di selezione e selezionare più voci. Ciò consente di eliminare più voci contemporaneamente."
+      }
     },
-    "s6": {
-      "title": "Modalità tachigrafo",
-      "content": "<p>In modalità tachigrafo <strong>+</strong> apre la stessa finestra delle registrazioni della schermata principale (registrazione remota, conferma o registrazioni in attesa ⧗). <strong>Inserisci registrazione</strong> dopo una registrazione propria del conducente aggiunge una registrazione omessa. Le registrazioni del tachigrafo e della carta non si possono modificare né eliminare. Vedi <a href=\"../tachograph-entries/\">Modalità tachigrafo – registrazioni</a>.</p>"
+    "workAndShift": {
+      "title": "Opzioni aggiuntive relative alle voci di lavoro e di turno",
+      "newShift": {
+        "title": "Nuovo turno",
+        "text": "Nuovo turno è un modo rapido per aggiungere un turno completato dopo il lavoro. Invece di ricostruire manualmente ogni singola attività, fornisci le durate delle singole attività. Il sistema genera quindi automaticamente un turno conforme. Ciò è utile quando non è necessario ricostruire l'esatta sequenza delle attività e l'informazione importante è la durata totale delle attività, ad esempio per i calcoli settimanali."
+      },
+      "sequential": {
+        "title": "Inserimento sequenziale",
+        "text": "L'immissione sequenziale dell'attività segue una sequenza continua: <strong>attività → attività successiva → attività successiva</strong>. L'ora di inizio di ogni nuova attività viene impostata automaticamente sull'ora di fine dell'attività precedente. Ciò ti consente di creare una sequenza continua senza inserire manualmente ogni ora di inizio."
+      }
     },
-    "s7": {
-      "title": "Avvisi di continuità",
-      "content": "<p>Il Registro avvisa di un turno non chiuso (iniziato senza fine, carta inserita senza estrazione ecc.); <strong>CORREGGI</strong> aggiunge la registrazione mancante.</p>"
+    "global": {
+      "title": "Opzioni di aggiunta globali",
+      "content": "<p>Le attività possono anche essere aggiunte globalmente dalla schermata di registro, anziché dal menu contestuale di una voce specifica. Puoi aggiungere una singola attività, un intervallo di attività o voci sequenziali manuali.</p><p>Quando utilizzi un'opzione di aggiunta globale, l'applicazione chiede se la nuova attività deve essere aggiunta all'inizio o alla fine della cronologia delle attività esistente. Le procedure dettagliate, i limiti di tempo e le restrizioni per ciascun metodo di aggiunta sono descritti separatamente.</p>"
     }
   },
   "navigation": {
     "back": "← Torna alla guida"
   },
-  "footer": "© TachoMobile 2"
+  "footer": "© Tacho Mobile 2"
 }

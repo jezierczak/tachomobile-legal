@@ -3,66 +3,86 @@
     "htmlLang": "sk"
   },
   "page": {
-    "title": "Hlavná obrazovka - TachoMobile 2",
-    "heading": "Hlavná obrazovka",
-    "intro": "Hlavná obrazovka ukazuje, čo sa zaznamenáva, aktuálnu činnosť a najdôležitejšie limity. Vzhľad závisí od režimu: tachograf alebo GPS."
+    "title": "TachoMobile 2 — Hlavná obrazovka",
+    "heading": "TachoMobile 2 — Hlavná obrazovka",
+    "intro": "Prehľad informácií, kariet, počítadiel a akcií dostupných na hlavnej obrazovke aplikácie."
   },
   "sections": {
-    "s1": {
-      "title": "Hlavička",
-      "content": "<p>Logo, názov aplikácie a typ účtu (BASIC / PREMIUM). Menu ⋮ vedie do: Nastavenia, Stav aplikácie, Účet a cloud, Úložisko a dáta, Načítať kartu (USB), Tachograf (Bluetooth), Vozidlá, Vodiči, O aplikácii.</p>"
+    "header": {
+      "title": "Hlavička aplikácie",
+      "content": "<p>Hlavička obsahuje logo TachoMobile, verziu aplikácie, stav Standard alebo Premium a prístup k možnostiam programu.Je stálym miestom pre základné informácie a nastavenia.</p>"
     },
-    "s2": {
-      "title": "Lišta zdroja: Režim a Karta",
-      "content": "<p>Pod hlavičkou je lišta s tým, čo obrazovka ukazuje (napr. „Tachograf: vodič“ alebo „GPS: vodič“), a dve tlačidlá:</p><ul><li><strong>Režim</strong> – čo zaznamenáva naživo: <strong>Tachograf (Bluetooth)</strong>, <strong>Iba GPS</strong>, <strong>GPS + Karta</strong> alebo <strong>Bez záznamu (len karta)</strong>. Zmena režimu sa pýta na potvrdenie – režimy majú oddelené údaje a práca otvorená v jednom režime v ňom zostáva otvorená.</li><li><strong>Karta</strong> – prehliadanie údajov načítanej karty vodiča. Lišta potom ukazuje „Prehliadanie: …“ a „● záznam: …“ (záznam beží ďalej na pozadí); <strong>Späť na živo</strong> vráti k aktuálnemu záznamu.</li></ul><p>V režime GPS bez zvoleného vodiča sa lišta pýta „Kto šoféruje?“.</p>"
+    "dataSource": {
+      "title": "Zdroj údajov",
+      "content": "<p>Táto položka sa zobrazí po načítaní údajov z karty vodiča.</p><ul><li><strong>GPS</strong> zobrazuje aktuálne sledovanie <strong>GPS</strong> a aktivity zaznamenané aplikáciou.</li><li><strong>MIX</strong> spája údaje z karty a <strong>GPS</strong> a chýbajúce údaje dopĺňa <strong>GPS</strong>.</li><li><strong>KARTA</strong> používa iba DDD súbor karty.<strong>GPS</strong>, <strong>MIX</strong> a <strong>KARTA</strong> sú zdroje údajov, nie režimy detekcie.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> a <strong>AUTO</strong> sú vysvetlené v module Rozpoznávanie jazdy.Táto položka sa zobrazí po načítaní údajov z karty vodiča.<strong>GPS</strong> zobrazuje aktuálne sledovanie <strong>GPS</strong> a aktivity zaznamenané aplikáciou.<strong>MIX</strong> spája údaje z karty a <strong>GPS</strong> a chýbajúce údaje dopĺňa</li></ul><p>GPS.KARTA používa iba DDD súbor karty.GPS, MIX a KARTA sú zdroje údajov, nie režimy detekcie.OFF, MANUAL, STANDBY a AUTO sú vysvetlené v module Rozpoznávanie jazdy.</p>"
     },
-    "s3": {
-      "title": "Režim tachografu: lišta tachografu",
-      "content": "<p>V režime tachografu je pod lištou zdroja lišta tachografu: napájanie, stav pripojenia s evidenčným číslom (Pripojené / Pripájanie… / Odpojené, tlačidlo Pripojiť), karta v slote (napr. Karta vložená) a stav práce (V práci / Mimo služby). Veľké tlačidlo sa mení podľa situácie:</p><ul><li>mimo služby – <strong>ZAČAŤ PRÁCU</strong>, v práci – <strong>UKONČIŤ PRÁCU</strong>,</li><li>karta vybratá – <strong>SPRIEVODCA ZÁZNAMAMI</strong> (čakajúce záznamy ⧗),</li><li>bez pripojenia – <strong>POTVRDIŤ AKCIU</strong>.</li></ul><p>Podrobnosti: <a href=\"../tachograph-daily/\">Režim tachografu – každodenná práca</a>.</p>"
+    "detection": {
+      "title": "Stav detekcie",
+      "content": "<p>Stav detekcie zobrazuje aktuálny stav automatického rozpoznávania jazdy a umožňuje zmeniť režim.Bez načítaných údajov karty sa výber <strong>GPS</strong>/<strong>MIX</strong>/<strong>KARTA</strong> nezobrazuje.Podrobnosti sú v module Rozpoznávanie jazdy.</p>"
     },
-    "s4": {
-      "title": "Režim GPS: detekcia jazdy a práca",
-      "content": "<p>V režime GPS lišta ukazuje rýchlosť z GPS a režim detekcie jazdy – <strong>AUTO</strong>, <strong>MANUAL</strong> alebo <strong>OFF</strong> (ťuknutie na šípku mení režim, ťuknutie na stav vysvetlí, čo aplikácia práve robí). Pod ňou je tlačidlo práce: stav <strong>PRÁCA</strong> / <strong>VOLNO</strong> a akcia <strong>VYBRAŤ KARTU</strong> (koniec práce) / <strong>VLOŽIŤ KARTU</strong> (začiatok práce). Podrobnosti režimov: <a href=\"../driving-detection/\">Rozpoznávanie jazdy</a>.</p>"
+    "work": {
+      "title": "▶️ Začatie a ukončenie práce",
+      "content": "<p>Tlačidlo podľa aktuálneho stavu prevedie používateľa začatím práce a vložením karty alebo ukončením práce a vybratím karty.Nie sú potrebné dve samostatné operácie.</p>"
     },
-    "s5": {
-      "title": "Údaje karty",
-      "content": "<p>Pri prehliadaní karty (alebo keď údaje pochádzajú z karty) je nad počítadlami hlavička karty:</p><ul><li><strong>Údaje karty do</strong> – koniec údajov z posledného načítania,</li><li><strong>Posledné stiahnutie karty</strong> – dátum stiahnutia zapísaný na karte; po 28 dňoch upozornenie na termín,</li><li><strong>Posledný záznam</strong>,</li><li><strong>Stiahnuť aktuálne údaje</strong> – cez tachograf (Bluetooth), čítačku kariet (USB) alebo importom súboru .ddd.</li></ul><p>Pri starých údajoch obrazovka pripomenie, že časy sa počítajú ďalej od posledného záznamu.</p>"
+    "currentActivity": {
+      "title": "Aktuálna aktivita",
+      "content": "<p>Karta zobrazuje <strong>Jazdu</strong>, <strong>Prácu</strong>, <strong>Dostupnosť</strong> alebo <strong>Odpočinok</strong>.Klepnutím možno aktivitu zmeniť.Mimo práce klepnutie otvorí informácie o cieľoch odpočinku, ktoré budú vysvetlené v samostatnom module GUIDE.</p>"
     },
-    "s6": {
-      "title": "Aktuálna činnosť",
-      "content": "<p>Veľká karta ukazuje aktuálnu činnosť (jazda, práca, pohotovosť, odpočinok – v režime GPS so značkou REC počas záznamu), odkedy trvá a jej čas. Ikony vedľa informujú okrem iného o nočnej práci a o porušení limitov (ťuknutie ukáže podrobnosti).</p><ul><li><strong>V práci</strong> – ťuknutie na činnosť otvorí okno záznamov: zmena činnosti a bodové záznamy (v režime tachografu – vzdialený záznam alebo potvrdenie).</li><li><strong>Mimo služby</strong> – ťuknutie otvorí <a href=\"../rest-options/\">Ciele odpočinku</a>.</li></ul><p>Pod činnosťou je lišta najbližšieho limitu (napr. nepretržitá jazda, nočná práca, zostávajúci odpočinok) s časom, kedy nastane.</p>"
+    "breaks": {
+      "title": "☕ Kontrola prestávok a odpočinku",
+      "content": "<p>Hlavná karta okrem iného ukazuje, či bola započítaná prvá 15-minútová prestávka potrebná na úplnú 45-minútovú prestávku a 3-hodinový odpočinok umožňujúci 9-hodinový odpočinok bez odpočítania limitu.Tu je vysvetlená iba funkcia.Hlavná karta okrem iného ukazuje, či bola započítaná prvá 15-minútová prestávka potrebná na úplnú 45-minútovú prestávku a 3-hodinový odpočinok umožňujúci 9-hodinový odpočinok bez odpočítania limitu.Tu je vysvetlená iba funkcia.</p><ul></ul><p>Hlavná karta okrem iného ukazuje, či bola započítaná prvá 15-minútová prestávka potrebná na úplnú 45-minútovú prestávku a 3-hodinový odpočinok umožňujúci 9-hodinový odpočinok bez odpočítania limitu.Tu je vysvetlená iba funkcia.Hlavná karta okrem iného ukazuje, či bola započítaná prvá 15-minútová prestávka potrebná na úplnú 45-minútovú prestávku a 3-hodinový odpočinok umožňujúci 9-hodinový odpočinok bez odpočítania limitu.Tu je vysvetlená iba funkcia.</p>"
     },
-    "s7": {
-      "title": "Prestávky a počítadlá zmeny",
-      "content": "<ul><li><strong>15m / 3h</strong> – vyčerpaná prvá časť prestávky (15 min zo 45 min) a 3 h deleného odpočinku (podmienka odpočinku 9 h bez odpočtu).</li><li><strong>Nepretržitá jazda</strong> – v práci: jazda od poslednej vyčerpanej prestávky.</li><li><strong>Denná jazda</strong> – jazda od posledného denného odpočinku.</li><li><strong>Zmena</strong> – dĺžka aktuálnej zmeny.</li><li><strong>Práca + Jazda (WTD)</strong> – voliteľné, zapína sa v nastaveniach.</li></ul><p>Ťuknutie na počítadlo vysvetlí, čo počíta. Podržanie prepína využitý a zostávajúci čas. Pruhy ukazujú využitie limitu.</p>"
+    "drivingCounter": {
+      "title": "Počítadlo času jazdy",
+      "content": "<p>Počítadlo zobrazuje čas jazdy využitý v aktuálnej zmene.</p>"
     },
-    "s8": {
-      "title": "Týždenné limity",
-      "content": "<p>Riadok <strong>Týždenné limity</strong> ukazuje, koľko predĺžení jazdy na 10 h (<strong>10h: n</strong>) a skrátených odpočinkov 9 h (<strong>9h: n</strong>) v tomto týždni zostáva. Ťuknutie otvorí prehľad dvoch týždňov: týždenná a dvojtýždenná jazda a týždenný odpočinok s termínom.</p>"
+    "shiftCounter": {
+      "title": "⏱️ Celková dĺžka zmeny",
+      "content": "<p>Druhé počítadlo zobrazuje celkovú dĺžku aktuálnej zmeny.Spolu s počítadlom jazdy rýchlo ukazuje dĺžku zmeny a čas jazdy.</p>"
     },
-    "s9": {
-      "title": "Vozidlo",
-      "content": "<p>Evidenčné číslo, stav tachometra a vzdialenosť v zmene. V režime tachografu pochádza stav z tachografu (s jedným desatinným miestom), z karty a GPS – v celých kilometroch. Zmena vozidla počas zmeny pridá „Predchádzajúce vozidlá (+n)“.</p>"
+    "progress": {
+      "title": "Ukazovatele priebehu",
+      "content": "<p>Ukazovatele zobrazujú maximálny dostupný čas.Klepnutím sa zobrazí vysvetlenie počítadla, podržaním sa prepína medzi využitým a zostávajúcim časom.Môže zobrazovať napríklad 2 využité alebo 8 zostávajúcich hodín.</p>"
     },
-    "s10": {
-      "title": "Mimo rozsahu (OUT)",
-      "content": "<p>Keď trvá OUT, obrazovka ho ukazuje ako stav s časom a spôsobom počítania:</p><ul><li>v práci – jazda počítaná ako iná práca,</li><li>mimo služby – čas sa nepočíta; prerušuje odpočinok.</li></ul>"
+    "wdt": {
+      "title": "⚒️ WDT",
+      "content": "<p>Sekcia WDT je voliteľná a zapína sa v možnostiach programu.Tam možno zapnúť aj upozornenia pred prekročením limitov WDT.Pri vypnutom WDT sa sekcia nezobrazuje.</p>"
     },
-    "s11": {
-      "title": "Časová os zmeny",
-      "content": "<p>V dolnej časti obrazovky je vysúvací panel s činnosťami aktuálnej zmeny (od ZAČIATOK ZMENY). Posunutie nahor ukáže celý zoznam, ťuknutie na riadok – podrobnosti. Záznamy vodiča majú značky stavu (⧗ ↑ ✎ ≈ ? !) – opis v <a href=\"../tachograph-card-download/\">Označenia záznamov</a>.</p>"
+    "rests": {
+      "title": "Odpočinky",
+      "content": "<p>Hlavná obrazovka ukazuje počet už započítaných a aktuálne potrebných odpočinkov.Je to rýchly stavový prehľad; podrobné pravidlá budú vysvetlené samostatne.</p>"
     },
-    "s12": {
-      "title": "Spodné menu",
-      "content": "<ul><li><strong>Hlavná</strong> – táto obrazovka.</li><li><strong>Predpisy</strong> – limity a požiadavky v aktuálnej situácii.</li><li><strong>Analýza</strong> – zmeny, týždne a porušenia v histórii.</li><li><strong>Denník</strong> – všetky záznamy v časovom poradí, pridávanie a opravy.</li></ul>"
+    "workAndDriving": {
+      "title": "Práca + jazda",
+      "content": "<p>Počítadlo <strong>Práca + jazda</strong> zobrazuje celkový čas práce a jazdy v aktuálnej zmene.</p>"
     },
-    "s13": {
-      "title": "Tri rôzne veci",
-      "content": "<ul><li><strong>Režim</strong> (Tachograf / GPS / GPS + Karta / Bez záznamu) – odkiaľ pochádzajú údaje.</li><li><strong>Režim detekcie jazdy</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Činnosť</strong> (jazda / práca / pohotovosť / odpočinok) – čo vodič práve robí.</li></ul>"
+    "continuous": {
+      "title": "Súvislá práca + jazda",
+      "content": "<p>Toto počítadlo zobrazuje súvislý čas práce a jazdy — obdobie, ktoré nebolo pred uplynutím šiestich hodín prerušené 15-minútovým odpočinkom.Vysvetľuje funkciu počítadla, nie všetky pravidlá.</p>"
+    },
+    "weekly": {
+      "title": "Týždenné využitie",
+      "content": "<p>Týždenné počítadlo zobrazuje využitie 9 hodín odpočinku a 10 hodín jazdy.Klepnutím otvoríte rýchly prehľad jazdy za dva týždne a stavu víkendového alebo týždenného odpočinku.</p>"
+    },
+    "vehicle": {
+      "title": "Aktuálne vozidlo",
+      "content": "<p>Zobrazuje sa aktuálne vozidlo, stav tachometra a prejdená vzdialenosť.Po zmene vozidla pribudnú ďalšie záznamy, napríklad Vozidlo A a potom Vozidlo B.Jedna zmena môže zahŕňať viac vozidiel.Zobrazuje sa aktuálne vozidlo, stav tachometra a prejdená vzdialenosť.Po zmene vozidla pribudnú ďalšie záznamy, napríklad Vozidlo A a potom Vozidlo B.Jedna zmena môže zahŕňať viac vozidiel.</p><ul></ul><p>Zobrazuje sa aktuálne vozidlo, stav tachometra a prejdená vzdialenosť.Po zmene vozidla pribudnú ďalšie záznamy, napríklad Vozidlo A a potom Vozidlo B.Jedna zmena môže zahŕňať viac vozidiel.Zobrazuje sa aktuálne vozidlo, stav tachometra a prejdená vzdialenosť.Po zmene vozidla pribudnú ďalšie záznamy, napríklad Vozidlo A a potom Vozidlo B.Jedna zmena môže zahŕňať viac vozidiel.</p>"
+    },
+    "timeline": {
+      "title": "Aktivity aktuálnej zmeny",
+      "content": "<p>Zoznam obsahuje aktivity aktuálnej zmeny.Klepnutím alebo posunutím nahor zobrazíte ďalšie uložené aktivity.V možnostiach možno zapnúť zobrazenie aktuálnej aktivity; úprava bude vysvetlená samostatne.</p>"
+    },
+    "bottomMenu": {
+      "title": "Spodná ponuka",
+      "content": "<ul><li><strong>Main</strong> — otvorí hlavnú obrazovku aplikácie.</li><li><strong>Predpisy</strong> — kontrolujú aktuálnu situáciu podľa limitov a požiadaviek.</li><li><strong>Analýza</strong> — umožňuje analyzovať pracovný čas, zmeny a zaznamenané obdobia.</li><li><strong>Log</strong> — zobrazuje chronologický zoznam aktivít. V Logu možno aktivity upravovať a pridávať nové záznamy.</li></ul><p>Podrobné pokyny na úpravu Logu budú opísané v samostatnom module.</p>"
+    },
+    "distinction": {
+      "title": "⚠️ Dôležité rozlíšenia",
+      "content": "<p><strong>GPS</strong>, <strong>MIX</strong> a <strong>KARTA</strong> sú zdroje údajov.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> a <strong>AUTO</strong> sú režimy detekcie.Jazda, Práca, Dostupnosť a Odpočinok sú aktuálne aktivity.Tieto skupiny sa nesmú zamieňať.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</p><h3>GPS / MIX / KARTA</h3><ul><li><strong>GPS</strong></li><li><strong>MIX</strong></li><li><strong>KARTA</strong></li></ul><h3>OFF / MANUAL / STANDBY / AUTO</h3><ul><li><strong>OFF</strong></li><li><strong>MANUAL</strong></li><li><strong>STANDBY</strong></li><li><strong>AUTO</strong></li></ul><h3><strong>GPS</strong>, <strong>MIX</strong> a <strong>KARTA</strong> sú zdroje údajov.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> a <strong>AUTO</strong> sú režimy detekcie.Jazda, Práca, Dostupnosť a Odpočinok sú aktuálne aktivity.Tieto skupiny sa nesmú zamieňať.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</h3>"
     }
   },
   "navigation": {
-    "back": "← Späť na Sprievodca"
+    "back": "← Späť na príručku"
   },
   "footer": "© TachoMobile 2"
 }

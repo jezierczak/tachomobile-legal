@@ -3,14 +3,14 @@
     "htmlLang": "lt"
   },
   "page": {
-    "title": "Poilsio tikslų lapas – TachoMobile 2",
-    "heading": "Poilsio tikslų lapas",
-    "intro": "Poilsio tikslų lapas rodomas, kai esate <strong>ne darbo metu</strong> ir dabartinė / pagrindinė veikla yra <strong>Poilsis</strong>. Tai leidžia peržiūrėti galimus poilsio tikslus ir valdyti, kaip jie naudojami."
+    "title": "Poilsio parinkčių lapas – TachoMobile 2",
+    "heading": "Poilsio parinkčių lapas",
+    "intro": "Poilsio parinkčių lapas rodomas, kai esate <strong>ne darbo metu</strong> ir dabartinė / pagrindinė veikla yra <strong>Poilsis</strong>. Tai leidžia peržiūrėti galimus poilsio tikslus ir valdyti, kaip jie naudojami."
   },
   "sections": {
     "when": {
       "title": "Kai lapas atsidaro",
-      "text": "Lapas pasiekiamas tik tada, kai esate ne darbo metu. Esant tokiai situacijai, palietus esamą poilsio veiklą neatsidaro įprastas langas Pridėti veiklą. Vietoj to atidaromas poilsio tikslų lapas."
+      "text": "Lapas pasiekiamas tik tada, kai nedirbate. Esant tokiai situacijai, palietus esamą poilsio veiklą neatsidaro įprastas langas Pridėti veiklą. Vietoj to atidaromas poilsio parinkčių lapas."
     },
     "contents": {
       "title": "Ką rodo lapas",

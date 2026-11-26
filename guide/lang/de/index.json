@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Protokoll",
+      "title": "Protokollbildschirm",
       "description": "Aktivitätseinträge im chronologischen Verlauf anzeigen und verwalten.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Ruhezeit-Ziele",
+      "title": "Ruheoptionen",
       "description": "Erfahren Sie, wie Sie tägliche und wöchentliche Ruheziele anzeigen und verwalten, wenn Sie außer Dienst sind.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Arbeitsbeginn und -ende, Tätigkeitswechsel (GPS-Modus)",
+      "title": "Arbeitsbeginn und Eingabe der aktuellen Aktivitäten",
       "description": "Erfahre, wie du die Arbeit beginnst und beendest und Fahreraktivitäten schnell eingibst.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Fahrterkennung (GPS-Modus)",
+      "title": "Fahrerkennung",
       "description": "Erfahren Sie, wie die automatische Fahrerkennung funktioniert und an Ihre Bedürfnisse angepasst werden kann.",
       "url": "driving-detection/"
     },
@@ -57,17 +57,8 @@
       "title": "Hauptbildschirm",
       "description": "Die Elemente, Informationen und Aktionen des TachoMobile-2-Hauptbildschirms kennenlernen.",
       "url": "main-screen/"
-    },
-    "importDdd": {
-      "title": "Fahrerkarte: Auslesen und Import (.ddd)",
-      "description": "Auslesen der Karte mit USB-Leser oder über den Fahrtenschreiber, Import von .ddd-Dateien, Kartenlese-Archiv, Fahrer.",
-      "url": "import-ddd/"
-    },
-    "tachograph": {
-      "title": "Fahrtenschreiber-Modus (Bluetooth)",
-      "description": "Verbindung mit dem Fahrtenschreiber über Bluetooth: Kopplung, tägliche Arbeit, Ferneinträge und Bestätigungen, wartende Einträge, Kartendownload.",
-      "url": "tachograph/"
     }
+    ,"importDdd": { "title": "Fahrerkartendaten (.ddd) importieren", "description": "Echte Fahrerkartendaten aus einer .ddd-Datei importieren.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Zurück zur Startseite",

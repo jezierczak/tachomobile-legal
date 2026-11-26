@@ -1,48 +1,74 @@
 {
-  "meta": {
-    "htmlLang": "es"
-  },
-  "page": {
-    "title": "Primeros pasos - TachoMobile 2",
-    "heading": "Primeros pasos",
-    "intro": "En el primer inicio, la guía pregunta qué registra las actividades y quién conduce, y solo pide los permisos necesarios para la opción elegida."
-  },
-  "sections": {
-    "s1": {
-      "title": "1. ¿Qué registra?",
-      "content": "<p>Hay dos modos de registro o solo el análisis de la tarjeta:</p><ul><li><strong>GPS</strong> – el teléfono detecta la conducción solo. Cualquier vehículo, sin equipo adicional.</li><li><strong>Tacógrafo (Bluetooth)</strong> – actividades directamente del tacógrafo, registros remotos y descarga de la tarjeta. Tacógrafo inteligente con Bluetooth, probado en el VDO DTCO 4.1.</li><li><strong>Solo tarjeta de conductor</strong> – análisis de los datos leídos de la tarjeta o de un archivo .ddd, sin registro.</li></ul><p>El modo puede cambiarse en cualquier momento con el botón <strong>Modo</strong> de la pantalla principal.</p>"
-    },
-    "s2": {
-      "title": "2. ¿Quién conduce?",
-      "content": "<p>Los registros GPS pertenecen al conductor elegido (nombre, número de tarjeta opcional). El conductor puede añadirse más tarde o con la primera lectura de la tarjeta; entonces se añade solo. En modo tacógrafo, el conductor lo da la tarjeta del tacógrafo.</p>"
-    },
-    "s3": {
-      "title": "3. Permisos",
-      "content": "<p>La guía solo pide lo que necesita el modo elegido y explica cada permiso. En modo GPS lo más importante es la <strong>ubicación todo el tiempo</strong>: en la página del sistema hay que elegir «Permitir todo el tiempo»; si no, la conducción no se registra cuando la aplicación está en segundo plano. Detalles: <a href=\"../permissions/\">Permisos y estado de la aplicación</a>.</p>"
-    },
-    "s4": {
-      "title": "4. Listo: ¿y ahora?",
-      "content": "<ul><li><strong>GPS:</strong> la detección de conducción está activada. El trabajo empieza con el botón <strong>INSERTAR TARJETA</strong> de la pantalla principal y termina con <strong>EXPULSAR TARJETA</strong>. La conducción y las paradas se registran solas.</li><li><strong>Tacógrafo:</strong> el siguiente paso es el emparejamiento, con el vehículo parado y el contacto puesto. Véase <a href=\"../tachograph-pairing/\">Modo tacógrafo – emparejamiento</a>.</li><li><strong>Solo tarjeta:</strong> lectura de la tarjeta con un lector USB o importación de un archivo .ddd. Véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
-    },
-    "s5": {
-      "title": "Consejo",
-      "content": "<p>Teléfono conectado al cargador de la cabina: GPS y Bluetooth funcionan todo el día y la aplicación reconoce mejor el vehículo y el contacto quitado.</p>"
-    },
-    "s6": {
-      "title": "En el día a día",
-      "content": "<ul><li>Inicio y fin del trabajo: con el botón de la pantalla principal (en modo tacógrafo la aplicación pregunta sola tras la conexión).</li><li>Registros que corregir: tocar la actividad actual o abrir el Registro.</li><li>Límites, pausas y descansos: calculados en directo en la pantalla principal; detalles en las pantallas Cumplimiento y Análisis.</li></ul>"
-    },
-    "s7": {
-      "title": "Versión gratuita y Premium",
-      "content": "<p>La versión gratuita usa el mismo motor de cálculo que Premium: la detección de conducción, el modo tacógrafo y los contadores básicos funcionan igual. Premium (y la prueba) añade, entre otros, registros remotos al tacógrafo, importación de descargas de la tarjeta, historial y análisis completos, informes y avisos de límites próximos.</p>"
-    },
-    "s8": {
-      "title": "Información importante",
-      "content": "<p>TachoMobile 2 ayuda al conductor en su trabajo. No sustituye al tacógrafo ni a los dispositivos exigidos por la normativa. En modo GPS el teléfono reconoce las actividades y puede equivocarse (señal GPS, limitaciones de Android). Los registros deben comprobarse; en caso de diferencia prevalecen los registros del tacógrafo y la normativa.</p>"
-    }
-  },
-  "navigation": {
-    "back": "← Volver a la guía"
-  },
-  "footer": "© TachoMobile 2"
+    "meta":  {
+                 "htmlLang":  "es"
+             },
+    "page":  {
+                 "title":  "¿Cómo funciona TachoMobile 2?",
+                 "heading":  "📖 ¿Cómo funciona TachoMobile 2?"
+             },
+    "intro":  {
+                  "1":  "TachoMobile 2 es un asistente inteligente para conductores que ayuda a controlar el tiempo de conducción, las pausas, los descansos y el cumplimiento de la normativa.",
+                  "2":  "La aplicación funciona de forma similar a un tacógrafo: detecta automáticamente la actividad del conductor mediante los datos GPS y mantiene un registro electrónico de la jornada laboral."
+              },
+    "sections":  {
+                     "start":  {
+                                   "title":  "🚀 1. Primeros pasos",
+                                   "text1":  "Conceda todos los permisos necesarios y compruebe la pantalla \u003cb\u003eEstado de la aplicación\u003c/b\u003e.",
+                                   "text2":  "A continuación, seleccione \u003cb\u003eIniciar trabajo / Insertar la tarjeta del conductor\u003c/b\u003e. A partir de ese momento, la aplicación funcionará automáticamente en segundo plano.",
+                                   "tip":  {
+                                               "title":  "💡 Consejo",
+                                               "text":  "Durante el trabajo se recomienda conectar el teléfono al cargador. El uso continuo del GPS aumenta el consumo de batería."
+                                           }
+                               },
+                     "detection":  {
+                                       "title":  "🚚 2. Detección automática de conducción",
+                                       "text1":  "TachoMobile detecta automáticamente el inicio y el final de la conducción y cambia la actividad del conductor.",
+                                       "text2":  "El algoritmo analiza los datos GPS y el comportamiento del dispositivo para identificar la conducción con la mayor precisión posible."
+                                   },
+                     "breaks":  {
+                                    "title":  "☕ 3. Pausas",
+                                    "text1":  "Durante las pausas largas se recomienda desactivar la función de detección de conducción.",
+                                    "text2":  "Esto ayuda a evitar registros accidentales provocados por caminar, desplazarse fuera del vehículo o pérdidas temporales de la señal GPS.",
+                                    "text3":  "Sin embargo, no es obligatorio: la aplicación utiliza algoritmos que reducen las detecciones erróneas."
+                                },
+                     "edit":  {
+                                  "title":  "✏️ 4. Editar actividades",
+                                  "text1":  "Cada registro puede editarse, eliminarse o cambiarse de tipo. Si una actividad se detecta incorrectamente, puede corregirse fácilmente de forma manual.",
+                                  "text2":  ""
+                              },
+                     "finish":  {
+                                    "title":  "🏁 5. Finalizar la jornada",
+                                    "text1":  "Al finalizar el día, seleccione \u003cb\u003eRetirar la tarjeta / Finalizar trabajo\u003c/b\u003e. La aplicación dejará de utilizar el GPS para reducir el consumo de energía.",
+                                    "text2":  ""
+                                },
+                     "premium":  {
+                                     "title":  "📊 6. Análisis y funciones Premium",
+                                     "text1":  "Basándose en los datos recopilados, la aplicación analiza los tiempos de conducción, las pausas, los descansos, los límites y las posibles infracciones.",
+                                     "items":  [
+
+                                               ],
+                                     "free":  "\u003cb\u003eLa versión gratuita\u003c/b\u003e utiliza el mismo motor de cálculo que Premium. La detección automática de conducción y la supervisión básica funcionan exactamente igual.",
+                                     "premium":  "\u003cb\u003ePremium\u003c/b\u003e y el \u003cb\u003eperíodo de prueba\u003c/b\u003e desbloquean todas las funciones avanzadas, incluidos análisis detallados, historial completo, estadísticas, informes y avisos sobre límites próximos y posibles infracciones."
+                                 },
+                     "done":  {
+                                  "title":  "✅ ¡Eso es todo!",
+                                  "automatic":  "En el día a día, el conductor solo debe:",
+                                  "daily":  "De todo lo demás se encarga TachoMobile 2.",
+                                  "items":  {
+                                                "1":  "Iniciar la jornada.",
+                                                "2":  "Finalizar la jornada al terminar el día."
+                                            },
+                                  "text":  "De todo lo demás se encarga TachoMobile 2."
+                              },
+                     "warning":  {
+                                     "title":  "⚠️ Información importante",
+                                     "text1":  "\u003cb\u003eTachoMobile 2 es una herramienta de apoyo para el conductor.\u003c/b\u003e No sustituye al tacógrafo ni a los dispositivos exigidos por la legislación vigente.",
+                                     "text2":  "La aplicación utiliza datos GPS y sus propios algoritmos para reconocer actividades. A pesar de su desarrollo continuo, en ocasiones puede identificar una actividad de forma incorrecta debido a limitaciones de la señal GPS, del sistema Android o de las características del dispositivo.",
+                                     "text3":  "El conductor debe comprobar siempre los datos registrados. En caso de discrepancias, prevalecerán los registros del tacógrafo y la legislación aplicable."
+                                 }
+                 },
+    "navigation":  {
+                       "back":  "← Volver a la página principal"
+                   },
+    "footer":  "© TachoMobile 2"
 }

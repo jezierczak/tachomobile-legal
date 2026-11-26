@@ -3,14 +3,14 @@
     "htmlLang": "de"
   },
   "page": {
-    "title": "Blatt Ruhezeit-Ziele – TachoMobile 2",
-    "heading": "Blatt Ruhezeit-Ziele",
-    "intro": "Das Blatt Ruhezeit-Ziele wird angezeigt, wenn Sie <strong>außer Dienst</strong> sind und Ihre aktuelle/Hauptaktivität <strong>Ruhe</strong> ist. Damit können Sie verfügbare Ruheziele anzeigen und verwalten, wie diese genutzt werden."
+    "title": "Ruheoptionsblatt – TachoMobile 2",
+    "heading": "Ruheoptionen-Blatt",
+    "intro": "Das Ruheoptionen-Blatt wird angezeigt, wenn Sie <strong>außer Dienst</strong> sind und Ihre aktuelle/Hauptaktivität <strong>Ruhe</strong> ist. Damit können Sie verfügbare Ruheziele anzeigen und verwalten, wie diese genutzt werden."
   },
   "sections": {
     "when": {
       "title": "Wenn das Blatt geöffnet wird",
-      "text": "Das Blatt ist nur verfügbar, wenn Sie außer Dienst sind. In dieser Situation wird durch Tippen auf die aktuelle Ruheaktivität nicht das normale Fenster „Aktivität hinzufügen“ geöffnet. Stattdessen wird das Blatt Ruhezeit-Ziele geöffnet."
+      "text": "Das Blatt ist nur verfügbar, wenn Sie arbeitslos sind. In dieser Situation wird durch Tippen auf die aktuelle Ruheaktivität nicht das normale Fenster „Aktivität hinzufügen“ geöffnet. Stattdessen wird das Ruheoptionen-Blatt geöffnet."
     },
     "contents": {
       "title": "Was das Blatt zeigt",

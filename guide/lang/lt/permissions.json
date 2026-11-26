@@ -3,34 +3,63 @@
     "htmlLang": "lt"
   },
   "page": {
-    "title": "Leidimai ir programėlės būsena - TachoMobile 2",
-    "heading": "Leidimai ir programėlės būsena",
-    "intro": "Leidimų ir telefono nustatymų būsena: meniu ⋮ → Programėlės būsena. Prie kiekvieno elemento yra būsena (OK / TRŪKSTA / RIBOTA / IŠJUNGTA); TAISYTI atidaro tinkamus telefono nustatymus."
+    "title": "Leidimai ir programos būsena",
+    "heading": "Leidimai ir programos būsena"
+  },
+  "intro": {
+    "1": "„TachoMobile“ naudoja telefono GPS ir „Google Activity Recognition“, kad automatiškai atpažintų vairavimą.",
+    "2": "GPS leidžia nustatyti transporto priemonės judėjimą, greitį ir maršrutą, o veiklos atpažinimas padeda nustatyti, ar telefonas yra transporto priemonėje, ar už jos ribų. Dėl to programa taip pat gali pritaikyti GPS mėginių ėmimą prie esamų sąlygų.",
+    "3": "Kad stebėjimas tinkamai veiktų ir tada, kai „TachoMobile“ nerodoma ekrane, reikalingi atitinkami leidimai ir telefono nustatymai."
   },
   "sections": {
-    "s1": {
-      "title": "Leidimai",
-      "content": "<ul><li><strong>Tiksli vietovė</strong> – vairavimo greitis ir atstumas (GPS), įrašo vieta tachografo režimu.</li><li><strong>Vietovė fone</strong> – vairavimo aptikimas, kai programėlė uždaryta. Būtina GPS režimu (parinktis „Leisti visada“).</li><li><strong>Veiklos atpažinimas</strong> – atpažįsta transporto priemonės judėjimą prieš įjungiant GPS ir taupo akumuliatorių.</li><li><strong>Netoliese esantys įrenginiai (Bluetooth)</strong> – būtina ryšiui su tachografu. GPS režimu neprivaloma: atpažįsta transporto priemonę pagal jos Bluetooth garsą, todėl sustojimas nenutraukia vairavimo.</li><li><strong>Pranešimai</strong> – limitai, pažeidimai, registravimo būsena ir tachografo klausimai.</li></ul>"
+    "status": {
+      "title": "Programos būsena",
+      "text1": "Visų reikalingų leidimų ir nustatymų būseną galite patikrinti programoje:",
+      "text2": "Programos būsenos skiltyje yra šie elementai:",
+      "items": [
+        "Tiksli vieta",
+        "Vieta fone",
+        "Veiklos atpažinimas",
+        "Pranešimai",
+        "Baterijos optimizavimas",
+        "GPS signalas"
+      ]
     },
-    "s2": {
-      "title": "Akumuliatorius",
-      "content": "<p><strong>Akumuliatoriaus optimizavimas</strong> – esant apribojimui, sistema gali sustabdyti registravimą fone (GPS ir tachografas). Kai kuriuose telefonuose taip pat reikia nustatyti programėlės akumuliatoriaus režimą „Neribota“. Kai kurių gamintojų telefonuose programėlė rodo papildomus patarimus.</p>"
+    "location": {
+      "title": "Tiksli vieta",
+      "text": "„TachoMobile“ naudoja tikslią vietą transporto priemonės greičiui ir maršrutui nustatyti bei tinkamam GPS stebėjimui užtikrinti."
     },
-    "s3": {
+    "backgroundLocation": {
+      "title": "Vieta fone",
+      "text1": "Vieta fone leidžia programai tęsti GPS stebėjimą, kai „TachoMobile“ veikia fone.",
+      "text2": "Neturint šio leidimo stebėjimas gali sustoti, kai programa nerodoma pagrindiniame ekrane."
+    },
+    "activityRecognition": {
+      "title": "Veiklos atpažinimas",
+      "text1": "„TachoMobile“ naudoja „Google Activity Recognition“, kad nustatytų, ar telefonas yra transporto priemonėje, ar už jos ribų.",
+      "text2": "Ši informacija padeda programai tinkamai pritaikyti GPS mėginių ėmimo dažnį."
+    },
+    "notifications": {
+      "title": "Pranešimai",
+      "text": "Pranešimai reikalingi, kad fone veikianti vietos nustatymo paslauga tinkamai veiktų."
+    },
+    "battery": {
+      "title": "Baterijos optimizavimas",
+      "text1": "Kai kurie įrenginiai gali riboti fone veikiančias programas, kad taupytų bateriją. Dėl to GPS veikimas gali būti apribotas arba sustabdytas, todėl galite prarasti stebėjimą.",
+      "text2": "Todėl įsitikinkite, kad baterijos optimizavimas neriboja „TachoMobile“."
+    },
+    "gps": {
       "title": "GPS signalas",
-      "content": "<p>Signalo kokybė: puiki, gera, silpna, labai silpna. Tachografo režimu GPS registravimui nenaudojamas – būsena „NENAUDOJAMA“ tada yra teisinga.</p>"
+      "text": "GPS signalo būsena leidžia greitai patikrinti, ar telefonas šiuo metu gauna tinkamus vietos duomenis."
     },
-    "s4": {
-      "title": "Ko reikia kuriuo režimu",
-      "content": "<ul><li><strong>GPS:</strong> tiksli vietovė, vietovė fone, veiklos atpažinimas, pranešimai, be akumuliatoriaus optimizavimo; Bluetooth neprivaloma.</li><li><strong>Tachografas:</strong> Netoliese esantys įrenginiai (Bluetooth), pranešimai, be akumuliatoriaus optimizavimo; vietovė naudojant programėlę (pasiūlo įrašo šalį), fone – tik maršruto žemėlapiui.</li></ul>"
-    },
-    "s5": {
-      "title": "Kai kas nors neveikia",
-      "content": "<p>Programėlės būsena rodo kiekvieną trūkstamą elementą. Palietus elementą (TAISYTI) atidaromi telefono nustatymai. Iš Programėlės būsenos ekrano taip pat galima išsiųsti diagnostinę ataskaitą.</p>"
+    "troubleshooting": {
+      "title": "⚠️ Ką daryti, jei kažkas neveikia?",
+      "text1": "Jei kuris nors reikalingas nustatymas sukonfigūruotas netinkamai, programos būsena parodys atitinkamą būseną.",
+      "text2": "Spustelėjus elementą atidaromi atitinkami telefono nustatymai, kuriuose galima patikrinti arba pakeisti reikalingą nustatymą."
     }
   },
   "navigation": {
-    "back": "← Atgal į vadovą"
+    "back": "← Grįžti į pagrindinį puslapį"
   },
   "footer": "© TachoMobile 2"
 }

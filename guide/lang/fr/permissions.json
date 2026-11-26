@@ -3,34 +3,63 @@
     "htmlLang": "fr"
   },
   "page": {
-    "title": "Autorisations et état de l'application - TachoMobile 2",
-    "heading": "Autorisations et état de l'application",
-    "intro": "État des autorisations et des réglages du téléphone : menu ⋮ → État de l'application. Chaque élément a un état (OK / MANQUANT / LIMITÉ / DÉSACTIVÉ) ; CORRIGER ouvre les bons réglages du téléphone."
+    "title": "Autorisations et état de l'application",
+    "heading": "Autorisations et état de l'application"
+  },
+  "intro": {
+    "1": "TachoMobile utilise le GPS du téléphone ainsi que Google Activity Recognition pour détecter automatiquement la conduite.",
+    "2": "Le GPS permet de déterminer le déplacement, la vitesse et l'itinéraire du véhicule, tandis que la reconnaissance d'activité aide à déterminer si le téléphone se trouve dans le véhicule ou à l'extérieur. L'application peut ainsi également adapter l'échantillonnage GPS aux conditions actuelles.",
+    "3": "Pour que le suivi fonctionne correctement lorsque TachoMobile n'est pas affiché à l'écran, les autorisations et réglages appropriés du téléphone sont nécessaires."
   },
   "sections": {
-    "s1": {
-      "title": "Autorisations",
-      "content": "<ul><li><strong>Localisation précise</strong> – vitesse et distance de conduite (GPS), lieu d'une saisie en mode tachygraphe.</li><li><strong>Localisation en arrière-plan</strong> – détection de conduite application fermée. Requise en mode GPS (option « Toujours autoriser »).</li><li><strong>Reconnaissance d'activité</strong> – reconnaît le mouvement du véhicule avant l'activation du GPS et économise la batterie.</li><li><strong>Appareils à proximité (Bluetooth)</strong> – requis pour la connexion au tachygraphe. En mode GPS facultatif : reconnaît le véhicule à son audio Bluetooth, ainsi un arrêt ne met pas fin à la conduite.</li><li><strong>Notifications</strong> – limites, infractions, état de l'enregistrement et questions du tachygraphe.</li></ul>"
+    "status": {
+      "title": "État de l'application",
+      "text1": "Vous pouvez vérifier l'état de toutes les autorisations et de tous les réglages requis dans l'application :",
+      "text2": "La section État de l'application contient les éléments suivants :",
+      "items": [
+        "Localisation précise",
+        "Localisation en arrière-plan",
+        "Reconnaissance d'activité",
+        "Notifications",
+        "Optimisation de la batterie",
+        "Signal GPS"
+      ]
     },
-    "s2": {
-      "title": "Batterie",
-      "content": "<p><strong>Optimisation de la batterie</strong> – en cas de restriction, le système peut arrêter l'enregistrement en arrière-plan (GPS et tachygraphe). Sur certains téléphones, il faut aussi régler le mode batterie de l'application sur « Non restreinte ». Sur les téléphones de certains fabricants, l'application affiche des conseils supplémentaires.</p>"
+    "location": {
+      "title": "Localisation précise",
+      "text": "TachoMobile utilise la localisation précise pour déterminer la vitesse et l'itinéraire du véhicule et assurer le bon fonctionnement du suivi GPS."
     },
-    "s3": {
+    "backgroundLocation": {
+      "title": "Localisation en arrière-plan",
+      "text1": "La localisation en arrière-plan permet à l'application de continuer à suivre le GPS lorsque TachoMobile fonctionne en arrière-plan.",
+      "text2": "Sans cette autorisation, le suivi peut s'arrêter lorsque l'application n'est pas sur l'écran principal."
+    },
+    "activityRecognition": {
+      "title": "Reconnaissance d'activité",
+      "text1": "TachoMobile utilise Google Activity Recognition pour déterminer si le téléphone se trouve dans le véhicule ou à l'extérieur.",
+      "text2": "Cette information aide l'application à adapter correctement la fréquence d'échantillonnage du GPS."
+    },
+    "notifications": {
+      "title": "Notifications",
+      "text": "Les notifications sont nécessaires au bon fonctionnement du service de localisation exécuté en arrière-plan."
+    },
+    "battery": {
+      "title": "Optimisation de la batterie",
+      "text1": "Certains appareils peuvent limiter les applications en arrière-plan afin d'économiser la batterie. Cela peut limiter ou arrêter le fonctionnement du GPS et entraîner la perte du suivi.",
+      "text2": "Veillez donc à ce que TachoMobile ne soit pas limité par l'optimisation de la batterie."
+    },
+    "gps": {
       "title": "Signal GPS",
-      "content": "<p>Qualité du signal : excellent, bon, faible, très faible. En mode tachygraphe, le GPS ne sert pas à l'enregistrement – l'état « NON UTILISÉ » est alors correct.</p>"
+      "text": "L'état du signal GPS permet de vérifier rapidement si le téléphone reçoit actuellement des données de localisation correctes."
     },
-    "s4": {
-      "title": "Ce qu'il faut dans quel mode",
-      "content": "<ul><li><strong>GPS :</strong> localisation précise, localisation en arrière-plan, reconnaissance d'activité, notifications, sans optimisation de la batterie ; Bluetooth facultatif.</li><li><strong>Tachygraphe :</strong> Appareils à proximité (Bluetooth), notifications, sans optimisation de la batterie ; localisation pendant l'utilisation de l'application (propose le pays de la saisie), en arrière-plan – uniquement pour la carte de l'itinéraire.</li></ul>"
-    },
-    "s5": {
-      "title": "Quand quelque chose ne marche pas",
-      "content": "<p>L'état de l'application affiche chaque élément manquant. Toucher l'élément (CORRIGER) mène aux réglages du téléphone. Depuis l'écran État de l'application, on peut aussi envoyer un rapport de diagnostic.</p>"
+    "troubleshooting": {
+      "title": "⚠️ Que faire si quelque chose ne fonctionne pas ?",
+      "text1": "Si l'un des réglages requis n'est pas correctement configuré, l'état de l'application affichera l'état correspondant.",
+      "text2": "En appuyant sur l'élément concerné, vous accédez aux réglages appropriés du téléphone, où vous pouvez vérifier ou modifier le réglage requis."
     }
   },
   "navigation": {
-    "back": "← Retour au Guide"
+    "back": "← Retour à la page d'accueil"
   },
   "footer": "© TachoMobile 2"
 }
