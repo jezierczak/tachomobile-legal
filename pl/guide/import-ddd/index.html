@@ -2,18 +2,18 @@
 <html lang="en"><head>
 <script src="/guide/js/consent.js" defer></script>
 <script src="/guide/js/analytics.js" defer></script>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title data-i18n="page.title">Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2</title><link rel="stylesheet" href="/guide/css/guide.css"><!-- SEO:START -->
-<meta name="description" content="Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title data-i18n="page.title">Import danych karty kierowcy z pliku .ddd - TachoMobile 2</title><link rel="stylesheet" href="/guide/css/guide.css"><!-- SEO:START -->
+<meta name="description" content="Import danych karty kierowcy z pliku .ddd - TachoMobile 2">
 <link rel="canonical" href="https://tachomobile.app/pl/guide/import-ddd/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/pl/guide/import-ddd/">
-<meta property="og:title" content="Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2">
-<meta property="og:description" content="Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2">
+<meta property="og:title" content="Import danych karty kierowcy z pliku .ddd - TachoMobile 2">
+<meta property="og:description" content="Import danych karty kierowcy z pliku .ddd - TachoMobile 2">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="pl_PL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2">
-<meta name="twitter:description" content="Karta kierowcy: odczyt i import (.ddd) - TachoMobile 2">
+<meta name="twitter:title" content="Import danych karty kierowcy z pliku .ddd - TachoMobile 2">
+<meta name="twitter:description" content="Import danych karty kierowcy z pliku .ddd - TachoMobile 2">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/guide/import-ddd/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/guide/import-ddd/">
@@ -36,13 +36,14 @@
 </head>
 <body><div class="container">
 <h1 data-i18n="page.heading"></h1><p data-i18n="page.intro"></p>
-<div class="card"><h2 data-i18n="sections.s1.title"></h2><div data-i18n-html="sections.s1.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s2.title"></h2><div data-i18n-html="sections.s2.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s3.title"></h2><div data-i18n-html="sections.s3.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s4.title"></h2><div data-i18n-html="sections.s4.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s5.title"></h2><div data-i18n-html="sections.s5.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s6.title"></h2><div data-i18n-html="sections.s6.content"></div></div>
-<div class="card"><h2 data-i18n="sections.s7.title"></h2><div data-i18n-html="sections.s7.content"></div></div>
-<div class="tip"><h2 data-i18n="sections.s8.title"></h2><div data-i18n-html="sections.s8.content"></div></div>
-<div class="warn"><h2 data-i18n="sections.s9.title"></h2><div data-i18n-html="sections.s9.content"></div></div>
+<div class="warn"><h2 data-i18n="sections.limit.title"></h2><p data-i18n="sections.limit.text"></p></div><div class="card"><h2 data-i18n="sections.readers.title"></h2><p data-i18n="sections.readers.text"></p><ul data-i18n-list="sections.readers.items"></ul><p data-i18n="sections.readers.warning"></p></div>
+<div class="card"><h2 data-i18n="sections.import.title"></h2><p data-i18n="sections.import.text"></p><ol data-i18n-list="sections.import.steps"></ol><p data-i18n="sections.import.extra"></p></div>
+<div class="tip"><h2 data-i18n="sections.safety.title"></h2><p data-i18n="sections.safety.text"></p></div>
+<div class="card"><h2 data-i18n="sections.identify.title"></h2><p data-i18n="sections.identify.text"></p><ul data-i18n-list="sections.identify.items"></ul><p data-i18n="sections.identify.extra"></p></div>
+<div class="card"><h2 data-i18n="sections.many.title"></h2><p data-i18n="sections.many.text"></p><ul data-i18n-list="sections.many.items"></ul></div>
+<div class="card"><h2 data-i18n="sections.repeat.title"></h2><p data-i18n="sections.repeat.text"></p></div>
+<div class="card"><h2 data-i18n="sections.source.title"></h2><p data-i18n="sections.source.intro"></p><h3 data-i18n="sections.gps.title"></h3><p data-i18n="sections.gps.text"></p><h3 data-i18n="sections.combined.title"></h3><p data-i18n="sections.combined.text"></p><ul data-i18n-list="sections.combined.items"></ul><p data-i18n="sections.combined.note"></p><h3 data-i18n="sections.card.title"></h3><p data-i18n="sections.card.text"></p><p data-i18n="sections.card.multiple"></p><p data-i18n="sections.card.warning"></p></div>
+<div class="card"><h2 data-i18n="sections.analysis.title"></h2><p data-i18n="sections.analysis.text"></p></div>
+<div class="warn"><h2 data-i18n="sections.delete.title"></h2><p data-i18n="sections.delete.steps"></p><p data-i18n="sections.delete.text"></p><ul data-i18n-list="sections.delete.items"></ul><p data-i18n="sections.delete.final"></p></div>
+<div class="card"><h2 data-i18n="related.title"></h2><p data-i18n="related.text"></p><p><a data-i18n-href="related.backupUrl" data-i18n="related.backup"></a></p><p><a data-i18n-href="related.historyUrl" data-i18n="related.history"></a></p><p><a data-i18n-href="related.mainUrl" data-i18n="related.main"></a></p></div>
 <a class="back" href="../../" data-i18n="navigation.back"></a><p><small data-i18n="footer"></small></p></div><script src="/guide/js/guide.js" defer></script></body></html>

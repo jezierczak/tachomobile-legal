@@ -1,44 +1,44 @@
 {
-  "meta": {
-    "htmlLang": "pl"
-  },
+  "meta": { "htmlLang": "pl" },
   "page": {
-    "title": "Dziennik - TachoMobile 2",
-    "heading": "Dziennik",
-    "intro": "Dziennik to wszystkie wpisy w kolejności czasu – najnowszy na górze. Ikona kalendarza przenosi do wybranego dnia."
+    "title": "Ekran dziennika — TachoMobile 2",
+    "heading": "Ekran dziennika",
+    "intro": "Ekran dziennika wyświetla wpisy aktywności kierowcy oraz udostępnia narzędzia do przeglądania i zarządzania historią aktywności."
   },
   "sections": {
-    "s1": {
-      "title": "Wiersz wpisu",
-      "content": "<p>Każdy wiersz pokazuje datę, godzinę rozpoczęcia, czas trwania, czynność lub zdarzenie, ikonę naruszenia (gdy dotyczy) oraz oznaczenia.</p>"
+    "entries": {
+      "title": "Wpisy aktywności",
+      "content": "<p>Wpisy aktywności są wyświetlane w odwrotnej kolejności chronologicznej, dlatego najnowszy wpis znajduje się na górze. Domyślnie możesz przeglądać bieżące wpisy. Możesz cofnąć się w czasie i wybrać konkretny dzień, a następnie przeglądać wpisy od tego momentu wstecz.</p><p>Każdy wpis pokazuje opis aktywności, godzinę rozpoczęcia, czas trwania oraz odpowiednie oznaczenia.</p>"
     },
-    "s2": {
-      "title": "Źródło wpisu",
-      "content": "<ul><li><strong>M</strong> – wpis ręczny.</li><li><strong>A</strong> – zapisany automatycznie (wykrywanie GPS).</li><li><strong>MA</strong> – automatyczny, poprawiony ręcznie.</li><li>Wpisy z karty kierowcy i z tachografu mają własne oznaczenie źródła i są chronione przed edycją: „To zdarzenie pochodzi z karty kierowcy” / „Zapis tachografu”.</li></ul>"
+    "badges": {
+      "title": "Oznaczenia",
+      "content": "<p>Oznaczenia przekazują dodatkowe informacje o aktywności lub jej statusie. Niektóre oznaczenia mogą wskazywać, że aktywność jest uwzględniana w wymaganym okresie odpoczynku, na przykład w odpoczynku tygodniowym trwającym 45 godzin.</p><p>Specjalne oznaczenia informują, w jaki sposób wpis został zarejestrowany:</p><ul><li><strong>M</strong> — aktywność wprowadzona ręcznie.</li><li><strong>A</strong> — aktywność zarejestrowana automatycznie.</li><li><strong>MA</strong> — aktywność zarejestrowana automatycznie, a następnie poprawiona ręcznie.</li><li><strong>Card</strong> — aktywność pochodząca z zaimportowanych danych karty kierowcy.</li></ul>"
     },
-    "s3": {
-      "title": "Pozostałe oznaczenia",
-      "content": "<ul><li><strong>T / D / P</strong> – wpis należy do odpoczynku tygodniowego, dobowego albo przerwy.</li><li><strong>ZAŁ</strong> – jazda w załodze; <strong>INT</strong> – transport międzynarodowy.</li><li><strong>Jazda OUT</strong> – jazda poza zakresem, liczona jako inna praca.</li><li>Znaczniki stanu wpisów kierowcy: ⧗ oczekuje, ↑ wysłany, ✎ przepisany, ≈ szacowany, ? niepewny, ! odrzucony – opis w <a href=\"../tachograph-card-download/\">Oznaczenia wpisów</a>.</li></ul>"
+    "synchronization": {
+      "title": "Status synchronizacji",
+      "content": "<p>Gdy synchronizacja jest włączona, przy wpisach wyświetlana jest ikona chmury. Informuje ona o statusie synchronizacji wpisu.</p>"
     },
-    "s4": {
-      "title": "Szczegóły i menu wpisu",
-      "content": "<p>Stuknięcie wiersza otwiera szczegóły (czynność, czas, miejsce, pojazd, wszystkie oznaczenia z wyjaśnieniem). Menu ⋮ wiersza: <strong>Dodaj</strong>, <strong>Edytuj</strong>, <strong>Usuń</strong> – zależnie od rodzaju wpisu. Przytrzymanie wiersza włącza zaznaczanie kilku wpisów do usunięcia.</p>"
+    "viewing": {
+      "title": "Wyświetlanie wpisu",
+      "content": "<p>Dotknij dowolnego wpisu, aby otworzyć jego szczegóły. Widok szczegółów pokazuje więcej informacji o wybranej aktywności.</p><p>Każdy wpis ma również menu kontekstowe dostępne pod ikoną trzech kropek. Dostępne działania zależą od rodzaju i położenia wybranego wpisu.</p>"
     },
-    "s5": {
-      "title": "Dodawanie: przycisk +",
-      "content": "<ul><li><strong>Pojedynczy wpis</strong> – jedna czynność lub zdarzenie.</li><li><strong>Wpis manualny (krok po kroku)</strong> – sekwencja: czynność → następna czynność…</li><li><strong>Nowa zmiana (Zakres)</strong> – cała zmiana z czasów trwania czynności.</li></ul><p>Szczegóły: <a href=\"../journal-adding-entries/\">Dodawanie wpisów</a>, <a href=\"../journal-editing-removing-entries/\">Edytowanie i usuwanie</a>.</p>"
+    "actions": {
+      "title": "Działania kontekstowe",
+      "addSingle": { "title": "Dodaj pojedynczy wpis", "text": "Pojedynczą aktywność można wstawić między wybranym wpisem a następnym wpisem. W takim przypadku czas trwania bieżącego wpisu zostanie odpowiednio skrócony." },
+      "edit": { "title": "Edytuj", "text": "Istniejącą aktywność można edytować. Szczegółowe zasady edycji zostaną opisane osobno." },
+      "delete": { "title": "Usuń", "text": "Aktywność można usunąć." },
+      "multiple": { "title": "Wybór wielu wpisów do usunięcia", "text": "Przytrzymaj wpis, aby włączyć tryb zaznaczania i wybrać wiele wpisów. Dzięki temu możesz usunąć kilka wpisów jednocześnie." }
     },
-    "s6": {
-      "title": "Tryb tachografu",
-      "content": "<p>W trybie tachografu <strong>+</strong> otwiera to samo okno wpisów co ekran główny (wpis zdalny, potwierdzenie albo wpisy oczekujące ⧗). <strong>Wstaw wpis</strong> po własnym wpisie kierowcy dodaje pominięty wpis. Zapisy tachografu i karty nie podlegają edycji ani usuwaniu. Zobacz <a href=\"../tachograph-entries/\">Tryb tachografu – wpisy</a>.</p>"
+    "workAndShift": {
+      "title": "Dodatkowe opcje dotyczące pracy i zmian",
+      "newShift": { "title": "Nowa zmiana", "text": "Nowa zmiana to szybki sposób na dodanie zakończonej zmiany po pracy. Zamiast odtwarzać ręcznie każdą aktywność, podajesz czasy trwania poszczególnych aktywności. System automatycznie generuje zgodną zmianę. Jest to przydatne, gdy nie trzeba odtwarzać dokładnej kolejności aktywności, a ważna jest ich łączna długość, na przykład przy obliczeniach tygodniowych." },
+      "sequential": { "title": "Wpis sekwencyjny", "text": "Wprowadzanie sekwencyjne tworzy ciąg aktywności: <strong>aktywność → następna aktywność → następna aktywność</strong>. Godzina rozpoczęcia każdej nowej aktywności jest automatycznie ustawiana na koniec poprzedniej. Dzięki temu możesz zbudować ciągły przebieg bez ręcznego wpisywania każdej godziny rozpoczęcia." }
     },
-    "s7": {
-      "title": "Ostrzeżenia ciągłości",
-      "content": "<p>Dziennik ostrzega o niedomkniętej zmianie (rozpoczęta bez zakończenia, karta włożona bez wyjęcia itp.); <strong>DOPEŁNIJ</strong> dodaje brakujący wpis.</p>"
+    "global": {
+      "title": "Globalne opcje dodawania",
+      "content": "<p>Aktywności można również dodawać globalnie z poziomu ekranu dziennika, a nie z menu kontekstowego konkretnego wpisu. Możesz dodać pojedynczą aktywność, zakres aktywności albo ręczne wpisy sekwencyjne.</p><p>Podczas korzystania z globalnej opcji dodawania aplikacja zapyta, czy nowa aktywność ma zostać dodana na początku, czy na końcu istniejącej historii aktywności. Szczegółowe procedury, granice czasowe i ograniczenia poszczególnych metod dodawania zostaną opisane osobno.</p>"
     }
   },
-  "navigation": {
-    "back": "← Powrót do Przewodnika"
-  },
+  "navigation": { "back": "← Powrót do przewodnika" },
   "footer": "© TachoMobile 2"
 }
