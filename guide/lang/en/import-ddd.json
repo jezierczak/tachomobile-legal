@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Further reads",
-      "content": "<p>A further read of the same card completes and extends the data – with a newer or older period. Card entries that the new read no longer contains within the time it covers are deleted, so the app shows what the card has now. Reads every 28 days build a continuous history.</p>"
+      "content": "<p>A further read of the same card completes and extends the data – with a newer or older period. Data once downloaded is never deleted. The only exception is card insertions and withdrawals from a read made while the card was still in the tachograph – a later read corrects them. Reads every 28 days build a continuous history.</p>"
     },
     "s7": {
       "title": "Browsing card data",

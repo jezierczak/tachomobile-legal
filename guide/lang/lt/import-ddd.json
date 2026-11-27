@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Kiti nuskaitymai",
-      "content": "<p>Kitas tos pačios kortelės nuskaitymas papildo ir išplečia duomenis – naujesniu arba senesniu laikotarpiu. Kortelės įrašai, kurių naujas nuskaitymas jo apimamu laiku nebeturi, ištrinami, todėl programėlė rodo tai, ką kortelė turi dabar. Nuskaitymai kas 28 dienas sudaro nenutrūkstamą istoriją.</p>"
+      "content": "<p>Kitas tos pačios kortelės nuskaitymas papildo ir išplečia duomenis – naujesniu arba senesniu laikotarpiu. Kartą atsisiųsti duomenys niekada netrinami. Vienintelė išimtis – kortelės įdėjimai ir išėmimai iš nuskaitymo, atlikto kortelei dar esant tachografe; vėlesnis nuskaitymas juos pataiso. Nuskaitymai kas 28 dienas sudaro nenutrūkstamą istoriją.</p>"
     },
     "s7": {
       "title": "Kortelės duomenų peržiūra",

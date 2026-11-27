@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Sonraki okumalar",
-      "content": "<p>Aynı kartın sonraki okuması verileri tamamlar ve genişletir – daha yeni veya daha eski bir dönemle. Yeni okumanın kapsadığı sürede artık içermediği kart kayıtları silinir, böylece uygulama kartın şu anda içerdiğini gösterir. Her 28 günde bir yapılan okumalar kesintisiz bir geçmiş oluşturur.</p>"
+      "content": "<p>Aynı kartın sonraki okuması verileri tamamlar ve genişletir – daha yeni veya daha eski bir dönemle. Bir kez indirilen veriler asla silinmez. Tek istisna, kart henüz takograftayken yapılan bir okumadaki kart takma ve çıkarma kayıtlarıdır – sonraki bir okuma bunları düzeltir. Her 28 günde bir yapılan okumalar kesintisiz bir geçmiş oluşturur.</p>"
     },
     "s7": {
       "title": "Kart verilerini görüntüleme",

@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Järgmised lugemised",
-      "content": "<p>Sama kaardi järgmine lugemine täiendab ja laiendab andmeid – uuema või vanema perioodiga. Kaardi kirjed, mida uus lugemine hõlmatud ajal enam ei sisalda, kustutatakse, nii et rakendus näitab, mis kaardil praegu on. Lugemised iga 28 päeva järel moodustavad katkematu ajaloo.</p>"
+      "content": "<p>Sama kaardi järgmine lugemine täiendab ja laiendab andmeid – uuema või vanema perioodiga. Kord alla laaditud andmeid ei kustutata kunagi. Ainus erand on kaardi sisestamised ja väljavõtmised lugemisest, mis tehti ajal, kui kaart oli veel tahhograafis – hilisem lugemine parandab need. Lugemised iga 28 päeva järel moodustavad katkematu ajaloo.</p>"
     },
     "s7": {
       "title": "Kaardi andmete sirvimine",

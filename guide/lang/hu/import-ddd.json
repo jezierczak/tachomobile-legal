@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "További olvasások",
-      "content": "<p>Ugyanannak a kártyának egy további olvasása kiegészíti és bővíti az adatokat – újabb vagy régebbi időszakkal. Azokat a kártyabejegyzéseket, amelyeket az új olvasás az általa lefedett időben már nem tartalmaz, a program törli, így az alkalmazás azt mutatja, ami most a kártyán van. A 28 naponkénti olvasások folyamatos előzményt adnak.</p>"
+      "content": "<p>Ugyanannak a kártyának egy további olvasása kiegészíti és bővíti az adatokat – újabb vagy régebbi időszakkal. Az egyszer letöltött adatokat a program soha nem törli. Az egyetlen kivétel a kártya behelyezései és kivételei egy olyan olvasásból, amikor a kártya még a tachográfban volt – egy későbbi olvasás kijavítja őket. A 28 naponkénti olvasások folyamatos előzményt adnak.</p>"
     },
     "s7": {
       "title": "Kártyaadatok böngészése",

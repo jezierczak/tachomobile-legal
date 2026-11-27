@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Letture successive",
-      "content": "<p>Una nuova lettura della stessa carta completa ed estende i dati, con un periodo più recente o più vecchio. Le registrazioni della carta che la nuova lettura non contiene più nel tempo che copre vengono eliminate, così l'app mostra ciò che la carta contiene ora. Letture ogni 28 giorni formano uno storico continuo.</p>"
+      "content": "<p>Una nuova lettura della stessa carta completa ed estende i dati, con un periodo più recente o più vecchio. I dati scaricati una volta non vengono mai eliminati. L'unica eccezione sono gli inserimenti e le estrazioni della carta di una lettura fatta mentre la carta era ancora nel tachigrafo: una lettura successiva li corregge. Letture ogni 28 giorni formano uno storico continuo.</p>"
     },
     "s7": {
       "title": "Consultazione dei dati della carta",

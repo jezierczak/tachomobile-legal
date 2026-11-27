@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Lectures suivantes",
-      "content": "<p>Une nouvelle lecture de la même carte complète et étend les données – d'une période plus récente ou plus ancienne. Les saisies de carte que la nouvelle lecture ne contient plus dans la période qu'elle couvre sont supprimées, l'application montre donc ce que la carte contient maintenant. Des lectures tous les 28 jours forment un historique continu.</p>"
+      "content": "<p>Une nouvelle lecture de la même carte complète et étend les données – d'une période plus récente ou plus ancienne. Les données téléchargées une fois ne sont jamais supprimées. Seule exception : les insertions et retraits de carte d'une lecture faite alors que la carte était encore dans le tachygraphe – une lecture ultérieure les corrige. Des lectures tous les 28 jours forment un historique continu.</p>"
     },
     "s7": {
       "title": "Consultation des données de la carte",

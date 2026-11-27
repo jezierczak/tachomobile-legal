@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Lecturas siguientes",
-      "content": "<p>Una nueva lectura de la misma tarjeta completa y amplía los datos, con un periodo más reciente o más antiguo. Los registros de la tarjeta que la nueva lectura ya no contiene en el tiempo que abarca se eliminan, así la aplicación muestra lo que la tarjeta tiene ahora. Las lecturas cada 28 días forman un historial continuo.</p>"
+      "content": "<p>Una nueva lectura de la misma tarjeta completa y amplía los datos, con un periodo más reciente o más antiguo. Los datos descargados una vez nunca se eliminan. La única excepción son las inserciones y extracciones de la tarjeta de una lectura hecha con la tarjeta todavía en el tacógrafo: una lectura posterior las corrige. Las lecturas cada 28 días forman un historial continuo.</p>"
     },
     "s7": {
       "title": "Consulta de los datos de la tarjeta",

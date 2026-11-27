@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Kolejne odczyty",
-      "content": "<p>Kolejny odczyt tej samej karty uzupełnia i rozszerza dane – o okres nowszy albo starszy. Wpisy karty, których nowy odczyt już nie zawiera w czasie, który obejmuje, są usuwane, więc program pokazuje to, co karta ma teraz. Odczyty co 28 dni składają się w ciągłą historię.</p>"
+      "content": "<p>Kolejny odczyt tej samej karty uzupełnia i rozszerza dane – o okres nowszy albo starszy. Raz pobranych danych program nie usuwa. Jedyny wyjątek to włożenia i wyjęcia karty z odczytu zrobionego, gdy karta była jeszcze w tachografie – późniejszy odczyt je poprawia. Odczyty co 28 dni składają się w ciągłą historię.</p>"
     },
     "s7": {
       "title": "Przeglądanie danych karty",

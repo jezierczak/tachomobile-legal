@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Ďalšie načítania",
-      "content": "<p>Ďalšie načítanie tej istej karty doplní a rozšíri údaje – o novšie alebo staršie obdobie. Záznamy karty, ktoré nové načítanie v období, ktoré pokrýva, už neobsahuje, sa vymažú, takže aplikácia ukazuje to, čo karta obsahuje teraz. Načítania každých 28 dní tvoria súvislú históriu.</p>"
+      "content": "<p>Ďalšie načítanie tej istej karty doplní a rozšíri údaje – o novšie alebo staršie obdobie. Raz stiahnuté údaje aplikácia nemaže. Jedinou výnimkou sú vloženia a vybratia karty z načítania urobeného, keď bola karta ešte v tachografe – neskoršie načítanie ich opraví. Načítania každých 28 dní tvoria súvislú históriu.</p>"
     },
     "s7": {
       "title": "Prehliadanie údajov karty",

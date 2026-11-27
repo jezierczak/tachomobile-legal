@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Weitere Auslesungen",
-      "content": "<p>Ein weiteres Auslesen derselben Karte ergänzt und erweitert die Daten – um einen neueren oder älteren Zeitraum. Karteneinträge, die das neue Auslesen im abgedeckten Zeitraum nicht mehr enthält, werden gelöscht, sodass die App zeigt, was die Karte jetzt enthält. Auslesungen alle 28 Tage ergeben einen lückenlosen Verlauf.</p>"
+      "content": "<p>Ein weiteres Auslesen derselben Karte ergänzt und erweitert die Daten – um einen neueren oder älteren Zeitraum. Einmal heruntergeladene Daten werden nie gelöscht. Einzige Ausnahme sind Kartenstecken und -ziehen aus einem Auslesen, als die Karte noch im Tachographen steckte – ein späteres Auslesen korrigiert sie. Auslesungen alle 28 Tage ergeben einen lückenlosen Verlauf.</p>"
     },
     "s7": {
       "title": "Kartendaten ansehen",

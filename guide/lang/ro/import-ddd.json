@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Citirile următoare",
-      "content": "<p>O nouă citire a aceluiași card completează și extinde datele – cu o perioadă mai nouă sau mai veche. Înregistrările cardului pe care noua citire nu le mai conține în perioada acoperită sunt șterse, astfel aplicația arată ce conține cardul acum. Citirile la fiecare 28 de zile formează un istoric continuu.</p>"
+      "content": "<p>O nouă citire a aceluiași card completează și extinde datele – cu o perioadă mai nouă sau mai veche. Datele descărcate o dată nu sunt șterse niciodată. Singura excepție sunt introducerile și extragerile cardului dintr-o citire făcută când cardul era încă în tahograf – o citire ulterioară le corectează. Citirile la fiecare 28 de zile formează un istoric continuu.</p>"
     },
     "s7": {
       "title": "Vizualizarea datelor cardului",

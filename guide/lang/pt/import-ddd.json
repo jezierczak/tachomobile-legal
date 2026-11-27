@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Leituras seguintes",
-      "content": "<p>Uma nova leitura do mesmo cartão completa e alarga os dados – com um período mais recente ou mais antigo. Os registos do cartão que a nova leitura já não contém no tempo que abrange são eliminados, por isso a app mostra o que o cartão tem agora. Leituras a cada 28 dias formam um histórico contínuo.</p>"
+      "content": "<p>Uma nova leitura do mesmo cartão completa e alarga os dados – com um período mais recente ou mais antigo. Os dados descarregados uma vez nunca são eliminados. A única exceção são as inserções e remoções do cartão de uma leitura feita com o cartão ainda no tacógrafo – uma leitura posterior corrige-as. Leituras a cada 28 dias formam um histórico contínuo.</p>"
     },
     "s7": {
       "title": "Consulta dos dados do cartão",
