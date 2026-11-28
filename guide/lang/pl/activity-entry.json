@@ -5,7 +5,7 @@
   "page": {
     "title": "Rozpoczęcie i zakończenie pracy, zmiana czynności (tryb GPS) - TachoMobile 2",
     "heading": "Rozpoczęcie i zakończenie pracy, zmiana czynności (tryb GPS)",
-    "intro": "W trybie GPS pracę rozpoczyna przycisk WŁOŻENIE KARTY, kończy WYJĘCIE KARTY. Czynność zmienia stuknięcie bieżącej czynności. W trybie tachografu wpisy opisuje strona Tryb tachografu – wpisy."
+    "intro": "W trybie GPS pracę rozpoczyna przycisk WŁOŻENIE KARTY, kończy WYJĘCIE KARTY. Czynność zmienia naciśnięcie bieżącej czynności. W trybie tachografu wpisy opisuje strona Tryb tachografu – wpisy."
   },
   "sections": {
     "s1": {
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Zakończenie pracy",
-      "content": "<p>Przycisk <strong>WYJĘCIE KARTY</strong> otwiera <strong>Zakończenie pracy</strong>: miejsce, pojazd, licznik, data i czas. Zapis kończy zmianę i wyjmuje kartę; od tej chwili liczy się odpoczynek, a stuknięcie czynności otwiera <a href=\"../rest-options/\">Cele odpoczynku</a>.</p>"
+      "content": "<p>Przycisk <strong>WYJĘCIE KARTY</strong> otwiera <strong>Zakończenie pracy</strong>: miejsce, pojazd, licznik, data i czas. Zapis kończy zmianę i wyjmuje kartę; od tej chwili liczy się odpoczynek, a naciśnięcie czynności otwiera <a href=\"../rest-options/\">Cele odpoczynku</a>.</p>"
     },
     "s4": {
       "title": "Zmiana czynności",
-      "content": "<p>Stuknięcie bieżącej czynności otwiera <strong>Wybierz aktywność</strong>:</p><ul><li><strong>Jazda</strong>, <strong>Praca</strong>, <strong>Dyspozycyjność</strong>, <strong>Odpoczynek</strong>,</li><li><strong>Akcje specjalne</strong>: Wjazd na prom/pociąg, Poza zakresem – początek, Załadunek, Rozładunek.</li></ul><p><strong>Szybki zapis</strong> (przełącznik w oknie) zapisuje wybraną czynność od razu, z bieżącą godziną. Wyłączony – otwiera okno wpisu do sprawdzenia szczegółów.</p>"
+      "content": "<p>Naciśnięcie bieżącej czynności otwiera <strong>Wybierz aktywność</strong>:</p><ul><li><strong>Jazda</strong>, <strong>Praca</strong>, <strong>Dyspozycyjność</strong>, <strong>Odpoczynek</strong>,</li><li><strong>Akcje specjalne</strong>: Wjazd na prom/pociąg, Poza zakresem – początek, Załadunek, Rozładunek.</li></ul><p><strong>Szybki zapis</strong> (przełącznik w oknie) zapisuje wybraną czynność od razu, z bieżącą godziną. Wyłączony – otwiera okno wpisu do sprawdzenia szczegółów.</p>"
     },
     "s5": {
       "title": "Poza zakresem (OUT)",

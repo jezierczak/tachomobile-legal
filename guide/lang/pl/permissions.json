@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Gdy coś nie działa",
-      "content": "<p>Status aplikacji pokazuje każdy brakujący element. Stuknięcie elementu (NAPRAW) prowadzi do ustawień telefonu. Z ekranu Status aplikacji można też wysłać raport diagnostyczny.</p>"
+      "content": "<p>Status aplikacji pokazuje każdy brakujący element. Naciśnięcie elementu (NAPRAW) prowadzi do ustawień telefonu. Z ekranu Status aplikacji można też wysłać raport diagnostyczny.</p>"
     }
   },
   "navigation": {

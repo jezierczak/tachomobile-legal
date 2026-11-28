@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Kierowcy",
-      "content": "<p>Odczyt karty dodaje kierowcę sam (numer karty, imię i nazwisko). Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a stuknięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
+      "content": "<p>Odczyt karty dodaje kierowcę sam (numer karty, imię i nazwisko). Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a naciśnięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
     },
     "s6": {
       "title": "Kolejne odczyty",

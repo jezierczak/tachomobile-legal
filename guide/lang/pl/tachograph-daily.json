@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Pasek tachografu",
-      "content": "<p>Pasek na ekranie głównym pokazuje: zasilanie, stan połączenia z rejestracją pojazdu, kartę w slocie, bieżącą czynność i prędkość z tachografu. Przycisk na pasku prowadzi do wpisów zależnie od sytuacji:</p><ul><li>karta w tachografie, połączenie – rozpoczęcie / zakończenie pracy i inne wpisy,</li><li>karta wyjęta – <strong>KREATOR WPISÓW</strong> (wpisy oczekujące ⧗),</li><li>brak połączenia – <strong>POTWIERDŹ CZYNNOŚĆ</strong> (zapis tego, co zrobiono na tachografie).</li></ul><p>Stuknięcie bieżącej czynności otwiera te same wpisy.</p>"
+      "content": "<p>Pasek na ekranie głównym pokazuje: zasilanie, stan połączenia z rejestracją pojazdu, kartę w slocie, bieżącą czynność i prędkość z tachografu. Przycisk na pasku prowadzi do wpisów zależnie od sytuacji:</p><ul><li>karta w tachografie, połączenie – rozpoczęcie / zakończenie pracy i inne wpisy,</li><li>karta wyjęta – <strong>KREATOR WPISÓW</strong> (wpisy oczekujące ⧗),</li><li>brak połączenia – <strong>POTWIERDŹ CZYNNOŚĆ</strong> (zapis tego, co zrobiono na tachografie).</li></ul><p>Naciśnięcie bieżącej czynności otwiera te same wpisy.</p>"
     },
     "s3": {
       "title": "Rozpoczęcie pracy",

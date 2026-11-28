@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Na co dzień",
-      "content": "<ul><li>Rozpoczęcie i zakończenie pracy – przyciskiem na ekranie głównym (w trybie tachografu aplikacja pyta sama po połączeniu).</li><li>Wpisy do poprawienia – stuknięcie bieżącej czynności albo Dziennik.</li><li>Limity, przerwy i odpoczynki – liczone na bieżąco na ekranie głównym; szczegóły na ekranach Przepisy i Analiza.</li></ul>"
+      "content": "<ul><li>Rozpoczęcie i zakończenie pracy – przyciskiem na ekranie głównym (w trybie tachografu aplikacja pyta sama po połączeniu).</li><li>Wpisy do poprawienia – naciśnięcie bieżącej czynności albo Dziennik.</li><li>Limity, przerwy i odpoczynki – liczone na bieżąco na ekranie głównym; szczegóły na ekranach Przepisy i Analiza.</li></ul>"
     },
     "s7": {
       "title": "Wersja darmowa i Premium",

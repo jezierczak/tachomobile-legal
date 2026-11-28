@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Szczegóły i menu wpisu",
-      "content": "<p>Stuknięcie wiersza otwiera szczegóły (czynność, czas, miejsce, pojazd, wszystkie oznaczenia z wyjaśnieniem). Menu ⋮ wiersza: <strong>Dodaj</strong>, <strong>Edytuj</strong>, <strong>Usuń</strong> – zależnie od rodzaju wpisu. Przytrzymanie wiersza włącza zaznaczanie kilku wpisów do usunięcia.</p>"
+      "content": "<p>Naciśnięcie wiersza otwiera szczegóły (czynność, czas, miejsce, pojazd, wszystkie oznaczenia z wyjaśnieniem). Menu ⋮ wiersza: <strong>Dodaj</strong>, <strong>Edytuj</strong>, <strong>Usuń</strong> – zależnie od rodzaju wpisu. Przytrzymanie wiersza włącza zaznaczanie kilku wpisów do usunięcia.</p>"
     },
     "s5": {
       "title": "Dodawanie: przycisk +",

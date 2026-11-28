@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Tryb GPS: wykrywanie jazdy i praca",
-      "content": "<p>W trybie GPS pasek pokazuje prędkość z GPS i tryb wykrywania jazdy – <strong>AUTO</strong>, <strong>RĘCZNE</strong> albo <strong>WYŁĄCZONE</strong> (stuknięcie strzałki zmienia tryb, stuknięcie stanu wyjaśnia, co aplikacja teraz robi). Pod nim przycisk pracy: stan <strong>PRACA</strong> / <strong>WOLNE</strong> i akcja <strong>WYJĘCIE KARTY</strong> (zakończenie pracy) / <strong>WŁOŻENIE KARTY</strong> (rozpoczęcie pracy). Szczegóły trybów: <a href=\"../driving-detection/\">Rozpoznawanie jazdy</a>.</p>"
+      "content": "<p>W trybie GPS pasek pokazuje prędkość z GPS i tryb wykrywania jazdy – <strong>AUTO</strong>, <strong>RĘCZNE</strong> albo <strong>WYŁĄCZONE</strong> (naciśnięcie strzałki zmienia tryb, naciśnięcie stanu wyjaśnia, co aplikacja teraz robi). Pod nim przycisk pracy: stan <strong>PRACA</strong> / <strong>WOLNE</strong> i akcja <strong>WYJĘCIE KARTY</strong> (zakończenie pracy) / <strong>WŁOŻENIE KARTY</strong> (rozpoczęcie pracy). Szczegóły trybów: <a href=\"../driving-detection/\">Rozpoznawanie jazdy</a>.</p>"
     },
     "s5": {
       "title": "Dane karty",
@@ -30,15 +30,15 @@
     },
     "s6": {
       "title": "Bieżąca czynność",
-      "content": "<p>Duża karta pokazuje bieżącą czynność (w trybie GPS z oznaczeniem REC, gdy trwa rejestracja) (jazda, praca, dyspozycyjność, odpoczynek), od kiedy trwa i jej czas. Ikony obok informują m.in. o pracy w nocy i o naruszeniach limitów (stuknięcie pokazuje szczegóły).</p><ul><li><strong>W pracy</strong> – stuknięcie czynności otwiera okno wpisów: zmiana czynności i wpisy punktowe (w trybie tachografu – wpis zdalny albo potwierdzenie).</li><li><strong>Poza pracą</strong> – stuknięcie otwiera <a href=\"../rest-options/\">Cele odpoczynku</a>.</li></ul><p>Pod czynnością jest pasek najbliższego limitu (np. jazda ciągła, praca w nocy, pozostały odpoczynek) z godziną, o której mija.</p>"
+      "content": "<p>Duża karta pokazuje bieżącą czynność (w trybie GPS z oznaczeniem REC, gdy trwa rejestracja) (jazda, praca, dyspozycyjność, odpoczynek), od kiedy trwa i jej czas. Ikony obok informują m.in. o pracy w nocy i o naruszeniach limitów (naciśnięcie pokazuje szczegóły).</p><ul><li><strong>W pracy</strong> – naciśnięcie czynności otwiera okno wpisów: zmiana czynności i wpisy punktowe (w trybie tachografu – wpis zdalny albo potwierdzenie).</li><li><strong>Poza pracą</strong> – naciśnięcie otwiera <a href=\"../rest-options/\">Cele odpoczynku</a>.</li></ul><p>Pod czynnością jest pasek najbliższego limitu (np. jazda ciągła, praca w nocy, pozostały odpoczynek) z godziną, o której mija.</p>"
     },
     "s7": {
       "title": "Przerwy i liczniki zmiany",
-      "content": "<ul><li><strong>15m / 3h</strong> – zaliczona pierwsza część przerwy (15 min z 45 min) i 3 h odpoczynku dzielonego (warunek odpoczynku 9 h bez odliczenia).</li><li><strong>Jazda ciągła</strong> – w pracy: jazda od ostatniej zaliczonej przerwy.</li><li><strong>Jazda dzienna</strong> – jazda od ostatniego odpoczynku dobowego.</li><li><strong>Zmiana</strong> – długość bieżącej zmiany.</li><li><strong>Praca + Jazda (WTD)</strong> – opcjonalnie, włączane w ustawieniach.</li></ul><p>Stuknięcie licznika wyjaśnia, co liczy. Przytrzymanie przełącza czas wykorzystany i pozostały. Paski pokazują wykorzystanie limitu.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – zaliczona pierwsza część przerwy (15 min z 45 min) i 3 h odpoczynku dzielonego (warunek odpoczynku 9 h bez odliczenia).</li><li><strong>Jazda ciągła</strong> – w pracy: jazda od ostatniej zaliczonej przerwy.</li><li><strong>Jazda dzienna</strong> – jazda od ostatniego odpoczynku dobowego.</li><li><strong>Zmiana</strong> – długość bieżącej zmiany.</li><li><strong>Praca + Jazda (WTD)</strong> – opcjonalnie, włączane w ustawieniach.</li></ul><p>Naciśnięcie licznika wyjaśnia, co liczy. Przytrzymanie przełącza czas wykorzystany i pozostały. Paski pokazują wykorzystanie limitu.</p>"
     },
     "s8": {
       "title": "Limity tygodniowe",
-      "content": "<p>Wiersz <strong>Limity tygodniowe</strong> pokazuje, ile w tym tygodniu zostało przedłużeń jazdy do 10 h (<strong>10h: n</strong>) i skróconych odpoczynków 9 h (<strong>9h: n</strong>). Stuknięcie otwiera podgląd dwóch tygodni: jazda tygodniowa i dwutygodniowa oraz odpoczynek tygodniowy z terminem.</p>"
+      "content": "<p>Wiersz <strong>Limity tygodniowe</strong> pokazuje, ile w tym tygodniu zostało przedłużeń jazdy do 10 h (<strong>10h: n</strong>) i skróconych odpoczynków 9 h (<strong>9h: n</strong>). Naciśnięcie otwiera podgląd dwóch tygodni: jazda tygodniowa i dwutygodniowa oraz odpoczynek tygodniowy z terminem.</p>"
     },
     "s9": {
       "title": "Pojazd",
@@ -50,7 +50,7 @@
     },
     "s11": {
       "title": "Oś czasu zmiany",
-      "content": "<p>Na dole ekranu jest wysuwany arkusz z czynnościami bieżącej zmiany (od START ZMIANY). Przesunięcie w górę pokazuje całą listę, stuknięcie wiersza – szczegóły. Wpisy kierowcy mają znaczniki stanu (⧗ ↑ ✎ ≈ ? !) – opis w <a href=\"../tachograph-card-download/\">Oznaczenia wpisów</a>.</p>"
+      "content": "<p>Na dole ekranu jest wysuwany arkusz z czynnościami bieżącej zmiany (od START ZMIANY). Przesunięcie w górę pokazuje całą listę, naciśnięcie wiersza – szczegóły. Wpisy kierowcy mają znaczniki stanu (⧗ ↑ ✎ ≈ ? !) – opis w <a href=\"../tachograph-card-download/\">Oznaczenia wpisów</a>.</p>"
     },
     "s12": {
       "title": "Dolne menu",
