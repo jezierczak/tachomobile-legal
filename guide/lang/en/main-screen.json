@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Source bar: Mode and Card",
-      "content": "<p>Below the header is a bar with what the screen shows (e.g. “Tachograph: driver” or “GPS: driver”) and two buttons:</p><ul><li><strong>Mode</strong> – what records live: <strong>Tachograph (Bluetooth)</strong>, <strong>Only GPS</strong>, <strong>GPS + Card</strong> or <strong>No recording (card only)</strong>. A mode change asks for a confirmation – the modes keep separate data, and work open in one mode stays open in it.</li><li><strong>Card</strong> – browsing the data of a read driver card. The bar then shows “Browsing: …” and “● recording: …” (recording goes on in the background); <strong>Back to live</strong> returns to the current recording.</li></ul><p>In GPS mode with no driver chosen, the bar asks “Who drives?”.</p>"
+      "content": "<p>Below the header is a bar with what the screen shows (e.g. “Tachograph: driver” or “GPS: driver”) and two buttons:</p><ul><li><strong>Mode</strong> – what records live: <strong>Tachograph (Bluetooth)</strong>, <strong>Only GPS</strong>, <strong>GPS + Card</strong> or <strong>No recording (card only)</strong>. Changing the mode needs a confirmation, and each mode has its own data. If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</li><li><strong>Card</strong> – viewing the data of a loaded driver card. Viewing the card does not stop the recording in the chosen mode – the recording goes on in the background, and <strong>Back to live</strong> returns to the live recording.</li></ul><p>In GPS mode with no driver chosen, the bar asks “Who drives?”.</p>"
     },
     "s3": {
       "title": "Tachograph mode: the tachograph bar",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Current activity",
-      "content": "<p>The big card shows the current activity (driving, work, availability, rest – in GPS mode with a REC mark while recording), since when it lasts and its time. The icons next to it show e.g. night work and limit violations (tap for details).</p><ul><li><strong>At work</strong> – tapping the activity opens the entry window: activity change and point entries (in tachograph mode – remote entry or confirmation).</li><li><strong>Off work</strong> – tapping opens <a href=\"../rest-options/\">Rest goals</a>.</li></ul><p>Below the activity is the bar of the nearest limit (e.g. continuous driving, night work, remaining rest) with the time when it is reached.</p>"
+      "content": "<p>The large card shows the current activity (driving, work, availability, rest), since when it lasts and its duration. During work a blinking <strong>REC</strong> mark is shown next to the activity – recording is on (in GPS mode and in tachograph mode). The icons next to it show e.g. night work and limit violations (a press shows the details).</p><ul><li><strong>At work</strong> – pressing the activity opens the entries window: activity change and point entries (in tachograph mode – remote entry or confirmation).</li><li><strong>Off work</strong> – pressing the activity also opens the entries window: in tachograph mode with the card withdrawn – a pending entry ⧗; in GPS mode – adding an activity, e.g. to record in the app the manual entries made on the tachograph.</li><li><strong>Rest goals sheet</strong> – a separate button under the activity, visible during rest off work. See <a href=\"../rest-options/\">Rest goals sheet</a>.</li></ul><p>Under the activity there is a bar with the nearest limit (e.g. continuous driving, night work, remaining rest) and the time when it runs out.</p>"
     },
     "s7": {
       "title": "Breaks and shift counters",
-      "content": "<ul><li><strong>15m / 3h</strong> – the first part of the break taken (15 min of 45 min) and 3 h of split rest (condition for a 9 h rest without deduction).</li><li><strong>Continuous Driving</strong> – at work: driving since the last break taken.</li><li><strong>Daily Driving</strong> – driving since the last daily rest.</li><li><strong>Shift</strong> – length of the current shift.</li><li><strong>Work + Drive (WTD)</strong> – optional, turned on in the settings.</li></ul><p>Tapping a counter explains what it counts. A long press switches between used and remaining time. The bars show the use of the limit.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – the first part of the break taken (15 min of 45 min) and 3 h of split rest (condition for a 9 h rest without deduction).</li><li><strong>Continuous Driving</strong> – at work: driving since the last break taken.</li><li><strong>Daily Driving</strong> – driving since the last daily rest.</li><li><strong>Shift</strong> – length of the current shift.</li><li><strong>Work + Drive (WTD)</strong> – an optional counter, switched on in the settings. It shows the working time (work and driving together) counted under Directive 2002/15/EC on working time (WTD) – needed to keep the breaks during work: 30 min after 6 h and 45 min after 9 h of work.</li></ul><p>Tapping a counter explains what it counts. A long press switches between used and remaining time. The bars show the use of the limit.</p>"
     },
     "s8": {
       "title": "Weekly limits",
@@ -54,7 +54,7 @@
     },
     "s12": {
       "title": "Bottom menu",
-      "content": "<ul><li><strong>Main</strong> – this screen.</li><li><strong>Compliance</strong> – limits and requirements in the current situation.</li><li><strong>Analysis</strong> – shifts, weeks and violations in the history.</li><li><strong>Log</strong> – all entries in time order, adding and correcting.</li></ul>"
+      "content": "<ul><li><strong>Main</strong> – this screen.</li><li><strong>Compliance</strong> – the two-week summary from the point of view of the rules: weekly and two-week driving limits, weekly rests and compensations, requirements in the current situation. The WTD section is here too – working time under Directive 2002/15/EC, counted per week.</li><li><strong>Analysis</strong> – analysis of shifts in a weekly or monthly summary: working, driving and rest times, violations, statistics.</li><li><strong>Log</strong> – all entries in time order, adding and correcting.</li></ul>"
     },
     "s13": {
       "title": "Three different things",

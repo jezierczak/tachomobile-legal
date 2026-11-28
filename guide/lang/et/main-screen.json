@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Allika riba: Režiim ja Kaart",
-      "content": "<p>Päise all on riba sellega, mida kuva näitab (nt „Sõidumeerik: juht“ või „GPS: juht“), ja kaks nuppu:</p><ul><li><strong>Režiim</strong> – mis salvestab otse: <strong>Sõidumeerik (Bluetooth)</strong>, <strong>Ainult GPS</strong>, <strong>GPS + kaart</strong> või <strong>Salvestuseta (ainult kaart)</strong>. Režiimi muutmine küsib kinnitust – režiimidel on eraldi andmed ja ühes režiimis avatud töö jääb selles avatuks.</li><li><strong>Kaart</strong> – loetud juhikaardi andmete sirvimine. Riba näitab siis „Sirvimine: …“ ja „● salvestab: …“ (salvestus jätkub taustal); <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde.</li></ul><p>GPS-režiimis valitud juhita küsib riba „Kes sõidab?“.</p>"
+      "content": "<p>Päise all on riba sellega, mida kuva näitab (nt „Sõidumeerik: juht“ või „GPS: juht“), ja kaks nuppu:</p><ul><li><strong>Režiim</strong> – mis registreerib reaalajas: <strong>Sõidumeerik (Bluetooth)</strong>, <strong>Ainult GPS</strong>, <strong>GPS + kaart</strong> või <strong>Salvestuseta (ainult kaart)</strong>. Režiimi muutmine vajab kinnitust ja igal režiimil on oma andmed. Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</li><li><strong>Kaart</strong> – laaditud juhikaardi andmete vaatamine. Kaardi vaatamine ei katkesta valitud režiimi registreerimist – see jätkub taustal ja <strong>Tagasi otse</strong> viib tagasi reaalajas registreerimise juurde.</li></ul><p>GPS-režiimis valitud juhita küsib riba „Kes sõidab?“.</p>"
     },
     "s3": {
       "title": "Sõidumeeriku režiim: sõidumeeriku riba",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Praegune tegevus",
-      "content": "<p>Suur kaart näitab praegust tegevust (sõit, töö, valmisolek, puhkus – GPS-režiimis salvestamise ajal REC-märgisega), millest alates see kestab ja selle aega. Kõrval olevad ikoonid näitavad muu hulgas öötööd ja piirangute rikkumisi (puudutus näitab üksikasju).</p><ul><li><strong>Tööl</strong> – tegevuse puudutamine avab kirjete akna: tegevuse muutmine ja punktkirjed (sõidumeeriku režiimis – kaugkirje või kinnitus).</li><li><strong>Töövälisel ajal</strong> – puudutus avab <a href=\"../rest-options/\">Puhkuse eesmärgid</a>.</li></ul><p>Tegevuse all on lähima piirangu riba (nt pidev sõit, öötöö, järelejäänud puhkus) koos kellaajaga, millal see saabub.</p>"
+      "content": "<p>Suur kaart näitab praegust tegevust (sõit, töö, valmisolek, puhkus), millest alates see kestab ja selle kestust. Töö ajal vilgub tegevuse kõrval märk <strong>REC</strong> – registreerimine käib (GPS-režiimis ja sõidumeeriku režiimis). Kõrvalolevad ikoonid näitavad muu hulgas öötööd ja piirangute rikkumisi (vajutus näitab üksikasju).</p><ul><li><strong>Tööl</strong> – tegevusele vajutamine avab kannete akna: tegevuse muutmine ja punktkanded (sõidumeeriku režiimis – kaugkanne või kinnitus).</li><li><strong>Väljaspool tööd</strong> – tegevusele vajutamine avab samuti kannete akna: sõidumeeriku režiimis väljavõetud kaardiga – ootel kanne ⧗; GPS-režiimis – tegevuse lisamine, nt sõidumeerikus tehtud käsitsi kannete märkimiseks rakenduses.</li><li><strong>Puhkuse eesmärkide leht</strong> – eraldi nupp tegevuse all, nähtav puhkuse ajal väljaspool tööd. Vt <a href=\"../rest-options/\">Puhkuse eesmärkide leht</a>.</li></ul><p>Tegevuse all on lähima piirangu riba (nt pidev sõit, öötöö, järelejäänud puhkus) koos kellaajaga, millal see lõpeb.</p>"
     },
     "s7": {
       "title": "Pausid ja vahetuse loendurid",
-      "content": "<ul><li><strong>15m / 3h</strong> – pausi esimene osa tehtud (15 min 45-st) ja 3 h jagatud puhkust (9 h puhkuse tingimus ilma mahaarvamiseta).</li><li><strong>Pidev sõit</strong> – tööl: sõit viimasest tehtud pausist alates.</li><li><strong>Päevane sõit</strong> – sõit viimasest igapäevasest puhkusest alates.</li><li><strong>Vahetus</strong> – praeguse vahetuse pikkus.</li><li><strong>Töö + Sõit (WTD)</strong> – valikuline, lülitatakse sisse seadetes.</li></ul><p>Loenduri puudutamine selgitab, mida see loeb. Pikk vajutus vahetab kasutatud ja järelejäänud aja vahel. Ribad näitavad piirangu kasutust.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – pausi esimene osa tehtud (15 min 45-st) ja 3 h jagatud puhkust (9 h puhkuse tingimus ilma mahaarvamiseta).</li><li><strong>Pidev sõit</strong> – tööl: sõit viimasest tehtud pausist alates.</li><li><strong>Päevane sõit</strong> – sõit viimasest igapäevasest puhkusest alates.</li><li><strong>Vahetus</strong> – praeguse vahetuse pikkus.</li><li><strong>Töö + Sõit (WTD)</strong> – valikuline loendur, lülitatakse sisse seadetes. Näitab tööaega (töö ja sõit koos), arvestatuna tööaja direktiivi 2002/15/EÜ (WTD) järgi – vajalik tööajal vaheaegade pidamiseks: 30 min pärast 6 h ja 45 min pärast 9 h tööd.</li></ul><p>Loenduri puudutamine selgitab, mida see loeb. Pikk vajutus vahetab kasutatud ja järelejäänud aja vahel. Ribad näitavad piirangu kasutust.</p>"
     },
     "s8": {
       "title": "Nädala piirangud",
@@ -54,7 +54,7 @@
     },
     "s12": {
       "title": "Alumine menüü",
-      "content": "<ul><li><strong>Peamine</strong> – see kuva.</li><li><strong>Vastavus</strong> – piirangud ja nõuded praeguses olukorras.</li><li><strong>Analüüs</strong> – vahetused, nädalad ja rikkumised ajaloos.</li><li><strong>Logi</strong> – kõik kirjed ajalises järjekorras, lisamine ja parandamine.</li></ul>"
+      "content": "<ul><li><strong>Peamine</strong> – see kuva.</li><li><strong>Vastavus</strong> – kahe nädala kokkuvõte eeskirjade vaatenurgast: nädala ja kahe nädala sõiduaja piirangud, iganädalased puhkused ja hüvitised, nõuded praeguses olukorras. Siin on ka WTD jaotis – tööaeg direktiivi 2002/15/EÜ järgi, arvestatuna nädalate kaupa.</li><li><strong>Analüüs</strong> – vahetuste analüüs nädala või kuu kokkuvõttes: töö-, sõidu- ja puhkeajad, rikkumised, statistika.</li><li><strong>Logi</strong> – kõik kirjed ajalises järjekorras, lisamine ja parandamine.</li></ul>"
     },
     "s13": {
       "title": "Kolm erinevat asja",
