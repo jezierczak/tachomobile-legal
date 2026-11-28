@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Detection accuracy",
-      "content": "<ul><li><strong>High Accuracy</strong> – fastest reaction, higher battery use.</li><li><strong>Balanced</strong> – recommended: fast reaction, low battery use.</li><li><strong>Battery Saver</strong> – lowest battery use, slower reaction.</li><li><strong>Individual</strong> (Premium) – own number of samples, interval, speeds and tracking mode at a stop.</li></ul>"
-    },
-    "s6": {
-      "title": "Individual settings",
-      "content": "<p><strong>Sensitivity (samples)</strong> and <strong>sampling interval</strong> – by default 3 samples every 4 s; the speed is calculated from their average. The <strong>speeds</strong> depend on how sure the phone is of being in a vehicle: Definitely In Vehicle, In Vehicle, Probably Outside, Outside Vehicle. These are algorithm parameters, not a simple rule “above X km/h = driving”. <strong>Paused Tracking Mode</strong>: Real-time (4 s), Batching (16 s), Eco (60 s).</p>"
+      "content": "<ul><li><strong>High Accuracy</strong> – fastest reaction, higher battery use.</li><li><strong>Balanced</strong> – recommended: fast reaction, low battery use.</li><li><strong>Battery Saver</strong> – lowest battery use, slower reaction.</li></ul>"
     },
     "s7": {
       "title": "Other settings (Settings → Drive Detection)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Do not confuse",
-      "content": "<ul><li><strong>Recording mode</strong> (Tachograph / GPS / GPS + Card / No recording) – the Mode button.</li><li><strong>Detection mode</strong> (AUTO / MANUAL / OFF) – only in GPS mode.</li><li><strong>Detection accuracy</strong> (High / Balanced / Battery Saver / Individual) – how the GPS is used.</li><li><strong>Detection state</strong> (in vehicle, outside vehicle…) – what the app knows at the moment.</li></ul>"
+      "content": "<ul><li><strong>Recording mode</strong> (Tachograph / GPS / GPS + Card / No recording) – the Mode button.</li><li><strong>Detection mode</strong> (AUTO / MANUAL / OFF) – only in GPS mode.</li><li><strong>Detection accuracy</strong> (High / Balanced / Battery Saver) – how the GPS is used.</li><li><strong>Detection state</strong> (in vehicle, outside vehicle…) – what the app knows at the moment.</li></ul>"
     }
   },
   "navigation": {

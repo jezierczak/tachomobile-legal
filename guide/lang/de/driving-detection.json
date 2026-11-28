@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Erkennungsgenauigkeit",
-      "content": "<ul><li><strong>Hohe Genauigkeit</strong> – schnellste Reaktion, höherer Akkuverbrauch.</li><li><strong>Ausgewogen</strong> – empfohlen: schnelle Reaktion, geringer Akkuverbrauch.</li><li><strong>Energiesparmodus</strong> – geringster Akkuverbrauch, langsamere Reaktion.</li><li><strong>Benutzerdefiniert</strong> (Premium) – eigene Anzahl Proben, Intervall, Geschwindigkeiten und Tracking-Modus im Halt.</li></ul>"
-    },
-    "s6": {
-      "title": "Benutzerdefinierte Einstellungen",
-      "content": "<p><strong>Empfindlichkeit (Proben)</strong> und <strong>Abtastintervall</strong> – standardmäßig 3 Proben alle 4 s; aus ihrem Mittel wird die Geschwindigkeit berechnet. Die <strong>Geschwindigkeiten</strong> hängen davon ab, wie sicher das Telefon im Fahrzeug ist: Definitiv im Fahrzeug, Im Fahrzeug, Wahrscheinlich draußen, Außerhalb des Fahrzeugs. Das sind Parameter des Algorithmus, keine einfache Regel „über X km/h = Fahrt“. <strong>Tracking-Modus bei Pause</strong>: Echtzeit (4 s), Batching (16 s), Öko (60 s).</p>"
+      "content": "<ul><li><strong>Hohe Genauigkeit</strong> – schnellste Reaktion, höherer Akkuverbrauch.</li><li><strong>Ausgewogen</strong> – empfohlen: schnelle Reaktion, geringer Akkuverbrauch.</li><li><strong>Energiesparmodus</strong> – geringster Akkuverbrauch, langsamere Reaktion.</li></ul>"
     },
     "s7": {
       "title": "Weitere Einstellungen (Einstellungen → Automatische Erkennung)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Nicht verwechseln",
-      "content": "<ul><li><strong>Aufzeichnungsmodus</strong> (Fahrtenschreiber / GPS / GPS + Karte / Keine Aufzeichnung) – Schaltfläche Modus.</li><li><strong>Erkennungsmodus</strong> (AUTO / MANUAL / OFF) – nur im GPS-Modus.</li><li><strong>Erkennungsgenauigkeit</strong> (Hoch / Ausgewogen / Energiesparmodus / Benutzerdefiniert) – Art der GPS-Nutzung.</li><li><strong>Erkennungsstatus</strong> (im Fahrzeug, außerhalb des Fahrzeugs…) – was die App gerade weiß.</li></ul>"
+      "content": "<ul><li><strong>Aufzeichnungsmodus</strong> (Fahrtenschreiber / GPS / GPS + Karte / Keine Aufzeichnung) – Schaltfläche Modus.</li><li><strong>Erkennungsmodus</strong> (AUTO / MANUAL / OFF) – nur im GPS-Modus.</li><li><strong>Erkennungsgenauigkeit</strong> (Hoch / Ausgewogen / Energiesparmodus) – Art der GPS-Nutzung.</li><li><strong>Erkennungsstatus</strong> (im Fahrzeug, außerhalb des Fahrzeugs…) – was die App gerade weiß.</li></ul>"
     }
   },
   "navigation": {

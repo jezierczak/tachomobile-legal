@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Precizia detectării",
-      "content": "<ul><li><strong>Precizie Ridicată</strong> – cea mai rapidă reacție, consum mai mare de baterie.</li><li><strong>Echilibrat</strong> – recomandat: reacție rapidă, consum mic de baterie.</li><li><strong>Economisire Baterie</strong> – cel mai mic consum de baterie, reacție mai lentă.</li><li><strong>Personalizat</strong> (Premium) – număr propriu de probe, interval, viteze și mod de urmărire la oprire.</li></ul>"
-    },
-    "s6": {
-      "title": "Setări personalizate",
-      "content": "<p><strong>Sensibilitate (Probe)</strong> și <strong>intervalul de eșantionare</strong> – implicit 3 probe la fiecare 4 s; viteza se calculează din media lor. <strong>Vitezele</strong> depind de cât de sigur este că telefonul se află într-un vehicul: Cu siguranță în vehicul, În Vehicul, Probabil în exterior, În afara Vehiculului. Sunt parametri ai algoritmului, nu o regulă simplă „peste X km/h = condus”. <strong>Mod de urmărire în pauză</strong>: Timp real (4 s), Grupare (16 s), Eco (60 s).</p>"
+      "content": "<ul><li><strong>Precizie Ridicată</strong> – cea mai rapidă reacție, consum mai mare de baterie.</li><li><strong>Echilibrat</strong> – recomandat: reacție rapidă, consum mic de baterie.</li><li><strong>Economisire Baterie</strong> – cel mai mic consum de baterie, reacție mai lentă.</li></ul>"
     },
     "s7": {
       "title": "Alte setări (Setări → Detectare Automată)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "A nu se confunda",
-      "content": "<ul><li><strong>Modul de înregistrare</strong> (Tahograf / GPS / GPS + Card / Fără înregistrare) – butonul Mod.</li><li><strong>Modul de detectare</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Precizia detectării</strong> (Ridicată / Echilibrat / Economisire Baterie / Personalizat) – modul de folosire a GPS-ului.</li><li><strong>Starea detectării</strong> (în vehicul, în afara vehiculului…) – ce știe aplicația în acest moment.</li></ul>"
+      "content": "<ul><li><strong>Modul de înregistrare</strong> (Tahograf / GPS / GPS + Card / Fără înregistrare) – butonul Mod.</li><li><strong>Modul de detectare</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Precizia detectării</strong> (Ridicată / Echilibrat / Economisire Baterie) – modul de folosire a GPS-ului.</li><li><strong>Starea detectării</strong> (în vehicul, în afara vehiculului…) – ce știe aplicația în acest moment.</li></ul>"
     }
   },
   "navigation": {

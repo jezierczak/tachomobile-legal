@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Precisión de detección",
-      "content": "<ul><li><strong>Alta precisión</strong> – reacción más rápida, mayor consumo de batería.</li><li><strong>Equilibrado</strong> – recomendado: reacción rápida, poco consumo de batería.</li><li><strong>Ahorro de batería</strong> – menor consumo de batería, reacción más lenta.</li><li><strong>Personalizado</strong> (Premium) – número de muestras, intervalo, velocidades y modo de seguimiento en parada propios.</li></ul>"
-    },
-    "s6": {
-      "title": "Ajustes personalizados",
-      "content": "<p><strong>Sensibilidad (Muestras)</strong> e <strong>intervalo de muestreo</strong> – por defecto 3 muestras cada 4 s; la velocidad se calcula con su media. Las <strong>velocidades</strong> dependen de lo seguro que está el teléfono de estar en un vehículo: Definitivamente en el vehículo, En vehículo, Probablemente fuera, Fuera del vehículo. Son parámetros del algoritmo, no una regla simple «por encima de X km/h = conducción». <strong>Modo de seguimiento en pausa</strong>: Tiempo real (4 s), Agrupamiento (16 s), Eco (60 s).</p>"
+      "content": "<ul><li><strong>Alta precisión</strong> – reacción más rápida, mayor consumo de batería.</li><li><strong>Equilibrado</strong> – recomendado: reacción rápida, poco consumo de batería.</li><li><strong>Ahorro de batería</strong> – menor consumo de batería, reacción más lenta.</li></ul>"
     },
     "s7": {
       "title": "Otros ajustes (Ajustes → Detección automática)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "No confundir",
-      "content": "<ul><li><strong>Modo de registro</strong> (Tacógrafo / GPS / GPS + Tarjeta / Sin registro) – botón Modo.</li><li><strong>Modo de detección</strong> (AUTO / MANUAL / OFF) – solo en modo GPS.</li><li><strong>Precisión de detección</strong> (Alta / Equilibrado / Ahorro de batería / Personalizado) – forma de usar el GPS.</li><li><strong>Estado de la detección</strong> (en vehículo, fuera del vehículo…) – lo que la aplicación sabe en este momento.</li></ul>"
+      "content": "<ul><li><strong>Modo de registro</strong> (Tacógrafo / GPS / GPS + Tarjeta / Sin registro) – botón Modo.</li><li><strong>Modo de detección</strong> (AUTO / MANUAL / OFF) – solo en modo GPS.</li><li><strong>Precisión de detección</strong> (Alta / Equilibrado / Ahorro de batería) – forma de usar el GPS.</li><li><strong>Estado de la detección</strong> (en vehículo, fuera del vehículo…) – lo que la aplicación sabe en este momento.</li></ul>"
     }
   },
   "navigation": {

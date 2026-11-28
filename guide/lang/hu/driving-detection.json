@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Felismerési pontosság",
-      "content": "<ul><li><strong>Nagy pontosság</strong> – leggyorsabb reakció, nagyobb akkumulátorfogyasztás.</li><li><strong>Kiegyensúlyozott</strong> – ajánlott: gyors reakció, kis akkumulátorfogyasztás.</li><li><strong>Akkumulátorkímélő</strong> – legkisebb akkumulátorfogyasztás, lassabb reakció.</li><li><strong>Egyéni</strong> (Premium) – saját mintaszám, intervallum, sebességek és követési mód megálláskor.</li></ul>"
-    },
-    "s6": {
-      "title": "Egyéni beállítások",
-      "content": "<p><strong>Érzékenység (Minták)</strong> és <strong>mintavételi intervallum</strong> – alapértelmezés szerint 4 másodpercenként 3 minta; ezek átlagából számolódik a sebesség. A <strong>sebességek</strong> attól függnek, mennyire biztos, hogy a telefon járműben van: Biztosan járműben, Járműben, Valószínűleg kint, Járművön kívül. Ezek az algoritmus paraméterei, nem egy egyszerű „X km/h felett = vezetés” szabály. <strong>Követési mód szüneteltetés alatt</strong>: Valós idejű (4 mp), Csoportosítás (16 mp), Öko (60 mp).</p>"
+      "content": "<ul><li><strong>Nagy pontosság</strong> – leggyorsabb reakció, nagyobb akkumulátorfogyasztás.</li><li><strong>Kiegyensúlyozott</strong> – ajánlott: gyors reakció, kis akkumulátorfogyasztás.</li><li><strong>Akkumulátorkímélő</strong> – legkisebb akkumulátorfogyasztás, lassabb reakció.</li></ul>"
     },
     "s7": {
       "title": "Egyéb beállítások (Beállítások → Automatikus észlelés)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Ne keverje össze",
-      "content": "<ul><li><strong>Rögzítési mód</strong> (Menetíró / GPS / GPS + Kártya / Nincs rögzítés) – a Mód gomb.</li><li><strong>Felismerési mód</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Felismerési pontosság</strong> (Nagy / Kiegyensúlyozott / Akkumulátorkímélő / Egyéni) – a GPS használatának módja.</li><li><strong>Felismerési állapot</strong> (járműben, járművön kívül…) – amit az alkalmazás éppen tud.</li></ul>"
+      "content": "<ul><li><strong>Rögzítési mód</strong> (Menetíró / GPS / GPS + Kártya / Nincs rögzítés) – a Mód gomb.</li><li><strong>Felismerési mód</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Felismerési pontosság</strong> (Nagy / Kiegyensúlyozott / Akkumulátorkímélő) – a GPS használatának módja.</li><li><strong>Felismerési állapot</strong> (járműben, járművön kívül…) – amit az alkalmazás éppen tud.</li></ul>"
     }
   },
   "navigation": {

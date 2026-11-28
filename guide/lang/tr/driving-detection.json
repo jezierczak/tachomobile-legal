@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Algılama doğruluğu",
-      "content": "<ul><li><strong>Yüksek Doğruluk</strong> – en hızlı tepki, daha yüksek pil tüketimi.</li><li><strong>Dengeli</strong> – önerilen: hızlı tepki, düşük pil tüketimi.</li><li><strong>Pil Tasarrufu</strong> – en düşük pil tüketimi, daha yavaş tepki.</li><li><strong>Özel</strong> (Premium) – kendi örnek sayısı, aralık, hızlar ve duruşta izleme modu.</li></ul>"
-    },
-    "s6": {
-      "title": "Özel ayarlar",
-      "content": "<p><strong>Hassasiyet (Örnekler)</strong> ve <strong>örnekleme aralığı</strong> – varsayılan olarak her 4 sn'de 3 örnek; hız bunların ortalamasından hesaplanır. <strong>Hızlar</strong>, telefonun araçta olduğundan ne kadar emin olunduğuna bağlıdır: Kesinlikle araç içinde, Araç İçinde, Muhtemelen dışarıda, Araç Dışında. Bunlar algoritma parametreleridir, basit bir „X km/s üzeri = sürüş“ kuralı değildir. <strong>Duraklatılmış izleme modu</strong>: Gerçek zamanlı (4 sn), Gruplama (16 sn), Eko (60 sn).</p>"
+      "content": "<ul><li><strong>Yüksek Doğruluk</strong> – en hızlı tepki, daha yüksek pil tüketimi.</li><li><strong>Dengeli</strong> – önerilen: hızlı tepki, düşük pil tüketimi.</li><li><strong>Pil Tasarrufu</strong> – en düşük pil tüketimi, daha yavaş tepki.</li></ul>"
     },
     "s7": {
       "title": "Diğer ayarlar (Ayarlar → Otomatik Algılama)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Karıştırmayın",
-      "content": "<ul><li><strong>Kayıt modu</strong> (Takograf / GPS / GPS + Kart / Kayıt yok) – Mod düğmesi.</li><li><strong>Algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Algılama doğruluğu</strong> (Yüksek / Dengeli / Pil Tasarrufu / Özel) – GPS'in kullanılma şekli.</li><li><strong>Algılama durumu</strong> (araç içinde, araç dışında…) – uygulamanın o an bildiği.</li></ul>"
+      "content": "<ul><li><strong>Kayıt modu</strong> (Takograf / GPS / GPS + Kart / Kayıt yok) – Mod düğmesi.</li><li><strong>Algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Algılama doğruluğu</strong> (Yüksek / Dengeli / Pil Tasarrufu) – GPS'in kullanılma şekli.</li><li><strong>Algılama durumu</strong> (araç içinde, araç dışında…) – uygulamanın o an bildiği.</li></ul>"
     }
   },
   "navigation": {

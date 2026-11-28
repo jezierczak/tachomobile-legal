@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Dokładność wykrywania",
-      "content": "<ul><li><strong>Wysoka dokładność</strong> – najszybsza reakcja, większe zużycie baterii.</li><li><strong>Zrównoważony</strong> – zalecany: szybka reakcja, małe zużycie baterii.</li><li><strong>Oszczędzanie baterii</strong> – najmniejsze zużycie baterii, wolniejsza reakcja.</li><li><strong>Indywidualne</strong> (Premium) – własna liczba próbek, interwał, prędkości i tryb śledzenia na postoju.</li></ul>"
-    },
-    "s6": {
-      "title": "Ustawienia indywidualne",
-      "content": "<p><strong>Czułość (próbki)</strong> i <strong>interwał próbkowania</strong> – domyślnie 3 próbki co 4 s; z ich średniej liczona jest prędkość. <strong>Prędkości</strong> zależą od tego, jak pewnie telefon jest w pojeździe: Na pewno w pojeździe, W pojeździe, Prawdopodobnie poza, Poza pojazdem. To parametry algorytmu, nie prosta reguła „powyżej X km/h = jazda”. <strong>Tryb śledzenia podczas wstrzymania</strong>: Czas rzeczywisty (4 s), Grupowanie (16 s), Eko (60 s).</p>"
+      "content": "<ul><li><strong>Wysoka dokładność</strong> – najszybsza reakcja, większe zużycie baterii.</li><li><strong>Zrównoważony</strong> – zalecany: szybka reakcja, małe zużycie baterii.</li><li><strong>Oszczędzanie baterii</strong> – najmniejsze zużycie baterii, wolniejsza reakcja.</li></ul>"
     },
     "s7": {
       "title": "Pozostałe ustawienia (Ustawienia → Detekcja jazdy)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Nie mylić",
-      "content": "<ul><li><strong>Tryb rejestracji</strong> (Tachograf / GPS / GPS + Karta / Bez rejestracji) – przycisk Tryb.</li><li><strong>Tryb wykrywania</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Dokładność wykrywania</strong> (Wysoka / Zrównoważony / Oszczędzanie baterii / Indywidualne) – sposób używania GPS.</li><li><strong>Stan detekcji</strong> (w pojeździe, poza pojazdem…) – co aplikacja wie w tej chwili.</li></ul>"
+      "content": "<ul><li><strong>Tryb rejestracji</strong> (Tachograf / GPS / GPS + Karta / Bez rejestracji) – przycisk Tryb.</li><li><strong>Tryb wykrywania</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Dokładność wykrywania</strong> (Wysoka / Zrównoważony / Oszczędzanie baterii) – sposób używania GPS.</li><li><strong>Stan detekcji</strong> (w pojeździe, poza pojazdem…) – co aplikacja wie w tej chwili.</li></ul>"
     }
   },
   "navigation": {

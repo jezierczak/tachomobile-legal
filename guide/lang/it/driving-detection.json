@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Precisione di rilevamento",
-      "content": "<ul><li><strong>Alta precisione</strong> – reazione più rapida, consumo di batteria maggiore.</li><li><strong>Bilanciato</strong> – consigliato: reazione rapida, basso consumo di batteria.</li><li><strong>Risparmio batteria</strong> – consumo di batteria minimo, reazione più lenta.</li><li><strong>Personalizzato</strong> (Premium) – numero di campioni, intervallo, velocità e modalità di tracciamento in sosta propri.</li></ul>"
-    },
-    "s6": {
-      "title": "Impostazioni personalizzate",
-      "content": "<p><strong>Sensibilità (Campioni)</strong> e <strong>intervallo di campionamento</strong> – di default 3 campioni ogni 4 s; dalla loro media si calcola la velocità. Le <strong>velocità</strong> dipendono da quanto è certo che il telefono sia in un veicolo: Sicuramente nel veicolo, In veicolo, Probabilmente fuori, Fuori dal veicolo. Sono parametri dell'algoritmo, non una semplice regola «sopra X km/h = guida». <strong>Modalità di tracciamento in pausa</strong>: Tempo reale (4 s), Raggruppamento (16 s), Eco (60 s).</p>"
+      "content": "<ul><li><strong>Alta precisione</strong> – reazione più rapida, consumo di batteria maggiore.</li><li><strong>Bilanciato</strong> – consigliato: reazione rapida, basso consumo di batteria.</li><li><strong>Risparmio batteria</strong> – consumo di batteria minimo, reazione più lenta.</li></ul>"
     },
     "s7": {
       "title": "Altre impostazioni (Impostazioni → Rilevamento automatico)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Da non confondere",
-      "content": "<ul><li><strong>Modalità di registrazione</strong> (Tachigrafo / GPS / GPS + Carta / Nessuna registrazione) – pulsante Modalità.</li><li><strong>Modalità di rilevamento</strong> (AUTO / MANUAL / OFF) – solo in modalità GPS.</li><li><strong>Precisione di rilevamento</strong> (Alta / Bilanciato / Risparmio batteria / Personalizzato) – modo di usare il GPS.</li><li><strong>Stato del rilevamento</strong> (in veicolo, fuori dal veicolo…) – ciò che l'app sa in questo momento.</li></ul>"
+      "content": "<ul><li><strong>Modalità di registrazione</strong> (Tachigrafo / GPS / GPS + Carta / Nessuna registrazione) – pulsante Modalità.</li><li><strong>Modalità di rilevamento</strong> (AUTO / MANUAL / OFF) – solo in modalità GPS.</li><li><strong>Precisione di rilevamento</strong> (Alta / Bilanciato / Risparmio batteria) – modo di usare il GPS.</li><li><strong>Stato del rilevamento</strong> (in veicolo, fuori dal veicolo…) – ciò che l'app sa in questo momento.</li></ul>"
     }
   },
   "navigation": {

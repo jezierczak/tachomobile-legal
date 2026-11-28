@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Aptikimo tikslumas",
-      "content": "<ul><li><strong>Didelis tikslumas</strong> – greičiausia reakcija, didesnės akumuliatoriaus sąnaudos.</li><li><strong>Subalansuotas</strong> – rekomenduojama: greita reakcija, mažos akumuliatoriaus sąnaudos.</li><li><strong>Akumuliatoriaus taupymas</strong> – mažiausios akumuliatoriaus sąnaudos, lėtesnė reakcija.</li><li><strong>Pasirinktinis</strong> (Premium) – savas mėginių skaičius, intervalas, greičiai ir sekimo režimas sustojus.</li></ul>"
-    },
-    "s6": {
-      "title": "Pasirinktiniai nustatymai",
-      "content": "<p><strong>Jautrumas (Mėginiai)</strong> ir <strong>mėginių ėmimo intervalas</strong> – pagal numatytuosius nustatymus 3 mėginiai kas 4 s; iš jų vidurkio skaičiuojamas greitis. <strong>Greičiai</strong> priklauso nuo to, kiek užtikrintai telefonas yra transporto priemonėje: Tikrai transporto priemonėje, Transporto priemonėje, Tikriausiai lauke, Už transporto priemonės ribų. Tai algoritmo parametrai, o ne paprasta taisyklė „virš X km/h = vairavimas“. <strong>Sekimo režimas pristabdžius</strong>: Realiuoju laiku (4 s), Grupavimas (16 s), Eko (60 s).</p>"
+      "content": "<ul><li><strong>Didelis tikslumas</strong> – greičiausia reakcija, didesnės akumuliatoriaus sąnaudos.</li><li><strong>Subalansuotas</strong> – rekomenduojama: greita reakcija, mažos akumuliatoriaus sąnaudos.</li><li><strong>Akumuliatoriaus taupymas</strong> – mažiausios akumuliatoriaus sąnaudos, lėtesnė reakcija.</li></ul>"
     },
     "s7": {
       "title": "Kiti nustatymai (Nustatymai → Automatinis aptikimas)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Nepainiokite",
-      "content": "<ul><li><strong>Registravimo režimas</strong> (Tachografas / GPS / GPS + Kortelė / Be registravimo) – mygtukas Režimas.</li><li><strong>Aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Aptikimo tikslumas</strong> (Didelis / Subalansuotas / Akumuliatoriaus taupymas / Pasirinktinis) – GPS naudojimo būdas.</li><li><strong>Aptikimo būsena</strong> (transporto priemonėje, už jos ribų…) – ką programėlė žino šiuo metu.</li></ul>"
+      "content": "<ul><li><strong>Registravimo režimas</strong> (Tachografas / GPS / GPS + Kortelė / Be registravimo) – mygtukas Režimas.</li><li><strong>Aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Aptikimo tikslumas</strong> (Didelis / Subalansuotas / Akumuliatoriaus taupymas) – GPS naudojimo būdas.</li><li><strong>Aptikimo būsena</strong> (transporto priemonėje, už jos ribų…) – ką programėlė žino šiuo metu.</li></ul>"
     }
   },
   "navigation": {

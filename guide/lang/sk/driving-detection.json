@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Presnosť detekcie",
-      "content": "<ul><li><strong>Vysoká presnosť</strong> – najrýchlejšia reakcia, vyššia spotreba batérie.</li><li><strong>Vyvážený</strong> – odporúčaný: rýchla reakcia, malá spotreba batérie.</li><li><strong>Šetrič batérie</strong> – najmenšia spotreba batérie, pomalšia reakcia.</li><li><strong>Vlastné</strong> (Premium) – vlastný počet vzoriek, interval, rýchlosti a režim sledovania pri zastávke.</li></ul>"
-    },
-    "s6": {
-      "title": "Vlastné nastavenia",
-      "content": "<p><strong>Citlivosť (Vzorky)</strong> a <strong>interval vzorkovania</strong> – predvolene 3 vzorky každé 4 s; z ich priemeru sa počíta rýchlosť. <strong>Rýchlosti</strong> závisia od toho, ako isto je telefón vo vozidle: Určite vo vozidle, Vo vozidle, Pravdepodobne vonku, Mimo vozidla. Sú to parametre algoritmu, nie jednoduché pravidlo „nad X km/h = jazda“. <strong>Režim sledovania počas pozastavenia</strong>: Reálny čas (4 s), Dávkovanie (16 s), Eko (60 s).</p>"
+      "content": "<ul><li><strong>Vysoká presnosť</strong> – najrýchlejšia reakcia, vyššia spotreba batérie.</li><li><strong>Vyvážený</strong> – odporúčaný: rýchla reakcia, malá spotreba batérie.</li><li><strong>Šetrič batérie</strong> – najmenšia spotreba batérie, pomalšia reakcia.</li></ul>"
     },
     "s7": {
       "title": "Ďalšie nastavenia (Nastavenia → Automatická detekcia)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Nezamieňať",
-      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / GPS + Karta / Bez záznamu) – tlačidlo Režim.</li><li><strong>Režim detekcie</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Presnosť detekcie</strong> (Vysoká / Vyvážený / Šetrič batérie / Vlastné) – spôsob používania GPS.</li><li><strong>Stav detekcie</strong> (vo vozidle, mimo vozidla…) – čo aplikácia práve vie.</li></ul>"
+      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / GPS + Karta / Bez záznamu) – tlačidlo Režim.</li><li><strong>Režim detekcie</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Presnosť detekcie</strong> (Vysoká / Vyvážený / Šetrič batérie) – spôsob používania GPS.</li><li><strong>Stav detekcie</strong> (vo vozidle, mimo vozidla…) – čo aplikácia práve vie.</li></ul>"
     }
   },
   "navigation": {

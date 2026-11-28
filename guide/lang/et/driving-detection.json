@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Tuvastamise täpsus",
-      "content": "<ul><li><strong>Kõrge täpsus</strong> – kiireim reaktsioon, suurem akukulu.</li><li><strong>Tasakaalustatud</strong> – soovitatav: kiire reaktsioon, väike akukulu.</li><li><strong>Akusäästja</strong> – väikseim akukulu, aeglasem reaktsioon.</li><li><strong>Individuaalne</strong> (Premium) – oma proovide arv, intervall, kiirused ja jälgimisrežiim peatuse ajal.</li></ul>"
-    },
-    "s6": {
-      "title": "Individuaalsed seaded",
-      "content": "<p><strong>Tundlikkus (Proovid)</strong> ja <strong>proovivõtu intervall</strong> – vaikimisi 3 proovi iga 4 s järel; nende keskmisest arvutatakse kiirus. <strong>Kiirused</strong> sõltuvad sellest, kui kindlalt on telefon sõidukis: Kindlasti sõidukis, Sõidukis, Tõenäoliselt väljas, Väljaspool sõidukit. Need on algoritmi parameetrid, mitte lihtne reegel „üle X km/h = sõit“. <strong>Peatatud jälgimisrežiim</strong>: Reaalajas (4 s), Partii (16 s), Öko (60 s).</p>"
+      "content": "<ul><li><strong>Kõrge täpsus</strong> – kiireim reaktsioon, suurem akukulu.</li><li><strong>Tasakaalustatud</strong> – soovitatav: kiire reaktsioon, väike akukulu.</li><li><strong>Akusäästja</strong> – väikseim akukulu, aeglasem reaktsioon.</li></ul>"
     },
     "s7": {
       "title": "Muud seaded (Seaded → Automaatne tuvastamine)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Ärge segi ajage",
-      "content": "<ul><li><strong>Salvestusrežiim</strong> (Sõidumeerik / GPS / GPS + kaart / Salvestuseta) – nupp Režiim.</li><li><strong>Tuvastamise režiim</strong> (AUTO / MANUAL / OFF) – ainult GPS-režiimis.</li><li><strong>Tuvastamise täpsus</strong> (Kõrge / Tasakaalustatud / Akusäästja / Individuaalne) – GPS-i kasutamise viis.</li><li><strong>Tuvastamise olek</strong> (sõidukis, väljaspool sõidukit…) – mida rakendus hetkel teab.</li></ul>"
+      "content": "<ul><li><strong>Salvestusrežiim</strong> (Sõidumeerik / GPS / GPS + kaart / Salvestuseta) – nupp Režiim.</li><li><strong>Tuvastamise režiim</strong> (AUTO / MANUAL / OFF) – ainult GPS-režiimis.</li><li><strong>Tuvastamise täpsus</strong> (Kõrge / Tasakaalustatud / Akusäästja) – GPS-i kasutamise viis.</li><li><strong>Tuvastamise olek</strong> (sõidukis, väljaspool sõidukit…) – mida rakendus hetkel teab.</li></ul>"
     }
   },
   "navigation": {

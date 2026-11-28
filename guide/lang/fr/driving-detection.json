@@ -26,11 +26,7 @@
     },
     "s5": {
       "title": "Précision de détection",
-      "content": "<ul><li><strong>Haute précision</strong> – réaction la plus rapide, consommation de batterie plus élevée.</li><li><strong>Équilibré</strong> – recommandé : réaction rapide, faible consommation de batterie.</li><li><strong>Économiseur de batterie</strong> – consommation la plus faible, réaction plus lente.</li><li><strong>Personnalisé</strong> (Premium) – nombre d'échantillons, intervalle, vitesses et mode de suivi à l'arrêt propres.</li></ul>"
-    },
-    "s6": {
-      "title": "Réglages personnalisés",
-      "content": "<p><strong>Sensibilité (Échantillons)</strong> et <strong>intervalle d'échantillonnage</strong> – par défaut 3 échantillons toutes les 4 s ; la vitesse est calculée à partir de leur moyenne. Les <strong>vitesses</strong> dépendent du degré de certitude que le téléphone est dans un véhicule : Certainement dans le véhicule, Dans le véhicule, Probablement à l'extérieur, Hors du véhicule. Ce sont des paramètres de l'algorithme, pas une simple règle « au-dessus de X km/h = conduite ». <strong>Mode de suivi en pause</strong> : Temps réel (4 s), Groupement (16 s), Éco (60 s).</p>"
+      "content": "<ul><li><strong>Haute précision</strong> – réaction la plus rapide, consommation de batterie plus élevée.</li><li><strong>Équilibré</strong> – recommandé : réaction rapide, faible consommation de batterie.</li><li><strong>Économiseur de batterie</strong> – consommation la plus faible, réaction plus lente.</li></ul>"
     },
     "s7": {
       "title": "Autres réglages (Paramètres → Détection automatique)",
@@ -38,7 +34,7 @@
     },
     "s8": {
       "title": "Ne pas confondre",
-      "content": "<ul><li><strong>Mode d'enregistrement</strong> (Tachygraphe / GPS / GPS + Carte / Sans enregistrement) – le bouton Mode.</li><li><strong>Mode de détection</strong> (AUTO / MANUAL / OFF) – uniquement en mode GPS.</li><li><strong>Précision de détection</strong> (Haute / Équilibré / Économiseur de batterie / Personnalisé) – manière d'utiliser le GPS.</li><li><strong>État de la détection</strong> (dans le véhicule, hors du véhicule…) – ce que l'application sait en ce moment.</li></ul>"
+      "content": "<ul><li><strong>Mode d'enregistrement</strong> (Tachygraphe / GPS / GPS + Carte / Sans enregistrement) – le bouton Mode.</li><li><strong>Mode de détection</strong> (AUTO / MANUAL / OFF) – uniquement en mode GPS.</li><li><strong>Précision de détection</strong> (Haute / Équilibré / Économiseur de batterie) – manière d'utiliser le GPS.</li><li><strong>État de la détection</strong> (dans le véhicule, hors du véhicule…) – ce que l'application sait en ce moment.</li></ul>"
     }
   },
   "navigation": {
