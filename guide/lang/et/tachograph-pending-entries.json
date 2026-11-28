@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Vahelejätmine",
-      "content": "<p>Viisardi sulgemine ilma saatmata ja kinnitamata jätab kirjed kinnitamata. Siis tuleb neid sõidumeerikuga võrrelda – kaardi allalaadimine näitab, mida sõidumeerik tegelikult salvestas.</p>"
+      "content": "<p>Viisardi sulgemine ilma saatmata ja kinnitamata jätab kanded kinnitamata. Siis tuleb kaardi andmed alla laadida, et lugeda kanded, mille sõidumeerik tegelikult salvestas (kaardi kannete laadimine – Premium).</p>"
     }
   },
   "navigation": {

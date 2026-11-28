@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omissão",
-      "content": "<p>Fechar o assistente sem enviar e sem confirmar deixa os registos por confirmar. Têm então de ser verificados com o tacógrafo – uma descarga do cartão mostra o que o tacógrafo realmente guardou.</p>"
+      "content": "<p>Fechar o assistente sem enviar nem confirmar deixa os registos por confirmar. Deve então descarregar os dados do cartão para ler os registos realmente gravados pelo tacógrafo (carregamento dos registos do cartão – Premium).</p>"
     }
   },
   "navigation": {

@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omiterea",
-      "content": "<p>Închiderea asistentului fără trimitere și fără confirmare lasă înregistrările neconfirmate. Trebuie atunci verificate cu tahograful – o descărcare a cardului arată ce a salvat de fapt tahograful.</p>"
+      "content": "<p>Închiderea asistentului fără trimitere și fără confirmare lasă înregistrările neconfirmate. Trebuie atunci descărcate datele cardului pentru a citi înregistrările salvate efectiv de tahograf (încărcarea înregistrărilor de pe card – Premium).</p>"
     }
   },
   "navigation": {

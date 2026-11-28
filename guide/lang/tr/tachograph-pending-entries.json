@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Atlama",
-      "content": "<p>Sihirbazı göndermeden ve onaylamadan kapatmak kayıtları onaysız bırakır. Bunlar o zaman takografla karşılaştırılmalıdır – kart indirme, takografın gerçekte neyi kaydettiğini gösterir.</p>"
+      "content": "<p>Sihirbazı göndermeden ve onaylamadan kapatmak kayıtları onaysız bırakır. Bu durumda takografın gerçekten kaydettiği kayıtları okumak için kart verileri indirilmelidir (kart kayıtlarının yüklenmesi – Premium).</p>"
     }
   },
   "navigation": {

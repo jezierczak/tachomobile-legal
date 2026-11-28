@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Pominięcie",
-      "content": "<p>Zamknięcie kreatora bez wysłania i bez potwierdzenia zostawia wpisy bez potwierdzenia. Trzeba je wtedy sprawdzić z tachografem – pobranie karty pokaże, co tachograf faktycznie zapisał.</p>"
+      "content": "<p>Zamknięcie kreatora bez wysłania i bez potwierdzenia zostawia wpisy bez potwierdzenia. Należy wtedy pobrać dane z karty, aby odczytać wpisy, które zostały rzeczywiście zapisane przez tachograf (wczytanie wpisów z karty – Premium).</p>"
     }
   },
   "navigation": {

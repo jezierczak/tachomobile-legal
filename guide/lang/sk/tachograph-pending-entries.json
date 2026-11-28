@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Vynechanie",
-      "content": "<p>Zatvorenie sprievodcu bez odoslania a bez potvrdenia nechá záznamy nepotvrdené. Treba ich potom porovnať s tachografom – stiahnutie karty ukáže, čo tachograf skutočne uložil.</p>"
+      "content": "<p>Zatvorenie sprievodcu bez odoslania a bez potvrdenia nechá záznamy nepotvrdené. Treba potom stiahnuť údaje z karty a načítať záznamy, ktoré tachograf skutočne zaznamenal (načítanie záznamov z karty – Premium).</p>"
     }
   },
   "navigation": {

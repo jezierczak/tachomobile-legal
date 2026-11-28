@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omissione",
-      "content": "<p>Chiudere la procedura senza invio e senza conferma lascia le registrazioni non confermate. Vanno allora verificate con il tachigrafo: uno scaricamento della carta mostra cosa il tachigrafo ha realmente salvato.</p>"
+      "content": "<p>Chiudere la procedura senza inviare né confermare lascia le registrazioni non confermate. Occorre allora scaricare i dati della carta per leggere le registrazioni effettivamente salvate dal tachigrafo (caricamento delle registrazioni della carta – Premium).</p>"
     }
   },
   "navigation": {

@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omission",
-      "content": "<p>Fermer l'assistant sans envoi et sans confirmation laisse les saisies non confirmées. Il faut alors les vérifier avec le tachygraphe – un téléchargement de la carte montre ce que le tachygraphe a réellement enregistré.</p>"
+      "content": "<p>Fermer l'assistant sans envoyer ni confirmer laisse les saisies non confirmées. Il faut alors télécharger les données de la carte pour lire les saisies réellement enregistrées par le tachygraphe (chargement des saisies de la carte – Premium).</p>"
     }
   },
   "navigation": {
