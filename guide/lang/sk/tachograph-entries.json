@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Potvrdiť záznamy",
-      "content": "<p>Záznam urobený ručne na tachografe. Aplikácia ho len uloží – čas sa dá zladiť s časom na tachografe (na sekundu). Do tachografu sa nič neodosiela. Tento spôsob je dostupný aj v bezplatnej verzii.</p>"
+      "content": "<p>Záznam sa robí ručne na tachografe. Aby bol viditeľný v aplikácii, treba v nej ručne urobiť potvrdzujúci záznam – teda prepísať do aplikácie to, čo bolo zadané na tachografe. Čas možno zladiť s časom na tachografe (na sekundu presne). Do tachografu sa nič neodosiela. Tento spôsob je dostupný aj v Basic.</p>"
     },
     "s3": {
       "title": "Dostupné záznamy",
-      "content": "<ul><li>Zmena činnosti: odpočinok, pohotovosť, práca (jazdu zaznamenáva tachograf sám).</li><li><strong>Začiatok práce</strong> a <strong>Koniec práce</strong> – s krajinou; krajinu navrhne poloha telefónu, výber zo zoznamu krajín.</li><li><strong>Trajekt / vlak</strong> – začiatok a koniec.</li><li><strong>Mimo rozsahu (OUT)</strong> – začiatok a koniec.</li><li><strong>Nakladanie a vykladanie</strong>.</li></ul>"
+      "content": "<ul><li>Zmena činnosti: odpočinok, pohotovosť, práca (jazdu zaznamenáva tachograf sám).</li><li><strong>Začiatok práce</strong> a <strong>Koniec práce</strong> – s krajinou; krajinu navrhne poloha telefónu, výber zo zoznamu krajín.</li><li><strong>Trajekt / vlak</strong> – začiatok a koniec.</li><li><strong>Mimo rozsahu (OUT)</strong> – začiatok a koniec.</li><li><strong>Nakladanie a vykladanie</strong>.</li><li><strong>Prechod hranice</strong> – netreba ho zadávať: aplikácia ho zaznamená sama alebo ho získa z čítania karty vodiča.</li></ul>"
     },
     "s4": {
       "title": "Koniec práce",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Bez pripojenia",
-      "content": "<p>Keď pripojenie nie je, tlačidlo na lište je <strong>POTVRDIŤ AKCIU</strong>. Uloží akciu urobenú na tachografe (aj vybratie a vloženie karty) s časom na zladenie. Keď sa pripojenie obnoví, údaje tachografu záznam opravia.</p>"
+      "content": "<p>Keď spojenie nie je, tlačidlo na lište je <strong>POTVRDIŤ AKCIU</strong>. Zaznamená činnosť vykonanú na tachografe (aj vybratie a vloženie karty) s časom na doladenie.</p><p>Keď sa spojenie obnoví, údaje tachografu môžu opraviť len posledný záznam. Tachograf cez Bluetooth neposkytuje niekoľko záznamov spätne – ak bol výpadok spojenia dlhší, chýbajúce záznamy treba načítať z karty: stiahnuť údaje z karty a aktualizovať nimi záznam v aplikácii (načítanie záznamov z karty – Premium). Pozri <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</p>"
     },
     "s7": {
       "title": "Denník v režime tachografu",

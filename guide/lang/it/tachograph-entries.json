@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Conferma registrazioni",
-      "content": "<p>Una registrazione fatta a mano sul tachigrafo. L'app la salva soltanto: l'ora si può allineare a quella del tachigrafo (al secondo). Al tachigrafo non viene inviato nulla. Questo modo è disponibile anche nella versione gratuita.</p>"
+      "content": "<p>Le registrazioni si fanno a mano sul tachigrafo. Perché siano visibili nell'app, bisogna fare a mano anche una registrazione di conferma nell'app – cioè ricopiare nell'app ciò che è stato inserito sul tachigrafo. L'ora si può allineare a quella del tachigrafo (al secondo). Al tachigrafo non viene inviato nulla. Questo modo è disponibile anche in Basic.</p>"
     },
     "s3": {
       "title": "Registrazioni disponibili",
-      "content": "<ul><li>Cambio di attività: riposo, disponibilità, lavoro (la guida la registra il tachigrafo da solo).</li><li><strong>Inizio lavoro</strong> e <strong>Fine lavoro</strong> – con il paese; il paese è suggerito dalla posizione del telefono, scelta dall'elenco dei paesi.</li><li><strong>Traghetto / treno</strong> – inizio e fine.</li><li><strong>Fuori campo (OUT)</strong> – inizio e fine.</li><li><strong>Carico e scarico</strong>.</li></ul>"
+      "content": "<ul><li>Cambio di attività: riposo, disponibilità, lavoro (la guida la registra il tachigrafo da solo).</li><li><strong>Inizio lavoro</strong> e <strong>Fine lavoro</strong> – con il paese; il paese è suggerito dalla posizione del telefono, scelta dall'elenco dei paesi.</li><li><strong>Traghetto / treno</strong> – inizio e fine.</li><li><strong>Fuori campo (OUT)</strong> – inizio e fine.</li><li><strong>Carico e scarico</strong>.</li><li><strong>Attraversamento del confine</strong> – non serve inserirlo: l'app lo registra da sola o lo riceve dalla lettura della carta del conducente.</li></ul>"
     },
     "s4": {
       "title": "Fine lavoro",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Senza collegamento",
-      "content": "<p>Senza collegamento il pulsante sulla barra è <strong>CONFERMA AZIONE</strong>. Salva un'azione fatta sul tachigrafo (anche estrazione e inserimento della carta) con un'ora da allineare. Quando il collegamento torna, i dati del tachigrafo correggono la registrazione.</p>"
+      "content": "<p>Senza collegamento, il pulsante sulla barra è <strong>CONFERMA AZIONE</strong>. Registra un'attività fatta sul tachigrafo (anche estrazione e inserimento della carta) con un orario da allineare.</p><p>Quando il collegamento torna, i dati del tachigrafo possono correggere solo l'ultima registrazione. Il tachigrafo non fornisce via Bluetooth più registrazioni a ritroso – se l'interruzione è stata più lunga, le registrazioni mancanti vanno lette dalla carta: scaricare i dati della carta e aggiornare con essi la registrazione nell'app (caricamento delle registrazioni della carta – Premium). Vedi <a href=\"../tachograph-card-download/\">Modalità tachigrafo – scaricamento della carta e contrassegni delle registrazioni</a>.</p>"
     },
     "s7": {
       "title": "Registro in modalità tachigrafo",

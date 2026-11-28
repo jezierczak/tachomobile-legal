@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Patvirtinti įrašus",
-      "content": "<p>Rankiniu būdu tachografe padarytas įrašas. Programėlė jį tik išsaugo – laiką galima suderinti su tachografo laiku (sekundės tikslumu). Į tachografą nieko nesiunčiama. Šis būdas galimas ir nemokamoje versijoje.</p>"
+      "content": "<p>Įrašas atliekamas ranka tachografe. Kad jis būtų matomas programėlėje, programėlėje taip pat reikia ranka atlikti patvirtinantį įrašą – t. y. perrašyti į programėlę tai, kas įvesta tachografe. Laiką galima suderinti su tachografo laiku (sekundės tikslumu). Į tachografą nieko nesiunčiama. Šis būdas prieinamas ir Basic versijoje.</p>"
     },
     "s3": {
       "title": "Galimi įrašai",
-      "content": "<ul><li>Veiklos keitimas: poilsis, pasiruošimas, darbas (vairavimą tachografas registruoja pats).</li><li><strong>Darbo pradžia</strong> ir <strong>Darbo pabaiga</strong> – su šalimi; šalį pasiūlo telefono vieta, pasirinkimas iš šalių sąrašo.</li><li><strong>Keltas / traukinys</strong> – pradžia ir pabaiga.</li><li><strong>Už taikymo srities (OUT)</strong> – pradžia ir pabaiga.</li><li><strong>Pakrovimas ir iškrovimas</strong>.</li></ul>"
+      "content": "<ul><li>Veiklos keitimas: poilsis, pasiruošimas, darbas (vairavimą tachografas registruoja pats).</li><li><strong>Darbo pradžia</strong> ir <strong>Darbo pabaiga</strong> – su šalimi; šalį pasiūlo telefono vieta, pasirinkimas iš šalių sąrašo.</li><li><strong>Keltas / traukinys</strong> – pradžia ir pabaiga.</li><li><strong>Už taikymo srities (OUT)</strong> – pradžia ir pabaiga.</li><li><strong>Pakrovimas ir iškrovimas</strong>.</li><li><strong>Sienos kirtimas</strong> – jo įvesti nereikia: programėlė jį užregistruoja pati arba gauna iš vairuotojo kortelės nuskaitymo.</li></ul>"
     },
     "s4": {
       "title": "Darbo pabaiga",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Be ryšio",
-      "content": "<p>Kai ryšio nėra, juostos mygtukas yra <strong>PATVIRTINTI VEIKSMĄ</strong>. Jis išsaugo tachografe atliktą veiksmą (taip pat kortelės ištraukimą ir įdėjimą) su derinamu laiku. Kai ryšys atsistato, tachografo duomenys pataiso įrašą.</p>"
+      "content": "<p>Kai ryšio nėra, juostos mygtukas yra <strong>PATVIRTINTI VEIKSMĄ</strong>. Jis įrašo tachografe atliktą veiklą (taip pat kortelės išėmimą ir įdėjimą) su derinamu laiku.</p><p>Grįžus ryšiui, tachografo duomenys gali pataisyti tik paskutinį įrašą. Tachografas per Bluetooth nepateikia kelių įrašų atgal – jei ryšio pertrauka buvo ilgesnė, trūkstamus įrašus reikia nuskaityti iš kortelės: atsisiųsti kortelės duomenis ir jais atnaujinti programėlės įrašus (kortelės įrašų įkėlimas – Premium). Žr. <a href=\"../tachograph-card-download/\">Tachografo režimas – kortelės atsisiuntimas ir įrašų žymos</a>.</p>"
     },
     "s7": {
       "title": "Žurnalas tachografo režimu",

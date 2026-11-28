@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Confirmer les saisies",
-      "content": "<p>Une saisie faite à la main sur le tachygraphe. L'application ne fait que l'enregistrer – l'heure peut être ajustée à celle du tachygraphe (à la seconde près). Rien n'est envoyé au tachygraphe. Ce mode est aussi disponible dans la version gratuite.</p>"
+      "content": "<p>Les saisies se font à la main sur le tachygraphe. Pour qu'elles soient visibles dans l'application, il faut aussi faire à la main une saisie de confirmation dans l'application – c'est-à-dire recopier dans l'application ce qui a été saisi sur le tachygraphe. L'heure peut être ajustée à celle du tachygraphe (à la seconde). Rien n'est envoyé au tachygraphe. Cette façon est disponible aussi en Basic.</p>"
     },
     "s3": {
       "title": "Saisies disponibles",
-      "content": "<ul><li>Changement d'activité : repos, disponibilité, travail (le tachygraphe enregistre seul la conduite).</li><li><strong>Début du travail</strong> et <strong>Fin du travail</strong> – avec le pays ; la localisation du téléphone propose le pays, choix dans la liste des pays.</li><li><strong>Ferry / train</strong> – début et fin.</li><li><strong>Hors champ (OUT)</strong> – début et fin.</li><li><strong>Chargement et déchargement</strong>.</li></ul>"
+      "content": "<ul><li>Changement d'activité : repos, disponibilité, travail (le tachygraphe enregistre seul la conduite).</li><li><strong>Début du travail</strong> et <strong>Fin du travail</strong> – avec le pays ; la localisation du téléphone propose le pays, choix dans la liste des pays.</li><li><strong>Ferry / train</strong> – début et fin.</li><li><strong>Hors champ (OUT)</strong> – début et fin.</li><li><strong>Chargement et déchargement</strong>.</li><li><strong>Passage de frontière</strong> – inutile de le saisir : l'application l'enregistre elle-même ou le reçoit de la lecture de la carte conducteur.</li></ul>"
     },
     "s4": {
       "title": "Fin du travail",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Sans connexion",
-      "content": "<p>Sans connexion, le bouton de la barre est <strong>CONFIRMER L'ACTION</strong>. Il enregistre une action faite sur le tachygraphe (aussi le retrait et l'insertion de la carte) avec une heure à ajuster. Quand la connexion revient, les données du tachygraphe corrigent l'enregistrement.</p>"
+      "content": "<p>Sans connexion, le bouton de la barre est <strong>CONFIRMER L'ACTION</strong>. Il enregistre une activité faite sur le tachygraphe (y compris le retrait et l'insertion de la carte) avec une heure à ajuster.</p><p>Quand la connexion revient, les données du tachygraphe ne peuvent corriger que la dernière saisie. Le tachygraphe ne fournit pas en Bluetooth plusieurs saisies en arrière – si la coupure a été plus longue, les saisies manquantes doivent être lues sur la carte : télécharger les données de la carte et mettre à jour avec elles l'enregistrement de l'application (chargement des saisies de la carte – Premium). Voir <a href=\"../tachograph-card-download/\">Mode tachygraphe – téléchargement de la carte et marques des saisies</a>.</p>"
     },
     "s7": {
       "title": "Journal en mode tachygraphe",

@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Einträge bestätigen",
-      "content": "<p>Ein von Hand am Fahrtenschreiber vorgenommener Eintrag. Die App speichert ihn nur – die Uhrzeit lässt sich an die des Fahrtenschreibers anpassen (sekundengenau). An den Fahrtenschreiber wird nichts gesendet. Diese Art ist auch in der kostenlosen Version verfügbar.</p>"
+      "content": "<p>Einträge werden von Hand am Fahrtenschreiber vorgenommen. Damit sie in der App sichtbar sind, muss in der App ebenfalls von Hand ein bestätigender Eintrag gemacht werden – das am Fahrtenschreiber Eingegebene wird also in die App übertragen. Die Uhrzeit lässt sich an die des Fahrtenschreibers anpassen (sekundengenau). An den Fahrtenschreiber wird nichts gesendet. Diese Art ist auch in Basic verfügbar.</p>"
     },
     "s3": {
       "title": "Verfügbare Einträge",
-      "content": "<ul><li>Tätigkeitswechsel: Ruhezeit, Bereitschaft, Arbeit (Lenken zeichnet der Fahrtenschreiber selbst auf).</li><li><strong>Arbeitsbeginn</strong> und <strong>Arbeitsende</strong> – mit Land; das Land schlägt der Standort des Telefons vor, Auswahl aus der Länderliste.</li><li><strong>Fähre / Zug</strong> – Beginn und Ende.</li><li><strong>Außerhalb des Geltungsbereichs (OUT)</strong> – Beginn und Ende.</li><li><strong>Beladen und Entladen</strong>.</li></ul>"
+      "content": "<ul><li>Tätigkeitswechsel: Ruhezeit, Bereitschaft, Arbeit (Lenken zeichnet der Fahrtenschreiber selbst auf).</li><li><strong>Arbeitsbeginn</strong> und <strong>Arbeitsende</strong> – mit Land; das Land schlägt der Standort des Telefons vor, Auswahl aus der Länderliste.</li><li><strong>Fähre / Zug</strong> – Beginn und Ende.</li><li><strong>Außerhalb des Geltungsbereichs (OUT)</strong> – Beginn und Ende.</li><li><strong>Beladen und Entladen</strong>.</li><li><strong>Grenzüberschreitung</strong> – muss nicht eingetragen werden: die App zeichnet sie selbst auf oder erhält sie aus dem Download der Fahrerkarte.</li></ul>"
     },
     "s4": {
       "title": "Arbeitsende",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Ohne Verbindung",
-      "content": "<p>Ohne Verbindung heißt die Schaltfläche auf der Leiste <strong>AKTION BESTÄTIGEN</strong>. Sie speichert eine am Fahrtenschreiber ausgeführte Aktion (auch Entnahme und Stecken der Karte) mit anpassbarer Uhrzeit. Kommt die Verbindung zurück, korrigieren die Daten des Fahrtenschreibers die Aufzeichnung.</p>"
+      "content": "<p>Ohne Verbindung heißt die Schaltfläche in der Leiste <strong>AKTION BESTÄTIGEN</strong>. Sie zeichnet eine am Fahrtenschreiber vorgenommene Tätigkeit auf (auch Entnahme und Stecken der Karte), mit anpassbarer Uhrzeit.</p><p>Kehrt die Verbindung zurück, können die Daten des Fahrtenschreibers nur den letzten Eintrag korrigieren. Der Fahrtenschreiber stellt über Bluetooth keine mehreren Einträge rückwirkend bereit – war die Verbindungslücke länger, müssen die fehlenden Einträge von der Karte gelesen werden: die Kartendaten herunterladen und damit die Aufzeichnung in der App aktualisieren (Laden der Karteneinträge – Premium). Siehe <a href=\"../tachograph-card-download/\">Fahrtenschreiber-Modus – Kartendownload und Eintragsmarkierungen</a>.</p>"
     },
     "s7": {
       "title": "Protokoll im Fahrtenschreiber-Modus",

@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Confirmă înregistrările",
-      "content": "<p>O înregistrare făcută manual pe tahograf. Aplicația doar o salvează – ora poate fi potrivită cu cea de pe tahograf (la secundă). Nu se trimite nimic la tahograf. Acest mod este disponibil și în versiunea gratuită.</p>"
+      "content": "<p>Înregistrarea se face manual pe tahograf. Ca să fie vizibilă în aplicație, trebuie făcută manual și în aplicație o înregistrare de confirmare – adică trebuie copiat în aplicație ce s-a introdus pe tahograf. Ora poate fi potrivită cu cea de pe tahograf (la secundă). Nu se trimite nimic la tahograf. Acest mod este disponibil și în Basic.</p>"
     },
     "s3": {
       "title": "Înregistrări disponibile",
-      "content": "<ul><li>Schimbarea activității: odihnă, disponibilitate, lucru (condusul îl înregistrează tahograful singur).</li><li><strong>Începutul lucrului</strong> și <strong>Sfârșitul lucrului</strong> – cu țara; țara este sugerată de locația telefonului, alegere din lista de țări.</li><li><strong>Feribot / tren</strong> – început și sfârșit.</li><li><strong>În afara domeniului (OUT)</strong> – început și sfârșit.</li><li><strong>Încărcare și descărcare</strong>.</li></ul>"
+      "content": "<ul><li>Schimbarea activității: odihnă, disponibilitate, lucru (condusul îl înregistrează tahograful singur).</li><li><strong>Începutul lucrului</strong> și <strong>Sfârșitul lucrului</strong> – cu țara; țara este sugerată de locația telefonului, alegere din lista de țări.</li><li><strong>Feribot / tren</strong> – început și sfârșit.</li><li><strong>În afara domeniului (OUT)</strong> – început și sfârșit.</li><li><strong>Încărcare și descărcare</strong>.</li><li><strong>Trecerea frontierei</strong> – nu trebuie introdusă: aplicația o înregistrează singură sau o primește din citirea cardului de conducător.</li></ul>"
     },
     "s4": {
       "title": "Sfârșitul lucrului",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Fără conexiune",
-      "content": "<p>Când nu există conexiune, butonul din bară este <strong>CONFIRMĂ ACȚIUNEA</strong>. Salvează o acțiune făcută pe tahograf (inclusiv scoaterea și introducerea cardului) cu o oră de potrivit. Când conexiunea revine, datele tahografului corectează înregistrarea.</p>"
+      "content": "<p>Fără conexiune, butonul de pe bară este <strong>CONFIRMĂ ACȚIUNEA</strong>. Înregistrează o activitate făcută pe tahograf (inclusiv scoaterea și introducerea cardului) cu o oră de potrivit.</p><p>Când conexiunea revine, datele tahografului pot corecta doar ultima înregistrare. Tahograful nu oferă prin Bluetooth mai multe înregistrări în urmă – dacă întreruperea a fost mai lungă, înregistrările lipsă trebuie citite de pe card: descărcați datele cardului și actualizați cu ele înregistrarea din aplicație (încărcarea înregistrărilor de pe card – Premium). Vezi <a href=\"../tachograph-card-download/\">Modul tahograf – descărcarea cardului și marcajele înregistrărilor</a>.</p>"
     },
     "s7": {
       "title": "Jurnalul în modul tahograf",

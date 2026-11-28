@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Kinnita kirjed",
-      "content": "<p>Sõidumeerikus käsitsi tehtud kirje. Rakendus ainult salvestab selle – kellaaja saab sobitada sõidumeeriku omaga (sekundi täpsusega). Sõidumeerikule ei saadeta midagi. See viis on saadaval ka tasuta versioonis.</p>"
+      "content": "<p>Kanne tehakse käsitsi sõidumeerikus. Et see rakenduses näha oleks, tuleb ka rakenduses käsitsi teha kinnituskanne – st kanda rakendusse üle see, mis sõidumeerikusse sisestati. Aega saab sobitada sõidumeeriku omaga (sekundi täpsusega). Sõidumeerikusse ei saadeta midagi. See viis on saadaval ka Basicus.</p>"
     },
     "s3": {
       "title": "Saadaolevad kirjed",
-      "content": "<ul><li>Tegevuse muutmine: puhkus, valmisolek, töö (sõitu salvestab sõidumeerik ise).</li><li><strong>Töö algus</strong> ja <strong>Töö lõpp</strong> – koos riigiga; riigi soovitab telefoni asukoht, valik riikide loendist.</li><li><strong>Praam / rong</strong> – algus ja lõpp.</li><li><strong>Reguleerimisalast väljas (OUT)</strong> – algus ja lõpp.</li><li><strong>Laadimine ja mahalaadimine</strong>.</li></ul>"
+      "content": "<ul><li>Tegevuse muutmine: puhkus, valmisolek, töö (sõitu salvestab sõidumeerik ise).</li><li><strong>Töö algus</strong> ja <strong>Töö lõpp</strong> – koos riigiga; riigi soovitab telefoni asukoht, valik riikide loendist.</li><li><strong>Praam / rong</strong> – algus ja lõpp.</li><li><strong>Reguleerimisalast väljas (OUT)</strong> – algus ja lõpp.</li><li><strong>Laadimine ja mahalaadimine</strong>.</li><li><strong>Piiriületus</strong> – seda ei pea sisestama: rakendus registreerib selle ise või saab selle juhikaardi lugemisest.</li></ul>"
     },
     "s4": {
       "title": "Töö lõpp",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Ühenduseta",
-      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab sõidumeerikus tehtud toimingu (ka kaardi väljavõtmise ja sisestamise) sobitatava kellaajaga. Kui ühendus taastub, parandavad sõidumeeriku andmed salvestust.</p>"
+      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab sõidumeerikus tehtud tegevuse (ka kaardi väljavõtmise ja sisestamise) sobitatava ajaga.</p><p>Kui ühendus taastub, saavad sõidumeeriku andmed parandada ainult viimast kannet. Sõidumeerik ei anna Bluetoothi kaudu mitut kannet tagasiulatuvalt – kui ühenduse katkestus oli pikem, tuleb puuduvad kanded lugeda kaardilt: laadida kaardi andmed alla ja uuendada nendega rakenduse salvestust (kaardi kannete laadimine – Premium). Vt <a href=\"../tachograph-card-download/\">Sõidumeeriku režiim – kaardi allalaadimine ja kirjete märgised</a>.</p>"
     },
     "s7": {
       "title": "Logi sõidumeeriku režiimis",
