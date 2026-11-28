@@ -5,24 +5,24 @@
   "page": {
     "title": "First steps - TachoMobile 2",
     "heading": "First steps",
-    "intro": "At the first start, the guide asks what records the activities and who drives, and asks only for the permissions needed for the chosen way."
+    "intro": "TachoMobile 2 can be used in three ways – depending on the vehicle and on what you want to do. At the first start the guide asks for the choice and only for the permissions the chosen way needs."
   },
   "sections": {
     "s1": {
-      "title": "1. What records?",
-      "content": "<p>There are two recording modes or card analysis alone:</p><ul><li><strong>GPS</strong> – the phone detects the driving by itself. Any vehicle, no extra hardware.</li><li><strong>Tachograph (Bluetooth)</strong> – activities straight from the tachograph, remote entries and card download. A smart tachograph with Bluetooth, tested on the VDO DTCO 4.1.</li><li><strong>Driver card only</strong> – analysis of data read from the card or a .ddd file, no recording.</li></ul><p>The mode can be changed at any time with the <strong>Mode</strong> button on the main screen.</p>"
+      "title": "1. Ways to use the app",
+      "content": "<ul><li><strong>Tachograph (Bluetooth) – live from the tachograph.</strong> When the vehicle has a 2nd generation smart tachograph with Bluetooth (tested on the VDO DTCO 4.1). Activities and times straight from the tachograph, remote entries, analysis of these entries and card download, which confirms the entries.</li><li><strong>GPS – live from the phone.</strong> When the vehicle has an older tachograph (e.g. in national transport) or when you do not want to connect the phone to the tachograph. The phone recognises driving and stops by itself, builds entries the way a tachograph does and counts the same limits. The times are approximate.</li><li><strong>Driver card only – viewing and analysis.</strong> When you want to check what is already on the card, without live recording. The card data has to be downloaded first.</li></ul><p>The way can be changed at any time: the bar at the top of the main screen.</p>"
     },
     "s2": {
-      "title": "2. Who drives?",
-      "content": "<p>GPS entries belong to the chosen driver (name, card number optional). The driver can be added later or with the first card read – then the driver is added automatically. In tachograph mode the driver comes from the card in the tachograph.</p>"
+      "title": "2. Tachograph (Bluetooth) – first steps",
+      "content": "<ol><li><strong>Permissions:</strong> Bluetooth (link with the tachograph), notifications, location while the app is in use (suggests the place of an entry).</li><li><strong>Pairing:</strong> the vehicle stands still, ignition on, card in the tachograph. See <a href=\"../tachograph-pairing/\">Tachograph mode – pairing</a>.</li><li><strong>Day to day:</strong> after the card is inserted the app connects by itself and asks for the manual entries for the time without the card. See <a href=\"../tachograph-daily/\">Tachograph mode – daily work</a>.</li></ol><p>The driver comes from the card in the tachograph – no need to choose one.</p>"
     },
     "s3": {
-      "title": "3. Permissions",
-      "content": "<p>The guide asks only for what the chosen mode needs and explains each permission. In GPS mode the most important one is <strong>location all the time</strong> – on the system page choose “Allow all the time”, otherwise the driving is not recorded while the app is in the background. Details: <a href=\"../permissions/\">Permissions and App Status</a>.</p>"
+      "title": "3. GPS – first steps",
+      "content": "<ol><li><strong>Who drives:</strong> GPS entries belong to the chosen driver (name, card number optional). The driver can be added later or with the first card read – then it is added by itself.</li><li><strong>Permissions:</strong> the most important one is <strong>location all the time</strong> – on the system page choose “Allow all the time”, otherwise the driving is not recorded while the app is in the background. Also physical activity (saves battery) and notifications. Details: <a href=\"../permissions/\">Permissions and App Status</a>.</li><li><strong>Work:</strong> starts with the <strong>INSERT CARD</strong> button on the main screen and ends with <strong>EJECT CARD</strong>. Driving and stops are recorded by themselves. See <a href=\"../activity-entry/\">Start and end of work, activity change (GPS mode)</a> and <a href=\"../driving-detection/\">Driving detection (GPS mode)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Done – what next",
-      "content": "<ul><li><strong>GPS:</strong> driving detection is on. Work starts with the <strong>INSERT CARD</strong> button on the main screen and ends with <strong>EJECT CARD</strong>. Driving and stops are recorded by themselves.</li><li><strong>Tachograph:</strong> the next step is pairing – the vehicle stands still, ignition on. See <a href=\"../tachograph-pairing/\">Tachograph mode – pairing</a>.</li><li><strong>Card only:</strong> card read with a USB reader or import of a .ddd file. See <a href=\"../import-ddd/\">Driver card: reading and import</a>.</li></ul>"
+      "title": "4. Driver card only – first steps",
+      "content": "<ol><li><strong>Download the card data</strong> in one of these ways: read with a USB (OTG) card reader connected to the phone, download from a 2nd generation tachograph over Bluetooth, or load a ready .ddd file (Backup and synchronization).</li><li><strong>The driver</strong> is added by itself from the card data.</li><li><strong>Viewing and analysis:</strong> the card entries go onto the timeline, into the Analysis and the reports (Premium). In Basic the .ddd file stays in the card read archive.</li></ol><p>See <a href=\"../import-ddd/\">Driver card: reading and import (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Tip",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Day to day",
-      "content": "<ul><li>Start and end of work – with the button on the main screen (in tachograph mode the app asks by itself after the connection).</li><li>Entries to correct – tap the current activity or open the Log.</li><li>Limits, breaks and rests – calculated live on the main screen; details on the Compliance and Analysis screens.</li></ul>"
+      "content": "<ul><li>Limits, breaks and rests – calculated live on the main screen; details on the Compliance and Analysis screens.</li><li>Entries to correct – the Log.</li></ul>"
     },
     "s7": {
-      "title": "Free version and Premium",
-      "content": "<p>The free version uses the same calculation engine as Premium: driving detection, tachograph mode and the basic counters work the same. Premium (and the trial) adds e.g. remote entries to the tachograph, import of card downloads, the full history and analyses, reports and warnings about approaching limits.</p>"
+      "title": "Basic and Premium",
+      "content": "<p>Basic is free and uses the same calculation engine as Premium: GPS and manual recording, the tachograph link with confirming entries at card insertion, the card read to the archive and violation notifications work the same. Premium adds remote entries to the tachograph, loading .ddd entries into the analysis, advance warnings, the two-week analysis, the full history (Basic: 2 weeks) and PDF reports. Premium can be tried free for 7 days. Full comparison: <a href=\"/en/\">home page</a>.</p>"
     },
     "s8": {
       "title": "Important information",

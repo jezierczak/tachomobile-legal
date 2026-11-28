@@ -5,24 +5,24 @@
   "page": {
     "title": "Első lépések - TachoMobile 2",
     "heading": "Első lépések",
-    "intro": "Első indításkor a varázsló megkérdezi, mi rögzítse a tevékenységeket és ki vezet, és csak a választott módhoz szükséges engedélyeket kéri."
+    "intro": "A TachoMobile 2 háromféleképpen használható – a járműtől és attól függően, mit szeretne csinálni. Az első indításkor a varázsló megkérdezi a választást, és csak a választott módhoz szükséges engedélyeket kéri."
   },
   "sections": {
     "s1": {
-      "title": "1. Mi rögzít?",
-      "content": "<p>Két rögzítési mód vagy csak a kártya elemzése közül lehet választani:</p><ul><li><strong>GPS</strong> – a telefon maga ismeri fel a vezetést. Bármilyen jármű, további eszköz nélkül.</li><li><strong>Menetíró (Bluetooth)</strong> – tevékenységek közvetlenül a menetíróról, távoli bejegyzések és kártyaletöltés. Bluetooth-os intelligens menetíró, a VDO DTCO 4.1-en tesztelve.</li><li><strong>Csak járművezetői kártya</strong> – a kártyáról vagy .ddd fájlból olvasott adatok elemzése, rögzítés nélkül.</li></ul><p>A mód bármikor módosítható a főképernyő <strong>Mód</strong> gombjával.</p>"
+      "title": "1. Az alkalmazás használati módjai",
+      "content": "<ul><li><strong>Menetíró (Bluetooth) – élőben a menetíróból.</strong> Ha a járműben 2. generációs, Bluetooth-os intelligens menetíró van (a VDO DTCO 4.1-en tesztelve). Tevékenységek és idők közvetlenül a menetíróból, távoli bejegyzések, ezek elemzése és a kártya letöltése, amellyel a bejegyzések megerősíthetők.</li><li><strong>GPS – élőben a telefonból.</strong> Ha a járműben régebbi menetíró van (pl. belföldi fuvarozásban), vagy ha nem szeretné a telefont a menetíróhoz kapcsolni. A telefon magától felismeri a vezetést és a megállásokat, a menetíróhoz hasonlóan készít bejegyzéseket, és ugyanazokat a korlátokat számolja. Az idők tájékoztató jellegűek.</li><li><strong>Csak járművezetői kártya – megtekintés és elemzés.</strong> Ha azt szeretné ellenőrizni, ami már a kártyán van, élő rögzítés nélkül. Először le kell tölteni a kártya adatait.</li></ul><p>A mód bármikor módosítható: a főképernyő tetején lévő sáv.</p>"
     },
     "s2": {
-      "title": "2. Ki vezet?",
-      "content": "<p>A GPS-bejegyzések a kiválasztott járművezetőhöz tartoznak (név, kártyaszám opcionális). A járművezető később vagy az első kártyaolvasással is hozzáadható – ekkor magától bekerül. Menetíró módban a járművezetőt a menetíróban lévő kártya adja meg.</p>"
+      "title": "2. Menetíró (Bluetooth) – első lépések",
+      "content": "<ol><li><strong>Engedélyek:</strong> Bluetooth (kapcsolat a menetíróval), értesítések, helymeghatározás az alkalmazás használata közben (javasolja a bejegyzés helyét).</li><li><strong>Párosítás:</strong> a jármű áll, a gyújtás be van kapcsolva, a kártya a menetíróban. Lásd <a href=\"../tachograph-pairing/\">Menetíró mód – párosítás</a>.</li><li><strong>Mindennap:</strong> a kártya behelyezése után az alkalmazás magától csatlakozik, és kéri a kártya nélküli időre vonatkozó kézi bejegyzéseket. Lásd <a href=\"../tachograph-daily/\">Menetíró mód – napi munka</a>.</li></ol><p>A járművezetőt a menetíróban lévő kártya adja meg – nem kell kiválasztani.</p>"
     },
     "s3": {
-      "title": "3. Engedélyek",
-      "content": "<p>A varázsló csak azt kéri, amire a választott módnak szüksége van, és minden engedélyt elmagyaráz. GPS módban a legfontosabb a <strong>helymeghatározás mindig</strong> – a rendszeroldalon az „Engedélyezés mindig” lehetőséget kell választani, különben a vezetés nem rögzül, ha az alkalmazás a háttérben fut. Részletek: <a href=\"../permissions/\">Engedélyek és az alkalmazás állapota</a>.</p>"
+      "title": "3. GPS – első lépések",
+      "content": "<ol><li><strong>Ki vezet:</strong> a GPS-bejegyzések a kiválasztott járművezetőhöz tartoznak (név, kártyaszám opcionális). A járművezető később is hozzáadható, vagy az első kártyaolvasással – ekkor magától létrejön.</li><li><strong>Engedélyek:</strong> a legfontosabb a <strong>helymeghatározás mindig</strong> – a rendszeroldalon az „Engedélyezés mindig” lehetőséget kell választani, különben a vezetés nem rögzül, ha az alkalmazás a háttérben fut. Ezen felül fizikai tevékenység (kíméli az akkumulátort) és értesítések. Részletek: <a href=\"../permissions/\">Engedélyek és az alkalmazás állapota</a>.</li><li><strong>Munka:</strong> a főképernyő <strong>KÁRTYA BEHELYEZÉSE</strong> gombja kezdi, a <strong>KÁRTYA KIADÁSA</strong> fejezi be. A vezetés és a megállások maguktól rögzülnek. Lásd <a href=\"../activity-entry/\">Munka kezdete és vége, tevékenységváltás (GPS mód)</a> és <a href=\"../driving-detection/\">Vezetésfelismerés (GPS mód)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Kész – mi a következő",
-      "content": "<ul><li><strong>GPS:</strong> a vezetésfelismerés be van kapcsolva. A munkát a főképernyő <strong>KÁRTYA BEHELYEZÉSE</strong> gombja kezdi, a <strong>KÁRTYA KIADÁSA</strong> fejezi be. A vezetés és a megállások maguktól rögzülnek.</li><li><strong>Menetíró:</strong> a következő lépés a párosítás – a jármű áll, a gyújtás be van kapcsolva. Lásd <a href=\"../tachograph-pairing/\">Menetíró mód – párosítás</a>.</li><li><strong>Csak kártya:</strong> kártyaolvasás USB-olvasóval vagy .ddd fájl importálása. Lásd <a href=\"../import-ddd/\">Járművezetői kártya: olvasás és importálás</a>.</li></ul>"
+      "title": "4. Csak járművezetői kártya – első lépések",
+      "content": "<ol><li><strong>Töltse le a kártya adatait</strong> az alábbi módok egyikén: olvasás a telefonhoz csatlakoztatott USB (OTG) kártyaolvasóval, letöltés 2. generációs menetíróból Bluetooth-on, vagy egy kész .ddd fájl betöltése (Biztonsági mentés és szinkronizálás).</li><li><strong>A járművezető</strong> a kártya adataiból magától létrejön.</li><li><strong>Megtekintés és elemzés:</strong> a kártya bejegyzései az idővonalra, az Elemzésbe és a jelentésekbe kerülnek (Premium). Basic verzióban a .ddd fájl az olvasások archívumában marad.</li></ol><p>Lásd <a href=\"../import-ddd/\">Járművezetői kártya: olvasás és importálás (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Tipp",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Mindennap",
-      "content": "<ul><li>Munka kezdete és vége – a főképernyő gombjával (menetíró módban az alkalmazás a csatlakozás után magától kérdez).</li><li>Javítandó bejegyzések – az aktuális tevékenység megérintése vagy a Napló.</li><li>Korlátok, szünetek és pihenők – folyamatosan számolva a főképernyőn; részletek a Szabályok és az Elemzés képernyőn.</li></ul>"
+      "content": "<ul><li>Korlátok, szünetek és pihenők – folyamatosan számolva a főképernyőn; részletek a Szabályok és az Elemzés képernyőn.</li><li>Javítandó bejegyzések – a Napló.</li></ul>"
     },
     "s7": {
-      "title": "Ingyenes verzió és Premium",
-      "content": "<p>Az ingyenes verzió ugyanazt a számítómotort használja, mint a Premium: a vezetésfelismerés, a menetíró mód és az alapszámlálók ugyanúgy működnek. A Premium (és a próbaidőszak) többek között távoli bejegyzéseket a menetíróba, a kártyaletöltések importálását, teljes előzményeket és elemzéseket, jelentéseket és a közelgő korlátokra figyelmeztetéseket ad.</p>"
+      "title": "Basic és Premium",
+      "content": "<p>A Basic ingyenes, és ugyanazt a számítómotort használja, mint a Premium: a GPS-es és kézi rögzítés, a menetíró-kapcsolat a bejegyzések megerősítésével a kártya behelyezésekor, a kártyaolvasás az archívumba és a szabálysértési értesítések ugyanúgy működnek. A Premium ezen felül távoli bejegyzéseket a menetíróba, a .ddd bejegyzések betöltését az elemzésbe, előzetes figyelmeztetéseket, kéthetes elemzést, teljes előzményeket (Basic: 2 hét) és PDF-jelentéseket kínál. A Premium 7 napig ingyen kipróbálható. Teljes összehasonlítás: <a href=\"/hu/\">kezdőlap</a>.</p>"
     },
     "s8": {
       "title": "Fontos tudnivaló",

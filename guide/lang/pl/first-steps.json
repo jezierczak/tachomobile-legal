@@ -5,24 +5,24 @@
   "page": {
     "title": "Pierwsze kroki - TachoMobile 2",
     "heading": "Pierwsze kroki",
-    "intro": "Przy pierwszym uruchomieniu przewodnik pyta, skąd rejestrować czynności, kto jeździ, i prosi tylko o zgody potrzebne dla wybranej drogi."
+    "intro": "TachoMobile 2 działa na trzy sposoby – zależnie od pojazdu i od tego, co chcesz robić. Przy pierwszym uruchomieniu przewodnik pyta o wybór i prosi tylko o zgody potrzebne dla wybranej drogi."
   },
   "sections": {
     "s1": {
-      "title": "1. Skąd rejestrować czynności?",
-      "content": "<p>Do wyboru są dwa tryby rejestracji albo sama analiza karty:</p><ul><li><strong>GPS</strong> – telefon sam wykrywa jazdę. Każdy pojazd, bez dodatkowego sprzętu.</li><li><strong>Tachograf (Bluetooth)</strong> – czynności prosto z tachografu, wpisy zdalne i pobieranie karty. Inteligentny tachograf z Bluetooth, sprawdzone na VDO DTCO 4.1.</li><li><strong>Tylko karta kierowcy</strong> – analiza danych odczytanych z karty albo pliku .ddd, bez rejestracji.</li></ul><p>Tryb można zmienić w każdej chwili przyciskiem <strong>Tryb</strong> na ekranie głównym.</p>"
+      "title": "1. Sposoby korzystania z aplikacji",
+      "content": "<ul><li><strong>Tachograf (Bluetooth) – na żywo z tachografu.</strong> Gdy pojazd ma inteligentny tachograf 2. generacji z Bluetooth (sprawdzone na VDO DTCO 4.1). Czynności i czasy prosto z tachografu, wpisy zdalne, analiza tych wpisów i pobieranie karty, którym wpisy się potwierdza.</li><li><strong>GPS – na żywo z telefonu.</strong> Gdy pojazd ma starszy tachograf (np. w przewozach krajowych) albo gdy nie chcesz łączyć telefonu z tachografem. Telefon sam rozpoznaje jazdę i postoje, buduje wpisy jak tachograf i liczy te same limity. Czasy są orientacyjne.</li><li><strong>Tylko karta kierowcy – przeglądanie i analiza.</strong> Gdy chcesz sprawdzić to, co już jest na karcie, bez rejestracji na bieżąco. Najpierw trzeba pobrać dane z karty.</li></ul><p>Sposób można zmienić w każdej chwili: pasek u góry ekranu głównego.</p>"
     },
     "s2": {
-      "title": "2. Kto jeździ?",
-      "content": "<p>Wpisy z GPS należą do wybranego kierowcy (imię i nazwisko, numer karty opcjonalnie). Kierowcę można dodać później albo razem z pierwszym odczytem karty – wtedy dodaje się sam. W trybie tachografu kierowcę podaje karta w tachografie.</p>"
+      "title": "2. Tachograf (Bluetooth) – pierwsze kroki",
+      "content": "<ol><li><strong>Zgody:</strong> Bluetooth (połączenie z tachografem), powiadomienia, lokalizacja podczas używania aplikacji (podpowiada miejsce wpisu).</li><li><strong>Parowanie:</strong> pojazd stoi, zapłon włączony, karta w tachografie. Zobacz <a href=\"../tachograph-pairing/\">Tryb tachografu – parowanie</a>.</li><li><strong>Na co dzień:</strong> po włożeniu karty aplikacja łączy się sama i prosi o wpisy manualne za czas bez karty. Zobacz <a href=\"../tachograph-daily/\">Tryb tachografu – na co dzień</a>.</li></ol><p>Kierowcę podaje karta w tachografie – nie trzeba go wybierać.</p>"
     },
     "s3": {
-      "title": "3. Zgody",
-      "content": "<p>Przewodnik prosi tylko o to, czego wymaga wybrany tryb, i wyjaśnia każdą zgodę. W trybie GPS najważniejsza jest <strong>lokalizacja przez cały czas</strong> – na stronie systemu trzeba wybrać „Zezwalaj zawsze”, inaczej jazda nie zarejestruje się, gdy aplikacja jest w tle. Szczegóły: <a href=\"../permissions/\">Uprawnienia i Status aplikacji</a>.</p>"
+      "title": "3. GPS – pierwsze kroki",
+      "content": "<ol><li><strong>Kto jeździ:</strong> wpisy z GPS należą do wybranego kierowcy (imię i nazwisko, numer karty opcjonalnie). Kierowcę można dodać później albo razem z pierwszym odczytem karty – wtedy dodaje się sam.</li><li><strong>Zgody:</strong> najważniejsza jest <strong>lokalizacja przez cały czas</strong> – na stronie systemu trzeba wybrać „Zezwalaj zawsze”, inaczej jazda nie zarejestruje się, gdy aplikacja jest w tle. Do tego aktywność fizyczna (oszczędza baterię) i powiadomienia. Szczegóły: <a href=\"../permissions/\">Uprawnienia i Status aplikacji</a>.</li><li><strong>Praca:</strong> rozpoczyna ją przycisk <strong>WŁOŻENIE KARTY</strong> na ekranie głównym, kończy <strong>WYJĘCIE KARTY</strong>. Jazda i postoje zapisują się same. Zobacz <a href=\"../activity-entry/\">Rozpoczęcie i zakończenie pracy</a> i <a href=\"../driving-detection/\">Rozpoznawanie jazdy</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Gotowe – co dalej",
-      "content": "<ul><li><strong>GPS:</strong> wykrywanie jazdy jest włączone. Pracę rozpoczyna przycisk <strong>WŁOŻENIE KARTY</strong> na ekranie głównym, kończy <strong>WYJĘCIE KARTY</strong>. Jazda i postoje zapisują się same.</li><li><strong>Tachograf:</strong> następny krok to parowanie – pojazd stoi, zapłon włączony. Zobacz <a href=\"../tachograph-pairing/\">Tryb tachografu – parowanie</a>.</li><li><strong>Tylko karta:</strong> odczyt karty czytnikiem USB albo import pliku .ddd. Zobacz <a href=\"../import-ddd/\">Karta kierowcy: odczyt i import</a>.</li></ul>"
+      "title": "4. Tylko karta kierowcy – pierwsze kroki",
+      "content": "<ol><li><strong>Pobierz dane z karty</strong> jednym ze sposobów: odczyt czytnikiem USB (OTG) podłączonym do telefonu, pobranie karty z tachografu 2. generacji przez Bluetooth albo wczytanie gotowego pliku .ddd (Kopia i synchronizacja).</li><li><strong>Kierowca</strong> dodaje się sam z danych karty.</li><li><strong>Przeglądanie i analiza:</strong> wpisy z karty trafiają na oś czasu, do Analizy i raportów (Premium). W Basic plik .ddd zostaje w archiwum odczytów.</li></ol><p>Zobacz <a href=\"../import-ddd/\">Karta kierowcy: odczyt i import</a>.</p>"
     },
     "s5": {
       "title": "Wskazówka",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Na co dzień",
-      "content": "<ul><li>Rozpoczęcie i zakończenie pracy – przyciskiem na ekranie głównym (w trybie tachografu aplikacja pyta sama po połączeniu).</li><li>Wpisy do poprawienia – naciśnięcie bieżącej czynności albo Dziennik.</li><li>Limity, przerwy i odpoczynki – liczone na bieżąco na ekranie głównym; szczegóły na ekranach Przepisy i Analiza.</li></ul>"
+      "content": "<ul><li>Limity, przerwy i odpoczynki – liczone na bieżąco na ekranie głównym; szczegóły na ekranach Przepisy i Analiza.</li><li>Wpisy do poprawienia – Dziennik.</li></ul>"
     },
     "s7": {
-      "title": "Wersja darmowa i Premium",
-      "content": "<p>Wersja darmowa korzysta z tego samego silnika obliczeń co Premium: wykrywanie jazdy, tryb tachografu i podstawowe liczniki działają tak samo. Premium (i okres próbny) dodaje m.in. wpisy zdalne do tachografu, import odczytów kart, pełną historię i analizy, raporty oraz ostrzeżenia o zbliżających się limitach.</p>"
+      "title": "Basic i Premium",
+      "content": "<p>Basic jest bezpłatny i korzysta z tego samego silnika obliczeń co Premium: rejestracja z GPS i ręczna, połączenie z tachografem z potwierdzaniem wpisów przy włożeniu karty, odczyt karty do archiwum i powiadomienia o naruszeniach działają tak samo. Premium dodaje wpisy zdalne do tachografu, wczytanie wpisów z plików .ddd do analizy, ostrzeżenia z wyprzedzeniem, analizę dwutygodniową, pełną historię (Basic: 2 tygodnie) i raporty PDF. Premium można wypróbować za darmo przez 7 dni. Pełne zestawienie: <a href=\"/pl/\">strona główna</a>.</p>"
     },
     "s8": {
       "title": "Ważna informacja",

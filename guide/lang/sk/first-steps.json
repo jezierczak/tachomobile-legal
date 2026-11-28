@@ -5,24 +5,24 @@
   "page": {
     "title": "Prvé kroky - TachoMobile 2",
     "heading": "Prvé kroky",
-    "intro": "Pri prvom spustení sa sprievodca spýta, čo má zaznamenávať činnosti a kto šoféruje, a požiada len o oprávnenia potrebné pre zvolenú cestu."
+    "intro": "TachoMobile 2 sa dá používať tromi spôsobmi – podľa vozidla a podľa toho, čo chcete robiť. Pri prvom spustení sa sprievodca opýta na voľbu a požiada len o oprávnenia, ktoré zvolený spôsob potrebuje."
   },
   "sections": {
     "s1": {
-      "title": "1. Čo zaznamenáva?",
-      "content": "<p>Na výber sú dva režimy záznamu alebo len analýza karty:</p><ul><li><strong>GPS</strong> – telefón sám rozpozná jazdu. Akékoľvek vozidlo, bez ďalšieho vybavenia.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti priamo z tachografu, vzdialené záznamy a stiahnutie karty. Inteligentný tachograf s Bluetooth, overené na VDO DTCO 4.1.</li><li><strong>Len karta vodiča</strong> – analýza údajov načítaných z karty alebo súboru .ddd, bez záznamu.</li></ul><p>Režim sa dá kedykoľvek zmeniť tlačidlom <strong>Režim</strong> na hlavnej obrazovke.</p>"
+      "title": "1. Spôsoby používania aplikácie",
+      "content": "<ul><li><strong>Tachograf (Bluetooth) – naživo z tachografu.</strong> Keď má vozidlo inteligentný tachograf 2. generácie s Bluetooth (overené na VDO DTCO 4.1). Činnosti a časy priamo z tachografu, vzdialené záznamy, analýza týchto záznamov a stiahnutie karty, ktorým sa záznamy potvrdzujú.</li><li><strong>GPS – naživo z telefónu.</strong> Keď má vozidlo starší tachograf (napr. vo vnútroštátnej doprave) alebo keď nechcete telefón s tachografom spájať. Telefón sám rozpozná jazdu a zastávky, vytvára záznamy ako tachograf a počíta rovnaké limity. Časy sú orientačné.</li><li><strong>Len karta vodiča – prehliadanie a analýza.</strong> Keď chcete skontrolovať, čo už je na karte, bez záznamu naživo. Najprv treba stiahnuť údaje z karty.</li></ul><p>Spôsob sa dá kedykoľvek zmeniť: lišta hore na hlavnej obrazovke.</p>"
     },
     "s2": {
-      "title": "2. Kto šoféruje?",
-      "content": "<p>Záznamy z GPS patria zvolenému vodičovi (meno, číslo karty voliteľne). Vodiča sa dá pridať neskôr alebo s prvým načítaním karty – vtedy sa pridá sám. V režime tachografu vodiča určí karta v tachografe.</p>"
+      "title": "2. Tachograf (Bluetooth) – prvé kroky",
+      "content": "<ol><li><strong>Oprávnenia:</strong> Bluetooth (spojenie s tachografom), oznámenia, poloha počas používania aplikácie (navrhuje miesto záznamu).</li><li><strong>Párovanie:</strong> vozidlo stojí, zapaľovanie zapnuté, karta v tachografe. Pozri <a href=\"../tachograph-pairing/\">Režim tachografu – párovanie</a>.</li><li><strong>Každý deň:</strong> po vložení karty sa aplikácia pripojí sama a požiada o ručné záznamy za čas bez karty. Pozri <a href=\"../tachograph-daily/\">Režim tachografu – každodenná práca</a>.</li></ol><p>Vodiča určuje karta v tachografe – netreba ho vyberať.</p>"
     },
     "s3": {
-      "title": "3. Oprávnenia",
-      "content": "<p>Sprievodca žiada len o to, čo zvolený režim vyžaduje, a každé oprávnenie vysvetlí. V režime GPS je najdôležitejšia <strong>poloha neustále</strong> – na systémovej stránke treba zvoliť „Povoliť vždy“, inak sa jazda nezaznamená, keď je aplikácia na pozadí. Podrobnosti: <a href=\"../permissions/\">Oprávnenia a stav aplikácie</a>.</p>"
+      "title": "3. GPS – prvé kroky",
+      "content": "<ol><li><strong>Kto jazdí:</strong> záznamy z GPS patria zvolenému vodičovi (meno, číslo karty voliteľne). Vodiča možno pridať neskôr alebo s prvým načítaním karty – vtedy sa pridá sám.</li><li><strong>Oprávnenia:</strong> najdôležitejšia je <strong>poloha neustále</strong> – na systémovej stránke treba zvoliť „Povoliť vždy“, inak sa jazda nezaznamená, keď je aplikácia na pozadí. K tomu fyzická aktivita (šetrí batériu) a oznámenia. Podrobnosti: <a href=\"../permissions/\">Oprávnenia a stav aplikácie</a>.</li><li><strong>Práca:</strong> začne ju tlačidlo <strong>VLOŽIŤ KARTU</strong> na hlavnej obrazovke, ukončí <strong>VYBRAŤ KARTU</strong>. Jazda a zastávky sa zaznamenajú samy. Pozri <a href=\"../activity-entry/\">Začiatok a koniec práce, zmena činnosti (režim GPS)</a> a <a href=\"../driving-detection/\">Rozpoznávanie jazdy (režim GPS)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Hotovo – čo ďalej",
-      "content": "<ul><li><strong>GPS:</strong> detekcia jazdy je zapnutá. Prácu začne tlačidlo <strong>VLOŽIŤ KARTU</strong> na hlavnej obrazovke, ukončí <strong>VYBRAŤ KARTU</strong>. Jazda a zastávky sa zaznamenajú samy.</li><li><strong>Tachograf:</strong> ďalším krokom je párovanie – vozidlo stojí, zapaľovanie zapnuté. Pozri <a href=\"../tachograph-pairing/\">Režim tachografu – párovanie</a>.</li><li><strong>Len karta:</strong> načítanie karty čítačkou USB alebo import súboru .ddd. Pozri <a href=\"../import-ddd/\">Karta vodiča: načítanie a import</a>.</li></ul>"
+      "title": "4. Len karta vodiča – prvé kroky",
+      "content": "<ol><li><strong>Stiahnite údaje z karty</strong> jedným zo spôsobov: čítanie čítačkou USB (OTG) pripojenou k telefónu, stiahnutie z tachografu 2. generácie cez Bluetooth alebo načítanie hotového súboru .ddd (Záloha a synchronizácia).</li><li><strong>Vodič</strong> sa pridá sám z údajov karty.</li><li><strong>Prehliadanie a analýza:</strong> záznamy z karty sa dostanú na časovú os, do Analýzy a správ (Premium). V Basic zostane súbor .ddd v archíve čítaní.</li></ol><p>Pozri <a href=\"../import-ddd/\">Karta vodiča: načítanie a import (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Tip",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Každý deň",
-      "content": "<ul><li>Začiatok a koniec práce – tlačidlom na hlavnej obrazovke (v režime tachografu sa aplikácia po pripojení spýta sama).</li><li>Záznamy na opravu – ťuknutie na aktuálnu činnosť alebo Denník.</li><li>Limity, prestávky a odpočinky – počítané priebežne na hlavnej obrazovke; podrobnosti na obrazovkách Predpisy a Analýza.</li></ul>"
+      "content": "<ul><li>Limity, prestávky a odpočinky – počítané priebežne na hlavnej obrazovke; podrobnosti na obrazovkách Predpisy a Analýza.</li><li>Záznamy na opravu – Denník.</li></ul>"
     },
     "s7": {
-      "title": "Bezplatná verzia a Premium",
-      "content": "<p>Bezplatná verzia používa rovnaký výpočtový engine ako Premium: detekcia jazdy, režim tachografu aj základné počítadlá fungujú rovnako. Premium (a skúšobné obdobie) pridáva okrem iného vzdialené záznamy do tachografu, import stiahnutí kariet, celú históriu a analýzy, reporty a upozornenia na blížiace sa limity.</p>"
+      "title": "Basic a Premium",
+      "content": "<p>Basic je zadarmo a používa rovnaký výpočtový engine ako Premium: záznam z GPS aj ručný, spojenie s tachografom s potvrdzovaním záznamov pri vložení karty, čítanie karty do archívu a oznámenia o porušení fungujú rovnako. Premium pridáva vzdialené záznamy do tachografu, načítanie záznamov zo súborov .ddd do analýzy, upozornenia vopred, dvojtýždennú analýzu, úplnú históriu (Basic: 2 týždne) a správy PDF. Premium možno 7 dní vyskúšať zadarmo. Úplné porovnanie: <a href=\"/sk/\">hlavná stránka</a>.</p>"
     },
     "s8": {
       "title": "Dôležitá informácia",
