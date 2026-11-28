@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Támogatott olvasók (USB-C OTG)",
-      "content": "<p>A legjobban tesztelt:</p><ul><li>Alcor Micro AU9540 (és az AU9540-ként jelentkező olvasók, pl. Zoweetek),</li><li>Rocketek és a család hasonló olvasói,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Az USB OTG kompatibilitás a telefontól is függ. Ha az olvasás nem sikerül, az alkalmazás megad egy támogatási címet – érdemes megadni az olvasó típusát.</p>"
+      "content": "<p>Az alkalmazás a <strong>CCID</strong> szabványnak megfelelő USB-s kártyaolvasókkal működik – ilyen a legtöbb chipkártya-olvasó. Az olvasó USB-C-n vagy OTG-adapteren át csatlakozik a telefonhoz. A Bluetooth-os olvasók nem támogatottak.</p><p><strong>Ajánlott – a leggyorsabb és legmegbízhatóbb olvasás (kb. 15–20 mp):</strong></p><ul><li>Alcor Micro chipes olvasók (pl. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Működnek – az olvasás általában 1,5–3 percig tart:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – az olvasás lassú lehet, és néha megszakad; ilyenkor meg kell ismételni.</li></ul><p><strong>Garancia nélkül:</strong> multifunkciós olvasók (pl. Realtek chippel, „USB2.0-CRW” néven látszanak) és más, nem tesztelt modellek.</p><p>Az USB OTG-kompatibilitás a telefontól is függ. Ha az olvasás nem sikerül, az alkalmazás megad egy támogatási címet – érdemes megadni az olvasó típusát.</p>"
     },
     "s3": {
       "title": "Letöltési jelölés a kártyán",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Kártyaolvasási archívum és importálás",
-      "content": "<p>Minden olvasás a <strong>Kártyaolvasási archívumba</strong> kerül (.ddd fájl mentéshez vagy exportáláshoz, ZIP-ként is).</p><ul><li><strong>Premium:</strong> az olvasás bejegyzései azonnal bekerülnek az alkalmazásba.</li><li><strong>Ingyenes verzió:</strong> a fájl az archívumban marad; a bejegyzések importálásához Premium kell. Kivétel: a bejegyzések első szinkronizálása a menetíróval való párosításkor – járművenként egyszer.</li></ul><p>Az archívumból egy fájl újra importálható (Importálás újra). Ugyanaz a fájl kétszer nem kerül az archívumba.</p>"
+      "content": "<p>Minden olvasás a <strong>Kártyaolvasási archívumba</strong> kerül teljes, digitálisan aláírt .ddd fájlként, a jogszabályban előírt formátumban – mentéshez vagy exportáláshoz, ZIP-ként is. Az olvasás és az archívum az alkalmazás minden verziójában működik.</p><ul><li><strong>Premium:</strong> az olvasás bejegyzései azonnal importálódnak az alkalmazásba – böngészhetők és elemezhetők.</li><li><strong>Basic verzió:</strong> a fájl az archívumban marad, a bejegyzései nem kerülnek az alkalmazásba – a kártyaadatok ott nem böngészhetők és nem elemezhetők. Kivétel: a bejegyzések első szinkronizálása a menetíróval való párosításkor – járművenként egyszer.</li></ul><p>Az archívumból egy fájl újra importálható (<strong>Importálás újra</strong>, Premium). Ugyanaz a fájl kétszer nem kerül az archívumba.</p>"
     },
     "s5": {
       "title": "Sofőrök",
-      "content": "<p>A kártya olvasása magától hozzáadja a járművezetőt (kártyaszám, név). A ⋮ menü → <strong>Sofőrök</strong> a listát mutatja, egy érintés pedig a járművezető lapját:</p><ul><li>kártya (érvényesség, szám), határidők (kártyaletöltés 28 naponta),</li><li>adatok az alkalmazásban forrásonként (kártya, menetíró, GPS, kézi) – <strong>Böngészés</strong>, <strong>Elemzés</strong>,</li><li>e kártya .ddd olvasásai, a kártyán rögzített események és ellenőrzések,</li><li>„Beállítás GPS-járművezetőként” – a GPS-bejegyzések ehhez a járművezetőhöz tartoznak.</li></ul>"
+      "content": "<p>A járművezető a kártya olvasásakor automatikusan hozzáadódik (kártyaszám, név); ha már létezik, az adatai frissülnek. A ⋮ menü → <strong>Sofőrök</strong> a listát mutatja, egy érintés pedig a járművezető lapját:</p><ul><li>kártya (érvényesség, szám), határidők (kártyaletöltés 28 naponta),</li><li>adatok az alkalmazásban forrásonként (kártya, menetíró, GPS, kézi) – <strong>Böngészés</strong>, <strong>Elemzés</strong>,</li><li>e kártya .ddd olvasásai, a kártyán rögzített események és ellenőrzések,</li><li>„Beállítás GPS-járművezetőként” – a GPS-bejegyzések ehhez a járművezetőhöz tartoznak.</li></ul>"
     },
     "s6": {
       "title": "További olvasások",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Kártyaadatok böngészése",
-      "content": "<p>A főképernyőn a <strong>Kártya</strong> gomb megnyitja a kiválasztott kártya adatait („Böngészés: …”); a rögzítés a háttérben folytatódik. A <strong>Vissza az élőhöz</strong> visszatér az aktuális rögzítéshez. A <strong>GPS + Kártya</strong> mód összekapcsolja a kártyát a GPS-szel: ahol vannak kártyaadatok, a kártya számít, a többi időben a GPS. A kártyaadatok nem írják felül a GPS-adatokat – ezek külön források.</p>"
+      "content": "<p>A böngészéshez a kártyáról importált bejegyzések kellenek (Premium). A főképernyőn a <strong>Kártya</strong> gomb megnyitja a kiválasztott kártya adatait („Böngészés: …”); a rögzítés a háttérben folytatódik. A <strong>Vissza az élőhöz</strong> visszatér az aktuális rögzítéshez. A <strong>GPS + Kártya</strong> mód összekapcsolja a kártyát a GPS-szel: ahol vannak kártyaadatok, a kártya számít, a többi időben a GPS. A kártyaadatok nem írják felül a GPS-adatokat – ezek külön források.</p>"
     },
     "s8": {
       "title": "Elemzés",
-      "content": "<p>A kártyaadatokat ugyanaz a motor számolja, mint a GPS-t és a menetírót: vezetés, munka, szünetek, pihenők, hetek és szabálysértések. A kártyán lehetnek ismeretlen „?” időszakok – az alkalmazás ?-lel jelölt pihenőként mutatja őket; egy beállítás dönti el, beszámít-e.</p>"
+      "content": "<p>A kártyaadatok elemzéséhez importálni kell őket az alkalmazásba (Premium). A kártyaadatokat ugyanaz a motor számolja, mint a GPS-t és a menetírót: vezetés, munka, szünetek, pihenők, hetek és szabálysértések. A kártyán lehetnek ismeretlen „?” időszakok – az alkalmazás ?-lel jelölt pihenőként mutatja őket; egy beállítás dönti el, beszámít-e.</p>"
     },
     "s9": {
       "title": "A járművezető adatainak törlése",

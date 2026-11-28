@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Lettori supportati (USB-C OTG)",
-      "content": "<p>I più provati:</p><ul><li>Alcor Micro AU9540 (e lettori che si presentano come AU9540, p. es. Zoweetek),</li><li>Rocketek e lettori simili di questa famiglia,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>La compatibilità USB OTG dipende anche dal telefono. Se la lettura non riesce, l'app indica un indirizzo di assistenza: conviene indicare il modello del lettore.</p>"
+      "content": "<p>L'app funziona con i lettori di carte USB conformi allo standard <strong>CCID</strong>, come la maggior parte dei lettori di smart card. Il lettore si collega al telefono tramite USB-C o un adattatore OTG. I lettori Bluetooth non sono supportati.</p><p><strong>Consigliati – la lettura più veloce e affidabile (circa 15–20 s):</strong></p><ul><li>lettori con chip Alcor Micro (ad es. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Funzionano – la lettura dura di solito 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – la lettura può essere lenta e a volte si interrompe; in quel caso va ripetuta.</li></ul><p><strong>Senza garanzia:</strong> lettori multifunzione (ad es. con chip Realtek, visibili come «USB2.0-CRW») e altri modelli non provati.</p><p>La compatibilità USB OTG dipende anche dal telefono. Se la lettura non riesce, l'app indica un indirizzo di assistenza: conviene indicare il modello del lettore.</p>"
     },
     "s3": {
       "title": "Contrassegno di scaricamento sulla carta",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Archivio letture e importazione",
-      "content": "<p>Ogni lettura si salva nell'<strong>Archivio letture carta</strong> (file .ddd da salvare o esportare, anche come ZIP).</p><ul><li><strong>Premium:</strong> le registrazioni della lettura arrivano subito nell'app.</li><li><strong>Versione gratuita:</strong> il file resta nell'archivio; l'importazione delle registrazioni richiede Premium. Eccezione: la prima sincronizzazione delle registrazioni all'abbinamento con il tachigrafo – una volta per veicolo.</li></ul><p>Un file dell'archivio si può importare di nuovo (Importa di nuovo). Lo stesso file non entra due volte nell'archivio.</p>"
+      "content": "<p>Ogni lettura si salva nell'<strong>Archivio letture carta</strong> come file .ddd completo, firmato digitalmente, nel formato richiesto dalla normativa – da salvare o esportare, anche come ZIP. Lettura e archivio funzionano in ogni versione dell'app.</p><ul><li><strong>Premium:</strong> le registrazioni della lettura vengono importate subito nell'app – si possono sfogliare e analizzare.</li><li><strong>Versione Basic:</strong> il file resta nell'archivio e le sue registrazioni non entrano nell'app – i dati della carta non si possono sfogliare né analizzare. Eccezione: la prima sincronizzazione delle registrazioni all'abbinamento con il tachigrafo – una volta per veicolo.</li></ul><p>Un file dell'archivio si può importare di nuovo (<strong>Importa di nuovo</strong>, Premium). Lo stesso file non entra due volte nell'archivio.</p>"
     },
     "s5": {
       "title": "Conducenti",
-      "content": "<p>La lettura di una carta aggiunge da sola il conducente (numero della carta, nome). Menu ⋮ → <strong>Conducenti</strong> mostra l'elenco e, toccando, la scheda del conducente:</p><ul><li>carta (validità, numero), scadenze (scaricamento della carta ogni 28 giorni),</li><li>dati nell'app suddivisi per fonte (carta, tachigrafo, GPS, manuale) – <strong>Sfoglia</strong>, <strong>Analisi</strong>,</li><li>le letture .ddd di questa carta, eventi e controlli salvati sulla carta,</li><li>«Imposta come conducente GPS» – le registrazioni GPS appartengono a questo conducente.</li></ul>"
+      "content": "<p>Il conducente viene aggiunto automaticamente durante la lettura della carta (numero della carta, nome); se esiste già, i suoi dati vengono aggiornati. Menu ⋮ → <strong>Conducenti</strong> mostra l'elenco e, toccando, la scheda del conducente:</p><ul><li>carta (validità, numero), scadenze (scaricamento della carta ogni 28 giorni),</li><li>dati nell'app suddivisi per fonte (carta, tachigrafo, GPS, manuale) – <strong>Sfoglia</strong>, <strong>Analisi</strong>,</li><li>le letture .ddd di questa carta, eventi e controlli salvati sulla carta,</li><li>«Imposta come conducente GPS» – le registrazioni GPS appartengono a questo conducente.</li></ul>"
     },
     "s6": {
       "title": "Letture successive",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Consultazione dei dati della carta",
-      "content": "<p>Nella schermata principale il pulsante <strong>Carta</strong> apre i dati della carta scelta («Consultazione: …»); la registrazione continua in background. <strong>Torna al live</strong> torna alla registrazione in corso. La modalità <strong>GPS + Carta</strong> unisce carta e GPS: dove ci sono dati della carta conta la carta, nel resto del tempo il GPS. I dati della carta non sovrascrivono quelli del GPS: sono fonti separate.</p>"
+      "content": "<p>La consultazione richiede registrazioni importate dalla carta (Premium). Nella schermata principale il pulsante <strong>Carta</strong> apre i dati della carta scelta («Consultazione: …»); la registrazione continua in background. <strong>Torna al live</strong> torna alla registrazione in corso. La modalità <strong>GPS + Carta</strong> unisce carta e GPS: dove ci sono dati della carta conta la carta, nel resto del tempo il GPS. I dati della carta non sovrascrivono quelli del GPS: sono fonti separate.</p>"
     },
     "s8": {
       "title": "Analisi",
-      "content": "<p>I dati della carta li calcola lo stesso motore del GPS e del tachigrafo: guida, lavoro, pause, riposi, settimane e violazioni. Sulla carta possono esserci periodi sconosciuti «?»: l'app li mostra come riposo con ?; un'impostazione decide se viene contato.</p>"
+      "content": "<p>L'analisi dei dati della carta richiede la loro importazione nell'app (Premium). I dati della carta li calcola lo stesso motore del GPS e del tachigrafo: guida, lavoro, pause, riposi, settimane e violazioni. Sulla carta possono esserci periodi sconosciuti «?»: l'app li mostra come riposo con ?; un'impostazione decide se viene contato.</p>"
     },
     "s9": {
       "title": "Eliminazione dei dati del conducente",

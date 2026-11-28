@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Obsługiwane czytniki (USB-C OTG)",
-      "content": "<p>Najlepiej sprawdzone:</p><ul><li>Alcor Micro AU9540 (oraz czytniki zgłaszające się jako AU9540, np. Zoweetek),</li><li>Rocketek i podobne czytniki tej rodziny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Zgodność USB OTG zależy też od telefonu. Gdy odczyt się nie udaje, aplikacja podaje adres pomocy – warto podać model czytnika.</p>"
+      "content": "<p>Aplikacja współpracuje z czytnikami kart USB zgodnymi ze standardem <strong>CCID</strong> – to większość czytników kart inteligentnych. Czytnik podłącza się do telefonu przez USB-C albo adapter OTG. Czytniki Bluetooth nie są obsługiwane.</p><p><strong>Zalecane – najszybszy i najpewniejszy odczyt (ok. 15–20 s):</strong></p><ul><li>czytniki z układem Alcor Micro (np. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Działają – odczyt trwa zwykle 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – odczyt bywa wolny i czasem się przerywa; wtedy należy go powtórzyć.</li></ul><p><strong>Bez gwarancji:</strong> czytniki wielofunkcyjne (np. z układem Realtek, widoczne jako „USB2.0-CRW”) i inne niesprawdzone modele.</p><p>Zgodność USB OTG zależy też od telefonu. Gdy odczyt się nie udaje, aplikacja podaje adres pomocy – warto podać model czytnika.</p>"
     },
     "s3": {
       "title": "Oznaczenie pobrania na karcie",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Archiwum odczytów i import",
-      "content": "<p>Każdy odczyt zapisuje się w <strong>Archiwum odczytów</strong> (plik .ddd do zapisania lub wyeksportowania, także jako ZIP).</p><ul><li><strong>Premium:</strong> wpisy z odczytu trafiają od razu do programu.</li><li><strong>Wersja darmowa:</strong> plik zostaje w archiwum; import wpisów wymaga Premium. Wyjątek: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Plik z archiwum można zaimportować ponownie (Importuj ponownie). Ten sam plik nie trafia do archiwum dwa razy.</p>"
+      "content": "<p>Każdy odczyt zapisuje się w <strong>Archiwum odczytów</strong> jako pełny, podpisany cyfrowo plik .ddd w formacie wymaganym przepisami – do zapisania lub wyeksportowania, także jako ZIP. Odczyt i archiwum działają w każdej wersji aplikacji.</p><ul><li><strong>Premium:</strong> wpisy z odczytu są od razu importowane do aplikacji – można je przeglądać i analizować.</li><li><strong>Wersja Basic:</strong> plik zostaje w archiwum, a jego wpisy nie trafiają do aplikacji – danych z karty nie można w niej przeglądać ani analizować. Wyjątek: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Plik z archiwum można zaimportować ponownie (<strong>Importuj ponownie</strong>, Premium). Ten sam plik nie trafia do archiwum dwa razy.</p>"
     },
     "s5": {
       "title": "Kierowcy",
-      "content": "<p>Odczyt karty dodaje kierowcę sam (numer karty, imię i nazwisko). Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a naciśnięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
+      "content": "<p>Kierowca zostaje dodany automatycznie podczas odczytu karty (numer karty, imię i nazwisko); jeśli już istnieje, jego dane są aktualizowane. Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a naciśnięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
     },
     "s6": {
       "title": "Kolejne odczyty",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Przeglądanie danych karty",
-      "content": "<p>Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji. Tryb <strong>GPS + Karta</strong> łączy kartę z GPS: tam, gdzie są dane karty, liczy się karta, w pozostałym czasie GPS. Dane karty nie nadpisują danych GPS – to osobne źródła.</p>"
+      "content": "<p>Przeglądanie wymaga wpisów zaimportowanych z karty (Premium). Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji. Tryb <strong>GPS + Karta</strong> łączy kartę z GPS: tam, gdzie są dane karty, liczy się karta, w pozostałym czasie GPS. Dane karty nie nadpisują danych GPS – to osobne źródła.</p>"
     },
     "s8": {
       "title": "Analiza",
-      "content": "<p>Dane karty liczy ten sam silnik co GPS i tachograf: jazda, praca, przerwy, odpoczynki, tygodnie i naruszenia. Na karcie mogą być okresy nieznane „?” – aplikacja pokazuje je jako odpoczynek z ?; ustawienie decyduje, czy jest liczony.</p>"
+      "content": "<p>Analiza danych karty wymaga ich importu do aplikacji (Premium). Dane karty liczy ten sam silnik co GPS i tachograf: jazda, praca, przerwy, odpoczynki, tygodnie i naruszenia. Na karcie mogą być okresy nieznane „?” – aplikacja pokazuje je jako odpoczynek z ?; ustawienie decyduje, czy jest liczony.</p>"
     },
     "s9": {
       "title": "Usuwanie danych kierowcy",

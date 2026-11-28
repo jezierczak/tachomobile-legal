@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Supported readers (USB-C OTG)",
-      "content": "<p>Best tested:</p><ul><li>Alcor Micro AU9540 (and readers that report as AU9540, e.g. Zoweetek),</li><li>Rocketek and similar readers of this family,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG compatibility also depends on the phone. When reading fails, the app gives a support address – it is worth giving the reader model.</p>"
+      "content": "<p>The app works with USB card readers that follow the <strong>CCID</strong> standard – most smart card readers do. The reader connects to the phone through USB-C or an OTG adapter. Bluetooth readers are not supported.</p><p><strong>Recommended – the fastest and most reliable read (about 15–20 s):</strong></p><ul><li>readers with an Alcor Micro chip (e.g. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Work – a read usually takes 1.5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – the read can be slow and sometimes stops; then repeat it.</li></ul><p><strong>No guarantee:</strong> multi-function readers (e.g. with a Realtek chip, shown as “USB2.0-CRW”) and other untested models.</p><p>USB OTG compatibility also depends on the phone. When reading fails, the app gives a support address – it is worth giving the reader model.</p>"
     },
     "s3": {
       "title": "Download mark on the card",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Read archive and import",
-      "content": "<p>Every read is saved in the <strong>Read archive</strong> (a .ddd file to save or export, also as ZIP).</p><ul><li><strong>Premium:</strong> the entries from the read go into the app at once.</li><li><strong>Free version:</strong> the file stays in the archive; importing the entries requires Premium. Exception: the first entry sync at pairing with the tachograph – once per vehicle.</li></ul><p>A file from the archive can be imported again (Import again). The same file does not go into the archive twice.</p>"
+      "content": "<p>Every read is saved in the <strong>Read archive</strong> as a complete, digitally signed .ddd file in the format required by law – to save or export, also as ZIP. Reading and the archive work in every version of the app.</p><ul><li><strong>Premium:</strong> the entries from the read are imported into the app at once – they can be browsed and analysed.</li><li><strong>Basic version:</strong> the file stays in the archive and its entries do not go into the app – the card data cannot be browsed or analysed in it. Exception: the first entry sync at pairing with the tachograph – once per vehicle.</li></ul><p>A file from the archive can be imported again (<strong>Import again</strong>, Premium). The same file does not go into the archive twice.</p>"
     },
     "s5": {
       "title": "Drivers",
-      "content": "<p>A card read adds the driver by itself (card number, name). Menu ⋮ → <strong>Drivers</strong> shows the list, and a tap – the driver's page:</p><ul><li>card (validity, number), due dates (card download every 28 days),</li><li>data in the app split by source (card, tachograph, GPS, manual) – <strong>Browse</strong>, <strong>Analysis</strong>,</li><li>the .ddd reads of this card, events and controls stored on the card,</li><li>“Set as the GPS driver” – GPS entries belong to this driver.</li></ul>"
+      "content": "<p>The driver is added automatically during the card read (card number, name); if the driver already exists, their data is updated. Menu ⋮ → <strong>Drivers</strong> shows the list, and a tap – the driver's page:</p><ul><li>card (validity, number), due dates (card download every 28 days),</li><li>data in the app split by source (card, tachograph, GPS, manual) – <strong>Browse</strong>, <strong>Analysis</strong>,</li><li>the .ddd reads of this card, events and controls stored on the card,</li><li>“Set as the GPS driver” – GPS entries belong to this driver.</li></ul>"
     },
     "s6": {
       "title": "Further reads",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Browsing card data",
-      "content": "<p>On the main screen the <strong>Card</strong> button opens the data of the chosen card (“Browsing: …”); recording goes on in the background. <strong>Back to live</strong> returns to the current recording. The <strong>GPS + Card</strong> mode combines the card with GPS: where card data exists, the card counts, the rest of the time GPS. Card data does not overwrite GPS data – they are separate sources.</p>"
+      "content": "<p>Browsing needs entries imported from the card (Premium). On the main screen the <strong>Card</strong> button opens the data of the chosen card (“Browsing: …”); recording goes on in the background. <strong>Back to live</strong> returns to the current recording. The <strong>GPS + Card</strong> mode combines the card with GPS: where card data exists, the card counts, the rest of the time GPS. Card data does not overwrite GPS data – they are separate sources.</p>"
     },
     "s8": {
       "title": "Analysis",
-      "content": "<p>Card data is calculated by the same engine as GPS and the tachograph: driving, work, breaks, rests, weeks and violations. The card may have unknown periods “?” – the app shows them as rest with ?; a setting decides whether it is counted.</p>"
+      "content": "<p>Analysis of card data needs it imported into the app (Premium). Card data is calculated by the same engine as GPS and the tachograph: driving, work, breaks, rests, weeks and violations. The card may have unknown periods “?” – the app shows them as rest with ?; a setting decides whether it is counted.</p>"
     },
     "s9": {
       "title": "Deleting driver data",

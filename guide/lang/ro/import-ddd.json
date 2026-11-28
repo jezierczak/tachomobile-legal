@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Cititoare acceptate (USB-C OTG)",
-      "content": "<p>Cele mai bine testate:</p><ul><li>Alcor Micro AU9540 (și cititoarele care se identifică drept AU9540, de ex. Zoweetek),</li><li>Rocketek și cititoare similare din această familie,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Compatibilitatea USB OTG depinde și de telefon. Când citirea nu reușește, aplicația indică o adresă de asistență – merită indicat modelul cititorului.</p>"
+      "content": "<p>Aplicația funcționează cu cititoare de carduri USB conforme standardului <strong>CCID</strong> – majoritatea cititoarelor de carduri inteligente. Cititorul se conectează la telefon prin USB-C sau printr-un adaptor OTG. Cititoarele Bluetooth nu sunt acceptate.</p><p><strong>Recomandate – cea mai rapidă și sigură citire (circa 15–20 s):</strong></p><ul><li>cititoare cu cip Alcor Micro (de ex. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Funcționează – citirea durează de obicei 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – citirea poate fi lentă și uneori se întrerupe; atunci trebuie repetată.</li></ul><p><strong>Fără garanție:</strong> cititoare multifuncționale (de ex. cu cip Realtek, afișate ca „USB2.0-CRW”) și alte modele netestate.</p><p>Compatibilitatea USB OTG depinde și de telefon. Dacă citirea nu reușește, aplicația indică o adresă de asistență – este bine să fie menționat modelul cititorului.</p>"
     },
     "s3": {
       "title": "Marcarea descărcării pe card",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Arhiva citirilor și importul",
-      "content": "<p>Fiecare citire se salvează în <strong>Arhivă citiri card</strong> (fișier .ddd de salvat sau exportat, și ca ZIP).</p><ul><li><strong>Premium:</strong> înregistrările din citire ajung imediat în aplicație.</li><li><strong>Versiunea gratuită:</strong> fișierul rămâne în arhivă; importul înregistrărilor necesită Premium. Excepție: prima sincronizare a înregistrărilor la asocierea cu tahograful – o dată pe vehicul.</li></ul><p>Un fișier din arhivă poate fi importat din nou (Importă din nou). Același fișier nu intră de două ori în arhivă.</p>"
+      "content": "<p>Fiecare citire se salvează în <strong>Arhivă citiri card</strong> ca fișier .ddd complet, semnat digital, în formatul cerut de reglementări – de salvat sau exportat, și ca ZIP. Citirea și arhiva funcționează în orice versiune a aplicației.</p><ul><li><strong>Premium:</strong> înregistrările din citire sunt importate imediat în aplicație – pot fi răsfoite și analizate.</li><li><strong>Versiunea Basic:</strong> fișierul rămâne în arhivă, iar înregistrările lui nu ajung în aplicație – datele cardului nu pot fi răsfoite sau analizate în ea. Excepție: prima sincronizare a înregistrărilor la asocierea cu tahograful – o dată pe vehicul.</li></ul><p>Un fișier din arhivă poate fi importat din nou (<strong>Importă din nou</strong>, Premium). Același fișier nu intră de două ori în arhivă.</p>"
     },
     "s5": {
       "title": "Șoferi",
-      "content": "<p>Citirea cardului adaugă singură conducătorul (număr de card, nume). Meniul ⋮ → <strong>Șoferi</strong> arată lista, iar o atingere – fișa conducătorului:</p><ul><li>cardul (valabilitate, număr), termene (descărcarea cardului la fiecare 28 de zile),</li><li>datele din aplicație pe surse (card, tahograf, GPS, manual) – <strong>Răsfoiește</strong>, <strong>Analiză</strong>,</li><li>citirile .ddd ale acestui card, evenimentele și controalele salvate pe card,</li><li>„Setează ca conducător GPS” – înregistrările GPS aparțin acestui conducător.</li></ul>"
+      "content": "<p>Conducătorul este adăugat automat la citirea cardului (număr de card, nume); dacă există deja, datele lui sunt actualizate. Meniul ⋮ → <strong>Șoferi</strong> arată lista, iar o atingere – fișa conducătorului:</p><ul><li>cardul (valabilitate, număr), termene (descărcarea cardului la fiecare 28 de zile),</li><li>datele din aplicație pe surse (card, tahograf, GPS, manual) – <strong>Răsfoiește</strong>, <strong>Analiză</strong>,</li><li>citirile .ddd ale acestui card, evenimentele și controalele salvate pe card,</li><li>„Setează ca conducător GPS” – înregistrările GPS aparțin acestui conducător.</li></ul>"
     },
     "s6": {
       "title": "Citirile următoare",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Vizualizarea datelor cardului",
-      "content": "<p>Pe ecranul principal, butonul <strong>Card</strong> deschide datele cardului ales („Vizualizare: …”); înregistrarea continuă în fundal. <strong>Înapoi la live</strong> revine la înregistrarea curentă. Modul <strong>GPS + Card</strong> combină cardul cu GPS-ul: unde există date de pe card, contează cardul, în restul timpului GPS-ul. Datele cardului nu suprascriu datele GPS – sunt surse separate.</p>"
+      "content": "<p>Răsfoirea necesită înregistrări importate de pe card (Premium). Pe ecranul principal, butonul <strong>Card</strong> deschide datele cardului ales („Vizualizare: …”); înregistrarea continuă în fundal. <strong>Înapoi la live</strong> revine la înregistrarea curentă. Modul <strong>GPS + Card</strong> combină cardul cu GPS-ul: unde există date de pe card, contează cardul, în restul timpului GPS-ul. Datele cardului nu suprascriu datele GPS – sunt surse separate.</p>"
     },
     "s8": {
       "title": "Analiză",
-      "content": "<p>Datele cardului sunt calculate de același motor ca GPS-ul și tahograful: condus, lucru, pauze, odihne, săptămâni și încălcări. Pe card pot exista perioade necunoscute „?” – aplicația le arată ca odihnă cu ?; o setare decide dacă se ia în calcul.</p>"
+      "content": "<p>Analiza datelor cardului necesită importul lor în aplicație (Premium). Datele cardului sunt calculate de același motor ca GPS-ul și tahograful: condus, lucru, pauze, odihne, săptămâni și încălcări. Pe card pot exista perioade necunoscute „?” – aplicația le arată ca odihnă cu ?; o setare decide dacă se ia în calcul.</p>"
     },
     "s9": {
       "title": "Ștergerea datelor conducătorului",

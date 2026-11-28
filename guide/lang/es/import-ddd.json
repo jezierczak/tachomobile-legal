@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Lectores compatibles (USB-C OTG)",
-      "content": "<p>Los mejor probados:</p><ul><li>Alcor Micro AU9540 (y lectores que se identifican como AU9540, p. ej. Zoweetek),</li><li>Rocketek y lectores similares de esta familia,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>La compatibilidad USB OTG también depende del teléfono. Si la lectura falla, la aplicación indica una dirección de soporte; conviene indicar el modelo del lector.</p>"
+      "content": "<p>La aplicación funciona con lectores de tarjetas USB que siguen el estándar <strong>CCID</strong>, como la mayoría de los lectores de tarjetas inteligentes. El lector se conecta al teléfono por USB-C o con un adaptador OTG. Los lectores Bluetooth no son compatibles.</p><p><strong>Recomendados: la lectura más rápida y fiable (unos 15–20 s):</strong></p><ul><li>lectores con chip Alcor Micro (p. ej. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Funcionan: la lectura suele tardar 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U: la lectura puede ser lenta y a veces se interrumpe; entonces hay que repetirla.</li></ul><p><strong>Sin garantía:</strong> lectores multifunción (p. ej. con chip Realtek, que aparecen como «USB2.0-CRW») y otros modelos no probados.</p><p>La compatibilidad USB OTG también depende del teléfono. Si la lectura falla, la aplicación muestra una dirección de soporte; conviene indicar el modelo del lector.</p>"
     },
     "s3": {
       "title": "Marca de descarga en la tarjeta",
@@ -22,11 +22,11 @@
     },
     "s4": {
       "title": "Archivo de lecturas e importación",
-      "content": "<p>Cada lectura se guarda en el <strong>Archivo de lecturas de tarjeta</strong> (archivo .ddd para guardar o exportar, también como ZIP).</p><ul><li><strong>Premium:</strong> los registros de la lectura llegan al instante a la aplicación.</li><li><strong>Versión gratuita:</strong> el archivo se queda en el archivo de lecturas; la importación de registros requiere Premium. Excepción: la primera sincronización de registros al emparejar con el tacógrafo, una vez por vehículo.</li></ul><p>Un archivo del archivo de lecturas puede importarse de nuevo (Importar de nuevo). El mismo archivo no entra dos veces en el archivo de lecturas.</p>"
+      "content": "<p>Cada lectura se guarda en el <strong>Archivo de lecturas de tarjeta</strong> como un archivo .ddd completo y firmado digitalmente, en el formato exigido por la normativa, para guardar o exportar, también como ZIP. La lectura y el archivo funcionan en todas las versiones de la aplicación.</p><ul><li><strong>Premium:</strong> los registros de la lectura se importan al instante a la aplicación y se pueden ver y analizar.</li><li><strong>Versión Basic:</strong> el archivo se queda en el archivo de lecturas y sus registros no entran en la aplicación: los datos de la tarjeta no se pueden ver ni analizar en ella. Excepción: la primera sincronización de registros al emparejar con el tacógrafo, una vez por vehículo.</li></ul><p>Un archivo del archivo de lecturas puede importarse de nuevo (<strong>Importar de nuevo</strong>, Premium). El mismo archivo no entra dos veces en el archivo de lecturas.</p>"
     },
     "s5": {
       "title": "Conductores",
-      "content": "<p>La lectura de una tarjeta añade al conductor sola (número de tarjeta, nombre). Menú ⋮ → <strong>Conductores</strong> muestra la lista y, al tocar, la ficha del conductor:</p><ul><li>tarjeta (validez, número), plazos (descarga de la tarjeta cada 28 días),</li><li>datos en la aplicación por fuente (tarjeta, tacógrafo, GPS, manual): <strong>Ver</strong>, <strong>Análisis</strong>,</li><li>las lecturas .ddd de esta tarjeta, eventos y controles guardados en la tarjeta,</li><li>«Establecer como conductor GPS»: los registros GPS pertenecen a este conductor.</li></ul>"
+      "content": "<p>El conductor se añade automáticamente durante la lectura de la tarjeta (número de tarjeta, nombre); si ya existe, sus datos se actualizan. Menú ⋮ → <strong>Conductores</strong> muestra la lista y, al tocar, la ficha del conductor:</p><ul><li>tarjeta (validez, número), plazos (descarga de la tarjeta cada 28 días),</li><li>datos en la aplicación por fuente (tarjeta, tacógrafo, GPS, manual): <strong>Ver</strong>, <strong>Análisis</strong>,</li><li>las lecturas .ddd de esta tarjeta, eventos y controles guardados en la tarjeta,</li><li>«Establecer como conductor GPS»: los registros GPS pertenecen a este conductor.</li></ul>"
     },
     "s6": {
       "title": "Lecturas siguientes",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Consulta de los datos de la tarjeta",
-      "content": "<p>En la pantalla principal, el botón <strong>Tarjeta</strong> abre los datos de la tarjeta elegida («Viendo: …»); el registro sigue en segundo plano. <strong>Volver al directo</strong> vuelve al registro actual. El modo <strong>GPS + Tarjeta</strong> combina la tarjeta con el GPS: donde hay datos de la tarjeta cuenta la tarjeta, el resto del tiempo el GPS. Los datos de la tarjeta no sobrescriben los del GPS: son fuentes separadas.</p>"
+      "content": "<p>Para ver los datos hacen falta registros importados de la tarjeta (Premium). En la pantalla principal, el botón <strong>Tarjeta</strong> abre los datos de la tarjeta elegida («Viendo: …»); el registro sigue en segundo plano. <strong>Volver al directo</strong> vuelve al registro actual. El modo <strong>GPS + Tarjeta</strong> combina la tarjeta con el GPS: donde hay datos de la tarjeta cuenta la tarjeta, el resto del tiempo el GPS. Los datos de la tarjeta no sobrescriben los del GPS: son fuentes separadas.</p>"
     },
     "s8": {
       "title": "Análisis",
-      "content": "<p>Los datos de la tarjeta los calcula el mismo motor que el GPS y el tacógrafo: conducción, trabajo, pausas, descansos, semanas e infracciones. En la tarjeta puede haber periodos desconocidos «?»: la aplicación los muestra como descanso con ?; un ajuste decide si se cuenta.</p>"
+      "content": "<p>El análisis de los datos de la tarjeta requiere importarlos a la aplicación (Premium). Los datos de la tarjeta los calcula el mismo motor que el GPS y el tacógrafo: conducción, trabajo, pausas, descansos, semanas e infracciones. En la tarjeta puede haber periodos desconocidos «?»: la aplicación los muestra como descanso con ?; un ajuste decide si se cuenta.</p>"
     },
     "s9": {
       "title": "Eliminar datos del conductor",
