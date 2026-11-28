@@ -243,19 +243,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Profesyonel sürücüler için akıllı takograf asistanı. Sürüş faaliyetlerini, çalışma sürelerini, molaları takip edin ve taşımacılık mevzuatlarına tam uyum…">
+<meta name="description" content="Sürücü asistanı ve çalışma süresini kontrol etme aracı. 2. nesil akıllı takograflara Bluetooth ile bağlanır; yeni takografı olmayan araçlarda faaliyetleri GPS ile kendisi kaydeder. Sürücü kartı verilerini okur ve analiz eder.">
 <link rel="canonical" href="https://tachomobile.app/tr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/tr/">
 <meta property="og:title" content="TachoMobile 2 - Akıllı Takograf Asistanı">
-<meta property="og:description" content="Profesyonel sürücüler için akıllı takograf asistanı. Sürüş faaliyetlerini, çalışma sürelerini, molaları takip edin ve taşımacılık mevzuatlarına tam uyum…">
+<meta property="og:description" content="Sürücü asistanı ve çalışma süresini kontrol etme aracı. 2. nesil akıllı takograflara Bluetooth ile bağlanır; yeni takografı olmayan araçlarda faaliyetleri GPS ile kendisi kaydeder. Sürücü kartı verilerini okur ve analiz eder.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Akıllı Takograf Asistanı">
-<meta name="twitter:description" content="Profesyonel sürücüler için akıllı takograf asistanı. Sürüş faaliyetlerini, çalışma sürelerini, molaları takip edin ve taşımacılık mevzuatlarına tam uyum…">
+<meta name="twitter:description" content="Sürücü asistanı ve çalışma süresini kontrol etme aracı. 2. nesil akıllı takograflara Bluetooth ile bağlanır; yeni takografı olmayan araçlarda faaliyetleri GPS ile kendisi kaydeder. Sürücü kartı verilerini okur ve analiz eder.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -286,7 +300,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Profesyonel sürücüler için akıllı takograf asistanı. Sürüş faaliyetlerini, çalışma sürelerini, molaları takip edin ve taşımacılık mevzuatlarına tam uyum sağlayın.
+               Sürücü asistanı ve çalışma süresini kontrol etme aracı. 2. nesil akıllı takograflara Bluetooth ile bağlanır; yeni takografı olmayan araçlarda faaliyetleri GPS ile kendisi kaydeder. Sürücü kartı verilerini okur ve analiz eder.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Google Play'den edinin
@@ -310,25 +324,58 @@
         <h2 class="features-title">Ana Özellikler</h2>
         <div class="grid">
             <div class="card">
-                <h2>Sürüş Süresi</h2>
-                <p>Doğrudan ana arayüz üzerinden sürüşü, çalışma süresini ve molaları yüksek hassasiyetle gerçek zamanlı olarak takip edin.</p>
+                <h2>Takograf bağlantısı (Bluetooth)</h2>
+                <p>2. nesil akıllı takograflarla ITS arayüzü üzerinden çalışır. Takograftaki mevcut faaliyeti ve süreleri gösterir, kayıtları doğrudan takografa gönderir ve sürücü kartını kart okuyucu olmadan indirir.</p>
             </div>
 
             <div class="card">
-                <h2>Akıllı Bildirimler</h2>
-                <p>Proaktif ve akıllı sistem uyarıları sayesinde karmaşık sürüş süresi kurallarına her zaman güncel ve uyumlu kalın.</p>
+                <h2>GPS modu – yeni takograf gerekmez</h2>
+                <p>Eski araçlar için, ör. yeni takografın zorunlu olmadığı yurt içi taşımacılıkta. Kendi algoritması sürüşü ve duraklamaları tanır, kayıtları bir takograf gibi oluşturur ve her faaliyetin gerçek süresini yaklaşık olarak verir.</p>
             </div>
 
             <div class="card">
-                <h2>Sürüş Analizi</h2>
-                <p>Takibinizi düzenli tutmak için ayrıntılı çalışma istatistiklerine, otomatik günlüklere ve net operasyonel raporlara erişin.</p>
+                <h2>Manuel kayıtlar ve düzeltmeler</h2>
+                <p>Uygulama tamamen elle kullanılabilir veya otomatik oluşturulan kayıtlar düzeltilebilir.</p>
             </div>
 
             <div class="card">
-                <h2>Veri Yönetimi</h2>
-                <p>Profesyonel ve bağımsız taşımacılık operasyonları için tasarlanmış kolay dışa aktarma seçenekleriyle veri günlüklerinizi güvenle yönetin.</p>
+                <h2>Sürücü kartı verileri (.ddd)</h2>
+                <p>Daha önce indirilmiş bir .ddd dosyasını yükleme, kartı USB (OTG) kart okuyucuyla okuma veya doğrudan 2. nesil takograftan indirme. Her okuma arşivde eksiksiz, imzalı bir dosya olarak saklanır.</p>
+            </div>
+
+            <div class="card">
+                <h2>Analiz ve uyarılar</h2>
+                <p>561/2006 sayılı (AT) Tüzük'e göre sürüş süresi, molalar, günlük ve haftalık dinlenmeler, ihlal bildirimleri, ihlal listesi, telafiler.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF raporları</h2>
+                <p>Haftalık ve iki haftalık özetler, vardiya ve araç özetleri; yazdırmaya veya göndermeye hazır, ör. işverenle hesaplaşma için.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic ve Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Özellik</th><th class="c">Basic (ücretsiz)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Faaliyet kaydı: GPS, manuel</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Takograf bağlantısı: canlı süreler, kart takılırken kayıtların onaylanması</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Takografa uzaktan kayıtlar: faaliyet değişikliği, işin başlangıcı ve bitişi, kartın çıkarılması, manuel kayıtlar</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Kart okuma (okuyucu, takograf) ve .ddd dosyasının arşive kaydedilmesi</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>.ddd dosyasındaki kayıtların zaman çizelgesine ve analize yüklenmesi</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>İhlal bildirimleri</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Önceden uyarılar (yaklaşan sürüş, çalışma ve vardiya sınırları)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Geçmiş</td><td class="c t">2 hafta, 3 günlük olay günlüğü</td><td class="c t">tam</td></tr>
+                <tr><td>İki haftalık analiz, tam ihlal listesi, telafiler</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF raporları</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Bulut yedeği: otomatik, geri yükleme</td><td class="c t">elle yükleme, 1 geri yükleme</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium 7 gün ücretsiz denenebilir. Google Play üzerinden aylık veya yıllık abonelik.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -336,10 +383,10 @@
         <div class="card">
             <h2>Proje Hakkında</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2, profesyonel kamyon ve iş makinesi sürücüleri için gelişmiş bir kişisel seyir defteri ve yardımcı araç olarak hizmet etmek üzere oluşturulmuştur.
+                TachoMobile 2, araçta yeni bir takograf, eski bir takograf olsun ya da hiç olmasın, sürücünün çalışma ve dinlenme süresini sürekli takip etmesine yardımcı olan bir Android uygulamasıdır.
             </p>
             <p>
-                Uygulama; sadeliğe, güvenli bulut senkronizasyonuna, veri şifrelemeye ve modern transit ortamlarında güçlü arayüz kullanılabilirliğine odaklanır.
+                Takografla uygulama verileri doğrudan cihazdan gösterir. GPS modunda değerler yaklaşıktır ve takograf kaydının yerini tutmaz. Sürücü kartı verileri istediğiniz zaman okunabilir ve analiz edilebilir.
             </p>
         </div>
 

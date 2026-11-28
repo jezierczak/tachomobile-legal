@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Intelligenter Assistent für Berufskraftfahrer. Überwachen Sie Ihre Lenkzeiten in Echtzeit und importieren Sie .ddd-Dateien (ausgelesene Daten von der…">
+<meta name="description" content="Fahrerassistent und Werkzeug zur Kontrolle der Arbeitszeit. Verbindet sich per Bluetooth mit intelligenten Tachographen der 2. Generation; in Fahrzeugen ohne neuen Tachographen zeichnet er die Tätigkeiten selbst anhand von GPS auf. Liest und analysiert die Daten der Fahrerkarte.">
 <link rel="canonical" href="https://tachomobile.app/de/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/de/">
 <meta property="og:title" content="TachoMobile 2 - Intelligenter Tachografen-Assistent">
-<meta property="og:description" content="Intelligenter Assistent für Berufskraftfahrer. Überwachen Sie Ihre Lenkzeiten in Echtzeit und importieren Sie .ddd-Dateien (ausgelesene Daten von der…">
+<meta property="og:description" content="Fahrerassistent und Werkzeug zur Kontrolle der Arbeitszeit. Verbindet sich per Bluetooth mit intelligenten Tachographen der 2. Generation; in Fahrzeugen ohne neuen Tachographen zeichnet er die Tätigkeiten selbst anhand von GPS auf. Liest und analysiert die Daten der Fahrerkarte.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Intelligenter Tachografen-Assistent">
-<meta name="twitter:description" content="Intelligenter Assistent für Berufskraftfahrer. Überwachen Sie Ihre Lenkzeiten in Echtzeit und importieren Sie .ddd-Dateien (ausgelesene Daten von der…">
+<meta name="twitter:description" content="Fahrerassistent und Werkzeug zur Kontrolle der Arbeitszeit. Verbindet sich per Bluetooth mit intelligenten Tachographen der 2. Generation; in Fahrzeugen ohne neuen Tachographen zeichnet er die Tätigkeiten selbst anhand von GPS auf. Liest und analysiert die Daten der Fahrerkarte.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -288,7 +302,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Intelligenter Assistent für Berufskraftfahrer. Überwachen Sie Ihre Lenkzeiten in Echtzeit und importieren Sie .ddd-Dateien (ausgelesene Daten von der Fahrerkarte oder dem Tachografen), um Ihre tatsächlichen Arbeits- und Ruhezeiten automatisch zu analysieren.
+               Fahrerassistent und Werkzeug zur Kontrolle der Arbeitszeit. Verbindet sich per Bluetooth mit intelligenten Tachographen der 2. Generation; in Fahrzeugen ohne neuen Tachographen zeichnet er die Tätigkeiten selbst anhand von GPS auf. Liest und analysiert die Daten der Fahrerkarte.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 In Google Play herunterladen
@@ -313,40 +327,68 @@
         <h2 class="features-title">Hauptfunktionen</h2>
         <div class="grid">
             <div class="card">
-                <h2>Lenkzeit</h2>
-                <p>Überwachen Sie Lenkzeiten, Arbeitszeiten und Pausen in Echtzeit mit hoher Präzision direkt über die Hauptoberfläche der App.</p>
+                <h2>Verbindung mit dem Tachographen (Bluetooth)</h2>
+                <p>Arbeitet über die ITS-Schnittstelle mit intelligenten Tachographen der 2. Generation. Zeigt die aktuelle Tätigkeit und die Zeiten aus dem Tachographen, sendet Einträge direkt an den Tachographen und lädt die Fahrerkarte ohne Kartenleser herunter.</p>
             </div>
 
             <div class="card">
-                <h2>Intelligente Benachrichtigungen</h2>
-                <p>Bleiben Sie auf dem Laufenden und halten Sie komplexe Arbeitszeitvorschriften durch aktive und intelligente Systemwarnungen ein.</p>
+                <h2>GPS-Modus – ohne neuen Tachographen</h2>
+                <p>Für ältere Fahrzeuge, z. B. im nationalen Verkehr, wo kein neuer Tachograph vorgeschrieben ist. Ein eigener Algorithmus erkennt Fahrten und Stopps, erstellt Einträge wie ein Tachograph und gibt die tatsächliche Dauer der einzelnen Tätigkeiten näherungsweise an.</p>
             </div>
 
             <div class="card">
-                <h2>Fahrgutanalyse</h2>
-                <p>Greifen Sie auf detaillierte Arbeitsstatistiken, automatische Protokolle und übersichtliche Betriebsberichte zu, um Ihre Daten stets organisiert zu halten.</p>
+                <h2>Manuelle Einträge und Korrekturen</h2>
+                <p>Die App lässt sich vollständig manuell führen, automatisch erstellte Einträge lassen sich korrigieren.</p>
             </div>
 
             <div class="card">
-                <h2>Import von .ddd-Dateien</h2>
-                <p>Importieren Sie ganz einfach von der Fahrerkarte oder vom Tachografen heruntergeladene .ddd-Dateien. Die App analysiert automatisch die historischen Daten und erleichtert die Kontrolle der Lenkzeiten.</p>
+                <h2>Fahrerkartendaten (.ddd)</h2>
+                <p>Eine zuvor heruntergeladene .ddd-Datei laden, die Karte mit einem USB-Kartenleser (OTG) auslesen oder direkt aus einem Tachographen der 2. Generation herunterladen. Jeder Download wird als vollständige, signierte Datei im Archiv gespeichert.</p>
             </div>
 
             <div class="card">
-                <h2>Datenverwaltung</h2>
-                <p>Verwalten Sie Ihre Datenprotokolle sicher mit einfachen Exportoptionen, die für den professionellen und unabhängigen Transport entwickelt wurden.</p>
+                <h2>Analyse und Warnungen</h2>
+                <p>Lenkzeit, Fahrtunterbrechungen, tägliche und wöchentliche Ruhezeiten nach der Verordnung (EG) Nr. 561/2006, Benachrichtigungen über Verstöße, Liste der Verstöße, Ausgleiche.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF-Berichte</h2>
+                <p>Wochen- und Doppelwochenübersichten, Schicht- und Fahrzeugübersichten – zum Drucken oder Versenden, z. B. für die Abrechnung mit dem Arbeitgeber.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic und Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Funktion</th><th class="c">Basic (kostenlos)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Aufzeichnung der Tätigkeiten: GPS, manuell</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Verbindung mit dem Tachographen: Zeiten live, Bestätigen der Einträge beim Stecken der Karte</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Ferneinträge in den Tachographen: Tätigkeitswechsel, Arbeitsbeginn und -ende, Kartenentnahme, manuelle Einträge</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Kartendownload (Kartenleser, Tachograph) und Speichern der .ddd-Datei im Archiv</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Laden der Einträge aus der .ddd-Datei in die Zeitleiste und die Analyse</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Benachrichtigungen über Verstöße</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Vorwarnungen (nahende Grenzen für Lenkzeit, Arbeitszeit, Schicht)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Verlauf</td><td class="c t">2 Wochen, Ereignisprotokoll 3 Tage</td><td class="c t">vollständig</td></tr>
+                <tr><td>Doppelwochenanalyse, vollständige Liste der Verstöße, Ausgleiche</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF-Berichte</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Cloud-Sicherung: automatisch, Wiederherstellung</td><td class="c t">manuell hochladen, 1 Wiederherstellung</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium lässt sich 7 Tage kostenlos testen. Monats- oder Jahresabo über Google Play.</p>
     </section>
 
     <div class="grid">
         <div class="card">
             <h2>Über die App</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 ist eine Android-App, die entwickelt wurde, um Fahrer bei der täglichen Überwachung ihrer Aktivitäten auf der Straße zu unterstützen.
+                TachoMobile 2 ist eine Android-App, die dem Fahrer hilft, Arbeits- und Ruhezeiten laufend im Blick zu behalten – egal, ob das Fahrzeug einen neuen Tachographen, einen älteren oder gar keinen hat.
             </p>
             <p>
-                Das Projekt konzentriert sich auf Übersichtlichkeit, einfache Bedienung, sichere Cloud-Synchronisation und die Verschlüsselung von Benutzerdaten.
+                Mit dem Tachographen zeigt die App die Daten direkt aus dem Gerät. Im GPS-Modus sind die Werte Näherungswerte und ersetzen die Aufzeichnung des Tachographen nicht. Die Daten der Fahrerkarte lassen sich jederzeit auslesen und analysieren.
             </p>
         </div>
 

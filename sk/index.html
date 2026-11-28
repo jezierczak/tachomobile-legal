@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Inteligentný asistent pre profesionálnych vodičov. Sledujte čas jazdy v reálnom čase a importujte súbory .ddd (dáta stiahnuté z karty vodiča alebo…">
+<meta name="description" content="Asistent vodiča a nástroj na kontrolu pracovného času. Pripája sa k inteligentným tachografom 2. generácie cez Bluetooth, vo vozidlách bez nového tachografu zaznamenáva činnosti sám podľa GPS. Načítava a analyzuje údaje z karty vodiča.">
 <link rel="canonical" href="https://tachomobile.app/sk/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/sk/">
 <meta property="og:title" content="TachoMobile 2 - Inteligentný asistent tachografu">
-<meta property="og:description" content="Inteligentný asistent pre profesionálnych vodičov. Sledujte čas jazdy v reálnom čase a importujte súbory .ddd (dáta stiahnuté z karty vodiča alebo…">
+<meta property="og:description" content="Asistent vodiča a nástroj na kontrolu pracovného času. Pripája sa k inteligentným tachografom 2. generácie cez Bluetooth, vo vozidlách bez nového tachografu zaznamenáva činnosti sám podľa GPS. Načítava a analyzuje údaje z karty vodiča.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="sk_SK">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Inteligentný asistent tachografu">
-<meta name="twitter:description" content="Inteligentný asistent pre profesionálnych vodičov. Sledujte čas jazdy v reálnom čase a importujte súbory .ddd (dáta stiahnuté z karty vodiča alebo…">
+<meta name="twitter:description" content="Asistent vodiča a nástroj na kontrolu pracovného času. Pripája sa k inteligentným tachografom 2. generácie cez Bluetooth, vo vozidlách bez nového tachografu zaznamenáva činnosti sám podľa GPS. Načítava a analyzuje údaje z karty vodiča.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -289,7 +303,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Inteligentný asistent pre profesionálnych vodičov. Sledujte čas jazdy v reálnom čase a importujte súbory .ddd (dáta stiahnuté z karty vodiča alebo tachografu) pre automatickú analýzu vašej skutočnej pracovnej doby a odpočinku.
+               Asistent vodiča a nástroj na kontrolu pracovného času. Pripája sa k inteligentným tachografom 2. generácie cez Bluetooth, vo vozidlách bez nového tachografu zaznamenáva činnosti sám podľa GPS. Načítava a analyzuje údaje z karty vodiča.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Stiahnuť na Google Play
@@ -316,30 +330,58 @@
         <h2 class="features-title">Hlavné funkcie</h2>
         <div class="grid">
             <div class="card">
-                <h2>Čas jazdy</h2>
-                <p>Sledujte jazdu, pracovný čas a prestávky v reálnom čase s vysokou presnosťou priamo z hlavného rozhrania aplikácie.</p>
+                <h2>Pripojenie k tachografu (Bluetooth)</h2>
+                <p>Spolupracuje s inteligentnými tachografmi 2. generácie cez rozhranie ITS. Zobrazuje aktuálnu činnosť a časy z tachografu, posiela záznamy priamo do tachografu a sťahuje kartu vodiča bez čítačky.</p>
             </div>
 
             <div class="card">
-                <h2>Inteligentné upozornenia</h2>
-                <p>Majte prehľad a dodržiavajte zložité predpisy o pracovnom čase vďaka aktívnym a inteligentným systémovým upozorneniam.</p>
+                <h2>Režim GPS – bez nového tachografu</h2>
+                <p>Pre staršie vozidlá, napr. vo vnútroštátnej doprave, kde nový tachograf nie je povinný. Vlastný algoritmus rozpoznáva jazdu a zastávky, sám vytvára záznamy ako tachograf a približne udáva skutočný čas jednotlivých činností.</p>
             </div>
 
             <div class="card">
-                <h2>Analýza jazdy</h2>
-                <p>Získajte prístup k podrobným štatistikám práce, automatickým protokolom a prehľadným prevádzkovým prehľadom, aby ste mali vo svojich dátach poriadok.</p>
+                <h2>Ručné záznamy a opravy</h2>
+                <p>Aplikáciu možno viesť úplne ručne alebo opravovať záznamy vytvorené automaticky.</p>
             </div>
 
             <div class="card">
-                <h2>Import súborov .ddd</h2>
-                <p>Pohodlne importujte súbory .ddd stiahnuté z karty vodiča alebo tachografu. Aplikácia automaticky analyzuje historické dáta a uľahčí kontrolu nad časom jazdy.</p>
+                <h2>Údaje z karty vodiča (.ddd)</h2>
+                <p>Načítanie skôr stiahnutého súboru .ddd, čítanie karty čítačkou USB (OTG) alebo stiahnutie karty priamo z tachografu 2. generácie. Každé čítanie sa uloží do archívu ako úplný, podpísaný súbor.</p>
             </div>
 
             <div class="card">
-                <h2>Správa dát</h2>
-                <p>Bezpečne spravujte svoje dátové protokoly vďaka jednoduchým možnostiam exportu navrhnutým pre profesionálnu a nezávislú prepravu.</p>
+                <h2>Analýza a upozornenia</h2>
+                <p>Čas jazdy, prestávky, denný a týždenný odpočinok podľa nariadenia (ES) č. 561/2006, oznámenia o porušení, zoznam porušení, náhrady.</p>
+            </div>
+
+            <div class="card">
+                <h2>Správy PDF</h2>
+                <p>Týždenné a dvojtýždenné prehľady, súhrny zmien a vozidiel – na tlač alebo odoslanie, napr. na vyúčtovanie so zamestnávateľom.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic a Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Funkcia</th><th class="c">Basic (zadarmo)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Záznam činností: GPS, ručne</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Pripojenie k tachografu: časy naživo, potvrdzovanie záznamov pri vložení karty</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Vzdialené záznamy do tachografu: zmena činnosti, začiatok a koniec práce, vybratie karty, ručné záznamy</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Čítanie karty (čítačka, tachograf) a uloženie súboru .ddd do archívu</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Načítanie záznamov zo súboru .ddd na časovú os a do analýzy</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Oznámenia o porušení</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Upozornenia vopred (blížiaci sa limit jazdy, práce, zmeny)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>História</td><td class="c t">2 týždne, denník udalostí 3 dni</td><td class="c t">úplná</td></tr>
+                <tr><td>Dvojtýždenná analýza, úplný zoznam porušení, náhrady</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Správy PDF</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Záloha v cloude: automatická, obnovenie</td><td class="c t">ručné odoslanie, 1 obnovenie</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium možno 7 dní vyskúšať zadarmo. Mesačné alebo ročné predplatné cez Google Play.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -347,10 +389,10 @@
         <div class="card">
             <h2>O aplikácii</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 je aplikácia pre systém Android navrhnutá tak, aby pomáhala vodičom pri každodennom sledovaní ich aktivít na cestách.
+                TachoMobile 2 je aplikácia pre Android, ktorá vodičovi pomáha priebežne strážiť pracovný čas a odpočinok – či má vozidlo nový tachograf, starší, alebo žiadny.
             </p>
             <p>
-                Projekt sa zameriava na prehľadnosť, jednoduchosť použitia, bezpečnú synchronizáciu v cloude a šifrovanie užívateľských dát.
+                S tachografom aplikácia zobrazuje údaje priamo zo zariadenia. V režime GPS sú hodnoty orientačné a nenahrádzajú záznam tachografu. Údaje z karty vodiča možno kedykoľvek načítať a analyzovať.
             </p>
         </div>
 
