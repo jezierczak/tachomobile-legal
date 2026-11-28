@@ -10,31 +10,31 @@
   "sections": {
     "s1": {
       "title": "Připojení",
-      "content": "<p>Po zapnutí zapalování se aplikace připojí k tachografu na pozadí – není třeba ji otevírat. Stav připojení ukazuje lišta tachografu na hlavní obrazovce (Připojeno / Připojování… / Odpojeno) a oznámení s aktuální činností.</p><p>Po vyjmutí karty se připojení obnoví až po vložení karty.</p>"
+      "content": "<p>Po zapnutí zapalování se aplikace připojí k tachografu na pozadí – není třeba ji otevírat. Stav připojení ukazuje lišta tachografu na hlavní obrazovce (Připojeno / Připojování… / Odpojeno) a oznámení s aktuální činností.</p><p>Trvalé oznámení zobrazuje aktuální činnost a dobu jejího trvání, zvolený druhý čítač a ujeté kilometry. Druhý čítač se volí v Nastavení → Obecné → <strong>Druhý čítač v oznámení</strong>: Směna, Denní jízda, Nepřetržitá jízda, Denní práce nebo Žádný. Upozornění na blížící se limity a oznámení o porušení fungují stejně jako v režimu GPS.</p><p>Po vyjmutí karty se připojení obnoví až po vložení karty.</p>"
     },
     "s2": {
       "title": "Lišta tachografu",
       "content": "<p>Lišta na hlavní obrazovce ukazuje: napájení, stav připojení s registrační značkou, kartu ve slotu, aktuální činnost a rychlost z tachografu. Tlačítko na liště vede k záznamům podle situace:</p><ul><li>karta v tachografu, připojeno – začátek / konec práce a další záznamy,</li><li>karta vyjmuta – <strong>PRŮVODCE ZÁZNAMY</strong> (čekající záznamy ⧗),</li><li>bez připojení – <strong>POTVRDIT AKCI</strong> (záznam toho, co bylo uděláno na tachografu).</li></ul><p>Klepnutí na aktuální činnost otevře stejné záznamy.</p>"
     },
     "s3": {
-      "title": "Zahájení práce",
-      "content": "<p>Když je řidič mimo službu a připojení k tachografu se naváže, aplikace se zeptá: <strong>„Připojeno k tachografu – zahájit práci?“</strong>. Začátek práce se uloží se zemí; zemi navrhne poloha telefonu.</p><p>Pokud byla karta vyjmuta, při vložení karty se otevře průvodce ručními záznamy za čas bez karty – viz <a href=\"../tachograph-pending-entries/\">Čekající záznamy ⧗</a>.</p>"
+      "title": "Vložení karty a zahájení práce",
+      "content": "<div class=\"warn\" style=\"margin:0 0 14px\"><p><strong>Důležité – po vložení karty je třeba počkat na připojení.</strong> Po vložení karty tachograf zobrazí výzvu k ručním záznamům za dobu od posledního vyjmutí karty. Ruční záznamy na tachografu by se neměly zadávat dřív, než se aplikace připojí k tachografu – obvykle to trvá asi 30 sekund. Jen tak aplikace dostane od tachografu přesný čas vyjmutí a vložení karty (dobu mimo práci), správně načte záznamy a umožní je provést vzdáleně.</p></div><p>Po připojení aplikace sama rozpozná režim záznamů a otevře průvodce ručními záznamy za dobu bez karty – <strong>„Čekající záznamy ⧗ pro toto vložení karty“</strong>. Když aplikace běží na pozadí, oznámí to oznámení <strong>„Připojeno k tachografu – proveďte ruční záznamy“</strong>. Záznamy lze pak provést dvěma způsoby:</p><ol><li><strong>Odeslat do tachografu</strong> (Premium) – aplikace odešle záznamy do tachografu; na tachografu není během výzvy třeba nic volit.</li><li><strong>Zadání na tachografu a potvrzení v aplikaci</strong> (i Basic) – průvodce ukáže záznamy jako tahák, záznamy se zadají na tachografu a pak potvrdí v aplikaci: <strong>Už zadáno na tachografu</strong> → <strong>Ano – potvrdit</strong>.</li></ol><p>Záznamy lze připravit dříve, ještě s vyjmutou kartou – jako čekající záznamy ⧗. Bez přípravy je průvodce umožní přidat hned po připojení.</p><p>Pokud byly ruční záznamy zadány na tachografu dřív, než se aplikace připojila, průvodce se po připojení otevře jen k potvrzení záznamů – vzdálené odeslání už není možné.</p><p>Na konci průvodce nabídne zahájení práce se zemí; zemi navrhne poloha telefonu. Když je karta už v tachografu a řidič je mimo práci, aplikace se po připojení zeptá: <strong>„Připojeno k tachografu – zahájit práci?“</strong>.</p><p>Podrobnosti: <a href=\"../tachograph-pending-entries/\">Režim tachografu – čekající záznamy ⧗</a> a <a href=\"../tachograph-entries/\">Režim tachografu – záznamy</a>.</p>"
     },
     "s4": {
       "title": "Činnosti",
-      "content": "<p>Jízda, práce, pohotovost a odpočinek přicházejí z tachografu. Změna činnosti na tachografu (tlačítko na tachografu nebo vzdálený záznam) je v aplikaci vidět ihned. Záznamy tachografu jsou uzamčené proti úpravám – stejně jako data z karty.</p>"
+      "content": "<p>Jízda, práce, pracovní pohotovost a odpočinek přicházejí z tachografu i s dobou jejich trvání. Změna činnosti funguje oběma směry: změnu provedenou tlačítkem na tachografu je hned vidět v aplikaci a v Premium lze činnost změnit i v aplikaci – vzdálený záznam pak změní činnost na tachografu (jen na místě). Záznamy tachografu nelze upravovat – stejně jako data z karty.</p>"
     },
     "s5": {
       "title": "Ztráta připojení a vypnutí zapalování",
-      "content": "<ul><li><strong>Při stání:</strong> několik sekund po ztrátě připojení se aplikace zeptá <strong>„Odpojeno od tachografu“</strong> – odpočinek, práce, konec práce, nebo konec práce a vyjmutí karty.</li><li><strong>Nastavení „Odpočinek po vypnutí zapalování“</strong> (Tachograf → Nastavení): když připojení zmizí při stání spolu s nabíječkou, odpočinek se uloží sám. Oznámení umožní změnit ho na práci nebo konec práce.</li><li><strong>Během jízdy:</strong> lišta oznámí, že záznam bude doplněn. Čas bez připojení je označen jako nejistý (?), dokud tachograf neposkytne svá data.</li></ul>"
+      "content": "<ul><li><strong>Při stání:</strong> několik sekund po ztrátě připojení se aplikace zeptá <strong>„Odpojeno od tachografu“</strong> – odpočinek, práce, konec práce, nebo konec práce a vyjmutí karty.</li><li><strong>Nastavení „Odpočinek po vypnutí zapalování“</strong> (Tachograf → Nastavení): když spojení zmizí na místě spolu s napájením nabíječky, odpočinek se zaznamená sám. Oznámení umožní změnit ho na práci nebo konec práce.</li><li><strong>Nastavení „Odpočinek po odpojení od tachografu“</strong> (Tachograf → Nastavení): ztráta spojení Bluetooth na místě hned zaznamená odpočinek, bez dotazu. Napájení má přednost: pokud je nabíječka stále napájená (zapalování zapnuté), odpočinek se sám nezaznamená – aplikace se zeptá. Stání aplikace pozná podle rychlosti z tachografu nebo z GPS mapy trasy; během jízdy se nic nemění.</li><li><strong>Během jízdy:</strong> lišta oznámí, že záznam bude doplněn. Čas bez připojení je označen jako nejistý (?), dokud tachograf neposkytne svá data.</li></ul>"
     },
     "s6": {
       "title": "Mapa trasy (GPS)",
-      "content": "<p>Volba <strong>Mapa trasy</strong> kreslí trasu podle GPS telefonu, ale jen když tachograf zaznamenává jízdu. Mimo jízdu je GPS vypnuté. Volba zvyšuje spotřebu baterie a dat; vypnutá – GPS vůbec neběží.</p>"
+      "content": "<p><strong>Mapa trasy (GPS)</strong> je volba v nabídce Tachograf → Nastavení – ve výchozím stavu vypnutá. Po zapnutí kreslí trasu z GPS telefonu, ale jen když tachograf zaznamenává jízdu. Záznamy (práce, začátek a konec práce, vložení a vyjmutí karty) pak dostanou místo z GPS telefonu. Mimo jízdu je GPS vypnuté. Volba zvyšuje spotřebu baterie a dat; když je vypnutá, GPS nepracuje vůbec.</p>"
     },
     "s7": {
       "title": "Tip",
-      "content": "<p>Telefon připojený k nabíječce v kabině zlepšuje rozpoznání vypnutí zapalování a šetří baterii.</p>"
+      "content": "<p>Bluetooth pracuje celý pracovní den, což zvyšuje spotřebu baterie – doporučuje se připojit telefon v kabině k nabíječce. Připojení k nabíječce také pomáhá aplikaci rozpoznat vypnutí zapalování.</p>"
     }
   },
   "navigation": {
