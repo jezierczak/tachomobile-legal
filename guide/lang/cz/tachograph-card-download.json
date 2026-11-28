@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Stažení karty přes tachograf",
-      "content": "<ol><li>Tachograf → <strong>Stažení karty</strong> → <strong>Spustit čtení</strong> (tlačítko aktivní při připojení).</li><li>Stažení trvá asi 4 minuty. Mezitím kartu nevyjímat a zapalování nevypínat.</li><li>Soubor .ddd se uloží do archivu čtení (Tachograf → Archiv čtení karet) s datem stažení zapsaným na kartě.</li></ol><p>Stažení lze zvolit i při konci práce: <strong>Nejprve stáhnout data karty</strong>.</p>"
+      "content": "<ol><li>Tachograf → <strong>Stažení karty</strong> → <strong>Spustit čtení</strong> (tlačítko aktivní při připojení).</li><li>Stahování trvá asi 4 minuty. Po celou tu dobu musí být zapnuté zapalování a kartu nelze vyjmout z tachografu.</li><li>Soubor .ddd se uloží do archivu čtení (Tachograf → Archiv čtení karet) s datem stažení zapsaným na kartě.</li></ol><p>Stažení lze zvolit i při konci práce: <strong>Nejprve stáhnout data karty</strong>.</p>"
     },
     "s2": {
       "title": "Import do aplikace",
-      "content": "<ul><li><strong>Premium:</strong> každé stažení se hned importuje – záznamy karty doplní a potvrdí záznam z tachografu.</li><li><strong>Bezplatná verze:</strong> soubor zůstane v archivu. První synchronizace záznamů pro každé vozidlo (při párování) se importuje zdarma.</li></ul><p>Termín dalšího stažení karty (28 dní) je vidět na kartě řidiče: menu → Řidiči.</p>"
+      "content": "<ul><li><strong>Premium:</strong> každé stažení se hned importuje – záznamy karty doplní a potvrdí záznam z tachografu.</li><li><strong>Basic:</strong> soubor zůstane v archivu a jeho záznamy se do aplikace nedostanou. Výjimka: první synchronizace záznamů pro každé vozidlo (při párování) se importuje i v Basic – jen v tomto případě.</li></ul><p>Termín dalšího stažení karty (28 dní) je vidět na kartě řidiče: menu → Řidiči.</p>"
     },
     "s3": {
       "title": "Označení záznamů",

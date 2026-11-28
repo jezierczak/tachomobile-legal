@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Descarga do cartão através do tacógrafo",
-      "content": "<ol><li>Tacógrafo → <strong>Descarga do cartão</strong> → <strong>Iniciar leitura</strong> (botão ativo com ligação).</li><li>A descarga demora cerca de 4 minutos. Entretanto, não retirar o cartão nem desligar a ignição.</li><li>O ficheiro .ddd vai para o arquivo de leituras (Tacógrafo → Arquivo de leituras de cartão), com a data de descarga guardada no cartão.</li></ol><p>A descarga também pode ser escolhida no fim do trabalho: <strong>Descarregar primeiro os dados do cartão</strong>.</p>"
+      "content": "<ol><li>Tacógrafo → <strong>Descarga do cartão</strong> → <strong>Iniciar leitura</strong> (botão ativo com ligação).</li><li>A descarga demora cerca de 4 minutos. Durante todo esse tempo a ignição tem de estar ligada e o cartão não pode ser retirado do tacógrafo.</li><li>O ficheiro .ddd vai para o arquivo de leituras (Tacógrafo → Arquivo de leituras de cartão), com a data de descarga guardada no cartão.</li></ol><p>A descarga também pode ser escolhida no fim do trabalho: <strong>Descarregar primeiro os dados do cartão</strong>.</p>"
     },
     "s2": {
       "title": "Importação na app",
-      "content": "<ul><li><strong>Premium:</strong> cada descarga é importada de imediato – os registos do cartão completam e confirmam o registo do tacógrafo.</li><li><strong>Versão gratuita:</strong> o ficheiro fica no arquivo. A primeira sincronização dos registos de cada veículo (no emparelhamento) é importada sem custos.</li></ul><p>O prazo da próxima descarga do cartão (28 dias) aparece na ficha do condutor: menu → Condutores.</p>"
+      "content": "<ul><li><strong>Premium:</strong> cada descarga é importada de imediato – os registos do cartão completam e confirmam o registo do tacógrafo.</li><li><strong>Basic:</strong> o ficheiro fica no arquivo e os seus registos não entram na aplicação. Exceção: a primeira sincronização de registos de cada veículo (no emparelhamento) é importada também no Basic – só neste caso.</li></ul><p>O prazo da próxima descarga do cartão (28 dias) aparece na ficha do condutor: menu → Condutores.</p>"
     },
     "s3": {
       "title": "Marcas dos registos",

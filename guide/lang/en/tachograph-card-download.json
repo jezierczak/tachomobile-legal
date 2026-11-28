@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Card download through the tachograph",
-      "content": "<ol><li>Tachograph → <strong>Card download</strong> → <strong>Start reading</strong> (the button is active with a connection).</li><li>The download takes about 4 minutes. Meanwhile do not remove the card and do not switch off the ignition.</li><li>The .ddd file goes to the read archive (Tachograph → Read archive), with the download date stored on the card.</li></ol><p>The download can also be chosen at the end of work: <strong>Download the card data first</strong>.</p>"
+      "content": "<ol><li>Tachograph → <strong>Card download</strong> → <strong>Start reading</strong> (the button is active with a connection).</li><li>The download takes about 4 minutes. During the whole time the ignition must be on and the card must not be withdrawn from the tachograph.</li><li>The .ddd file goes to the read archive (Tachograph → Read archive), with the download date stored on the card.</li></ol><p>The download can also be chosen at the end of work: <strong>Download the card data first</strong>.</p>"
     },
     "s2": {
       "title": "Import into the app",
-      "content": "<ul><li><strong>Premium:</strong> every download is imported at once – the card entries complete and confirm the tachograph record.</li><li><strong>Free version:</strong> the file stays in the archive. The first entry sync for each vehicle (at pairing) is imported free of charge.</li></ul><p>The due date of the next card download (28 days) is shown on the driver's page: menu → Drivers.</p>"
+      "content": "<ul><li><strong>Premium:</strong> every download is imported at once – the card entries complete and confirm the tachograph record.</li><li><strong>Basic:</strong> the file stays in the archive and its entries do not go into the app. Exception: the first entry synchronisation for each vehicle (at pairing) is imported in Basic too – only in this case.</li></ul><p>The due date of the next card download (28 days) is shown on the driver's page: menu → Drivers.</p>"
     },
     "s3": {
       "title": "Entry marks",

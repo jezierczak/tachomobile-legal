@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Kártyaletöltés a menetírón keresztül",
-      "content": "<ol><li>Menetíró → <strong>Kártyaletöltés</strong> → <strong>Olvasás indítása</strong> (a gomb kapcsolat esetén aktív).</li><li>A letöltés kb. 4 percig tart. Ezalatt ne vegye ki a kártyát, és ne kapcsolja le a gyújtást.</li><li>A .ddd fájl a kártyaolvasási archívumba kerül (Menetíró → Kártyaolvasási archívum), a kártyára írt letöltési dátummal.</li></ol><p>A letöltés a munka befejezésekor is választható: <strong>Előbb a kártyaadatok letöltése</strong>.</p>"
+      "content": "<ol><li>Menetíró → <strong>Kártyaletöltés</strong> → <strong>Olvasás indítása</strong> (a gomb kapcsolat esetén aktív).</li><li>A letöltés körülbelül 4 percig tart. Ez idő alatt a gyújtásnak végig bekapcsolva kell lennie, és a kártyát nem szabad kivenni a menetíróból.</li><li>A .ddd fájl a kártyaolvasási archívumba kerül (Menetíró → Kártyaolvasási archívum), a kártyára írt letöltési dátummal.</li></ol><p>A letöltés a munka befejezésekor is választható: <strong>Előbb a kártyaadatok letöltése</strong>.</p>"
     },
     "s2": {
       "title": "Importálás az alkalmazásba",
-      "content": "<ul><li><strong>Premium:</strong> minden letöltés azonnal importálódik – a kártya bejegyzései kiegészítik és megerősítik a menetíró rögzítését.</li><li><strong>Ingyenes verzió:</strong> a fájl az archívumban marad. A bejegyzések első szinkronizálása minden járműnél (párosításkor) ingyenesen importálódik.</li></ul><p>A következő kártyaletöltés határideje (28 nap) a járművezető lapján látható: menü → Sofőrök.</p>"
+      "content": "<ul><li><strong>Premium:</strong> minden letöltés azonnal importálódik – a kártya bejegyzései kiegészítik és megerősítik a menetíró rögzítését.</li><li><strong>Basic:</strong> a fájl az archívumban marad, a bejegyzései nem kerülnek az alkalmazásba. Kivétel: az egyes járművek első bejegyzés-szinkronizálása (párosításkor) a Basicben is importálódik – csak ebben az esetben.</li></ul><p>A következő kártyaletöltés határideje (28 nap) a járművezető lapján látható: menü → Sofőrök.</p>"
     },
     "s3": {
       "title": "A bejegyzések jelölései",

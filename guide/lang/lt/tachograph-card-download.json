@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Kortelės atsisiuntimas per tachografą",
-      "content": "<ol><li>Tachografas → <strong>Kortelės atsisiuntimas</strong> → <strong>Pradėti nuskaitymą</strong> (mygtukas aktyvus esant ryšiui).</li><li>Atsisiuntimas trunka apie 4 minutes. Tuo metu neištraukite kortelės ir neišjunkite degimo.</li><li>.ddd failas patenka į nuskaitymų archyvą (Tachografas → Kortelių nuskaitymų archyvas) su kortelėje įrašyta atsisiuntimo data.</li></ol><p>Atsisiuntimą galima pasirinkti ir baigiant darbą: <strong>Pirmiausia atsisiųsti kortelės duomenis</strong>.</p>"
+      "content": "<ol><li>Tachografas → <strong>Kortelės atsisiuntimas</strong> → <strong>Pradėti nuskaitymą</strong> (mygtukas aktyvus esant ryšiui).</li><li>Atsisiuntimas trunka apie 4 minutes. Visą tą laiką degimas turi būti įjungtas, o kortelės negalima išimti iš tachografo.</li><li>.ddd failas patenka į nuskaitymų archyvą (Tachografas → Kortelių nuskaitymų archyvas) su kortelėje įrašyta atsisiuntimo data.</li></ol><p>Atsisiuntimą galima pasirinkti ir baigiant darbą: <strong>Pirmiausia atsisiųsti kortelės duomenis</strong>.</p>"
     },
     "s2": {
       "title": "Importas į programėlę",
-      "content": "<ul><li><strong>Premium:</strong> kiekvienas atsisiuntimas iš karto importuojamas – kortelės įrašai papildo ir patvirtina tachografo įrašą.</li><li><strong>Nemokama versija:</strong> failas lieka archyve. Pirmasis įrašų sinchronizavimas kiekvienai transporto priemonei (susiejant) importuojamas nemokamai.</li></ul><p>Kito kortelės atsisiuntimo terminas (28 dienos) matomas vairuotojo kortelėje: meniu → Vairuotojai.</p>"
+      "content": "<ul><li><strong>Premium:</strong> kiekvienas atsisiuntimas iš karto importuojamas – kortelės įrašai papildo ir patvirtina tachografo įrašą.</li><li><strong>Basic:</strong> failas lieka archyve, o jo įrašai į programėlę nepatenka. Išimtis: pirmasis kiekvienos transporto priemonės įrašų sinchronizavimas (susiejant) importuojamas ir Basic versijoje – tik šiuo atveju.</li></ul><p>Kito kortelės atsisiuntimo terminas (28 dienos) matomas vairuotojo kortelėje: meniu → Vairuotojai.</p>"
     },
     "s3": {
       "title": "Įrašų žymos",

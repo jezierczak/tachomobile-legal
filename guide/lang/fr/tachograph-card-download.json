@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Téléchargement de la carte par le tachygraphe",
-      "content": "<ol><li>Tachygraphe → <strong>Téléchargement de la carte</strong> → <strong>Démarrer la lecture</strong> (bouton actif avec connexion).</li><li>Le téléchargement dure environ 4 minutes. Pendant ce temps, ne pas retirer la carte ni couper le contact.</li><li>Le fichier .ddd va dans l'archive des lectures (Tachygraphe → Archive des lectures de carte), avec la date de téléchargement enregistrée sur la carte.</li></ol><p>Le téléchargement peut aussi être choisi à la fin du travail : <strong>Télécharger d'abord les données de la carte</strong>.</p>"
+      "content": "<ol><li>Tachygraphe → <strong>Téléchargement de la carte</strong> → <strong>Démarrer la lecture</strong> (bouton actif avec connexion).</li><li>Le téléchargement dure environ 4 minutes. Pendant tout ce temps, le contact doit être mis et la carte ne doit pas être retirée du tachygraphe.</li><li>Le fichier .ddd va dans l'archive des lectures (Tachygraphe → Archive des lectures de carte), avec la date de téléchargement enregistrée sur la carte.</li></ol><p>Le téléchargement peut aussi être choisi à la fin du travail : <strong>Télécharger d'abord les données de la carte</strong>.</p>"
     },
     "s2": {
       "title": "Import dans l'application",
-      "content": "<ul><li><strong>Premium :</strong> chaque téléchargement est importé aussitôt – les saisies de la carte complètent et confirment l'enregistrement du tachygraphe.</li><li><strong>Version gratuite :</strong> le fichier reste dans l'archive. La première synchronisation des saisies pour chaque véhicule (à l'appairage) est importée gratuitement.</li></ul><p>L'échéance du prochain téléchargement de la carte (28 jours) figure sur la fiche du conducteur : menu → Conducteurs.</p>"
+      "content": "<ul><li><strong>Premium :</strong> chaque téléchargement est importé aussitôt – les saisies de la carte complètent et confirment l'enregistrement du tachygraphe.</li><li><strong>Basic :</strong> le fichier reste dans l'archive et ses saisies n'arrivent pas dans l'application. Exception : la première synchronisation des saisies de chaque véhicule (à l'appairage) est importée aussi en Basic – uniquement dans ce cas.</li></ul><p>L'échéance du prochain téléchargement de la carte (28 jours) figure sur la fiche du conducteur : menu → Conducteurs.</p>"
     },
     "s3": {
       "title": "Marques des saisies",
