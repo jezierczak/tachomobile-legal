@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Ligne d'une saisie",
-      "content": "<p>Chaque ligne affiche la date, l'heure de début, la durée, l'activité ou l'événement, une icône d'infraction (le cas échéant) et des marques.</p>"
+      "content": "<p>Chaque ligne affiche la date, l'heure de début, la durée, l'activité ou l'événement, l'icône d'infraction (le cas échéant), la lettre de source et – pour les saisies du conducteur – une marque d'état.</p>"
     },
     "s2": {
       "title": "Source de la saisie",
-      "content": "<ul><li><strong>M</strong> – saisie manuelle.</li><li><strong>A</strong> – enregistrée automatiquement (détection GPS).</li><li><strong>MA</strong> – automatique, corrigée à la main.</li><li>Les saisies de la carte conducteur et du tachygraphe ont leur propre marque de source et sont protégées contre la modification : « Cet événement provient d'une carte de conducteur » / « Enregistrement du tachygraphe ».</li></ul>"
+      "content": "<p>La lettre dans le cercle indique d'où vient la saisie. Cela dépend de la façon d'utiliser l'application :</p><p><strong>Mode GPS</strong></p><ul><li><strong>A</strong> – saisie enregistrée automatiquement par la détection de conduite (GPS).</li><li><strong>MA</strong> – saisie enregistrée automatiquement puis corrigée à la main.</li><li><strong>M</strong> – saisie manuelle du conducteur.</li></ul><p><strong>Mode tachygraphe</strong></p><ul><li><strong>T</strong> – enregistrement du tachygraphe lu en direct en Bluetooth. Il est certain et protégé contre la modification.</li><li><strong>M</strong> – saisie du conducteur : saisie à distance envoyée au tachygraphe ou saisie confirmant une saisie faite sur le tachygraphe. Elle porte une marque d'état (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Carte conducteur</strong></p><ul><li><strong>C</strong> – saisie de la carte conducteur (lue avec un lecteur USB, via le tachygraphe ou depuis un fichier .ddd). Elle est certaine et protégée contre la modification. Le chargement d'une lecture de carte (Premium) remplace avec elle les saisies du tachygraphe et confirme celles du conducteur.</li></ul>"
     },
     "s3": {
-      "title": "Autres marques",
-      "content": "<ul><li><strong>H / J / P</strong> – la saisie fait partie d'un repos hebdomadaire, d'un repos journalier ou d'une pause.</li><li><strong>EQ</strong> – conduite en équipe ; <strong>INT</strong> – transport international.</li><li><strong>Conduite OUT</strong> – conduite hors champ, comptée comme autre travail.</li><li>Marques d'état des saisies du conducteur : ⧗ en attente, ↑ envoyé, ✎ recopié, ≈ estimé, ? incertain, ! refusé – décrites dans <a href=\"../tachograph-card-download/\">Marques des saisies</a>.</li></ul>"
+      "title": "Marques d'état et autres indications",
+      "content": "<p>Les saisies du conducteur ont une marque d'état ronde avant la lettre de source ; les saisies T et C sont certaines et n'en ont pas :</p><ul><li><strong>⧗</strong> en attente, <strong>↑</strong> envoyée, <strong>✎</strong> recopiée, <strong>≈</strong> estimée, <strong>?</strong> incertaine, <strong>!</strong> rejetée, l'icône de repos avec <strong>?</strong> – une période inconnue comptée comme repos. Description : <a href=\"../tachograph-card-download/\">Mode tachygraphe – téléchargement de la carte et marques des saisies</a>.</li></ul><p>Autres indications :</p><ul><li><strong>EQ</strong> – conduite en équipage; <strong>INT</strong> – transport international.</li><li><strong>Conduite OUT</strong> – conduite hors champ, comptée comme autre travail.</li></ul>"
     },
     "s4": {
       "title": "Détails et menu de la saisie",
       "content": "<p>Toucher une ligne ouvre les détails (activité, temps, lieu, véhicule, toutes les marques avec explication). Le menu ⋮ de la ligne : <strong>Ajouter</strong>, <strong>Modifier</strong>, <strong>Supprimer</strong> – selon le type de saisie. Un appui long sur une ligne active la sélection de plusieurs saisies à supprimer.</p>"
     },
     "s5": {
-      "title": "Ajout : le bouton +",
-      "content": "<ul><li><strong>Entrée unique</strong> – une activité ou un événement.</li><li><strong>Assistant de séquence</strong> – une séquence : activité → activité suivante…</li><li><strong>Nouveau poste (Plage)</strong> – un poste entier à partir des durées des activités.</li></ul><p>Détails : <a href=\"../journal-adding-entries/\">Ajout de saisies</a>, <a href=\"../journal-editing-removing-entries/\">Modification et suppression</a>.</p>"
+      "title": "Ajout en mode GPS : le bouton +",
+      "content": "<ul><li><strong>Entrée unique</strong> – une activité ou un événement.</li><li><strong>Ajouter segment</strong> – une activité d'une durée donnée.</li><li><strong>Assistant de séquence</strong> – une séquence : activité → activité suivante…</li><li><strong>Nouveau poste (Plage)</strong> – un service complet à partir des durées des activités.</li></ul><p>Détails : <a href=\"../journal-adding-entries/\">Journal – Ajouter des entrées</a>, <a href=\"../journal-editing-removing-entries/\">Journal – Modifier et supprimer des enregistrements</a>.</p>"
     },
     "s6": {
       "title": "Mode tachygraphe",

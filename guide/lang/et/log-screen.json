@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Kirje rida",
-      "content": "<p>Iga rida näitab kuupäeva, algusaega, kestust, tegevust või sündmust, rikkumise ikooni (kui on) ja märgiseid.</p>"
+      "content": "<p>Igal real on kuupäev, algusaeg, kestus, tegevus või sündmus, rikkumise ikoon (kui on), allika täht ja – juhi kannetel – olekumärk.</p>"
     },
     "s2": {
       "title": "Kirje allikas",
-      "content": "<ul><li><strong>M</strong> – käsitsi kirje.</li><li><strong>A</strong> – salvestatud automaatselt (GPS-tuvastamine).</li><li><strong>MA</strong> – automaatne, käsitsi parandatud.</li><li>Juhikaardilt ja sõidumeerikust pärit kirjetel on oma allika märgis ja need on muutmise eest kaitstud: „See sündmus pärineb juhikaardilt“ / „Sõidumeeriku kirje“.</li></ul>"
+      "content": "<p>Ringis olev täht näitab, kust kanne pärineb. See sõltub rakenduse kasutamise viisist:</p><p><strong>GPS-režiim</strong></p><ul><li><strong>A</strong> – sõidu tuvastamise (GPS) poolt automaatselt salvestatud kanne.</li><li><strong>PA</strong> – automaatselt salvestatud ja käsitsi parandatud kanne.</li><li><strong>K</strong> – juhi käsitsi kanne.</li></ul><p><strong>Sõidumeeriku režiim</strong></p><ul><li><strong>T</strong> – sõidumeeriku salvestus, loetud reaalajas Bluetoothi kaudu. See on kindel ja muutmise eest kaitstud.</li><li><strong>K</strong> – juhi kanne: sõidumeerikusse saadetud kaugkanne või kanne, mis kinnitab sõidumeerikus tehtud kannet. Sellel on olekumärk (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Juhikaart</strong></p><ul><li><strong>C</strong> – kanne juhikaardilt (loetud USB-lugejaga, sõidumeeriku kaudu või .ddd-failist). See on kindel ja muutmise eest kaitstud. Kaardi lugemise laadimine (Premium) asendab sellega sõidumeeriku kanded ja kinnitab juhi kanded.</li></ul>"
     },
     "s3": {
-      "title": "Muud märgised",
-      "content": "<ul><li><strong>N / P / B</strong> – kirje kuulub iganädalase puhkuse, igapäevase puhkuse või pausi juurde.</li><li><strong>TM</strong> – topeltmeeskond; <strong>RAHV</strong> – rahvusvaheline vedu.</li><li><strong>Sõit OUT</strong> – sõit reguleerimisalast väljas, arvestatud muu tööna.</li><li>Juhi kirjete olekumärgised: ⧗ ootel, ↑ saadetud, ✎ ümber kirjutatud, ≈ hinnanguline, ? ebakindel, ! tagasi lükatud – kirjeldus lehel <a href=\"../tachograph-card-download/\">Kirjete märgised</a>.</li></ul>"
+      "title": "Olekumärgid ja muud tähised",
+      "content": "<p>Juhi kannetel on enne allika tähte üks ümmargune olekumärk; T- ja C-kanded on kindlad ja märki pole:</p><ul><li><strong>⧗</strong> ootel, <strong>↑</strong> saadetud, <strong>✎</strong> ümber kirjutatud, <strong>≈</strong> hinnanguline, <strong>?</strong> ebakindel, <strong>!</strong> tagasi lükatud, puhkuse ikoon <strong>?</strong>-ga – teadmata periood, mis loetakse puhkuseks. Kirjeldus: <a href=\"../tachograph-card-download/\">Sõidumeeriku režiim – kaardi allalaadimine ja kirjete märgised</a>.</li></ul><p>Muud tähised:</p><ul><li><strong>TM</strong> – meeskonnasõit; <strong>RAHV</strong> – rahvusvaheline vedu.</li><li><strong>Sõit OUT</strong> – sõit väljaspool kohaldamisala, loetakse muuks tööks.</li></ul>"
     },
     "s4": {
       "title": "Kirje üksikasjad ja menüü",
       "content": "<p>Rea puudutamine avab üksikasjad (tegevus, aeg, koht, sõiduk, kõik märgised koos selgitusega). Rea menüü ⋮: <strong>Lisa</strong>, <strong>Muuda</strong>, <strong>Kustuta</strong> – olenevalt kirje tüübist. Rea pikk vajutus lülitab sisse mitme kirje valimise kustutamiseks.</p>"
     },
     "s5": {
-      "title": "Lisamine: nupp +",
-      "content": "<ul><li><strong>Üksik sissekanne</strong> – üks tegevus või sündmus.</li><li><strong>Käsitsi sisestamine (samm-sammult)</strong> – jada: tegevus → järgmine tegevus…</li><li><strong>Uus vahetus (Vahemik)</strong> – terve vahetus tegevuste kestustest.</li></ul><p>Üksikasjad: <a href=\"../journal-adding-entries/\">Kirjete lisamine</a>, <a href=\"../journal-editing-removing-entries/\">Muutmine ja kustutamine</a>.</p>"
+      "title": "Lisamine GPS-režiimis: nupp +",
+      "content": "<ul><li><strong>Üksik sissekanne</strong> – üks tegevus või sündmus.</li><li><strong>Lisa segment (kestusega)</strong> – antud kestusega tegevus.</li><li><strong>Käsitsi sisestamine (samm-sammult)</strong> – jada: tegevus → järgmine tegevus…</li><li><strong>Uus vahetus (Vahemik)</strong> – terve vahetus tegevuste kestustest.</li></ul><p>Üksikasjad: <a href=\"../journal-adding-entries/\">Logiraamat – kirjete lisamine</a>, <a href=\"../journal-editing-removing-entries/\">Logiraamat – kirjete muutmine ja eemaldamine</a>.</p>"
     },
     "s6": {
       "title": "Sõidumeeriku režiim",

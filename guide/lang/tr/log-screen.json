@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Kayıt satırı",
-      "content": "<p>Her satır tarihi, başlangıç saatini, süreyi, faaliyeti veya olayı, ihlal simgesini (varsa) ve işaretleri gösterir.</p>"
+      "content": "<p>Her satır tarihi, başlangıç saatini, süreyi, faaliyeti veya olayı, ihlal simgesini (varsa), kaynak harfini ve – sürücü kayıtlarında – bir durum işaretini gösterir.</p>"
     },
     "s2": {
       "title": "Kaydın kaynağı",
-      "content": "<ul><li><strong>M</strong> – manuel kayıt.</li><li><strong>A</strong> – otomatik kaydedildi (GPS algılama).</li><li><strong>MA</strong> – otomatik, elle düzeltilmiş.</li><li>Sürücü kartından ve takograftan gelen kayıtların kendi kaynak işareti vardır ve düzenlemeye karşı korunur: „Bu etkinlik bir sürücü kartından gelmektedir“ / „Takograf kaydı“.</li></ul>"
+      "content": "<p>Daire içindeki harf kaydın nereden geldiğini gösterir. Bu, uygulamanın kullanım yoluna bağlıdır:</p><p><strong>GPS modu</strong></p><ul><li><strong>O</strong> – sürüş algılama (GPS) tarafından otomatik kaydedilen kayıt.</li><li><strong>MO</strong> – otomatik kaydedilip elle düzeltilen kayıt.</li><li><strong>M</strong> – sürücünün manuel kaydı.</li></ul><p><strong>Takograf modu</strong></p><ul><li><strong>T</strong> – Bluetooth ile canlı okunan takograf kaydı. Kesindir ve düzenlemeye karşı korunur.</li><li><strong>M</strong> – sürücü kaydı: takografa gönderilen uzaktan kayıt veya takografta yapılan bir kaydı onaylayan kayıt. Durum işareti vardır (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Sürücü kartı</strong></p><ul><li><strong>C</strong> – sürücü kartından gelen kayıt (USB okuyucuyla, takograf üzerinden veya .ddd dosyasından okunan). Kesindir ve düzenlemeye karşı korunur. Kart okumasının yüklenmesi (Premium) takograf kayıtlarını bununla değiştirir ve sürücü kayıtlarını onaylar.</li></ul>"
     },
     "s3": {
-      "title": "Diğer işaretler",
-      "content": "<ul><li><strong>H / G / M</strong> – kayıt haftalık dinlenmeye, günlük dinlenmeye veya molaya aittir.</li><li><strong>ES</strong> – ekip sürüşü; <strong>INT</strong> – uluslararası taşımacılık.</li><li><strong>Sürüş OUT</strong> – kapsam dışı sürüş, başka iş olarak sayılır.</li><li>Sürücü kayıtlarının durum işaretleri: ⧗ bekliyor, ↑ gönderildi, ✎ aktarıldı, ≈ tahmini, ? belirsiz, ! reddedildi – açıklama <a href=\"../tachograph-card-download/\">Kayıt işaretleri</a> sayfasında.</li></ul>"
+      "title": "Durum işaretleri ve diğer işaretler",
+      "content": "<p>Sürücü kayıtlarında kaynak harfinden önce bir yuvarlak durum işareti bulunur; T ve C kayıtları kesindir ve işaretleri yoktur:</p><ul><li><strong>⧗</strong> bekliyor, <strong>↑</strong> gönderildi, <strong>✎</strong> aktarıldı, <strong>≈</strong> tahmini, <strong>?</strong> belirsiz, <strong>!</strong> reddedildi, <strong>?</strong> içeren dinlenme simgesi – dinlenme sayılan bilinmeyen dönem. Açıklama: <a href=\"../tachograph-card-download/\">Takograf modu – kart indirme ve kayıt işaretleri</a>.</li></ul><p>Diğer işaretler:</p><ul><li><strong>ES</strong> – ekip sürüşü; <strong>INT</strong> – uluslararası taşımacılık.</li><li><strong>Sürüş OUT</strong> – kapsam dışı sürüş, diğer iş sayılır.</li></ul>"
     },
     "s4": {
       "title": "Ayrıntılar ve kayıt menüsü",
       "content": "<p>Bir satıra dokunmak ayrıntıları açar (faaliyet, süre, yer, araç, açıklamalarıyla tüm işaretler). Satırın ⋮ menüsü: <strong>Ekle</strong>, <strong>Düzenle</strong>, <strong>Sil</strong> – kaydın türüne göre. Bir satıra uzun basmak silmek için birden fazla kaydın seçilmesini açar.</p>"
     },
     "s5": {
-      "title": "Ekleme: + düğmesi",
-      "content": "<ul><li><strong>Tekli Giriş</strong> – tek bir faaliyet veya olay.</li><li><strong>Sıralama Sihirbazı</strong> – bir dizi: faaliyet → sonraki faaliyet…</li><li><strong>Yeni Vardiya (Aralık)</strong> – faaliyet sürelerinden tam bir mesai.</li></ul><p>Ayrıntılar: <a href=\"../journal-adding-entries/\">Kayıt ekleme</a>, <a href=\"../journal-editing-removing-entries/\">Düzenleme ve silme</a>.</p>"
+      "title": "GPS modunda ekleme: + düğmesi",
+      "content": "<ul><li><strong>Tekli Giriş</strong> – tek bir faaliyet veya olay.</li><li><strong>Segment Ekle</strong> – belirli süreli bir faaliyet.</li><li><strong>Sıralama Sihirbazı</strong> – bir dizi: faaliyet → sonraki faaliyet…</li><li><strong>Yeni Vardiya (Aralık)</strong> – faaliyet sürelerinden tam bir vardiya.</li></ul><p>Ayrıntılar: <a href=\"../journal-adding-entries/\">Günlük – Kayıt Ekleme</a>, <a href=\"../journal-editing-removing-entries/\">Günlük – Kayıtları Düzenleme ve Silme</a>.</p>"
     },
     "s6": {
       "title": "Takograf modu",

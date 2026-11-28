@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Riadok záznamu",
-      "content": "<p>Každý riadok ukazuje dátum, čas začiatku, trvanie, činnosť alebo udalosť, ikonu porušenia (ak sa týka) a značky.</p>"
+      "content": "<p>Každý riadok ukazuje dátum, čas začiatku, čas trvania, činnosť alebo udalosť, ikonu porušenia (ak sa týka), písmeno zdroja a – pri záznamoch vodiča – značku stavu.</p>"
     },
     "s2": {
       "title": "Zdroj záznamu",
-      "content": "<ul><li><strong>M</strong> – ručný záznam.</li><li><strong>A</strong> – uložený automaticky (detekcia GPS).</li><li><strong>MA</strong> – automatický, ručne opravený.</li><li>Záznamy z karty vodiča a z tachografu majú vlastnú značku zdroja a sú chránené proti úpravám: „Táto udalosť pochádza z karty vodiča“ / „Záznam z tachografu“.</li></ul>"
+      "content": "<p>Písmeno v krúžku hovorí, odkiaľ záznam pochádza. Závisí to od spôsobu používania aplikácie:</p><p><strong>Režim GPS</strong></p><ul><li><strong>A</strong> – záznam zapísaný automaticky rozpoznávaním jazdy (GPS).</li><li><strong>MA</strong> – záznam zapísaný automaticky a opravený ručne.</li><li><strong>M</strong> – ručný záznam vodiča.</li></ul><p><strong>Režim tachografu</strong></p><ul><li><strong>T</strong> – záznam tachografu načítaný naživo cez Bluetooth. Je istý a chránený pred úpravami.</li><li><strong>M</strong> – záznam vodiča: záznam na diaľku odoslaný do tachografu alebo záznam potvrdzujúci záznam urobený na tachografe. Má značku stavu (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Karta vodiča</strong></p><ul><li><strong>C</strong> – záznam z karty vodiča (čítanie čítačkou USB, cez tachograf alebo zo súboru .ddd). Je istý a chránený pred úpravami. Načítanie čítania karty (Premium) ním nahradí záznamy tachografu a potvrdí záznamy vodiča.</li></ul>"
     },
     "s3": {
-      "title": "Ďalšie značky",
-      "content": "<ul><li><strong>T / D / P</strong> – záznam patrí k týždennému odpočinku, dennému odpočinku alebo prestávke.</li><li><strong>PP</strong> – jazda v posádke; <strong>INT</strong> – medzinárodná doprava.</li><li><strong>Jazda OUT</strong> – jazda mimo rozsahu, počítaná ako iná práca.</li><li>Značky stavu záznamov vodiča: ⧗ čaká, ↑ odoslané, ✎ prepísané, ≈ odhadnuté, ? neisté, ! odmietnuté – opis v <a href=\"../tachograph-card-download/\">Označenia záznamov</a>.</li></ul>"
+      "title": "Značky stavu a ďalšie označenia",
+      "content": "<p>Záznamy vodiča majú pred písmenom zdroja jednu okrúhlu značku stavu; záznamy T a C sú isté a značku nemajú:</p><ul><li><strong>⧗</strong> čaká, <strong>↑</strong> odoslané, <strong>✎</strong> prepísané, <strong>≈</strong> odhad, <strong>?</strong> neisté, <strong>!</strong> odmietnuté, ikona odpočinku s <strong>?</strong> – neznáme obdobie počítané ako odpočinok. Popis: <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</li></ul><p>Ďalšie označenia:</p><ul><li><strong>PP</strong> – jazda v posádke; <strong>INT</strong> – medzinárodná doprava.</li><li><strong>Jazda OUT</strong> – jazda mimo rozsahu, počítaná ako iná práca.</li></ul>"
     },
     "s4": {
       "title": "Podrobnosti a menu záznamu",
       "content": "<p>Ťuknutie na riadok otvorí podrobnosti (činnosť, čas, miesto, vozidlo, všetky značky s vysvetlením). Menu ⋮ riadku: <strong>Pridať</strong>, <strong>Upraviť</strong>, <strong>Vymazať</strong> – podľa druhu záznamu. Podržanie riadku zapne výber viacerých záznamov na vymazanie.</p>"
     },
     "s5": {
-      "title": "Pridávanie: tlačidlo +",
-      "content": "<ul><li><strong>Jednotlivý záznam</strong> – jedna činnosť alebo udalosť.</li><li><strong>Kreator sekvencií</strong> – sekvencia: činnosť → ďalšia činnosť…</li><li><strong>Nová zmena (Rozsah)</strong> – celá zmena z trvaní činností.</li></ul><p>Podrobnosti: <a href=\"../journal-adding-entries/\">Pridávanie záznamov</a>, <a href=\"../journal-editing-removing-entries/\">Úpravy a mazanie</a>.</p>"
+      "title": "Pridávanie v režime GPS: tlačidlo +",
+      "content": "<ul><li><strong>Jednotlivý záznam</strong> – jedna činnosť alebo udalosť.</li><li><strong>Pridať segment</strong> – činnosť so zadaným časom trvania.</li><li><strong>Kreator sekvencií</strong> – sekvencia: činnosť → ďalšia činnosť…</li><li><strong>Nová zmena (Rozsah)</strong> – celá zmena z časov trvania činností.</li></ul><p>Podrobnosti: <a href=\"../journal-adding-entries/\">Denník – Pridávanie záznamov</a>, <a href=\"../journal-editing-removing-entries/\">Denník – Úprava a odstraňovanie záznamov</a>.</p>"
     },
     "s6": {
       "title": "Režim tachografu",

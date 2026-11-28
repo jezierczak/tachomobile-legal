@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Riga di una registrazione",
-      "content": "<p>Ogni riga mostra data, ora di inizio, durata, attività o evento, un'icona di violazione (se presente) e contrassegni.</p>"
+      "content": "<p>Ogni riga mostra la data, l'ora di inizio, la durata, l'attività o l'evento, l'icona di infrazione (se presente), la lettera della fonte e – per le registrazioni del conducente – un segno di stato.</p>"
     },
     "s2": {
       "title": "Fonte della registrazione",
-      "content": "<ul><li><strong>M</strong> – registrazione manuale.</li><li><strong>A</strong> – salvata automaticamente (rilevamento GPS).</li><li><strong>MA</strong> – automatica, corretta a mano.</li><li>Le registrazioni della carta conducente e del tachigrafo hanno un proprio contrassegno di fonte e sono protette dalla modifica: «Questo evento proviene da una carta conducente» / «Registrazione del tachigrafo».</li></ul>"
+      "content": "<p>La lettera nel cerchio indica da dove proviene la registrazione. Dipende dal modo di usare l'app:</p><p><strong>Modalità GPS</strong></p><ul><li><strong>A</strong> – registrazione salvata automaticamente dal rilevamento della guida (GPS).</li><li><strong>MA</strong> – registrazione salvata automaticamente e corretta a mano.</li><li><strong>M</strong> – registrazione manuale del conducente.</li></ul><p><strong>Modalità tachigrafo</strong></p><ul><li><strong>T</strong> – registrazione del tachigrafo letta in diretta via Bluetooth. È certa e protetta dalle modifiche.</li><li><strong>M</strong> – registrazione del conducente: una registrazione remota inviata al tachigrafo o una registrazione che conferma quella fatta sul tachigrafo. Ha un segno di stato (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Carta del conducente</strong></p><ul><li><strong>C</strong> – registrazione della carta del conducente (letta con un lettore USB, tramite il tachigrafo o da un file .ddd). È certa e protetta dalle modifiche. Il caricamento di una lettura della carta (Premium) sostituisce con essa le registrazioni del tachigrafo e conferma quelle del conducente.</li></ul>"
     },
     "s3": {
-      "title": "Altri contrassegni",
-      "content": "<ul><li><strong>S / G / P</strong> – la registrazione appartiene a un riposo settimanale, a un riposo giornaliero o a una pausa.</li><li><strong>EQ</strong> – guida in equipaggio; <strong>INT</strong> – trasporto internazionale.</li><li><strong>Guida OUT</strong> – guida fuori campo, contata come altro lavoro.</li><li>Contrassegni di stato delle registrazioni del conducente: ⧗ in attesa, ↑ inviato, ✎ ricopiato, ≈ stimato, ? incerto, ! rifiutato – descritti in <a href=\"../tachograph-card-download/\">Contrassegni delle registrazioni</a>.</li></ul>"
+      "title": "Segni di stato e altre indicazioni",
+      "content": "<p>Le registrazioni del conducente hanno un segno di stato rotondo prima della lettera della fonte; le registrazioni T e C sono certe e non hanno segno:</p><ul><li><strong>⧗</strong> in attesa, <strong>↑</strong> inviata, <strong>✎</strong> ricopiata, <strong>≈</strong> stimata, <strong>?</strong> incerta, <strong>!</strong> rifiutata, l'icona di riposo con <strong>?</strong> – periodo sconosciuto contato come riposo. Descrizione: <a href=\"../tachograph-card-download/\">Modalità tachigrafo – scaricamento della carta e contrassegni delle registrazioni</a>.</li></ul><p>Altre indicazioni:</p><ul><li><strong>EQ</strong> – guida in equipaggio; <strong>INT</strong> – trasporto internazionale.</li><li><strong>Guida OUT</strong> – guida fuori ambito, contata come altro lavoro.</li></ul>"
     },
     "s4": {
       "title": "Dettagli e menu della registrazione",
       "content": "<p>Toccando una riga si aprono i dettagli (attività, tempo, luogo, veicolo, tutti i contrassegni con spiegazione). Il menu ⋮ della riga: <strong>Aggiungi</strong>, <strong>Modifica</strong>, <strong>Elimina</strong> – secondo il tipo di registrazione. Tenendo premuta una riga si attiva la selezione di più registrazioni da eliminare.</p>"
     },
     "s5": {
-      "title": "Aggiunta: il pulsante +",
-      "content": "<ul><li><strong>Voce singola</strong> – un'attività o un evento.</li><li><strong>Procedura guidata sequenza</strong> – una sequenza: attività → attività successiva…</li><li><strong>Nuovo turno (Intervallo)</strong> – un turno intero dalle durate delle attività.</li></ul><p>Dettagli: <a href=\"../journal-adding-entries/\">Aggiunta di registrazioni</a>, <a href=\"../journal-editing-removing-entries/\">Modifica ed eliminazione</a>.</p>"
+      "title": "Aggiunta in modalità GPS: il pulsante +",
+      "content": "<ul><li><strong>Voce singola</strong> – un'attività o un evento.</li><li><strong>Aggiungi segmento</strong> – un'attività con una durata data.</li><li><strong>Procedura guidata sequenza</strong> – una sequenza: attività → attività successiva…</li><li><strong>Nuovo turno (Intervallo)</strong> – un turno intero dalle durate delle attività.</li></ul><p>Dettagli: <a href=\"../journal-adding-entries/\">Diario – Aggiunta delle registrazioni</a>, <a href=\"../journal-editing-removing-entries/\">Diario – Modifica e rimozione delle registrazioni</a>.</p>"
     },
     "s6": {
       "title": "Modalità tachigrafo",

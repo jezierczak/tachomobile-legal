@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Linha de um registo",
-      "content": "<p>Cada linha mostra a data, a hora de início, a duração, a atividade ou o evento, um ícone de infração (quando aplicável) e marcas.</p>"
+      "content": "<p>Cada linha mostra a data, a hora de início, a duração, a atividade ou evento, o ícone de infração (quando aplicável), a letra da origem e – nos registos do condutor – uma marca de estado.</p>"
     },
     "s2": {
       "title": "Fonte do registo",
-      "content": "<ul><li><strong>M</strong> – registo manual.</li><li><strong>A</strong> – guardado automaticamente (deteção GPS).</li><li><strong>MA</strong> – automático, corrigido à mão.</li><li>Os registos do cartão de condutor e do tacógrafo têm a sua própria marca de fonte e estão protegidos contra edição: «Este evento provém de um cartão de condutor» / «Registo do tacógrafo».</li></ul>"
+      "content": "<p>A letra no círculo indica de onde vem o registo. Depende da forma de usar a aplicação:</p><p><strong>Modo GPS</strong></p><ul><li><strong>A</strong> – registo gravado automaticamente pela deteção de condução (GPS).</li><li><strong>MA</strong> – registo gravado automaticamente e corrigido à mão.</li><li><strong>M</strong> – registo manual do condutor.</li></ul><p><strong>Modo tacógrafo</strong></p><ul><li><strong>T</strong> – registo do tacógrafo lido em direto por Bluetooth. É seguro e está protegido contra edição.</li><li><strong>M</strong> – registo do condutor: registo remoto enviado ao tacógrafo ou registo que confirma um feito no tacógrafo. Tem marca de estado (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Cartão de condutor</strong></p><ul><li><strong>C</strong> – registo do cartão de condutor (lido com um leitor USB, através do tacógrafo ou de um ficheiro .ddd). É seguro e está protegido contra edição. Carregar uma leitura do cartão (Premium) substitui com ele os registos do tacógrafo e confirma os do condutor.</li></ul>"
     },
     "s3": {
-      "title": "Outras marcas",
-      "content": "<ul><li><strong>S / D / P</strong> – o registo pertence a um repouso semanal, a um repouso diário ou a uma pausa.</li><li><strong>EQ</strong> – condução em equipa; <strong>INT</strong> – transporte internacional.</li><li><strong>Condução OUT</strong> – condução fora do âmbito, contada como outro trabalho.</li><li>Marcas de estado dos registos do condutor: ⧗ pendente, ↑ enviado, ✎ copiado, ≈ estimado, ? incerto, ! rejeitado – descritas em <a href=\"../tachograph-card-download/\">Marcas dos registos</a>.</li></ul>"
+      "title": "Marcas de estado e outras indicações",
+      "content": "<p>Os registos do condutor têm uma marca de estado redonda antes da letra da origem; os registos T e C são seguros e não têm marca:</p><ul><li><strong>⧗</strong> pendente, <strong>↑</strong> enviado, <strong>✎</strong> copiado, <strong>≈</strong> estimado, <strong>?</strong> incerto, <strong>!</strong> rejeitado, o ícone de repouso com <strong>?</strong> – período desconhecido contado como repouso. Descrição: <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</li></ul><p>Outras indicações:</p><ul><li><strong>EQ</strong> – condução em tripulação; <strong>INT</strong> – transporte internacional.</li><li><strong>Condução OUT</strong> – condução fora do âmbito, contada como outro trabalho.</li></ul>"
     },
     "s4": {
       "title": "Detalhes e menu do registo",
       "content": "<p>Tocar numa linha abre os detalhes (atividade, tempo, local, veículo, todas as marcas com explicação). O menu ⋮ da linha: <strong>Adicionar</strong>, <strong>Editar</strong>, <strong>Eliminar</strong> – conforme o tipo de registo. Manter premida uma linha ativa a seleção de vários registos para eliminar.</p>"
     },
     "s5": {
-      "title": "Adicionar: o botão +",
-      "content": "<ul><li><strong>Entrada individual</strong> – uma atividade ou um evento.</li><li><strong>Assistente de sequência</strong> – uma sequência: atividade → atividade seguinte…</li><li><strong>Novo turno (Intervalo)</strong> – um turno inteiro a partir das durações das atividades.</li></ul><p>Detalhes: <a href=\"../journal-adding-entries/\">Adicionar registos</a>, <a href=\"../journal-editing-removing-entries/\">Editar e eliminar</a>.</p>"
+      "title": "Adicionar no modo GPS: o botão +",
+      "content": "<ul><li><strong>Entrada individual</strong> – uma atividade ou evento.</li><li><strong>Adicionar segmento</strong> – uma atividade com uma duração indicada.</li><li><strong>Assistente de sequência</strong> – uma sequência: atividade → atividade seguinte…</li><li><strong>Novo turno (Intervalo)</strong> – um turno inteiro a partir das durações das atividades.</li></ul><p>Detalhes: <a href=\"../journal-adding-entries/\">Diário – Adicionar registos</a>, <a href=\"../journal-editing-removing-entries/\">Diário – Editar e remover registos</a>.</p>"
     },
     "s6": {
       "title": "Modo tacógrafo",
