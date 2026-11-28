@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Menetíró mód és GPS mód",
-      "content": "<p>A módot a főképernyőn a <strong>Mód</strong> gombbal lehet kiválasztani. A módok adatai külön vannak:</p><ul><li><strong>Menetíró</strong> – tevékenységek a menetíróról Bluetooth-on. A GPS-es vezetésfelismerés ki van kapcsolva.</li><li><strong>GPS</strong> vagy <strong>GPS + Kártya</strong> – a vezetést a telefon ismeri fel.</li><li><strong>Nincs rögzítés</strong> – csak a kártyaadatok böngészése.</li></ul><p>Ha munka közben másik módra vált, a munka a korábbi módban nyitva marad – váltás előtt ajánlott befejezni a munkát.</p>"
+      "content": "<p>A módot a főképernyőn a <strong>Mód</strong> gombbal lehet kiválasztani. A módok adatai külön vannak:</p><ul><li><strong>Menetíró</strong> – tevékenységek a menetíróról Bluetooth-on. A GPS-es vezetésfelismerés ki van kapcsolva.</li><li><strong>GPS</strong> vagy <strong>GPS + Kártya</strong> – a vezetést a telefon ismeri fel.</li><li><strong>Nincs rögzítés</strong> – csak a kártyaadatok böngészése.</li></ul><p>Ha a váltás pillanatában munka folyik, a váltás után nyitva marad, az előző mód rögzítése viszont leáll.</p>"
     },
     "s3": {
-      "title": "Ingyenes verzió és Premium",
+      "title": "Basic és Premium",
       "content": "<ul><li><strong>Ingyenes:</strong> párosítás, a tevékenységek rögzítése a menetíróról, a menetírón tett bejegyzések megerősítése, várakozó bejegyzések ⧗, kártyaletöltés a menetírón keresztül az archívumba (.ddd), a kártyabejegyzések első szinkronizálása minden járműnél.</li><li><strong>Premium:</strong> távoli bejegyzések – az alkalmazásból küldve a menetírónak – és minden kártyaletöltés importálása az alkalmazásba.</li></ul>"
     },
     "s4": {

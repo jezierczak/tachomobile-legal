@@ -67,6 +67,11 @@
       "title": "Režim tachografu (Bluetooth)",
       "description": "Pripojenie k tachografu cez Bluetooth: párovanie, každodenná práca, vzdialené záznamy a potvrdenia, čakajúce záznamy, stiahnutie karty.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Režim GPS",
+      "description": "Záznam činností z GPS telefónu: rozpoznávanie jazdy, začiatok a koniec práce, zmena činnosti.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

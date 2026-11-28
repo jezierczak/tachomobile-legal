@@ -67,6 +67,11 @@
       "title": "Tryb tachografu (Bluetooth)",
       "description": "Połączenie z tachografem przez Bluetooth: parowanie, praca na co dzień, wpisy zdalne i potwierdzenia, wpisy oczekujące, pobieranie karty.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Tryb GPS",
+      "description": "Rejestracja czynności z GPS telefonu: rozpoznawanie jazdy, rozpoczęcie i zakończenie pracy, zmiana czynności.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

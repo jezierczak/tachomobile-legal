@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "GPS režimas - TachoMobile 2",
+    "heading": "GPS režimas",
+    "intro": "GPS režimu TachoMobile pats registruoja veiklą pagal telefono GPS – transporto priemonėse su senesniu tachografu (pvz., vidaus vežimuose) arba kai telefono nereikia jungti prie tachografo. Savas algoritmas atpažįsta vairavimą ir sustojimus ir kuria įrašus kaip tachografas; taip užregistruotos veiklos trukmė yra apytikslė."
+  },
+  "sections": {
+    "s1": {
+      "title": "Skyriaus turinys",
+      "content": "<ul><li><a href=\"../driving-detection/\">Važiavimo aptikimas (GPS režimas)</a> – kaip telefonas atpažįsta vairavimą, aptikimo režimai ir tikslumas, nustatymai ir veiklos įrašymo būdas.</li><li><a href=\"../activity-entry/\">Darbo pradžia ir pabaiga, veiklos keitimas (GPS režimas)</a> – darbo pradžia ir pabaiga, veiklos keitimas ir įrašai.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS režimas ir tachografo režimas",
+      "content": "<p>Režimas pasirenkamas pagrindiniame ekrane mygtuku <strong>Režimas</strong>. Kiekvienas režimas turi savo duomenis:</p><ul><li><strong>Tik GPS</strong> arba <strong>GPS + Kortelė</strong> – vairavimą aptinka telefonas.</li><li><strong>Tachografas (Bluetooth)</strong> – veikla iš tachografo per Bluetooth; vairavimo aptikimas per GPS išjungtas.</li><li><strong>Be registravimo (tik kortelė)</strong> – tik kortelės duomenų peržiūra.</li></ul><p>Jei perjungimo metu vyksta darbas, po perjungimo jis lieka atidarytas, tačiau registravimas ankstesniu režimu nutraukiamas.</p>"
+    },
+    "s3": {
+      "title": "Basic ir Premium",
+      "content": "<ul><li><strong>Basic:</strong> važiavimo aptikimas, veiklos registravimas, rankiniai įrašai ir pataisos, pranešimai apie pažeidimus, 2 savaičių istorija.</li><li><strong>Premium:</strong> išankstiniai įspėjimai, įrašymo būdo keitimas, visa istorija, dviejų savaičių analizė ir PDF ataskaitos.</li></ul>"
+    },
+    "s4": {
+      "title": "Svarbu",
+      "content": "<p>GPS režimu veiklą atpažįsta telefonas ir gali suklysti (GPS signalas, Android apribojimai). Telefono įrašas nepakeičia tachografo – įrašus reikia tikrinti; esant neatitikimų, galioja tachografo įrašai.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

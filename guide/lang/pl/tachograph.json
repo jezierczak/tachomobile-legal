@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Tryb tachografu a tryb GPS",
-      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Tryby mają osobne dane:</p><ul><li><strong>Tachograf</strong> – czynności z tachografu przez Bluetooth. Wykrywanie jazdy przez GPS jest wyłączone.</li><li><strong>GPS</strong> albo <strong>GPS + karta</strong> – jazdę wykrywa telefon.</li><li><strong>Bez rejestracji</strong> – tylko przeglądanie danych karty.</li></ul><p>Przejście na inny tryb w trakcie pracy zostawia pracę otwartą w dotychczasowym trybie – zalecane jest zakończenie pracy przed przejściem.</p>"
+      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Tryby mają osobne dane:</p><ul><li><strong>Tachograf</strong> – czynności z tachografu przez Bluetooth. Wykrywanie jazdy przez GPS jest wyłączone.</li><li><strong>GPS</strong> albo <strong>GPS + karta</strong> – jazdę wykrywa telefon.</li><li><strong>Bez rejestracji</strong> – tylko przeglądanie danych karty.</li></ul><p>Jeśli w chwili przełączenia trwa praca, po przełączeniu nadal pozostaje otwarta, natomiast rejestracja w poprzednim trybie zostaje przerwana.</p>"
     },
     "s3": {
-      "title": "Wersja darmowa i Premium",
+      "title": "Basic i Premium",
       "content": "<ul><li><strong>Bez opłat:</strong> parowanie, rejestracja czynności z tachografu, potwierdzanie wpisów dokonanych na tachografie, wpisy oczekujące ⧗, pobieranie karty przez tachograf do archiwum (.ddd), pierwsza synchronizacja wpisów karty dla każdego pojazdu.</li><li><strong>Premium:</strong> wpisy zdalne – wysyłane z aplikacji do tachografu – oraz import każdego odczytu karty do aplikacji.</li></ul>"
     },
     "s4": {

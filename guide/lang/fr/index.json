@@ -67,6 +67,11 @@
       "title": "Mode tachygraphe (Bluetooth)",
       "description": "Connexion au tachygraphe par Bluetooth : appairage, travail quotidien, saisies à distance et confirmations, saisies en attente, téléchargement de la carte.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Mode GPS",
+      "description": "Enregistrement des activités avec le GPS du téléphone : détection de conduite, début et fin du travail, changement d'activité.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

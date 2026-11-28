@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Fahrtenschreiber-Modus und GPS-Modus",
-      "content": "<p>Der Modus wird auf dem Hauptbildschirm mit der Schaltfläche <strong>Modus</strong> gewählt. Die Modi haben getrennte Daten:</p><ul><li><strong>Fahrtenschreiber</strong> – Tätigkeiten vom Fahrtenschreiber über Bluetooth. Die Fahrterkennung per GPS ist aus.</li><li><strong>GPS</strong> oder <strong>GPS + Karte</strong> – das Telefon erkennt die Fahrt.</li><li><strong>Keine Aufzeichnung</strong> – nur Ansicht der Kartendaten.</li></ul><p>Ein Wechsel des Modus während der Arbeit lässt die Arbeit im bisherigen Modus offen – empfohlen ist, die Arbeit vor dem Wechsel zu beenden.</p>"
+      "content": "<p>Der Modus wird auf dem Hauptbildschirm mit der Schaltfläche <strong>Modus</strong> gewählt. Die Modi haben getrennte Daten:</p><ul><li><strong>Fahrtenschreiber</strong> – Tätigkeiten vom Fahrtenschreiber über Bluetooth. Die Fahrterkennung per GPS ist aus.</li><li><strong>GPS</strong> oder <strong>GPS + Karte</strong> – das Telefon erkennt die Fahrt.</li><li><strong>Keine Aufzeichnung</strong> – nur Ansicht der Kartendaten.</li></ul><p>Läuft beim Wechsel gerade die Arbeit, bleibt sie nach dem Wechsel offen, die Aufzeichnung im vorherigen Modus wird jedoch beendet.</p>"
     },
     "s3": {
-      "title": "Kostenlose Version und Premium",
+      "title": "Basic und Premium",
       "content": "<ul><li><strong>Kostenlos:</strong> Kopplung, Aufzeichnung der Tätigkeiten vom Fahrtenschreiber, Bestätigung von am Fahrtenschreiber vorgenommenen Einträgen, wartende Einträge ⧗, Kartendownload über den Fahrtenschreiber ins Archiv (.ddd), erste Synchronisierung der Karteneinträge für jedes Fahrzeug.</li><li><strong>Premium:</strong> Ferneinträge – aus der App an den Fahrtenschreiber gesendet – sowie Import jedes Kartendownloads in die App.</li></ul>"
     },
     "s4": {

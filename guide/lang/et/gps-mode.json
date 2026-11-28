@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "GPS-režiim - TachoMobile 2",
+    "heading": "GPS-režiim",
+    "intro": "GPS-režiimis registreerib TachoMobile tegevused ise telefoni GPS-i põhjal – vanema sõidumeerikuga sõidukites (nt siseriiklikus veos) või kui telefoni ei soovita sõidumeerikuga ühendada. Oma algoritm tuvastab sõidu ja peatused ning loob kanded nagu sõidumeerik; nii salvestatud tegevuste kestus on ligikaudne."
+  },
+  "sections": {
+    "s1": {
+      "title": "Jaotise sisukord",
+      "content": "<ul><li><a href=\"../driving-detection/\">Sõidu tuvastamine (GPS-režiim)</a> – kuidas telefon sõitu tuvastab, tuvastamise režiimid ja täpsus, seaded ja tegevuste salvestamise viis.</li><li><a href=\"../activity-entry/\">Töö algus ja lõpp, tegevuse muutmine (GPS-režiim)</a> – töö algus ja lõpp, tegevuse muutmine ja kanded.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS-režiim ja sõidumeeriku režiim",
+      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Igal režiimil on oma andmed:</p><ul><li><strong>Ainult GPS</strong> või <strong>GPS + kaart</strong> – sõidu tuvastab telefon.</li><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevused sõidumeerikust Bluetoothi kaudu; GPS-iga sõidu tuvastamine on välja lülitatud.</li><li><strong>Salvestuseta (ainult kaart)</strong> – ainult kaardi andmete vaatamine.</li></ul><p>Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</p>"
+    },
+    "s3": {
+      "title": "Basic ja Premium",
+      "content": "<ul><li><strong>Basic:</strong> sõidu tuvastamine, tegevuste registreerimine, käsitsi kanded ja parandused, teavitused rikkumistest, 2 nädala ajalugu.</li><li><strong>Premium:</strong> eelhoiatused, salvestamise viisi muutmine, täielik ajalugu, kahe nädala analüüs ja PDF-aruanded.</li></ul>"
+    },
+    "s4": {
+      "title": "Oluline",
+      "content": "<p>GPS-režiimis tuvastab tegevused telefon ja võib eksida (GPS-signaal, Androidi piirangud). Telefoni salvestus ei asenda sõidumeerikut – kandeid tuleb kontrollida; erinevuste korral kehtivad sõidumeeriku salvestused.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

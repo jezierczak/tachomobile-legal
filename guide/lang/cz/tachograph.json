@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Režim tachografu a režim GPS",
-      "content": "<p>Režim se volí na hlavní obrazovce tlačítkem <strong>Režim</strong>. Režimy mají oddělená data:</p><ul><li><strong>Tachograf</strong> – činnosti z tachografu přes Bluetooth. Detekce jízdy přes GPS je vypnutá.</li><li><strong>GPS</strong> nebo <strong>GPS + karta</strong> – jízdu rozpoznává telefon.</li><li><strong>Bez záznamu</strong> – jen prohlížení dat karty.</li></ul><p>Přechod do jiného režimu během práce nechá práci otevřenou v dosavadním režimu – doporučuje se práci před přechodem ukončit.</p>"
+      "content": "<p>Režim se volí na hlavní obrazovce tlačítkem <strong>Režim</strong>. Režimy mají oddělená data:</p><ul><li><strong>Tachograf</strong> – činnosti z tachografu přes Bluetooth. Detekce jízdy přes GPS je vypnutá.</li><li><strong>GPS</strong> nebo <strong>GPS + karta</strong> – jízdu rozpoznává telefon.</li><li><strong>Bez záznamu</strong> – jen prohlížení dat karty.</li></ul><p>Pokud v okamžiku přepnutí probíhá práce, zůstane po přepnutí otevřená, ale záznam v předchozím režimu se přeruší.</p>"
     },
     "s3": {
-      "title": "Bezplatná verze a Premium",
+      "title": "Basic a Premium",
       "content": "<ul><li><strong>Zdarma:</strong> párování, záznam činností z tachografu, potvrzování záznamů provedených na tachografu, čekající záznamy ⧗, stažení karty přes tachograf do archivu (.ddd), první synchronizace záznamů karty pro každé vozidlo.</li><li><strong>Premium:</strong> vzdálené záznamy – odesílané z aplikace do tachografu – a import každého stažení karty do aplikace.</li></ul>"
     },
     "s4": {

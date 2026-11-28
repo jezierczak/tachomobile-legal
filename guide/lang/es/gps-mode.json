@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Modo GPS - TachoMobile 2",
+    "heading": "Modo GPS",
+    "intro": "En modo GPS, TachoMobile registra por sí mismo las actividades a partir del GPS del teléfono, en vehículos con un tacógrafo más antiguo (p. ej. en transporte nacional) o cuando el teléfono no se va a conectar al tacógrafo. Su propio algoritmo reconoce la conducción y las paradas y crea los registros como un tacógrafo; la duración de las actividades registradas así es aproximada."
+  },
+  "sections": {
+    "s1": {
+      "title": "Contenido de la sección",
+      "content": "<ul><li><a href=\"../driving-detection/\">Detección de conducción (modo GPS)</a> – cómo reconoce el teléfono la conducción, modos y precisión de detección, ajustes y forma de registrar las actividades.</li><li><a href=\"../activity-entry/\">Inicio y fin del trabajo, cambio de actividad (modo GPS)</a> – inicio y fin del trabajo, cambio de actividad y registros.</li></ul>"
+    },
+    "s2": {
+      "title": "Modo GPS y modo tacógrafo",
+      "content": "<p>El modo se elige en la pantalla principal con el botón <strong>Modo</strong>. Cada modo tiene sus propios datos:</p><ul><li><strong>Solo GPS</strong> o <strong>GPS + Tarjeta</strong>: la conducción la detecta el teléfono.</li><li><strong>Tacógrafo (Bluetooth)</strong>: actividades del tacógrafo por Bluetooth; la detección de conducción por GPS está desactivada.</li><li><strong>Sin registro (solo tarjeta)</strong>: solo consulta de los datos de la tarjeta.</li></ul><p>Si en el momento del cambio hay trabajo en curso, sigue abierto tras el cambio, pero el registro en el modo anterior se detiene.</p>"
+    },
+    "s3": {
+      "title": "Basic y Premium",
+      "content": "<ul><li><strong>Basic:</strong> detección de conducción, registro de actividades, registros manuales y correcciones, notificaciones de infracciones, historial de 2 semanas.</li><li><strong>Premium:</strong> avisos anticipados, cambio de la forma de registro, historial completo, análisis de dos semanas e informes PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Importante",
+      "content": "<p>En modo GPS las actividades las reconoce el teléfono, que puede equivocarse (señal GPS, limitaciones de Android). El registro del teléfono no sustituye al tacógrafo: hay que revisar los registros; en caso de diferencias prevalecen los registros del tacógrafo.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

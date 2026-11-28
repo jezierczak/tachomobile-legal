@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Sõidumeeriku režiim ja GPS-režiim",
-      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Režiimidel on eraldi andmed:</p><ul><li><strong>Sõidumeerik</strong> – tegevused sõidumeerikust Bluetoothi kaudu. Sõidu tuvastamine GPS-iga on välja lülitatud.</li><li><strong>GPS</strong> või <strong>GPS + kaart</strong> – sõitu tuvastab telefon.</li><li><strong>Salvestuseta</strong> – ainult kaardi andmete sirvimine.</li></ul><p>Töö ajal teisele režiimile üleminek jätab töö eelmises režiimis avatuks – soovitatav on töö enne üleminekut lõpetada.</p>"
+      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Režiimidel on eraldi andmed:</p><ul><li><strong>Sõidumeerik</strong> – tegevused sõidumeerikust Bluetoothi kaudu. Sõidu tuvastamine GPS-iga on välja lülitatud.</li><li><strong>GPS</strong> või <strong>GPS + kaart</strong> – sõitu tuvastab telefon.</li><li><strong>Salvestuseta</strong> – ainult kaardi andmete sirvimine.</li></ul><p>Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</p>"
     },
     "s3": {
-      "title": "Tasuta versioon ja Premium",
+      "title": "Basic ja Premium",
       "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste salvestamine sõidumeerikust, sõidumeerikus tehtud kirjete kinnitamine, ootel kirjed ⧗, kaardi allalaadimine sõidumeeriku kaudu arhiivi (.ddd), kaardi kirjete esimene sünkroonimine iga sõiduki jaoks.</li><li><strong>Premium:</strong> kaugkirjed – saadetakse rakendusest sõidumeerikule – ja iga kaardi allalaadimise import rakendusse.</li></ul>"
     },
     "s4": {
