@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "When the sheet opens",
-      "text": "The sheet is available only when you are Off Work. In this situation, tapping the Rest activity does not open the normal Add Activity window. It opens the Rest goals sheet instead."
+      "text": "The sheet is available off work, during rest. It is opened with the <strong>Rest goals</strong> button under the current activity on the main screen. Pressing the activity itself opens the entries window, not the rest goals sheet."
     },
     "contents": {
       "title": "What the sheet shows",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Manual entries outside working time",
-      "text": "Manual entries outside working time are handled in <strong>Journal</strong>. Open <strong>Options</strong>, select <strong>Shift finished</strong>, and add a new shift or sequence there. This process belongs to the <strong>Activity Entry</strong> article."
+      "text": "Entries off work – e.g. a pending entry ⧗ in tachograph mode or adding an activity in GPS mode – are made by pressing the current activity on the main screen, which opens the entries window. Earlier entries can be added, corrected and removed in the Log."
     }
   },
   "related": {

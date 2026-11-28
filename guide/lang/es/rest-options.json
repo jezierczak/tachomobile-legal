@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Cuando se abre la hoja",
-      "text": "La hoja está disponible solo cuando está fuera de servicio. En esta situación, al tocar la actividad Descanso actual no se abre la ventana Agregar actividad normal. En su lugar, abre la hoja de objetivos de descanso."
+      "text": "La hoja está disponible fuera del trabajo, durante el descanso. Se abre con el botón <strong>Objetivos de descanso</strong> bajo la actividad actual en la pantalla principal. Pulsar la propia actividad abre la ventana de registros, no la hoja de objetivos de descanso."
     },
     "contents": {
       "title": "Lo que muestra la hoja",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Entradas manuales fuera del horario laboral",
-      "text": "Las entradas manuales fuera del horario laboral se manejan en el Diario. Abra la entrada Turno terminado en Diario, luego abra Más opciones para esa entrada y agregue un nuevo turno o secuencia allí. Este proceso pertenece al artículo Entrada de actividad."
+      "text": "Los registros fuera del trabajo (p. ej. un registro pendiente ⧗ en modo tacógrafo o añadir una actividad en modo GPS) se hacen pulsando la actividad actual en la pantalla principal, que abre la ventana de registros. Los registros anteriores se pueden añadir, corregir y eliminar en el Registro."
     }
   },
   "related": {

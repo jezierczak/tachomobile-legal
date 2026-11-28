@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Când foaia se deschide",
-      "text": "Fișa este disponibilă numai când sunteți în afara serviciului. În această situație, atingerea activității de odihnă curentă nu deschide fereastra normală Adăugare activitate. În schimb, deschide fișa obiectivelor de odihnă."
+      "text": "Foaia este disponibilă în afara muncii, în timpul odihnei. Se deschide cu butonul <strong>Obiective de odihnă</strong> de sub activitatea curentă de pe ecranul principal. Apăsarea activității înseși deschide fereastra de înregistrări, nu foaia obiectivelor de odihnă."
     },
     "contents": {
       "title": "Ce arată foaia",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Intrări manuale în afara orelor de lucru",
-      "text": "Înregistrările manuale în afara timpului de lucru sunt gestionate în Jurnal. Deschideți intrarea Shift finished în Jurnal, apoi deschideți Mai multe opțiuni pentru acea intrare și adăugați o nouă schimbare sau secvență acolo. Acest proces aparține articolului Intrare activitate."
+      "text": "Înregistrările în afara muncii – de ex. o înregistrare în așteptare ⧗ în modul tahograf sau adăugarea unei activități în modul GPS – se fac apăsând activitatea curentă de pe ecranul principal, care deschide fereastra de înregistrări. Înregistrările anterioare pot fi adăugate, corectate și șterse în Jurnal."
     }
   },
   "related": {

@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Millal leht avaneb",
-      "text": "Leht on saadaval ainult siis, kui oled töövälisel ajal. Sellises olukorras ei ava tegevuse Puhkus puudutamine tavalist tegevuse lisamise akent. Selle asemel avab see puhkuse eesmärkide lehe."
+      "text": "Leht on saadaval väljaspool tööd, puhkuse ajal. See avaneb avakuval praeguse tegevuse all oleva nupuga <strong>Puhkuse eesmärgid</strong>. Tegevusele endale vajutamine avab kannete akna, mitte puhkuse eesmärkide lehe."
     },
     "contents": {
       "title": "Mida leht näitab",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Käsitsi kirjed väljaspool tööaega",
-      "text": "Käsitsi kirjeid väljaspool tööaega käsitletakse jaotises <strong>Logiraamat</strong>. Ava <strong>Valikud</strong>, vali <strong>Vahetus lõppenud</strong> ja lisa seal uus vahetus või jada. See protsess kuulub artikli <strong>Tegevuse sisestamine</strong> alla."
+      "text": "Kanded väljaspool tööd – nt ootel kanne ⧗ sõidumeeriku režiimis või tegevuse lisamine GPS-režiimis – tehakse avakuval praegusele tegevusele vajutades; siis avaneb kannete aken. Varasemaid kandeid saab Logis lisada, parandada ja kustutada."
     }
   },
   "related": {

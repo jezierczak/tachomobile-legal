@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Kiedy arkusz się otworzy",
-      "text": "Arkusz jest dostępny tylko wtedy, gdy jesteś poza pracą. W tej sytuacji naciśnięcie bieżącej aktywności Odpoczynek nie powoduje otwarcia normalnego okna Dodaj aktywność. Zamiast tego otwiera arkusz celów odpoczynku."
+      "text": "Arkusz jest dostępny poza pracą, w czasie odpoczynku. Otwiera go przycisk <strong>Cele odpoczynku</strong> pod bieżącą czynnością na ekranie głównym. Naciśnięcie samej czynności otwiera okno wpisów, a nie arkusz celów odpoczynku."
     },
     "contents": {
       "title": "Co wynika z arkusza",
@@ -21,7 +21,7 @@
       },
       "daily": {
         "title": "Wybór celu odpoczynku",
-        "text": "Użyj wybieralnej kropki obok dowolnego celu odpoczynku, aby wybrać cel używany przez odliczanie na ekranie głównym. Możesz wybrać cel dzienny lub tygodniowy. Odliczanie pokaże wtedy czas pozostały do osiągnięcia wybranego celu. Ten wybór zmienia jedynie wyświetlany cel; nie kończy odpoczynku ani nie zmienia jego klasyfikacji."
+        "text": "Użyj kropki wyboru obok dowolnego celu odpoczynku, aby wybrać cel używany przez odliczanie na ekranie głównym. Możesz wybrać cel dzienny lub tygodniowy. Odliczanie pokaże wtedy czas pozostały do osiągnięcia wybranego celu. Ten wybór zmienia jedynie wyświetlany cel; nie kończy odpoczynku ani nie zmienia jego klasyfikacji."
       },
       "weekly": {
         "title": "Tygodniowe cele odpoczynku",
@@ -32,7 +32,7 @@
       "title": "Trzy niezależne interakcje",
       "countdown": {
         "title": "1. Wybierz cel odliczania na ekranie głównym",
-        "text": "Naciśnij wybieralnej kropki obok dowolnego celu odpoczynku, aby ustawić go jako cel używany przez odliczanie lub minutnik odpoczynku na głównym ekranie aplikacji. Domyślnie ekran główny pokazuje najbliższy dzienny cel odpoczynku, ale możesz zmienić go na dowolny inny dostępny cel dzienny lub tygodniowy. To <strong>nie</strong> oznacza odpoczynku jako ukończonego i nie zmienia jego klasyfikacji."
+        "text": "Naciśnij kropkę wyboru obok dowolnego celu odpoczynku, aby ustawić go jako cel używany przez odliczanie lub minutnik odpoczynku na głównym ekranie aplikacji. Domyślnie ekran główny pokazuje najbliższy dzienny cel odpoczynku, ale możesz zmienić go na dowolny inny dostępny cel dzienny lub tygodniowy. To <strong>nie</strong> oznacza odpoczynku jako ukończonego i nie zmienia jego klasyfikacji."
       },
       "weekly": {
         "title": "2. Wybierz odpoczynek tygodniowy",
@@ -44,8 +44,8 @@
       }
     },
     "manual": {
-      "title": "Ręczne wpisy poza godzinami pracy",
-      "text": "Wpisy ręczne poza czasem pracy obsługiwane są w Dzienniku. Otwórz wpis Zmiana zakończona w Dzienniku, następnie otwórz Więcej opcji dla tego wpisu i dodaj tam nową zmianę lub sekwencję. Ten proces należy do artykułu Wprowadzanie aktywności kierowcy."
+      "title": "Wpisy poza pracą",
+      "text": "Wpisy poza pracą – np. wpis oczekujący ⧗ w trybie tachografu albo dodanie czynności w trybie GPS – robi się, naciskając bieżącą czynność na ekranie głównym; otwiera się wtedy okno wpisów. Wcześniejsze wpisy można dodawać, poprawiać i usuwać w Dzienniku."
     }
   },
   "related": {

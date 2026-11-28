@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Quando a folha abre",
-      "text": "A folha está disponível somente quando você está fora do trabalho. Nessa situação, tocar na atividade Descanso atual não abre a janela normal Adicionar atividade. Em vez disso, ele abre a folha de objetivos de repouso."
+      "text": "A folha está disponível fora do trabalho, durante o repouso. Abre-se com o botão <strong>Objetivos de repouso</strong> sob a atividade atual no ecrã principal. Premir a própria atividade abre a janela de registos, não a folha de objetivos de repouso."
     },
     "contents": {
       "title": "O que a planilha mostra",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Entradas manuais fora do horário de trabalho",
-      "text": "As entradas manuais fora do horário de trabalho são tratadas no Diário. Abra a entrada Turno concluído no Diário, abra Mais opções para essa entrada e adicione um novo turno ou sequência lá. Este processo pertence ao artigo Entrada de Atividades."
+      "text": "Os registos fora do trabalho – p. ex. um registo pendente ⧗ no modo tacógrafo ou adicionar uma atividade no modo GPS – fazem-se premindo a atividade atual no ecrã principal, que abre a janela de registos. Os registos anteriores podem ser adicionados, corrigidos e removidos no Registo."
     }
   },
   "related": {

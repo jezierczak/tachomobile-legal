@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Quand la feuille s'ouvre",
-      "text": "La feuille est disponible uniquement lorsque vous êtes hors service. Dans cette situation, appuyer sur l'activité de repos en cours n'ouvre pas la fenêtre normale Ajouter une activité. Il ouvre à la place la feuille des objectifs de repos."
+      "text": "La feuille est disponible hors travail, pendant le repos. Elle s'ouvre avec le bouton <strong>Objectifs de repos</strong> sous l'activité en cours sur l'écran principal. Un appui sur l'activité elle-même ouvre la fenêtre des saisies, pas la feuille des objectifs de repos."
     },
     "contents": {
       "title": "Ce que montre la feuille",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Saisies manuelles en dehors du temps de travail",
-      "text": "Les saisies manuelles en dehors du temps de travail sont traitées dans le Journal. Ouvrez l'entrée Equipe terminée dans le Journal, puis ouvrez Plus d'options pour cette entrée et ajoutez-y une nouvelle équipe ou une nouvelle séquence. Ce processus appartient à l’article Saisie d’activité."
+      "text": "Les saisies hors travail – p. ex. une saisie en attente ⧗ en mode tachygraphe ou l'ajout d'une activité en mode GPS – se font par un appui sur l'activité en cours sur l'écran principal, qui ouvre la fenêtre des saisies. Les saisies antérieures peuvent être ajoutées, corrigées et supprimées dans le Journal."
     }
   },
   "related": {
