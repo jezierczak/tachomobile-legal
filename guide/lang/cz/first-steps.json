@@ -5,36 +5,36 @@
   "page": {
     "title": "První kroky - TachoMobile 2",
     "heading": "První kroky",
-    "intro": "Při prvním spuštění se průvodce zeptá, co má zaznamenávat činnosti a kdo řídí, a požádá jen o oprávnění potřebná pro zvolenou cestu."
+    "intro": "TachoMobile 2 lze používat třemi způsoby – podle vozidla a podle toho, co chcete dělat. Při prvním spuštění se průvodce zeptá na volbu a požádá jen o oprávnění, která zvolený způsob potřebuje."
   },
   "sections": {
     "s1": {
-      "title": "1. Co zaznamenává?",
-      "content": "<p>Na výběr jsou dva režimy záznamu nebo jen analýza karty:</p><ul><li><strong>GPS</strong> – telefon sám rozpozná jízdu. Jakékoli vozidlo, bez dalšího vybavení.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti přímo z tachografu, vzdálené záznamy a stažení karty. Inteligentní tachograf s Bluetooth, ověřeno na VDO DTCO 4.1.</li><li><strong>Jen karta řidiče</strong> – analýza dat načtených z karty nebo souboru .ddd, bez záznamu.</li></ul><p>Režim lze kdykoli změnit tlačítkem <strong>Režim</strong> na hlavní obrazovce.</p>"
+      "title": "1. Způsoby používání aplikace",
+      "content": "<ul><li><strong>Tachograf (Bluetooth) – živě z tachografu.</strong> Když má vozidlo inteligentní tachograf 2. generace s Bluetooth (ověřeno na VDO DTCO 4.1). Činnosti a doba jejich trvání přímo z tachografu, vzdálené záznamy, analýza těchto záznamů a stažení karty, kterým se záznamy potvrzují.</li><li><strong>GPS – živě z telefonu.</strong> Když má vozidlo starší tachograf (např. ve vnitrostátní dopravě) nebo když nechcete telefon s tachografem spojovat. Telefon sám rozpozná jízdu a zastávky, vytváří záznamy jako tachograf a počítá stejné limity. Doba trvání takto zaznamenaných činností je orientační.</li><li><strong>Jen karta řidiče – prohlížení a analýza.</strong> Když chcete zkontrolovat, co už je na kartě, bez záznamu v reálném čase. Nejdřív je třeba stáhnout data z karty.</li></ul><p>Způsob používání lze kdykoli změnit tlačítkem <strong>Režim</strong> nahoře na hlavní obrazovce.</p>"
     },
     "s2": {
-      "title": "2. Kdo řídí?",
-      "content": "<p>Záznamy z GPS patří zvolenému řidiči (jméno, číslo karty volitelně). Řidiče lze přidat později nebo s prvním načtením karty – pak se přidá sám. V režimu tachografu řidiče určí karta v tachografu.</p>"
+      "title": "2. Tachograf (Bluetooth) – první kroky",
+      "content": "<ol><li><strong>Oprávnění:</strong> Bluetooth (spojení s tachografem), oznámení, poloha při používání aplikace (navrhuje místo záznamu).</li><li><strong>Párování:</strong> vozidlo stojí, zapalování zapnuté, karta v tachografu. Viz <a href=\"../tachograph-pairing/\">Režim tachografu – párování</a>.</li><li><strong>Každý den:</strong> po vložení karty se aplikace připojí sama a požádá o ruční záznamy za dobu bez karty. Viz <a href=\"../tachograph-daily/\">Režim tachografu – každodenní práce</a>.</li></ol><p>Řidič je rozpoznán podle dat z karty vložené do tachografu – není třeba ho vybírat.</p>"
     },
     "s3": {
-      "title": "3. Oprávnění",
-      "content": "<p>Průvodce žádá jen o to, co zvolený režim vyžaduje, a každé oprávnění vysvětlí. V režimu GPS je nejdůležitější <strong>poloha neustále</strong> – na systémové stránce je třeba zvolit „Povolit vždy“, jinak se jízda nezaznamená, když je aplikace na pozadí. Podrobnosti: <a href=\"../permissions/\">Oprávnění a stav aplikace</a>.</p>"
+      "title": "3. GPS – první kroky",
+      "content": "<ol><li><strong>Údaje řidiče:</strong> Záznamy z GPS patří zvolenému řidiči (jméno, číslo karty volitelně). Řidiče lze přidat později nebo s prvním načtením karty – pak se jeho údaje převezmou z karty.</li><li><strong>Oprávnění:</strong> nejdůležitější je <strong>poloha neustále</strong> – na systémové stránce je třeba zvolit „Povolit vždy“, jinak se jízda nezaznamená, když je aplikace na pozadí. K tomu fyzická aktivita (šetří baterii) a oznámení. Podrobnosti: <a href=\"../permissions/\">Oprávnění a stav aplikace</a>.</li><li><strong>Práce:</strong> zahájí ji tlačítko <strong>VLOŽIT KARTU</strong> na hlavní obrazovce, ukončí <strong>VYJMOUT KARTU</strong>. Jízda a zastávky se zaznamenají samy. Mimo pracovní dobu je rozpoznávání jízdy vypnuté – vypne se po vyjmutí karty a znovu zapne po jejím vložení. Viz <a href=\"../activity-entry/\">Začátek a konec práce, změna činnosti (režim GPS)</a> a <a href=\"../driving-detection/\">Rozpoznávání jízdy (režim GPS)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Hotovo – co dál",
-      "content": "<ul><li><strong>GPS:</strong> detekce jízdy je zapnutá. Práci zahájí tlačítko <strong>VLOŽIT KARTU</strong> na hlavní obrazovce, ukončí <strong>VYJMOUT KARTU</strong>. Jízda a zastávky se zaznamenají samy.</li><li><strong>Tachograf:</strong> dalším krokem je párování – vozidlo stojí, zapalování zapnuté. Viz <a href=\"../tachograph-pairing/\">Režim tachografu – párování</a>.</li><li><strong>Jen karta:</strong> načtení karty čtečkou USB nebo import souboru .ddd. Viz <a href=\"../import-ddd/\">Karta řidiče: načtení a import</a>.</li></ul>"
+      "title": "4. Jen karta řidiče – první kroky",
+      "content": "<ol><li><strong>Stáhněte data z karty</strong> jedním ze způsobů: čtení čtečkou USB (OTG) připojenou k telefonu, stažení z tachografu 2. generace přes Bluetooth nebo načtení hotového souboru .ddd (Záloha a synchronizace).</li><li><strong>Soubor .ddd:</strong> čtení karty vytvoří soubor .ddd – úplné, digitálně podepsané čtení ve formátu, který vyžadují předpisy. Čtení karty a uložení souboru do archivu funguje v každé verzi aplikace, i v Basic.</li><li><strong>Řidič</strong> je rozpoznán podle dat z karty – není třeba ho přidávat.</li><li><strong>Prohlížení a analýza – jen Premium.</strong> Premium importuje data ze souboru .ddd do aplikace: záznamy z karty se dostanou na časovou osu, do Analýzy a zpráv. V Basic import dat do aplikace není možný, takže data z karty v ní nelze prohlížet ani analyzovat.</li></ol><p>Viz <a href=\"../import-ddd/\">Karta řidiče: načtení a import (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Tip",
-      "content": "<p>Telefon připojený k nabíječce v kabině: GPS a Bluetooth běží celý den a aplikace lépe rozpozná vozidlo i vypnutí zapalování.</p>"
+      "content": "<p>GPS a Bluetooth pracují celý pracovní den, což zvyšuje spotřebu baterie – doporučuje se připojit telefon v kabině k nabíječce. Připojení k nabíječce také pomáhá aplikaci rozpoznat vypnutí zapalování, takže na konec jízdy reaguje rychleji a přesněji.</p>"
     },
     "s6": {
       "title": "Každý den",
-      "content": "<ul><li>Začátek a konec práce – tlačítkem na hlavní obrazovce (v režimu tachografu se aplikace po připojení zeptá sama).</li><li>Záznamy k opravě – klepnutí na aktuální činnost nebo Deník.</li><li>Limity, přestávky a odpočinky – počítané průběžně na hlavní obrazovce; podrobnosti na obrazovkách Předpisy a Analýza.</li></ul>"
+      "content": "<ul><li>Limity, přestávky a odpočinky – počítané průběžně na hlavní obrazovce; podrobnosti na obrazovkách Předpisy a Analýza.</li><li>Změna a oprava záznamů – aktuální činnost lze změnit na hlavní obrazovce; dřívější záznamy lze přidat, opravit nebo smazat v Deníku.</li></ul>"
     },
     "s7": {
-      "title": "Bezplatná verze a Premium",
-      "content": "<p>Bezplatná verze používá stejný výpočetní engine jako Premium: detekce jízdy, režim tachografu i základní počítadla fungují stejně. Premium (a zkušební období) přidává mj. vzdálené záznamy do tachografu, import stažení karet, celou historii a analýzy, reporty a upozornění na blížící se limity.</p>"
+      "title": "Basic a Premium",
+      "content": "<p>Basic je zdarma a používá stejný výpočetní engine jako Premium: záznam z GPS i ruční, spojení s tachografem s potvrzováním záznamů při vložení karty, čtení karty do archivu a oznámení o porušení fungují stejně. Premium přidává vzdálené záznamy do tachografu, načtení záznamů ze souborů .ddd do analýzy, upozornění předem, dvoutýdenní analýzu, úplnou historii (Basic: 2 týdny) a zprávy PDF. Premium lze 7 dní vyzkoušet zdarma. Úplné srovnání: <a href=\"/cz/\">hlavní stránka</a>.</p>"
     },
     "s8": {
       "title": "Důležitá informace",

@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Modul tahograf și modul GPS",
-      "content": "<p>Modul se alege pe ecranul principal cu butonul <strong>Mod</strong>. Modurile au date separate:</p><ul><li><strong>Tahograf</strong> – activități de la tahograf prin Bluetooth. Detectarea condusului prin GPS este oprită.</li><li><strong>GPS</strong> sau <strong>GPS + Card</strong> – telefonul detectează condusul.</li><li><strong>Fără înregistrare</strong> – doar vizualizarea datelor cardului.</li></ul><p>Trecerea la alt mod în timpul lucrului lasă lucrul deschis în modul anterior – se recomandă încheierea lucrului înainte de schimbare.</p>"
+      "content": "<p>Modul se alege pe ecranul principal cu butonul <strong>Mod</strong>. Modurile au date separate:</p><ul><li><strong>Tahograf</strong> – activități de la tahograf prin Bluetooth. Detectarea condusului prin GPS este oprită.</li><li><strong>GPS</strong> sau <strong>GPS + Card</strong> – telefonul detectează condusul.</li><li><strong>Fără înregistrare</strong> – doar vizualizarea datelor cardului.</li></ul><p>Dacă în momentul comutării munca este în curs, ea rămâne deschisă după comutare, dar înregistrarea în modul anterior se oprește.</p>"
     },
     "s3": {
-      "title": "Versiunea gratuită și Premium",
+      "title": "Basic și Premium",
       "content": "<ul><li><strong>Gratuit:</strong> asociere, înregistrarea activităților de la tahograf, confirmarea înregistrărilor făcute pe tahograf, înregistrări în așteptare ⧗, descărcarea cardului prin tahograf în arhivă (.ddd), prima sincronizare a înregistrărilor cardului pentru fiecare vehicul.</li><li><strong>Premium:</strong> înregistrări de la distanță – trimise din aplicație la tahograf – și importul fiecărei descărcări a cardului în aplicație.</li></ul>"
     },
     "s4": {

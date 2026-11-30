@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Podporované čítačky (USB-C OTG)",
-      "content": "<p>Najlepšie overené:</p><ul><li>Alcor Micro AU9540 (a čítačky, ktoré sa hlásia ako AU9540, napr. Zoweetek),</li><li>Rocketek a podobné čítačky tejto rodiny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Kompatibilita USB OTG závisí aj od telefónu. Keď načítanie zlyhá, aplikácia uvedie adresu podpory – je dobré uviesť model čítačky.</p>"
+      "content": "<p>Aplikácia spolupracuje s USB čítačkami kariet podľa štandardu <strong>CCID</strong> – to je väčšina čítačiek čipových kariet. Čítačka sa k telefónu pripojí cez USB-C alebo adaptér OTG. Čítačky Bluetooth nie sú podporované.</p><p><strong>Odporúčané – najrýchlejšie a najspoľahlivejšie načítanie (asi 15–20 s):</strong></p><ul><li>čítačky s čipom Alcor Micro (napr. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Fungujú – načítanie zvyčajne trvá 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – načítanie býva pomalé a niekedy sa preruší; vtedy ho treba zopakovať.</li></ul><p><strong>Bez záruky:</strong> multifunkčné čítačky (napr. s čipom Realtek, zobrazené ako „USB2.0-CRW“) a ďalšie nevyskúšané modely.</p><p>Kompatibilita USB OTG závisí aj od telefónu. Keď sa načítanie nepodarí, aplikácia uvedie adresu podpory – oplatí sa uviesť model čítačky.</p>"
     },
     "s3": {
       "title": "Označenie stiahnutia na karte",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Archív čítaní a import",
-      "content": "<p>Každé načítanie sa uloží do <strong>Archívu čítaní kariet</strong> (súbor .ddd na uloženie alebo export, aj ako ZIP).</p><ul><li><strong>Premium:</strong> záznamy z načítania sa hneď dostanú do aplikácie.</li><li><strong>Bezplatná verzia:</strong> súbor zostane v archíve; import záznamov vyžaduje Premium. Výnimka: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Súbor z archívu sa dá importovať znova (Importovať znova). Rovnaký súbor sa do archívu nedostane dvakrát.</p>"
+      "content": "<p>Každé načítanie sa uloží do <strong>Archívu čítaní kariet</strong> ako úplný, digitálne podpísaný súbor .ddd vo formáte požadovanom predpismi – na uloženie alebo export, aj ako ZIP. Načítanie a archív fungujú v každej verzii aplikácie.</p><ul><li><strong>Premium:</strong> záznamy z načítania sa hneď importujú do aplikácie – dajú sa prehliadať a analyzovať.</li><li><strong>Verzia Basic:</strong> súbor zostane v archíve a jeho záznamy sa do aplikácie nedostanú – údaje karty v nej nemožno prehliadať ani analyzovať. Výnimka: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Súbor z archívu sa dá importovať znova (<strong>Importovať znova</strong>, Premium). Rovnaký súbor sa do archívu nedostane dvakrát.</p>"
     },
     "s5": {
       "title": "Vodiči",
-      "content": "<p>Načítanie karty pridá vodiča samo (číslo karty, meno). Menu ⋮ → <strong>Vodiči</strong> ukáže zoznam a ťuknutie – kartu vodiča:</p><ul><li>karta (platnosť, číslo), termíny (stiahnutie karty každých 28 dní),</li><li>údaje v aplikácii podľa zdroja (karta, tachograf, GPS, ručné) – <strong>Prehliadať</strong>, <strong>Analýza</strong>,</li><li>čítania .ddd tejto karty, udalosti a kontroly uložené na karte,</li><li>„Nastaviť ako vodiča GPS“ – záznamy z GPS patria tomuto vodičovi.</li></ul>"
+      "content": "<p>Vodič sa pridá automaticky pri načítaní karty (číslo karty, meno); ak už existuje, jeho údaje sa aktualizujú. Menu ⋮ → <strong>Vodiči</strong> ukáže zoznam a ťuknutie – kartu vodiča:</p><ul><li>karta (platnosť, číslo), termíny (stiahnutie karty každých 28 dní),</li><li>údaje v aplikácii podľa zdroja (karta, tachograf, GPS, ručné) – <strong>Prehliadať</strong>, <strong>Analýza</strong>,</li><li>čítania .ddd tejto karty, udalosti a kontroly uložené na karte,</li><li>„Nastaviť ako vodiča GPS“ – záznamy z GPS patria tomuto vodičovi.</li></ul>"
     },
     "s6": {
       "title": "Ďalšie načítania",
-      "content": "<p>Ďalšie načítanie tej istej karty doplní a rozšíri údaje – o novšie alebo staršie obdobie. Záznamy karty, ktoré nové načítanie v období, ktoré pokrýva, už neobsahuje, sa vymažú, takže aplikácia ukazuje to, čo karta obsahuje teraz. Načítania každých 28 dní tvoria súvislú históriu.</p>"
+      "content": "<p>Ďalšie načítanie tej istej karty doplní a rozšíri údaje – o novšie alebo staršie obdobie. Raz stiahnuté údaje aplikácia nemaže. Jedinou výnimkou sú vloženia a vybratia karty z načítania urobeného, keď bola karta ešte v tachografe – neskoršie načítanie ich opraví. Načítania každých 28 dní tvoria súvislú históriu.</p>"
     },
     "s7": {
       "title": "Prehliadanie údajov karty",
-      "content": "<p>Na hlavnej obrazovke tlačidlo <strong>Karta</strong> otvorí údaje zvolenej karty („Prehliadanie: …“); záznam beží ďalej na pozadí. <strong>Späť na živo</strong> vráti k aktuálnemu záznamu. Režim <strong>GPS + Karta</strong> spája kartu s GPS: kde sú údaje karty, platí karta, vo zvyšnom čase GPS. Údaje karty neprepisujú údaje GPS – sú to oddelené zdroje.</p>"
+      "content": "<p>Prehliadanie vyžaduje záznamy importované z karty (Premium). Na hlavnej obrazovke tlačidlo <strong>Karta</strong> otvorí údaje zvolenej karty („Prehliadanie: …“); záznam beží ďalej na pozadí. <strong>Späť na živo</strong> vráti k aktuálnemu záznamu. Režim <strong>GPS + Karta</strong> spája kartu s GPS: kde sú údaje karty, platí karta, vo zvyšnom čase GPS. Údaje karty neprepisujú údaje GPS – sú to oddelené zdroje.</p>"
     },
     "s8": {
       "title": "Analýza",
-      "content": "<p>Údaje karty počíta rovnaký engine ako GPS a tachograf: jazda, práca, prestávky, odpočinky, týždne a porušenia. Na karte môžu byť neznáme obdobia „?“ – aplikácia ich ukazuje ako odpočinok s ?; nastavenie rozhoduje, či sa počíta.</p>"
+      "content": "<p>Analýza údajov karty vyžaduje ich import do aplikácie (Premium). Údaje karty počíta rovnaký engine ako GPS a tachograf: jazda, práca, prestávky, odpočinky, týždne a porušenia. Na karte môžu byť neznáme obdobia „?“ – aplikácia ich ukazuje ako odpočinok s ?; nastavenie rozhoduje, či sa počíta.</p>"
     },
     "s9": {
       "title": "Mazanie údajov vodiča",

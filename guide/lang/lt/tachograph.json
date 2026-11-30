@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Tachografo režimas ir GPS režimas",
-      "content": "<p>Režimas pasirenkamas pagrindiniame ekrane mygtuku <strong>Režimas</strong>. Režimų duomenys atskiri:</p><ul><li><strong>Tachografas</strong> – veikla iš tachografo per Bluetooth. Vairavimo aptikimas per GPS išjungtas.</li><li><strong>GPS</strong> arba <strong>GPS + Kortelė</strong> – vairavimą aptinka telefonas.</li><li><strong>Be registravimo</strong> – tik kortelės duomenų peržiūra.</li></ul><p>Perėjus į kitą režimą darbo metu, darbas lieka atviras ankstesniame režime – rekomenduojama prieš pereinant darbą baigti.</p>"
+      "content": "<p>Režimas pasirenkamas pagrindiniame ekrane mygtuku <strong>Režimas</strong>. Režimų duomenys atskiri:</p><ul><li><strong>Tachografas</strong> – veikla iš tachografo per Bluetooth. Vairavimo aptikimas per GPS išjungtas.</li><li><strong>GPS</strong> arba <strong>GPS + Kortelė</strong> – vairavimą aptinka telefonas.</li><li><strong>Be registravimo</strong> – tik kortelės duomenų peržiūra.</li></ul><p>Jei perjungimo metu vyksta darbas, po perjungimo jis lieka atidarytas, tačiau registravimas ankstesniu režimu nutraukiamas.</p>"
     },
     "s3": {
-      "title": "Nemokama versija ir Premium",
+      "title": "Basic ir Premium",
       "content": "<ul><li><strong>Nemokamai:</strong> susiejimas, veiklos registravimas iš tachografo, tachografe padarytų įrašų patvirtinimas, laukiantys įrašai ⧗, kortelės atsisiuntimas per tachografą į archyvą (.ddd), pirmasis kortelės įrašų sinchronizavimas kiekvienai transporto priemonei.</li><li><strong>Premium:</strong> nuotoliniai įrašai – siunčiami iš programėlės į tachografą – ir kiekvieno kortelės atsisiuntimo importas į programėlę.</li></ul>"
     },
     "s4": {

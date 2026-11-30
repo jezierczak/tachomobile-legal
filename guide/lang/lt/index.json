@@ -67,6 +67,11 @@
       "title": "Tachografo režimas (Bluetooth)",
       "description": "Ryšys su tachografu per Bluetooth: susiejimas, kasdienis darbas, nuotoliniai įrašai ir patvirtinimai, laukiantys įrašai, kortelės atsisiuntimas.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "GPS režimas",
+      "description": "Veiklos registravimas pagal telefono GPS: važiavimo aptikimas, darbo pradžia ir pabaiga, veiklos keitimas.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

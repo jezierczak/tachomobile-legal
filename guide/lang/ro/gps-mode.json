@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Modul GPS - TachoMobile 2",
+    "heading": "Modul GPS",
+    "intro": "În modul GPS, TachoMobile înregistrează singur activitățile pe baza GPS-ului telefonului – în vehiculele cu tahograf mai vechi (de ex. în transportul național) sau când telefonul nu trebuie conectat la tahograf. Un algoritm propriu recunoaște condusul și opririle și creează înregistrări ca un tahograf; durata activităților înregistrate astfel este orientativă."
+  },
+  "sections": {
+    "s1": {
+      "title": "Cuprinsul secțiunii",
+      "content": "<ul><li><a href=\"../driving-detection/\">Detectarea condusului (modul GPS)</a> – cum recunoaște telefonul condusul, modurile și precizia detectării, setările și modul de înregistrare a activităților.</li><li><a href=\"../activity-entry/\">Începutul și sfârșitul lucrului, schimbarea activității (modul GPS)</a> – începutul și sfârșitul lucrului, schimbarea activității și înregistrările.</li></ul>"
+    },
+    "s2": {
+      "title": "Modul GPS și modul tahograf",
+      "content": "<p>Modul se alege pe ecranul principal cu butonul <strong>Mod</strong>. Fiecare mod are propriile date:</p><ul><li><strong>Doar GPS</strong> sau <strong>GPS + Card</strong> – condusul este detectat de telefon.</li><li><strong>Tahograf (Bluetooth)</strong> – activități din tahograf prin Bluetooth; detectarea condusului prin GPS este oprită.</li><li><strong>Fără înregistrare (doar card)</strong> – doar vizualizarea datelor cardului.</li></ul><p>Dacă în momentul comutării munca este în curs, ea rămâne deschisă după comutare, dar înregistrarea în modul anterior se oprește.</p>"
+    },
+    "s3": {
+      "title": "Basic și Premium",
+      "content": "<ul><li><strong>Basic:</strong> detectarea condusului, înregistrarea activităților, înregistrări manuale și corecturi, notificări de încălcări, istoric de 2 săptămâni.</li><li><strong>Premium:</strong> avertizări din timp, schimbarea modului de înregistrare, istoric complet, analiză pe două săptămâni și rapoarte PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Important",
+      "content": "<p>În modul GPS activitățile sunt recunoscute de telefon, care se poate înșela (semnal GPS, limitări Android). Înregistrarea telefonului nu înlocuiește tahograful – înregistrările trebuie verificate; în caz de diferențe prevalează înregistrările tahografului.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

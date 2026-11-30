@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Confirmar registros",
-      "content": "<p>Un registro hecho a mano en el tacógrafo. La aplicación solo lo guarda; la hora puede ajustarse a la del tacógrafo (al segundo). No se envía nada al tacógrafo. Esta forma también está disponible en la versión gratuita.</p>"
+      "content": "<p>Los registros se hacen a mano en el tacógrafo. Para que se vean en la aplicación, hay que hacer también a mano un registro de confirmación en la aplicación, es decir, copiar en ella lo introducido en el tacógrafo. La hora se puede ajustar a la del tacógrafo (al segundo). No se envía nada al tacógrafo. Esta forma está disponible también en Basic.</p>"
     },
     "s3": {
       "title": "Registros disponibles",
-      "content": "<ul><li>Cambio de actividad: descanso, disponibilidad, trabajo (la conducción la registra el tacógrafo solo).</li><li><strong>Inicio del trabajo</strong> y <strong>Fin del trabajo</strong> – con el país; la ubicación del teléfono sugiere el país, elección de la lista de países.</li><li><strong>Ferry / tren</strong> – inicio y fin.</li><li><strong>Fuera de ámbito (OUT)</strong> – inicio y fin.</li><li><strong>Carga y descarga</strong>.</li></ul>"
+      "content": "<ul><li>Cambio de actividad: descanso, disponibilidad, trabajo (la conducción la registra el tacógrafo solo).</li><li><strong>Inicio del trabajo</strong> y <strong>Fin del trabajo</strong> – con el país; la ubicación del teléfono sugiere el país, elección de la lista de países.</li><li><strong>Ferry / tren</strong> – inicio y fin.</li><li><strong>Fuera de ámbito (OUT)</strong> – inicio y fin.</li><li><strong>Carga y descarga</strong>.</li><li><strong>Paso de frontera</strong>: no hace falta introducirlo; la aplicación lo registra sola o lo obtiene de la lectura de la tarjeta del conductor.</li></ul>"
     },
     "s4": {
       "title": "Fin del trabajo",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Sin conexión",
-      "content": "<p>Sin conexión, el botón de la barra es <strong>CONFIRMAR ACCIÓN</strong>. Guarda una acción hecha en el tacógrafo (también la extracción y la inserción de la tarjeta) con una hora ajustable. Cuando vuelve la conexión, los datos del tacógrafo corrigen el registro.</p>"
+      "content": "<p>Sin conexión, el botón de la barra es <strong>CONFIRMAR ACCIÓN</strong>. Registra una actividad hecha en el tacógrafo (también la extracción e inserción de la tarjeta) con una hora que se puede ajustar.</p><p>Cuando vuelve la conexión, los datos del tacógrafo solo pueden corregir el último registro. El tacógrafo no ofrece por Bluetooth varios registros hacia atrás: si la interrupción fue más larga, los registros que faltan hay que leerlos de la tarjeta, descargando sus datos y actualizando con ellos el registro de la aplicación (carga de los registros de la tarjeta – Premium). Véase <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga de la tarjeta y marcas de los registros</a>.</p>"
     },
     "s7": {
       "title": "Registro en modo tacógrafo",

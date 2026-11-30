@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Mode GPS - TachoMobile 2",
+    "heading": "Mode GPS",
+    "intro": "En mode GPS, TachoMobile enregistre lui-même les activités à partir du GPS du téléphone – dans les véhicules équipés d'un tachygraphe plus ancien (p. ex. en transport national) ou quand le téléphone ne doit pas être relié au tachygraphe. Son propre algorithme reconnaît la conduite et les arrêts et crée les saisies comme un tachygraphe ; la durée des activités ainsi enregistrées est approximative."
+  },
+  "sections": {
+    "s1": {
+      "title": "Sommaire de la section",
+      "content": "<ul><li><a href=\"../driving-detection/\">Détection de conduite (mode GPS)</a> – comment le téléphone reconnaît la conduite, modes et précision de détection, réglages et façon d'enregistrer les activités.</li><li><a href=\"../activity-entry/\">Début et fin du travail, changement d'activité (mode GPS)</a> – début et fin du travail, changement d'activité et saisies.</li></ul>"
+    },
+    "s2": {
+      "title": "Mode GPS et mode tachygraphe",
+      "content": "<p>Le mode se choisit sur l'écran principal avec le bouton <strong>Mode</strong>. Chaque mode a ses propres données :</p><ul><li><strong>GPS uniquement</strong> ou <strong>GPS + Carte</strong> – la conduite est détectée par le téléphone.</li><li><strong>Tachygraphe (Bluetooth)</strong> – activités du tachygraphe en Bluetooth ; la détection de conduite par GPS est désactivée.</li><li><strong>Sans enregistrement (carte seule)</strong> – uniquement la consultation des données de la carte.</li></ul><p>Si un travail est en cours au moment du changement, il reste ouvert après le changement, mais l'enregistrement dans le mode précédent s'arrête.</p>"
+    },
+    "s3": {
+      "title": "Basic et Premium",
+      "content": "<ul><li><strong>Basic :</strong> détection de conduite, enregistrement des activités, saisies manuelles et corrections, notifications d'infractions, historique de 2 semaines.</li><li><strong>Premium :</strong> alertes anticipées, changement de la façon d'enregistrer, historique complet, analyse sur deux semaines et rapports PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Important",
+      "content": "<p>En mode GPS, les activités sont reconnues par le téléphone, qui peut se tromper (signal GPS, limites d'Android). L'enregistrement du téléphone ne remplace pas le tachygraphe – les saisies doivent être vérifiées ; en cas d'écart, les enregistrements du tachygraphe font foi.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

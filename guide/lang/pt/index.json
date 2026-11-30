@@ -67,6 +67,11 @@
       "title": "Modo tacógrafo (Bluetooth)",
       "description": "Ligação ao tacógrafo por Bluetooth: emparelhamento, trabalho diário, registos remotos e confirmações, registos pendentes, descarga do cartão.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Modo GPS",
+      "description": "Registo de atividades com o GPS do telemóvel: deteção de condução, início e fim do trabalho, mudança de atividade.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

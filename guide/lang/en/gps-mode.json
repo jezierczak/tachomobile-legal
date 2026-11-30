@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "GPS mode - TachoMobile 2",
+    "heading": "GPS mode",
+    "intro": "In GPS mode TachoMobile records activities by itself from the phone GPS – in vehicles with an older tachograph (e.g. in national transport) or when the phone is not to be connected to the tachograph. Its own algorithm recognises driving and stops and builds entries the way a tachograph does; the duration of activities recorded this way is approximate."
+  },
+  "sections": {
+    "s1": {
+      "title": "Section contents",
+      "content": "<ul><li><a href=\"../driving-detection/\">Driving detection (GPS mode)</a> – how the phone recognises driving, detection modes and accuracy, settings and the way activities are recorded.</li><li><a href=\"../activity-entry/\">Start and end of work, activity change (GPS mode)</a> – start and end of work, activity change and entries.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS mode and tachograph mode",
+      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. Each mode has its own data:</p><ul><li><strong>Only GPS</strong> or <strong>GPS + Card</strong> – driving is detected by the phone.</li><li><strong>Tachograph (Bluetooth)</strong> – activities from the tachograph over Bluetooth; GPS driving detection is off.</li><li><strong>No recording (card only)</strong> – only viewing card data.</li></ul><p>If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</p>"
+    },
+    "s3": {
+      "title": "Basic and Premium",
+      "content": "<ul><li><strong>Basic:</strong> driving detection, activity recording, manual entries and corrections, violation notifications, 2 weeks of history.</li><li><strong>Premium:</strong> advance warnings, changing the way activities are recorded, full history, two-week analysis and PDF reports.</li></ul>"
+    },
+    "s4": {
+      "title": "Important",
+      "content": "<p>In GPS mode activities are recognised by the phone, which can make mistakes (GPS signal, Android limits). The phone record does not replace the tachograph – the entries have to be checked; in case of differences the tachograph records prevail.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

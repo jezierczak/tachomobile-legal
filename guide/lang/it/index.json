@@ -67,6 +67,11 @@
       "title": "Modalità tachigrafo (Bluetooth)",
       "description": "Collegamento al tachigrafo via Bluetooth: abbinamento, lavoro quotidiano, registrazioni remote e conferme, registrazioni in attesa, scaricamento della carta.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Modalità GPS",
+      "description": "Registrazione delle attività con il GPS del telefono: rilevamento della guida, inizio e fine lavoro, cambio di attività.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

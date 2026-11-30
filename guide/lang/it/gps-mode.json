@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Modalità GPS - TachoMobile 2",
+    "heading": "Modalità GPS",
+    "intro": "In modalità GPS TachoMobile registra da solo le attività tramite il GPS del telefono – nei veicoli con un tachigrafo più vecchio (ad es. nel trasporto nazionale) o quando il telefono non deve essere collegato al tachigrafo. Un algoritmo proprio riconosce guida e soste e crea le registrazioni come un tachigrafo; la durata delle attività registrate in questo modo è indicativa."
+  },
+  "sections": {
+    "s1": {
+      "title": "Indice della sezione",
+      "content": "<ul><li><a href=\"../driving-detection/\">Rilevamento della guida (modalità GPS)</a> – come il telefono riconosce la guida, modalità e precisione di rilevamento, impostazioni e modo di registrare le attività.</li><li><a href=\"../activity-entry/\">Inizio e fine lavoro, cambio di attività (modalità GPS)</a> – inizio e fine lavoro, cambio di attività e registrazioni.</li></ul>"
+    },
+    "s2": {
+      "title": "Modalità GPS e modalità tachigrafo",
+      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Ogni modalità ha i propri dati:</p><ul><li><strong>Solo GPS</strong> o <strong>GPS + Carta</strong> – la guida è rilevata dal telefono.</li><li><strong>Tachigrafo (Bluetooth)</strong> – attività dal tachigrafo via Bluetooth; il rilevamento della guida tramite GPS è spento.</li><li><strong>Nessuna registrazione (solo carta)</strong> – solo consultazione dei dati della carta.</li></ul><p>Se al momento del cambio è in corso il lavoro, dopo il cambio resta aperto, mentre la registrazione nella modalità precedente si interrompe.</p>"
+    },
+    "s3": {
+      "title": "Basic e Premium",
+      "content": "<ul><li><strong>Basic:</strong> rilevamento della guida, registrazione delle attività, registrazioni manuali e correzioni, notifiche delle infrazioni, cronologia di 2 settimane.</li><li><strong>Premium:</strong> avvisi anticipati, modifica del modo di registrazione, cronologia completa, analisi bisettimanale e report PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Importante",
+      "content": "<p>In modalità GPS le attività sono riconosciute dal telefono, che può sbagliare (segnale GPS, limiti di Android). La registrazione del telefono non sostituisce il tachigrafo – le registrazioni vanno controllate; in caso di differenze prevalgono le registrazioni del tachigrafo.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

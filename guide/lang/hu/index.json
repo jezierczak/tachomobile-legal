@@ -67,6 +67,11 @@
       "title": "Menetíró mód (Bluetooth)",
       "description": "Kapcsolat a menetíróval Bluetooth-on: párosítás, napi munka, távoli bejegyzések és megerősítések, várakozó bejegyzések, kártyaletöltés.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "GPS mód",
+      "description": "Tevékenységek rögzítése a telefon GPS-ével: vezetésfelismerés, munka kezdete és vége, tevékenységváltás.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

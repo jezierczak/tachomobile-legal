@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "GPS modu - TachoMobile 2",
+    "heading": "GPS modu",
+    "intro": "GPS modunda TachoMobile faaliyetleri telefonun GPS'iyle kendisi kaydeder – eski takograflı araçlarda (ör. yurt içi taşımacılıkta) veya telefon takografa bağlanmayacaksa. Kendi algoritması sürüşü ve duruşları tanır ve kayıtları bir takograf gibi oluşturur; bu şekilde kaydedilen faaliyetlerin süresi yaklaşıktır."
+  },
+  "sections": {
+    "s1": {
+      "title": "Bölüm içeriği",
+      "content": "<ul><li><a href=\"../driving-detection/\">Sürüş algılama (GPS modu)</a> – telefonun sürüşü nasıl tanıdığı, algılama modları ve doğruluğu, ayarlar ve faaliyetlerin kaydedilme şekli.</li><li><a href=\"../activity-entry/\">İş başlangıcı ve bitimi, faaliyet değişikliği (GPS modu)</a> – işin başlangıcı ve bitişi, faaliyet değişikliği ve kayıtlar.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS modu ve takograf modu",
+      "content": "<p>Mod, ana ekranda <strong>Mod</strong> düğmesiyle seçilir. Her modun kendi verileri vardır:</p><ul><li><strong>Sadece GPS</strong> veya <strong>GPS + Kart</strong> – sürüşü telefon algılar.</li><li><strong>Takograf (Bluetooth)</strong> – Bluetooth ile takograftan gelen faaliyetler; GPS ile sürüş algılama kapalıdır.</li><li><strong>Kayıt yok (yalnızca kart)</strong> – yalnızca kart verilerini görüntüleme.</li></ul><p>Geçiş anında iş devam ediyorsa, geçişten sonra açık kalır; ancak önceki moddaki kayıt durur.</p>"
+    },
+    "s3": {
+      "title": "Basic ve Premium",
+      "content": "<ul><li><strong>Basic:</strong> sürüş algılama, faaliyet kaydı, manuel kayıtlar ve düzeltmeler, ihlal bildirimleri, 2 haftalık geçmiş.</li><li><strong>Premium:</strong> önceden uyarılar, kayıt şeklini değiştirme, tam geçmiş, iki haftalık analiz ve PDF raporları.</li></ul>"
+    },
+    "s4": {
+      "title": "Önemli",
+      "content": "<p>GPS modunda faaliyetleri telefon tanır ve yanılabilir (GPS sinyali, Android kısıtlamaları). Telefonun kaydı takografın yerini tutmaz – kayıtlar kontrol edilmelidir; farklılık durumunda takograf kayıtları geçerlidir.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

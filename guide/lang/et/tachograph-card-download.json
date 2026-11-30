@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Kaardi allalaadimine sõidumeeriku kaudu",
-      "content": "<ol><li>Sõidumeerik → <strong>Kaardi allalaadimine</strong> → <strong>Alusta lugemist</strong> (nupp on ühenduse korral aktiivne).</li><li>Allalaadimine kestab umbes 4 minutit. Selle aja jooksul ärge võtke kaarti välja ega lülitage süüdet välja.</li><li>.ddd fail läheb lugemiste arhiivi (Sõidumeerik → Kaardilugemiste arhiiv) koos kaardile kirjutatud allalaadimise kuupäevaga.</li></ol><p>Allalaadimise saab valida ka töö lõpus: <strong>Laadi esmalt alla kaardi andmed</strong>.</p>"
+      "content": "<ol><li>Sõidumeerik → <strong>Kaardi allalaadimine</strong> → <strong>Alusta lugemist</strong> (nupp on ühenduse korral aktiivne).</li><li>Allalaadimine kestab umbes 4 minutit. Kogu selle aja peab süüde olema sees ja kaarti ei tohi sõidumeerikust välja võtta.</li><li>.ddd fail läheb lugemiste arhiivi (Sõidumeerik → Kaardilugemiste arhiiv) koos kaardile kirjutatud allalaadimise kuupäevaga.</li></ol><p>Allalaadimise saab valida ka töö lõpus: <strong>Laadi esmalt alla kaardi andmed</strong>.</p>"
     },
     "s2": {
       "title": "Import rakendusse",
-      "content": "<ul><li><strong>Premium:</strong> iga allalaadimine imporditakse kohe – kaardi kirjed täiendavad ja kinnitavad sõidumeeriku salvestust.</li><li><strong>Tasuta versioon:</strong> fail jääb arhiivi. Kirjete esimene sünkroonimine iga sõiduki jaoks (sidumisel) imporditakse tasuta.</li></ul><p>Järgmise kaardi allalaadimise tähtaeg (28 päeva) on näha juhi lehel: menüü → Juhid.</p>"
+      "content": "<ul><li><strong>Premium:</strong> iga allalaadimine imporditakse kohe – kaardi kirjed täiendavad ja kinnitavad sõidumeeriku salvestust.</li><li><strong>Basic:</strong> fail jääb arhiivi ja selle kanded rakendusse ei jõua. Erand: iga sõiduki esimene kannete sünkroonimine (sidumisel) imporditakse ka Basicus – ainult sel juhul.</li></ul><p>Järgmise kaardi allalaadimise tähtaeg (28 päeva) on näha juhi lehel: menüü → Juhid.</p>"
     },
     "s3": {
       "title": "Kirjete märgised",

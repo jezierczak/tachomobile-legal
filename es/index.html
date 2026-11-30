@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Asistente inteligente para conductores profesionales. Monitorea los tiempos de conducción en tiempo real e importa archivos .ddd (datos descargados de la…">
+<meta name="description" content="Asistente del conductor y herramienta para controlar el tiempo de trabajo. Se conecta por Bluetooth a los tacógrafos inteligentes de 2.ª generación; en vehículos sin tacógrafo nuevo registra las actividades por sí mismo a partir del GPS. Lee y analiza los datos de la tarjeta del conductor.">
 <link rel="canonical" href="https://tachomobile.app/es/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/es/">
 <meta property="og:title" content="TachoMobile 2 - Asistente inteligente de tacógrafo">
-<meta property="og:description" content="Asistente inteligente para conductores profesionales. Monitorea los tiempos de conducción en tiempo real e importa archivos .ddd (datos descargados de la…">
+<meta property="og:description" content="Asistente del conductor y herramienta para controlar el tiempo de trabajo. Se conecta por Bluetooth a los tacógrafos inteligentes de 2.ª generación; en vehículos sin tacógrafo nuevo registra las actividades por sí mismo a partir del GPS. Lee y analiza los datos de la tarjeta del conductor.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Asistente inteligente de tacógrafo">
-<meta name="twitter:description" content="Asistente inteligente para conductores profesionales. Monitorea los tiempos de conducción en tiempo real e importa archivos .ddd (datos descargados de la…">
+<meta name="twitter:description" content="Asistente del conductor y herramienta para controlar el tiempo de trabajo. Se conecta por Bluetooth a los tacógrafos inteligentes de 2.ª generación; en vehículos sin tacógrafo nuevo registra las actividades por sí mismo a partir del GPS. Lee y analiza los datos de la tarjeta del conductor.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -289,7 +303,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Asistente inteligente para conductores profesionales. Monitorea los tiempos de conducción en tiempo real e importa archivos .ddd (datos descargados de la tarjeta de conductor o del tacógrafo) para analizar automáticamente tus horas de trabajo y descanso reales.
+               Asistente del conductor y herramienta para controlar el tiempo de trabajo. Se conecta por Bluetooth a los tacógrafos inteligentes de 2.ª generación; en vehículos sin tacógrafo nuevo registra las actividades por sí mismo a partir del GPS. Lee y analiza los datos de la tarjeta del conductor.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Descargar en Google Play
@@ -316,30 +330,58 @@
         <h2 class="features-title">Funciones principales</h2>
         <div class="grid">
             <div class="card">
-                <h2>Tiempo de conducción</h2>
-                <p>Monitorea la conducción, el tiempo de trabajo y los descansos en tiempo real con alta precisión directamente desde la interfaz principal de la aplicación.</p>
+                <h2>Conexión con el tacógrafo (Bluetooth)</h2>
+                <p>Funciona con tacógrafos inteligentes de 2.ª generación a través de la interfaz ITS. Muestra la actividad actual y los tiempos del tacógrafo, envía registros directamente al tacógrafo y descarga la tarjeta del conductor sin lector.</p>
             </div>
 
             <div class="card">
-                <h2>Notificaciones inteligentes</h2>
-                <p>Mantente al día y cumple con las complejas regulaciones de horas de trabajo mediante alertas activas e inteligentes del sistema.</p>
+                <h2>Modo GPS – sin tacógrafo nuevo</h2>
+                <p>Para vehículos más antiguos, p. ej. en transporte nacional, donde no se exige un tacógrafo nuevo. Su propio algoritmo reconoce la conducción y las paradas, crea los registros como un tacógrafo y da de forma aproximada el tiempo real de cada actividad.</p>
             </div>
 
             <div class="card">
-                <h2>Análisis de conducción</h2>
-                <p>Accede a estadísticas de trabajo detalladas, registros automáticos e informes operativos claros para mantener tus datos organizados.</p>
+                <h2>Registros manuales y correcciones</h2>
+                <p>La aplicación se puede llevar de forma totalmente manual o corregir los registros creados automáticamente.</p>
             </div>
 
             <div class="card">
-                <h2>Importación de archivos .ddd</h2>
-                <p>Importa fácilmente archivos .ddd descargados de tu tarjeta de conductor o tacógrafo. La aplicación analiza automáticamente los datos históricos para facilitar el control de los tiempos de conducción.</p>
+                <h2>Datos de la tarjeta del conductor (.ddd)</h2>
+                <p>Cargar un archivo .ddd descargado antes, leer la tarjeta con un lector USB (OTG) o descargarla directamente de un tacógrafo de 2.ª generación. Cada lectura se guarda en el archivo como un fichero completo y firmado.</p>
             </div>
 
             <div class="card">
-                <h2>Gestión de datos</h2>
-                <p>Gestiona de forma segura tus registros con opciones sencillas de exportación, diseñadas para operaciones de transporte profesional e independiente.</p>
+                <h2>Análisis y avisos</h2>
+                <p>Tiempo de conducción, pausas, descansos diarios y semanales según el Reglamento (CE) n.º 561/2006, notificaciones de infracciones, lista de infracciones, compensaciones.</p>
+            </div>
+
+            <div class="card">
+                <h2>Informes PDF</h2>
+                <p>Resúmenes semanales y de dos semanas, resúmenes de turnos y vehículos, listos para imprimir o enviar, p. ej. para liquidaciones con el empleador.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic y Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Función</th><th class="c">Basic (gratis)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Registro de actividades: GPS, manual</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Conexión con el tacógrafo: tiempos en directo, confirmación de registros al insertar la tarjeta</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Registros remotos en el tacógrafo: cambio de actividad, inicio y fin del trabajo, extracción de la tarjeta, registros manuales</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Lectura de la tarjeta (lector, tacógrafo) y guardado del fichero .ddd en el archivo</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Carga de los registros del fichero .ddd en la línea de tiempo y el análisis</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Notificaciones de infracciones</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Avisos anticipados (límites de conducción, trabajo y turno que se acercan)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Historial</td><td class="c t">2 semanas, registro de eventos de 3 días</td><td class="c t">completo</td></tr>
+                <tr><td>Análisis de dos semanas, lista completa de infracciones, compensaciones</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Informes PDF</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Copia en la nube: automática, restauración</td><td class="c t">envío manual, 1 restauración</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium se puede probar gratis durante 7 días. Suscripción mensual o anual a través de Google Play.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -347,10 +389,10 @@
         <div class="card">
             <h2>Sobre la aplicación</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 es una aplicación para Android diseñada para ayudar a los conductores en el monitoreo diario de sus actividades en carretera.
+                TachoMobile 2 es una aplicación para Android que ayuda al conductor a controlar en todo momento el tiempo de trabajo y descanso, tenga el vehículo un tacógrafo nuevo, uno antiguo o ninguno.
             </p>
             <p>
-                El proyecto se enfoca en la legibilidad, la facilidad de uso, la sincronización segura en la nube y el cifrado de los datos del usuario.
+                Con el tacógrafo, la aplicación muestra los datos directamente del aparato. En modo GPS los valores son aproximados y no sustituyen el registro del tacógrafo. Los datos de la tarjeta del conductor se pueden leer y analizar en cualquier momento.
             </p>
         </div>
 

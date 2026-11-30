@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "pt"
+  },
+  "page": {
+    "title": "Modo GPS - TachoMobile 2",
+    "heading": "Modo GPS",
+    "intro": "No modo GPS, o TachoMobile regista sozinho as atividades a partir do GPS do telemóvel – em veículos com um tacógrafo mais antigo (p. ex. no transporte nacional) ou quando o telemóvel não deve ser ligado ao tacógrafo. Um algoritmo próprio reconhece a condução e as paragens e cria os registos como um tacógrafo; a duração das atividades registadas desta forma é aproximada."
+  },
+  "sections": {
+    "s1": {
+      "title": "Conteúdo da secção",
+      "content": "<ul><li><a href=\"../driving-detection/\">Deteção de condução (modo GPS)</a> – como o telemóvel reconhece a condução, modos e precisão da deteção, definições e forma de registar as atividades.</li><li><a href=\"../activity-entry/\">Início e fim do trabalho, mudança de atividade (modo GPS)</a> – início e fim do trabalho, mudança de atividade e registos.</li></ul>"
+    },
+    "s2": {
+      "title": "Modo GPS e modo tacógrafo",
+      "content": "<p>O modo escolhe-se no ecrã principal com o botão <strong>Modo</strong>. Cada modo tem os seus próprios dados:</p><ul><li><strong>Apenas GPS</strong> ou <strong>GPS + Cartão</strong> – a condução é detetada pelo telemóvel.</li><li><strong>Tacógrafo (Bluetooth)</strong> – atividades do tacógrafo por Bluetooth; a deteção de condução por GPS está desligada.</li><li><strong>Sem registo (só cartão)</strong> – só consulta dos dados do cartão.</li></ul><p>Se no momento da mudança houver trabalho em curso, continua aberto depois da mudança, mas o registo no modo anterior é interrompido.</p>"
+    },
+    "s3": {
+      "title": "Basic e Premium",
+      "content": "<ul><li><strong>Basic:</strong> deteção de condução, registo de atividades, registos manuais e correções, notificações de infrações, histórico de 2 semanas.</li><li><strong>Premium:</strong> avisos antecipados, alteração da forma de registo, histórico completo, análise de duas semanas e relatórios PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Importante",
+      "content": "<p>No modo GPS as atividades são reconhecidas pelo telemóvel, que se pode enganar (sinal GPS, limitações do Android). O registo do telemóvel não substitui o tacógrafo – os registos têm de ser verificados; em caso de diferenças prevalecem os registos do tacógrafo.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Voltar ao Guia"
+  },
+  "footer": "© TachoMobile 2"
+}

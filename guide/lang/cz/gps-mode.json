@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "Režim GPS - TachoMobile 2",
+    "heading": "Režim GPS",
+    "intro": "V režimu GPS TachoMobile zaznamenává činnosti sám podle GPS telefonu – ve vozidlech se starším tachografem (např. ve vnitrostátní dopravě) nebo když telefon nemá být spojen s tachografem. Vlastní algoritmus rozpoznává jízdu a zastávky a vytváří záznamy jako tachograf; doba trvání takto zaznamenaných činností je orientační."
+  },
+  "sections": {
+    "s1": {
+      "title": "Obsah oddílu",
+      "content": "<ul><li><a href=\"../driving-detection/\">Rozpoznávání jízdy (režim GPS)</a> – jak telefon rozpoznává jízdu, režimy a přesnost rozpoznávání, nastavení a způsob záznamu činností.</li><li><a href=\"../activity-entry/\">Začátek a konec práce, změna činnosti (režim GPS)</a> – začátek a konec práce, změna činnosti a záznamy.</li></ul>"
+    },
+    "s2": {
+      "title": "Režim GPS a režim tachografu",
+      "content": "<p>Režim se volí na hlavní obrazovce tlačítkem <strong>Režim</strong>. Každý režim má vlastní data:</p><ul><li><strong>Pouze GPS</strong> nebo <strong>GPS + karta</strong> – jízdu rozpoznává telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti z tachografu přes Bluetooth; rozpoznávání jízdy přes GPS je vypnuté.</li><li><strong>Bez záznamu (jen karta)</strong> – jen prohlížení dat karty.</li></ul><p>Pokud v okamžiku přepnutí probíhá práce, zůstane po přepnutí otevřená, ale záznam v předchozím režimu se přeruší.</p>"
+    },
+    "s3": {
+      "title": "Basic a Premium",
+      "content": "<ul><li><strong>Basic:</strong> rozpoznávání jízdy, záznam činností, ruční záznamy a opravy, oznámení o porušení, historie 2 týdnů.</li><li><strong>Premium:</strong> upozornění předem, změna způsobu záznamu činností, úplná historie, dvoutýdenní analýza a zprávy PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Důležité",
+      "content": "<p>V režimu GPS činnosti rozpoznává telefon a může se splést (signál GPS, omezení Androidu). Záznam telefonu nenahrazuje tachograf – záznamy je třeba kontrolovat; v případě rozdílů rozhodují záznamy tachografu.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
+}

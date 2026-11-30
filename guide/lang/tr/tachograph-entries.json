@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Kayıtları onayla",
-      "content": "<p>Takografta elle yapılan kayıt. Uygulama yalnızca kaydeder – saat takograftakine eşitlenebilir (saniyesine kadar). Takografa hiçbir şey gönderilmez. Bu yöntem ücretsiz sürümde de kullanılabilir.</p>"
+      "content": "<p>Kayıt takografta elle yapılır. Uygulamada görünmesi için uygulamada da elle bir onay kaydı yapılmalıdır – yani takografa girilen bilgi uygulamaya aktarılır. Saat, takograftaki saate göre ayarlanabilir (saniye hassasiyetinde). Takografa hiçbir şey gönderilmez. Bu yol Basic'te de kullanılabilir.</p>"
     },
     "s3": {
       "title": "Kullanılabilir kayıtlar",
-      "content": "<ul><li>Faaliyet değişikliği: dinlenme, hazır bulunma, çalışma (sürüşü takograf kendisi kaydeder).</li><li><strong>İş başlangıcı</strong> ve <strong>İş bitimi</strong> – ülkeyle; ülkeyi telefonun konumu önerir, ülke listesinden seçim.</li><li><strong>Feribot / tren</strong> – başlangıç ve bitiş.</li><li><strong>Kapsam dışı (OUT)</strong> – başlangıç ve bitiş.</li><li><strong>Yükleme ve boşaltma</strong>.</li></ul>"
+      "content": "<ul><li>Faaliyet değişikliği: dinlenme, hazır bulunma, çalışma (sürüşü takograf kendisi kaydeder).</li><li><strong>İş başlangıcı</strong> ve <strong>İş bitimi</strong> – ülkeyle; ülkeyi telefonun konumu önerir, ülke listesinden seçim.</li><li><strong>Feribot / tren</strong> – başlangıç ve bitiş.</li><li><strong>Kapsam dışı (OUT)</strong> – başlangıç ve bitiş.</li><li><strong>Yükleme ve boşaltma</strong>.</li><li><strong>Sınır geçişi</strong> – girilmesi gerekmez: uygulama bunu kendisi kaydeder veya sürücü kartı okumasından alır.</li></ul>"
     },
     "s4": {
       "title": "İş bitimi",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Bağlantı olmadan",
-      "content": "<p>Bağlantı yokken çubuktaki düğme <strong>İŞLEMİ ONAYLA</strong> olur. Takografta yapılan bir işlemi (kartın çıkarılması ve takılması dahil) eşitlenecek bir saatle kaydeder. Bağlantı geri geldiğinde takograf verileri kaydı düzeltir.</p>"
+      "content": "<p>Bağlantı yokken çubuktaki düğme <strong>İŞLEMİ ONAYLA</strong> olur. Takografta yapılan bir faaliyeti (kartın çıkarılması ve takılması dahil) ayarlanabilir bir saatle kaydeder.</p><p>Bağlantı geri geldiğinde takograf verileri yalnızca son kaydı düzeltebilir. Takograf Bluetooth üzerinden geriye dönük birden fazla kayıt vermez – bağlantı kesintisi daha uzun sürdüyse eksik kayıtlar karttan okunmalıdır: kart verilerini indirip uygulamadaki kaydı bunlarla güncelleyin (kart kayıtlarının yüklenmesi – Premium). Bkz. <a href=\"../tachograph-card-download/\">Takograf modu – kart indirme ve kayıt işaretleri</a>.</p>"
     },
     "s7": {
       "title": "Takograf modunda Günlük",

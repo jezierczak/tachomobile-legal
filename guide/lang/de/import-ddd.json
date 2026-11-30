@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Unterstützte Leser (USB-C OTG)",
-      "content": "<p>Am besten getestet:</p><ul><li>Alcor Micro AU9540 (und Leser, die sich als AU9540 melden, z. B. Zoweetek),</li><li>Rocketek und ähnliche Leser dieser Familie,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Die USB-OTG-Kompatibilität hängt auch vom Telefon ab. Schlägt das Auslesen fehl, nennt die App eine Support-Adresse – das Lesermodell anzugeben hilft.</p>"
+      "content": "<p>Die App arbeitet mit USB-Kartenlesern nach dem <strong>CCID</strong>-Standard – das sind die meisten Chipkartenleser. Der Leser wird über USB-C oder einen OTG-Adapter an das Telefon angeschlossen. Bluetooth-Leser werden nicht unterstützt.</p><p><strong>Empfohlen – das schnellste und zuverlässigste Auslesen (etwa 15–20 s):</strong></p><ul><li>Leser mit Alcor-Micro-Chip (z. B. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Funktionieren – das Auslesen dauert meist 1,5–3 Min.:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – das Auslesen ist oft langsam und bricht manchmal ab; dann muss es wiederholt werden.</li></ul><p><strong>Ohne Gewähr:</strong> Multifunktionsleser (z. B. mit Realtek-Chip, angezeigt als „USB2.0-CRW“) und andere ungetestete Modelle.</p><p>Die USB-OTG-Kompatibilität hängt auch vom Telefon ab. Wenn das Auslesen fehlschlägt, nennt die App eine Support-Adresse – dabei sollte das Lesermodell angegeben werden.</p>"
     },
     "s3": {
       "title": "Download-Markierung auf der Karte",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Kartenlese-Archiv und Import",
-      "content": "<p>Jedes Auslesen wird im <strong>Kartenlese-Archiv</strong> gespeichert (.ddd-Datei zum Speichern oder Exportieren, auch als ZIP).</p><ul><li><strong>Premium:</strong> die Einträge aus dem Auslesen kommen sofort in die App.</li><li><strong>Kostenlose Version:</strong> die Datei bleibt im Archiv; der Import der Einträge erfordert Premium. Ausnahme: die erste Synchronisierung der Einträge bei der Kopplung mit dem Fahrtenschreiber – einmal pro Fahrzeug.</li></ul><p>Eine Datei aus dem Archiv lässt sich erneut importieren (Erneut importieren). Dieselbe Datei kommt nicht zweimal ins Archiv.</p>"
+      "content": "<p>Jedes Auslesen wird im <strong>Kartenlese-Archiv</strong> als vollständige, digital signierte .ddd-Datei im gesetzlich vorgeschriebenen Format gespeichert – zum Speichern oder Exportieren, auch als ZIP. Auslesen und Archiv funktionieren in jeder Version der App.</p><ul><li><strong>Premium:</strong> die Einträge aus dem Auslesen werden sofort in die App importiert – sie lassen sich ansehen und analysieren.</li><li><strong>Basic-Version:</strong> die Datei bleibt im Archiv, ihre Einträge kommen nicht in die App – die Kartendaten lassen sich dort weder ansehen noch analysieren. Ausnahme: die erste Synchronisierung der Einträge bei der Kopplung mit dem Fahrtenschreiber – einmal pro Fahrzeug.</li></ul><p>Eine Datei aus dem Archiv lässt sich erneut importieren (<strong>Erneut importieren</strong>, Premium). Dieselbe Datei kommt nicht zweimal ins Archiv.</p>"
     },
     "s5": {
       "title": "Fahrer",
-      "content": "<p>Das Auslesen einer Karte legt den Fahrer selbst an (Kartennummer, Name). Menü ⋮ → <strong>Fahrer</strong> zeigt die Liste, Tippen – die Fahrerseite:</p><ul><li>Karte (Gültigkeit, Nummer), Termine (Kartendownload alle 28 Tage),</li><li>Daten in der App nach Quelle (Karte, Fahrtenschreiber, GPS, manuell) – <strong>Ansehen</strong>, <strong>Analyse</strong>,</li><li>die .ddd-Auslesungen dieser Karte, auf der Karte gespeicherte Ereignisse und Kontrollen,</li><li>„Als GPS-Fahrer festlegen“ – GPS-Einträge gehören diesem Fahrer.</li></ul>"
+      "content": "<p>Der Fahrer wird beim Auslesen der Karte automatisch angelegt (Kartennummer, Name); ist er schon vorhanden, werden seine Daten aktualisiert. Menü ⋮ → <strong>Fahrer</strong> zeigt die Liste, Tippen – die Fahrerseite:</p><ul><li>Karte (Gültigkeit, Nummer), Termine (Kartendownload alle 28 Tage),</li><li>Daten in der App nach Quelle (Karte, Fahrtenschreiber, GPS, manuell) – <strong>Ansehen</strong>, <strong>Analyse</strong>,</li><li>die .ddd-Auslesungen dieser Karte, auf der Karte gespeicherte Ereignisse und Kontrollen,</li><li>„Als GPS-Fahrer festlegen“ – GPS-Einträge gehören diesem Fahrer.</li></ul>"
     },
     "s6": {
       "title": "Weitere Auslesungen",
-      "content": "<p>Ein weiteres Auslesen derselben Karte ergänzt und erweitert die Daten – um einen neueren oder älteren Zeitraum. Karteneinträge, die das neue Auslesen im abgedeckten Zeitraum nicht mehr enthält, werden gelöscht, sodass die App zeigt, was die Karte jetzt enthält. Auslesungen alle 28 Tage ergeben einen lückenlosen Verlauf.</p>"
+      "content": "<p>Ein weiteres Auslesen derselben Karte ergänzt und erweitert die Daten – um einen neueren oder älteren Zeitraum. Einmal heruntergeladene Daten werden nie gelöscht. Einzige Ausnahme sind Kartenstecken und -ziehen aus einem Auslesen, als die Karte noch im Tachographen steckte – ein späteres Auslesen korrigiert sie. Auslesungen alle 28 Tage ergeben einen lückenlosen Verlauf.</p>"
     },
     "s7": {
       "title": "Kartendaten ansehen",
-      "content": "<p>Auf dem Hauptbildschirm öffnet die Schaltfläche <strong>Karte</strong> die Daten der gewählten Karte („Ansicht: …“); die Aufzeichnung läuft im Hintergrund weiter. <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück. Der Modus <strong>GPS + Karte</strong> verbindet Karte und GPS: wo Kartendaten vorhanden sind, zählt die Karte, in der übrigen Zeit GPS. Kartendaten überschreiben GPS-Daten nicht – es sind getrennte Quellen.</p>"
+      "content": "<p>Zum Ansehen sind aus der Karte importierte Einträge nötig (Premium). Auf dem Hauptbildschirm öffnet die Schaltfläche <strong>Karte</strong> die Daten der gewählten Karte („Ansicht: …“); die Aufzeichnung läuft im Hintergrund weiter. <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück. Der Modus <strong>GPS + Karte</strong> verbindet Karte und GPS: wo Kartendaten vorhanden sind, zählt die Karte, in der übrigen Zeit GPS. Kartendaten überschreiben GPS-Daten nicht – es sind getrennte Quellen.</p>"
     },
     "s8": {
       "title": "Analyse",
-      "content": "<p>Kartendaten berechnet dieselbe Engine wie GPS und Fahrtenschreiber: Lenken, Arbeit, Pausen, Ruhezeiten, Wochen und Verstöße. Die Karte kann unbekannte Zeiträume „?“ enthalten – die App zeigt sie als Ruhezeit mit ?; eine Einstellung entscheidet, ob sie gezählt wird.</p>"
+      "content": "<p>Die Analyse der Kartendaten setzt ihren Import in die App voraus (Premium). Kartendaten berechnet dieselbe Engine wie GPS und Fahrtenschreiber: Lenken, Arbeit, Pausen, Ruhezeiten, Wochen und Verstöße. Die Karte kann unbekannte Zeiträume „?“ enthalten – die App zeigt sie als Ruhezeit mit ?; eine Einstellung entscheidet, ob sie gezählt wird.</p>"
     },
     "s9": {
       "title": "Fahrerdaten löschen",

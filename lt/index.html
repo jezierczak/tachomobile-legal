@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Išmanusis asistentas profesionaliems vairuotojams. Stebėkite vairavimo laiką realiuoju laiku ir importuokite .ddd failus (duomenis, perkeltus iš vairuotojo…">
+<meta name="description" content="Vairuotojo asistentas ir darbo laiko kontrolės įrankis. Per Bluetooth jungiasi prie 2-osios kartos išmaniųjų tachografų, o transporto priemonėse be naujo tachografo pats registruoja veiklą pagal GPS. Nuskaito ir analizuoja vairuotojo kortelės duomenis.">
 <link rel="canonical" href="https://tachomobile.app/lt/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/lt/">
 <meta property="og:title" content="TachoMobile 2 - Išmanusis tachografo asistentas">
-<meta property="og:description" content="Išmanusis asistentas profesionaliems vairuotojams. Stebėkite vairavimo laiką realiuoju laiku ir importuokite .ddd failus (duomenis, perkeltus iš vairuotojo…">
+<meta property="og:description" content="Vairuotojo asistentas ir darbo laiko kontrolės įrankis. Per Bluetooth jungiasi prie 2-osios kartos išmaniųjų tachografų, o transporto priemonėse be naujo tachografo pats registruoja veiklą pagal GPS. Nuskaito ir analizuoja vairuotojo kortelės duomenis.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="lt_LT">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Išmanusis tachografo asistentas">
-<meta name="twitter:description" content="Išmanusis asistentas profesionaliems vairuotojams. Stebėkite vairavimo laiką realiuoju laiku ir importuokite .ddd failus (duomenis, perkeltus iš vairuotojo…">
+<meta name="twitter:description" content="Vairuotojo asistentas ir darbo laiko kontrolės įrankis. Per Bluetooth jungiasi prie 2-osios kartos išmaniųjų tachografų, o transporto priemonėse be naujo tachografo pats registruoja veiklą pagal GPS. Nuskaito ir analizuoja vairuotojo kortelės duomenis.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -289,7 +303,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Išmanusis asistentas profesionaliems vairuotojams. Stebėkite vairavimo laiką realiuoju laiku ir importuokite .ddd failus (duomenis, perkeltus iš vairuotojo kortelės arba tachografo), kad automatiškai analizuotumėte savo faktinį darbo ir poilsio laiką.
+               Vairuotojo asistentas ir darbo laiko kontrolės įrankis. Per Bluetooth jungiasi prie 2-osios kartos išmaniųjų tachografų, o transporto priemonėse be naujo tachografo pats registruoja veiklą pagal GPS. Nuskaito ir analizuoja vairuotojo kortelės duomenis.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Atsisiųsti iš „Google Play“
@@ -316,30 +330,58 @@
         <h2 class="features-title">Pagrindinės funkcijos</h2>
         <div class="grid">
             <div class="card">
-                <h2>Vairavimo laikas</h2>
-                <p>Stebėkite vairavimą, darbo laiką ir pertraukas realiuoju laiku dideliu tikslumu tiesiai iš pagrindinės programėlės sąsajos.</p>
+                <h2>Ryšys su tachografu (Bluetooth)</h2>
+                <p>Veikia su 2-osios kartos išmaniaisiais tachografais per ITS sąsają. Rodo dabartinę veiklą ir laikus iš tachografo, siunčia įrašus tiesiai į tachografą ir atsisiunčia vairuotojo kortelę be skaitytuvo.</p>
             </div>
 
             <div class="card">
-                <h2>Išmanieji pranešimai</h2>
-                <p>Sekite informaciją ir laikykitės sudėtingų darbo laiko taisyklių, naudodamiesi aktyviais bei išmaniais sistemos įspėjimais.</p>
+                <h2>GPS režimas – be naujo tachografo</h2>
+                <p>Senesnėms transporto priemonėms, pvz., vidaus vežimuose, kur naujas tachografas nėra privalomas. Savas algoritmas atpažįsta vairavimą ir sustojimus, pats kuria įrašus kaip tachografas ir apytiksliai nurodo tikrąją kiekvienos veiklos trukmę.</p>
             </div>
 
             <div class="card">
-                <h2>Vairavimo analizė</h2>
-                <p>Pasiekite išsamią darbo statistiką, automatizuotus žurnalus ir aiškias veiklos ataskaitas, kad jūsų duomenys būtų tvarkingi.</p>
+                <h2>Rankiniai įrašai ir pataisos</h2>
+                <p>Programėlę galima pildyti visiškai rankiniu būdu arba taisyti automatiškai sukurtus įrašus.</p>
             </div>
 
             <div class="card">
-                <h2>.ddd failų importavimas</h2>
-                <p>Patogiai importuokite iš vairuotojo kortelės arba tachografo atsisiųstus .ddd failus. Programėlė automatiškai išanalizuos istorinius duomenis ir palengvins vairavimo laiko kontrolę.</p>
+                <h2>Vairuotojo kortelės duomenys (.ddd)</h2>
+                <p>Anksčiau atsisiųsto .ddd failo įkėlimas, kortelės nuskaitymas USB (OTG) skaitytuvu arba atsisiuntimas tiesiai iš 2-osios kartos tachografo. Kiekvienas nuskaitymas lieka archyve kaip pilnas, pasirašytas failas.</p>
             </div>
 
             <div class="card">
-                <h2>Duomenų valdymas</h2>
-                <p>Saugiai valdykite savo duomenų žurnalus naudodami paprastas eksportavimo parinktis, pritaikytas profesionaliam ir nepriklausomam transportui.</p>
+                <h2>Analizė ir įspėjimai</h2>
+                <p>Vairavimo laikas, pertraukos, kasdienis ir savaitinis poilsis pagal Reglamentą (EB) Nr. 561/2006, pranešimai apie pažeidimus, pažeidimų sąrašas, kompensacijos.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF ataskaitos</h2>
+                <p>Savaitės ir dviejų savaičių suvestinės, pamainų ir transporto priemonių suvestinės – paruoštos spausdinti ar siųsti, pvz., atsiskaitymams su darbdaviu.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic ir Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Funkcija</th><th class="c">Basic (nemokamai)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Veiklos registravimas: GPS, rankiniu būdu</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Ryšys su tachografu: laikai realiu laiku, įrašų patvirtinimas įdėjus kortelę</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Nuotoliniai įrašai į tachografą: veiklos keitimas, darbo pradžia ir pabaiga, kortelės išėmimas, rankiniai įrašai</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Kortelės nuskaitymas (skaitytuvas, tachografas) ir .ddd failo išsaugojimas archyve</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Įrašų iš .ddd failo įkėlimas į laiko juostą ir analizę</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Pranešimai apie pažeidimus</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Išankstiniai įspėjimai (artėjančios vairavimo, darbo ir pamainos ribos)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Istorija</td><td class="c t">2 savaitės, 3 dienų įvykių žurnalas</td><td class="c t">visa</td></tr>
+                <tr><td>Dviejų savaičių analizė, visas pažeidimų sąrašas, kompensacijos</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF ataskaitos</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Atsarginė kopija debesyje: automatinė, atkūrimas</td><td class="c t">rankinis siuntimas, 1 atkūrimas</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium galima išbandyti nemokamai 7 dienas. Mėnesio arba metų prenumerata per Google Play.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -347,10 +389,10 @@
         <div class="card">
             <h2>Apie programėlę</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 yra „Android“ sistemai skirta programėlė, sukurta padėti vairuotojams kasdien stebėti savo veiklą kelyje.
+                TachoMobile 2 – tai Android programėlė, padedanti vairuotojui nuolat sekti darbo ir poilsio laiką, nesvarbu, ar transporto priemonėje yra naujas tachografas, senesnis, ar jo nėra visai.
             </p>
             <p>
-                Projekte didžiausias dėmesys skiriamas aiškumui, paprastam naudojimui, saugiam sinchronizavimui debesyje ir naudotojo duomenų šifravimui.
+                Su tachografu programėlė rodo duomenis tiesiai iš prietaiso. GPS režimu vertės yra apytikslės ir nepakeičia tachografo įrašo. Vairuotojo kortelės duomenis galima bet kada nuskaityti ir išanalizuoti.
             </p>
         </div>
 

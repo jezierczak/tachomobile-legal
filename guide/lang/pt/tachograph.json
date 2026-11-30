@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Modo tacógrafo e modo GPS",
-      "content": "<p>O modo escolhe-se no ecrã principal com o botão <strong>Modo</strong>. Os modos têm dados separados:</p><ul><li><strong>Tacógrafo</strong> – atividades do tacógrafo por Bluetooth. A deteção de condução por GPS está desligada.</li><li><strong>GPS</strong> ou <strong>GPS + Cartão</strong> – o telemóvel deteta a condução.</li><li><strong>Sem registo</strong> – apenas consulta dos dados do cartão.</li></ul><p>Mudar para outro modo durante o trabalho deixa o trabalho aberto no modo anterior – recomenda-se terminar o trabalho antes de mudar.</p>"
+      "content": "<p>O modo escolhe-se no ecrã principal com o botão <strong>Modo</strong>. Os modos têm dados separados:</p><ul><li><strong>Tacógrafo</strong> – atividades do tacógrafo por Bluetooth. A deteção de condução por GPS está desligada.</li><li><strong>GPS</strong> ou <strong>GPS + Cartão</strong> – o telemóvel deteta a condução.</li><li><strong>Sem registo</strong> – apenas consulta dos dados do cartão.</li></ul><p>Se no momento da mudança houver trabalho em curso, continua aberto depois da mudança, mas o registo no modo anterior é interrompido.</p>"
     },
     "s3": {
-      "title": "Versão gratuita e Premium",
+      "title": "Basic e Premium",
       "content": "<ul><li><strong>Grátis:</strong> emparelhamento, registo das atividades do tacógrafo, confirmação de registos feitos no tacógrafo, registos pendentes ⧗, descarga do cartão através do tacógrafo para o arquivo (.ddd), primeira sincronização dos registos do cartão para cada veículo.</li><li><strong>Premium:</strong> registos remotos – enviados da app para o tacógrafo – e importação de cada descarga do cartão na app.</li></ul>"
     },
     "s4": {

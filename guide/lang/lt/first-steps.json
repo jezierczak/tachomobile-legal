@@ -5,36 +5,36 @@
   "page": {
     "title": "Pirmieji žingsniai - TachoMobile 2",
     "heading": "Pirmieji žingsniai",
-    "intro": "Pirmą kartą paleidus, vedlys klausia, iš kur registruoti veiklą ir kas vairuoja, ir prašo tik pasirinktam būdui reikalingų leidimų."
+    "intro": "TachoMobile 2 galima naudoti trimis būdais – priklausomai nuo transporto priemonės ir nuo to, ką norite daryti. Pirmą kartą paleidus vedlys paprašo pasirinkti ir prašo tik tų leidimų, kurių reikia pasirinktam būdui."
   },
   "sections": {
     "s1": {
-      "title": "1. Iš kur registruoti veiklą?",
-      "content": "<p>Galima rinktis iš dviejų registravimo režimų arba tik kortelės analizės:</p><ul><li><strong>GPS</strong> – telefonas pats aptinka vairavimą. Bet kuri transporto priemonė, be papildomos įrangos.</li><li><strong>Tachografas (Bluetooth)</strong> – veikla tiesiai iš tachografo, nuotoliniai įrašai ir kortelės atsisiuntimas. Išmanusis tachografas su Bluetooth, išbandyta su VDO DTCO 4.1.</li><li><strong>Tik vairuotojo kortelė</strong> – iš kortelės arba .ddd failo nuskaitytų duomenų analizė, be registravimo.</li></ul><p>Režimą galima bet kada pakeisti pagrindinio ekrano mygtuku <strong>Režimas</strong>.</p>"
+      "title": "1. Programėlės naudojimo būdai",
+      "content": "<ul><li><strong>Tachografas (Bluetooth) – tiesiogiai iš tachografo.</strong> Kai transporto priemonėje yra 2-osios kartos išmanusis tachografas su Bluetooth (išbandyta su VDO DTCO 4.1). Veikla ir jos trukmė tiesiai iš tachografo, nuotoliniai įrašai, šių įrašų analizė ir kortelės atsisiuntimas, kuriuo įrašai patvirtinami.</li><li><strong>GPS – tiesiogiai iš telefono.</strong> Kai transporto priemonėje yra senesnis tachografas (pvz., vidaus vežimuose) arba kai nenorite jungti telefono prie tachografo. Telefonas pats atpažįsta vairavimą ir sustojimus, kuria įrašus kaip tachografas ir skaičiuoja tuos pačius limitus. Taip užregistruotos veiklos trukmė yra apytikslė.</li><li><strong>Tik vairuotojo kortelė – peržiūra ir analizė.</strong> Kai norite patikrinti, kas jau yra kortelėje, be tiesioginio registravimo. Pirmiausia reikia atsisiųsti kortelės duomenis.</li></ul><p>Naudojimo būdą galima bet kada pakeisti mygtuku <strong>Režimas</strong> pagrindinio ekrano viršuje.</p>"
     },
     "s2": {
-      "title": "2. Kas vairuoja?",
-      "content": "<p>GPS įrašai priklauso pasirinktam vairuotojui (vardas ir pavardė, kortelės numeris neprivalomas). Vairuotoją galima pridėti vėliau arba kartu su pirmuoju kortelės nuskaitymu – tada jis pridedamas pats. Tachografo režimu vairuotoją nurodo kortelė tachografe.</p>"
+      "title": "2. Tachografas (Bluetooth) – pirmieji žingsniai",
+      "content": "<ol><li><strong>Leidimai:</strong> Bluetooth (ryšys su tachografu), pranešimai, vietovė naudojant programėlę (siūlo įrašo vietą).</li><li><strong>Susiejimas:</strong> transporto priemonė stovi, degimas įjungtas, kortelė tachografe. Žr. <a href=\"../tachograph-pairing/\">Tachografo režimas – susiejimas</a>.</li><li><strong>Kasdien:</strong> įdėjus kortelę programėlė prisijungia pati ir prašo rankinių įrašų už laiką be kortelės. Žr. <a href=\"../tachograph-daily/\">Tachografo režimas – kasdienis darbas</a>.</li></ol><p>Vairuotojas atpažįstamas pagal į tachografą įdėtos kortelės duomenis – rinktis nereikia.</p>"
     },
     "s3": {
-      "title": "3. Leidimai",
-      "content": "<p>Vedlys prašo tik to, ko reikia pasirinktam režimui, ir paaiškina kiekvieną leidimą. GPS režimu svarbiausia yra <strong>vietovė visada</strong> – sistemos puslapyje reikia pasirinkti „Leisti visada“, kitaip vairavimas neregistruojamas, kai programėlė veikia fone. Išsamiau: <a href=\"../permissions/\">Leidimai ir programėlės būsena</a>.</p>"
+      "title": "3. GPS – pirmieji žingsniai",
+      "content": "<ol><li><strong>Vairuotojo duomenys:</strong> GPS įrašai priklauso pasirinktam vairuotojui (vardas ir pavardė, kortelės numeris neprivalomas). Vairuotoją galima pridėti vėliau arba su pirmu kortelės nuskaitymu – tada jo duomenys paimami iš kortelės.</li><li><strong>Leidimai:</strong> svarbiausia yra <strong>vietovė visada</strong> – sistemos puslapyje reikia pasirinkti „Leisti visada“, kitaip vairavimas neregistruojamas, kai programėlė veikia fone. Taip pat fizinė veikla (taupo bateriją) ir pranešimai. Išsamiau: <a href=\"../permissions/\">Leidimai ir programėlės būsena</a>.</li><li><strong>Darbas:</strong> jį pradeda pagrindinio ekrano mygtukas <strong>ĮDĖTI KORTELĘ</strong>, baigia <strong>IŠIMTI KORTELĘ</strong>. Vairavimas ir sustojimai registruojami patys. Žr. Ne darbo metu važiavimo aptikimas išjungtas – jis išsijungia išėmus kortelę ir vėl įsijungia ją įdėjus. <a href=\"../activity-entry/\">Darbo pradžia ir pabaiga, veiklos keitimas (GPS režimas)</a> ir <a href=\"../driving-detection/\">Važiavimo aptikimas (GPS režimas)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Paruošta – kas toliau",
-      "content": "<ul><li><strong>GPS:</strong> vairavimo aptikimas įjungtas. Darbą pradeda pagrindinio ekrano mygtukas <strong>ĮDĖTI KORTELĘ</strong>, baigia <strong>IŠIMTI KORTELĘ</strong>. Vairavimas ir sustojimai registruojami patys.</li><li><strong>Tachografas:</strong> kitas žingsnis – susiejimas; transporto priemonė stovi, degimas įjungtas. Žr. <a href=\"../tachograph-pairing/\">Tachografo režimas – susiejimas</a>.</li><li><strong>Tik kortelė:</strong> kortelės nuskaitymas USB skaitytuvu arba .ddd failo importas. Žr. <a href=\"../import-ddd/\">Vairuotojo kortelė: nuskaitymas ir importas</a>.</li></ul>"
+      "title": "4. Tik vairuotojo kortelė – pirmieji žingsniai",
+      "content": "<ol><li><strong>Atsisiųskite kortelės duomenis</strong> vienu iš būdų: nuskaitymas prie telefono prijungtu USB (OTG) skaitytuvu, atsisiuntimas iš 2-osios kartos tachografo per Bluetooth arba paruošto .ddd failo įkėlimas (Atsarginė kopija ir sinchronizacija).</li><li><strong>.ddd failas:</strong> kortelės nuskaitymas sukuria .ddd failą – pilną, skaitmeniniu parašu pasirašytą nuskaitymą teisės aktų reikalaujamu formatu. Kortelės nuskaitymas ir failo išsaugojimas archyve veikia bet kurioje programėlės versijoje, taip pat ir Basic.</li><li><strong>Vairuotojas</strong> atpažįstamas pagal kortelės duomenis – pridėti nereikia.</li><li><strong>Peržiūra ir analizė – tik Premium.</strong> Premium importuoja .ddd failo duomenis į programėlę: kortelės įrašai patenka į laiko juostą, Analizę ir ataskaitas. Basic versijoje duomenų importuoti į programėlę negalima, todėl kortelės duomenų joje negalima peržiūrėti ar analizuoti.</li></ol><p>Žr. <a href=\"../import-ddd/\">Vairuotojo kortelė: nuskaitymas ir importas (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Patarimas",
-      "content": "<p>Telefonas, prijungtas prie kroviklio kabinoje: GPS ir Bluetooth veikia visą dieną, o programėlė geriau atpažįsta transporto priemonę ir degimo išjungimą.</p>"
+      "content": "<p>GPS ir Bluetooth veikia visą darbo dieną, todėl didėja baterijos sąnaudos – rekomenduojama telefoną kabinoje prijungti prie įkroviklio. Prijungtas įkroviklis taip pat padeda programėlei atpažinti degimo išjungimą, todėl ji greičiau ir tiksliau reaguoja į važiavimo pabaigą.</p>"
     },
     "s6": {
       "title": "Kasdien",
-      "content": "<ul><li>Darbo pradžia ir pabaiga – pagrindinio ekrano mygtuku (tachografo režimu programėlė po prisijungimo klausia pati).</li><li>Taisytini įrašai – palieskite dabartinę veiklą arba atidarykite Žurnalą.</li><li>Limitai, pertraukos ir poilsis – skaičiuojami tiesiogiai pagrindiniame ekrane; išsamiau ekranuose Atitiktis ir Analizė.</li></ul>"
+      "content": "<ul><li>Limitai, pertraukos ir poilsis – skaičiuojami tiesiogiai pagrindiniame ekrane; išsamiau ekranuose Atitiktis ir Analizė.</li><li>Įrašų keitimas ir taisymas – dabartinę veiklą galima pakeisti pagrindiniame ekrane; ankstesnius įrašus galima pridėti, pataisyti arba ištrinti Žurnale.</li></ul>"
     },
     "s7": {
-      "title": "Nemokama versija ir Premium",
-      "content": "<p>Nemokama versija naudoja tą patį skaičiavimo variklį kaip Premium: vairavimo aptikimas, tachografo režimas ir pagrindiniai skaitikliai veikia vienodai. Premium (ir bandomasis laikotarpis) prideda, be kita ko, nuotolinius įrašus į tachografą, kortelių atsisiuntimų importą, visą istoriją ir analizes, ataskaitas bei įspėjimus apie artėjančius limitus.</p>"
+      "title": "Basic ir Premium",
+      "content": "<p>Basic yra nemokama ir naudoja tą patį skaičiavimo variklį kaip Premium: registravimas GPS ir rankiniu būdu, ryšys su tachografu su įrašų patvirtinimu įdėjus kortelę, kortelės nuskaitymas į archyvą ir pranešimai apie pažeidimus veikia taip pat. Premium prideda nuotolinius įrašus į tachografą, .ddd įrašų įkėlimą į analizę, išankstinius įspėjimus, dviejų savaičių analizę, visą istoriją (Basic: 2 savaitės) ir PDF ataskaitas. Premium galima išbandyti nemokamai 7 dienas. Visas palyginimas: <a href=\"/lt/\">pagrindinis puslapis</a>.</p>"
     },
     "s8": {
       "title": "Svarbi informacija",

@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Assistant intelligent pour les chauffeurs professionnels. Suivez votre temps de conduite en temps réel et importez des fichiers .ddd (données téléchargées…">
+<meta name="description" content="Assistant du conducteur et outil de contrôle du temps de travail. Se connecte en Bluetooth aux tachygraphes intelligents de 2e génération ; dans les véhicules sans nouveau tachygraphe, il enregistre lui-même les activités à partir du GPS. Lit et analyse les données de la carte conducteur.">
 <link rel="canonical" href="https://tachomobile.app/fr/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/fr/">
 <meta property="og:title" content="TachoMobile 2 - Assistant intelligent pour tachygraphe">
-<meta property="og:description" content="Assistant intelligent pour les chauffeurs professionnels. Suivez votre temps de conduite en temps réel et importez des fichiers .ddd (données téléchargées…">
+<meta property="og:description" content="Assistant du conducteur et outil de contrôle du temps de travail. Se connecte en Bluetooth aux tachygraphes intelligents de 2e génération ; dans les véhicules sans nouveau tachygraphe, il enregistre lui-même les activités à partir du GPS. Lit et analyse les données de la carte conducteur.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Assistant intelligent pour tachygraphe">
-<meta name="twitter:description" content="Assistant intelligent pour les chauffeurs professionnels. Suivez votre temps de conduite en temps réel et importez des fichiers .ddd (données téléchargées…">
+<meta name="twitter:description" content="Assistant du conducteur et outil de contrôle du temps de travail. Se connecte en Bluetooth aux tachygraphes intelligents de 2e génération ; dans les véhicules sans nouveau tachygraphe, il enregistre lui-même les activités à partir du GPS. Lit et analyse les données de la carte conducteur.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -289,7 +303,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Assistant intelligent pour les chauffeurs professionnels. Suivez votre temps de conduite en temps réel et importez des fichiers .ddd (données téléchargées depuis une carte de conducteur ou un tachygraphe) pour analyser automatiquement vos heures réelles de travail et de repos.
+               Assistant du conducteur et outil de contrôle du temps de travail. Se connecte en Bluetooth aux tachygraphes intelligents de 2e génération ; dans les véhicules sans nouveau tachygraphe, il enregistre lui-même les activités à partir du GPS. Lit et analyse les données de la carte conducteur.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Télécharger sur Google Play
@@ -316,30 +330,58 @@
         <h2 class="features-title">Fonctionnalités principales</h2>
         <div class="grid">
             <div class="card">
-                <h2>Temps de conduite</h2>
-                <p>Suivez la conduite, le temps de travail et les pauses en temps réel avec une haute précision directement depuis l'interface principale de l'application.</p>
+                <h2>Connexion au tachygraphe (Bluetooth)</h2>
+                <p>Fonctionne avec les tachygraphes intelligents de 2e génération via l'interface ITS. Affiche l'activité en cours et les temps du tachygraphe, envoie des saisies directement au tachygraphe et télécharge la carte conducteur sans lecteur.</p>
             </div>
 
             <div class="card">
-                <h2>Notifications intelligentes</h2>
-                <p>Restez informé et respectez les réglementations complexes sur le temps de travail grâce à des alertes système actives et intelligentes.</p>
+                <h2>Mode GPS – sans nouveau tachygraphe</h2>
+                <p>Pour les véhicules plus anciens, p. ex. en transport national, où un nouveau tachygraphe n'est pas obligatoire. Son propre algorithme reconnaît la conduite et les arrêts, crée les saisies comme un tachygraphe et donne de façon approchée la durée réelle de chaque activité.</p>
             </div>
 
             <div class="card">
-                <h2>Analyse de conduite</h2>
-                <p>Accédez à des statistiques de travail détaillées, des journaux automatisés et des rapports opérationnels clairs pour garder vos données organisées.</p>
+                <h2>Saisies manuelles et corrections</h2>
+                <p>L'application peut être tenue entièrement à la main, et les saisies créées automatiquement peuvent être corrigées.</p>
             </div>
 
             <div class="card">
-                <h2>Importation de fichiers .ddd</h2>
-                <p>Importez facilement des fichiers .ddd téléchargés depuis votre carte de conducteur ou votre tachygraphe. L'application analyse automatiquement les données historiques pour faciliter le contrôle des temps de conduite.</p>
+                <h2>Données de la carte conducteur (.ddd)</h2>
+                <p>Charger un fichier .ddd téléchargé auparavant, lire la carte avec un lecteur USB (OTG) ou la télécharger directement depuis un tachygraphe de 2e génération. Chaque lecture est conservée dans l'archive sous forme de fichier complet et signé.</p>
             </div>
 
             <div class="card">
-                <h2>Gestion des données</h2>
-                <p>Gérez vos journaux de données en toute sécurité grâce à des options d'exportation simples, conçues pour les opérations de transport professionnel et indépendant.</p>
+                <h2>Analyse et alertes</h2>
+                <p>Temps de conduite, pauses, repos journaliers et hebdomadaires selon le règlement (CE) n° 561/2006, notifications d'infractions, liste des infractions, compensations.</p>
+            </div>
+
+            <div class="card">
+                <h2>Rapports PDF</h2>
+                <p>Récapitulatifs hebdomadaires et sur deux semaines, synthèses des services et des véhicules – prêts à imprimer ou à envoyer, p. ex. pour les décomptes avec l'employeur.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic et Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Fonction</th><th class="c">Basic (gratuit)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Enregistrement des activités : GPS, manuel</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Connexion au tachygraphe : temps en direct, confirmation des saisies à l'insertion de la carte</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Saisies à distance dans le tachygraphe : changement d'activité, début et fin du travail, retrait de la carte, saisies manuelles</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Lecture de la carte (lecteur, tachygraphe) et enregistrement du fichier .ddd dans l'archive</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Chargement des saisies du fichier .ddd sur la frise et dans l'analyse</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Notifications d'infractions</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Alertes anticipées (limites de conduite, de travail et de service qui approchent)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Historique</td><td class="c t">2 semaines, journal des événements sur 3 jours</td><td class="c t">complet</td></tr>
+                <tr><td>Analyse sur deux semaines, liste complète des infractions, compensations</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Rapports PDF</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Sauvegarde dans le cloud : automatique, restauration</td><td class="c t">envoi manuel, 1 restauration</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium peut être essayé gratuitement pendant 7 jours. Abonnement mensuel ou annuel via Google Play.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -347,10 +389,10 @@
         <div class="card">
             <h2>À propos de l'application</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 est une application Android conçue pour aider les conducteurs dans le suivi quotidien de leurs activités sur la route.
+                TachoMobile 2 est une application Android qui aide le conducteur à suivre en continu son temps de travail et de repos – que le véhicule ait un nouveau tachygraphe, un plus ancien ou aucun.
             </p>
             <p>
-                Le projet met l'accent sur la lisibilité, la simplicité d'utilisation, la synchronisation sécurisée dans le cloud et le chiffrement des données utilisateur.
+                Avec le tachygraphe, l'application affiche les données directement depuis l'appareil. En mode GPS, les valeurs sont approximatives et ne remplacent pas l'enregistrement du tachygraphe. Les données de la carte conducteur peuvent être lues et analysées à tout moment.
             </p>
         </div>
 

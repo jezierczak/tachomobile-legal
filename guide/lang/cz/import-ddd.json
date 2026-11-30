@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Podporované čtečky (USB-C OTG)",
-      "content": "<p>Nejlépe ověřené:</p><ul><li>Alcor Micro AU9540 (a čtečky, které se hlásí jako AU9540, např. Zoweetek),</li><li>Rocketek a podobné čtečky této rodiny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Kompatibilita USB OTG závisí i na telefonu. Když načtení selže, aplikace uvede adresu podpory – je dobré uvést model čtečky.</p>"
+      "content": "<p>Aplikace spolupracuje s USB čtečkami karet podle standardu <strong>CCID</strong> – to je většina čteček čipových karet. Čtečka se k telefonu připojí přes USB-C nebo adaptér OTG. Čtečky Bluetooth nejsou podporovány.</p><p><strong>Doporučené – nejrychlejší a nejspolehlivější načtení (asi 15–20 s):</strong></p><ul><li>čtečky s čipem Alcor Micro (např. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Fungují – načtení obvykle trvá 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – načtení bývá pomalé a někdy se přeruší; pak je třeba ho zopakovat.</li></ul><p><strong>Bez záruky:</strong> multifunkční čtečky (např. s čipem Realtek, zobrazené jako „USB2.0-CRW“) a další nevyzkoušené modely.</p><p>Kompatibilita USB OTG závisí i na telefonu. Když se načtení nepovede, aplikace uvede adresu podpory – vyplatí se uvést model čtečky.</p>"
     },
     "s3": {
       "title": "Označení stažení na kartě",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Archiv čtení a import",
-      "content": "<p>Každé načtení se uloží do <strong>Archivu čtení karet</strong> (soubor .ddd k uložení nebo exportu, i jako ZIP).</p><ul><li><strong>Premium:</strong> záznamy z načtení se hned dostanou do aplikace.</li><li><strong>Bezplatná verze:</strong> soubor zůstane v archivu; import záznamů vyžaduje Premium. Výjimka: první synchronizace záznamů při párování s tachografem – jednou na vozidlo.</li></ul><p>Soubor z archivu lze importovat znovu (Importovat znovu). Stejný soubor se do archivu nedostane dvakrát.</p>"
+      "content": "<p>Každé načtení se uloží do <strong>Archivu čtení karet</strong> jako úplný, digitálně podepsaný soubor .ddd ve formátu požadovaném předpisy – k uložení nebo exportu, i jako ZIP. Načtení a archiv fungují v každé verzi aplikace.</p><ul><li><strong>Premium:</strong> záznamy z načtení se hned importují do aplikace – lze je procházet a analyzovat.</li><li><strong>Verze Basic:</strong> soubor zůstane v archivu a jeho záznamy se do aplikace nedostanou – data karty v ní nelze procházet ani analyzovat. Výjimka: první synchronizace záznamů při párování s tachografem – jednou na vozidlo.</li></ul><p>Soubor z archivu lze importovat znovu (<strong>Importovat znovu</strong>, Premium). Stejný soubor se do archivu nedostane dvakrát.</p>"
     },
     "s5": {
       "title": "Řidiči",
-      "content": "<p>Načtení karty přidá řidiče samo (číslo karty, jméno). Menu ⋮ → <strong>Řidiči</strong> ukáže seznam a klepnutí – kartu řidiče:</p><ul><li>karta (platnost, číslo), termíny (stažení karty každých 28 dní),</li><li>data v aplikaci podle zdroje (karta, tachograf, GPS, ruční) – <strong>Procházet</strong>, <strong>Analýza</strong>,</li><li>čtení .ddd této karty, události a kontroly uložené na kartě,</li><li>„Nastavit jako řidiče GPS“ – záznamy z GPS patří tomuto řidiči.</li></ul>"
+      "content": "<p>Řidič se přidá automaticky při načtení karty (číslo karty, jméno); pokud už existuje, jeho údaje se aktualizují. Menu ⋮ → <strong>Řidiči</strong> ukáže seznam a klepnutí – kartu řidiče:</p><ul><li>karta (platnost, číslo), termíny (stažení karty každých 28 dní),</li><li>data v aplikaci podle zdroje (karta, tachograf, GPS, ruční) – <strong>Procházet</strong>, <strong>Analýza</strong>,</li><li>čtení .ddd této karty, události a kontroly uložené na kartě,</li><li>„Nastavit jako řidiče GPS“ – záznamy z GPS patří tomuto řidiči.</li></ul>"
     },
     "s6": {
       "title": "Další načtení",
-      "content": "<p>Další načtení téže karty doplní a rozšíří data – o novější nebo starší období. Záznamy karty, které nové načtení v období, které pokrývá, už neobsahuje, se smažou, takže aplikace ukazuje to, co karta obsahuje teď. Načtení každých 28 dní tvoří souvislou historii.</p>"
+      "content": "<p>Další načtení téže karty doplní a rozšíří data – o novější nebo starší období. Jednou stažená data aplikace nemaže. Jedinou výjimkou jsou vložení a vytažení karty z načtení provedeného, když byla karta ještě v tachografu – pozdější načtení je opraví. Načtení každých 28 dní tvoří souvislou historii.</p>"
     },
     "s7": {
       "title": "Prohlížení dat karty",
-      "content": "<p>Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam běží dál na pozadí. <strong>Zpět na živě</strong> vrátí k aktuálnímu záznamu. Režim <strong>GPS + karta</strong> spojuje kartu s GPS: kde jsou data karty, platí karta, ve zbývajícím čase GPS. Data karty nepřepisují data GPS – jsou to oddělené zdroje.</p>"
+      "content": "<p>Procházení vyžaduje záznamy importované z karty (Premium). Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam běží dál na pozadí. <strong>Zpět na živě</strong> vrátí k aktuálnímu záznamu. Režim <strong>GPS + karta</strong> spojuje kartu s GPS: kde jsou data karty, platí karta, ve zbývajícím čase GPS. Data karty nepřepisují data GPS – jsou to oddělené zdroje.</p>"
     },
     "s8": {
       "title": "Analýza",
-      "content": "<p>Data karty počítá stejný engine jako GPS a tachograf: jízda, práce, přestávky, odpočinky, týdny a porušení. Na kartě mohou být neznámá období „?“ – aplikace je ukazuje jako odpočinek s ?; nastavení rozhoduje, zda se počítá.</p>"
+      "content": "<p>Analýza dat karty vyžaduje jejich import do aplikace (Premium). Data karty počítá stejný engine jako GPS a tachograf: jízda, práce, přestávky, odpočinky, týdny a porušení. Na kartě mohou být neznámá období „?“ – aplikace je ukazuje jako odpočinek s ?; nastavení rozhoduje, zda se počítá.</p>"
     },
     "s9": {
       "title": "Mazání dat řidiče",

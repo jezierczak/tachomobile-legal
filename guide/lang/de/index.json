@@ -67,6 +67,11 @@
       "title": "Fahrtenschreiber-Modus (Bluetooth)",
       "description": "Verbindung mit dem Fahrtenschreiber über Bluetooth: Kopplung, tägliche Arbeit, Ferneinträge und Bestätigungen, wartende Einträge, Kartendownload.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "GPS-Modus",
+      "description": "Aufzeichnung der Tätigkeiten per GPS des Telefons: Fahrterkennung, Arbeitsbeginn und -ende, Tätigkeitswechsel.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

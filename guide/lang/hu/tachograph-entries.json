@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Bejegyzések megerősítése",
-      "content": "<p>Kézzel a menetírón tett bejegyzés. Az alkalmazás csak elmenti – az idő a menetírón látható időhöz igazítható (másodpercre pontosan). A menetírónak semmi sem megy. Ez a mód az ingyenes verzióban is elérhető.</p>"
+      "content": "<p>A bejegyzést kézzel kell megadni a menetírón. Hogy az alkalmazásban is látszódjon, az alkalmazásban is kézzel kell egy megerősítő bejegyzést készíteni – vagyis át kell vinni az alkalmazásba azt, amit a menetírón megadtak. Az időpont a menetíróéhoz igazítható (másodpercre pontosan). A menetíróra semmi sem kerül elküldésre. Ez a mód a Basicben is elérhető.</p>"
     },
     "s3": {
       "title": "Elérhető bejegyzések",
-      "content": "<ul><li>Tevékenységváltás: pihenő, készenlét, munka (a vezetést a menetíró maga rögzíti).</li><li><strong>Munka kezdete</strong> és <strong>Munka vége</strong> – országgal; az országot a telefon helyzete javasolja, választás az országlistából.</li><li><strong>Komp / vonat</strong> – kezdet és vége.</li><li><strong>Hatókörön kívül (OUT)</strong> – kezdet és vége.</li><li><strong>Berakodás és kirakodás</strong>.</li></ul>"
+      "content": "<ul><li>Tevékenységváltás: pihenő, készenlét, munka (a vezetést a menetíró maga rögzíti).</li><li><strong>Munka kezdete</strong> és <strong>Munka vége</strong> – országgal; az országot a telefon helyzete javasolja, választás az országlistából.</li><li><strong>Komp / vonat</strong> – kezdet és vége.</li><li><strong>Hatókörön kívül (OUT)</strong> – kezdet és vége.</li><li><strong>Berakodás és kirakodás</strong>.</li><li><strong>Határátlépés</strong> – nem kell megadni: az alkalmazás magától rögzíti, vagy a járművezetői kártya olvasásából kapja meg.</li></ul>"
     },
     "s4": {
       "title": "Munka vége",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Kapcsolat nélkül",
-      "content": "<p>Ha nincs kapcsolat, a sáv gombja <strong>MŰVELET MEGERŐSÍTÉSE</strong>. A menetírón végzett műveletet (a kártya kivételét és behelyezését is) igazítható idővel menti. Amikor a kapcsolat helyreáll, a menetíró adatai kijavítják a rögzítést.</p>"
+      "content": "<p>Kapcsolat nélkül a sávon lévő gomb a <strong>MŰVELET MEGERŐSÍTÉSE</strong>. A menetírón végzett tevékenységet rögzíti (a kártya kivételét és behelyezését is) igazítható időponttal.</p><p>Amikor a kapcsolat visszatér, a menetíró adatai csak az utolsó bejegyzést tudják javítani. A menetíró Bluetooth-on nem ad ki több bejegyzést visszamenőleg – ha a kapcsolat hosszabb ideig szünetelt, a hiányzó bejegyzéseket a kártyáról kell beolvasni: le kell tölteni a kártya adatait, és frissíteni velük az alkalmazás rögzítését (a kártyabejegyzések betöltése – Premium). Lásd <a href=\"../tachograph-card-download/\">Menetíró mód – kártyaletöltés és a bejegyzések jelölései</a>.</p>"
     },
     "s7": {
       "title": "Napló menetíró módban",

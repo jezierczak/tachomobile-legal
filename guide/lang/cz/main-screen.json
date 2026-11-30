@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Lišta zdroje: Režim a Karta",
-      "content": "<p>Pod záhlavím je lišta s tím, co obrazovka ukazuje (např. „Tachograf: řidič“ nebo „GPS: řidič“), a dvě tlačítka:</p><ul><li><strong>Režim</strong> – co zaznamenává živě: <strong>Tachograf (Bluetooth)</strong>, <strong>Pouze GPS</strong>, <strong>GPS + karta</strong> nebo <strong>Bez záznamu (jen karta)</strong>. Změna režimu se ptá na potvrzení – režimy mají oddělená data a práce otevřená v jednom režimu v něm zůstává otevřená.</li><li><strong>Karta</strong> – prohlížení dat načtené karty řidiče. Lišta pak ukazuje „Prohlížení: …“ a „● záznam: …“ (záznam běží dál na pozadí); <strong>Zpět na živě</strong> vrátí k aktuálnímu záznamu.</li></ul><p>V režimu GPS bez zvoleného řidiče se lišta ptá „Kdo řídí?“.</p>"
+      "content": "<p>Pod záhlavím je lišta s tím, co obrazovka ukazuje (např. „Tachograf: řidič“ nebo „GPS: řidič“), a dvě tlačítka:</p><ul><li><strong>Režim</strong> – co zaznamenává živě: <strong>Tachograf (Bluetooth)</strong>, <strong>Pouze GPS</strong>, <strong>GPS + karta</strong> nebo <strong>Bez záznamu (jen karta)</strong>. Změna režimu vyžaduje potvrzení a každý režim má vlastní data. Pokud v okamžiku přepnutí probíhá práce, zůstane po přepnutí otevřená, ale záznam v předchozím režimu se přeruší.</li><li><strong>Karta</strong> – prohlížení dat načtené karty řidiče. Prohlížení karty nepřeruší záznam ve zvoleném režimu – záznam běží dál na pozadí a <strong>Zpět na živě</strong> se vrátí k probíhajícímu záznamu.</li></ul><p>V režimu GPS bez zvoleného řidiče se lišta ptá „Kdo řídí?“.</p>"
     },
     "s3": {
       "title": "Režim tachografu: lišta tachografu",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Aktuální činnost",
-      "content": "<p>Velká karta ukazuje aktuální činnost (jízda, práce, pohotovost, odpočinek – v režimu GPS se značkou REC během záznamu), od kdy trvá a její čas. Ikony vedle informují mj. o noční práci a o porušení limitů (klepnutí ukáže podrobnosti).</p><ul><li><strong>V práci</strong> – klepnutí na činnost otevře okno záznamů: změna činnosti a bodové záznamy (v režimu tachografu – vzdálený záznam nebo potvrzení).</li><li><strong>Mimo službu</strong> – klepnutí otevře <a href=\"../rest-options/\">Cíle odpočinku</a>.</li></ul><p>Pod činností je lišta nejbližšího limitu (např. nepřetržitá jízda, noční práce, zbývající odpočinek) s časem, kdy nastane.</p>"
+      "content": "<p>Velká karta ukazuje aktuální činnost (jízda, práce, pohotovost, odpočinek), od kdy trvá a dobu jejího trvání. Během práce vedle činnosti bliká označení <strong>REC</strong> – záznam probíhá (v režimu GPS i v režimu tachografu). Ikony vedle ukazují mj. noční práci a porušení limitů (stisknutí ukáže podrobnosti).</p><ul><li><strong>V práci</strong> – stisknutí činnosti otevře okno záznamů: změna činnosti a bodové záznamy (v režimu tachografu – vzdálený záznam nebo potvrzení).</li><li><strong>Mimo práci</strong> – stisknutí činnosti také otevře okno záznamů: v režimu tachografu s vyjmutou kartou – čekající záznam ⧗; v režimu GPS – přidání činnosti, např. pro zaznamenání ručních záznamů provedených na tachografu.</li><li><strong>List cílů odpočinku</strong> – samostatné tlačítko pod činností, viditelné během odpočinku mimo práci. Viz <a href=\"../rest-options/\">List cílů odpočinku</a>.</li></ul><p>Pod činností je pruh nejbližšího limitu (např. nepřetržitá jízda, noční práce, zbývající odpočinek) s časem, kdy vyprší.</p>"
     },
     "s7": {
       "title": "Přestávky a počítadla směny",
-      "content": "<ul><li><strong>15m / 3h</strong> – vybraná první část přestávky (15 min ze 45 min) a 3 h děleného odpočinku (podmínka odpočinku 9 h bez odpočtu).</li><li><strong>Nepřetržitá jízda</strong> – v práci: jízda od poslední vybrané přestávky.</li><li><strong>Denní jízda</strong> – jízda od posledního denního odpočinku.</li><li><strong>Směna</strong> – délka aktuální směny.</li><li><strong>Práce + Jízda (WTD)</strong> – volitelné, zapíná se v nastavení.</li></ul><p>Klepnutí na počítadlo vysvětlí, co počítá. Podržení přepíná využitý a zbývající čas. Pruhy ukazují využití limitu.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – vybraná první část přestávky (15 min ze 45 min) a 3 h děleného odpočinku (podmínka odpočinku 9 h bez odpočtu).</li><li><strong>Nepřetržitá jízda</strong> – v práci: jízda od poslední vybrané přestávky.</li><li><strong>Denní jízda</strong> – jízda od posledního denního odpočinku.</li><li><strong>Směna</strong> – délka aktuální směny.</li><li><strong>Práce + Jízda (WTD)</strong> – volitelné počítadlo, zapíná se v nastavení. Ukazuje pracovní dobu (práce a jízda dohromady) počítanou podle směrnice 2002/15/ES o pracovní době (WTD) – potřebnou k dodržení přestávek během práce: 30 min po 6 h a 45 min po 9 h práce.</li></ul><p>Klepnutí na počítadlo vysvětlí, co počítá. Podržení přepíná využitý a zbývající čas. Pruhy ukazují využití limitu.</p>"
     },
     "s8": {
       "title": "Týdenní limity",
@@ -54,7 +54,7 @@
     },
     "s12": {
       "title": "Spodní menu",
-      "content": "<ul><li><strong>Hlavní</strong> – tato obrazovka.</li><li><strong>Předpisy</strong> – limity a požadavky v aktuální situaci.</li><li><strong>Analýza</strong> – směny, týdny a porušení v historii.</li><li><strong>Deník</strong> – všechny záznamy v časovém pořadí, přidávání a opravy.</li></ul>"
+      "content": "<ul><li><strong>Hlavní</strong> – tato obrazovka.</li><li><strong>Předpisy</strong> – dvoutýdenní přehled z hlediska předpisů: týdenní a dvoutýdenní limity jízdy, týdenní odpočinky a náhrady, požadavky v aktuální situaci. Je zde i sekce WTD – pracovní doba podle směrnice 2002/15/ES, počítaná po týdnech.</li><li><strong>Analýza</strong> – analýza směn v týdenním nebo měsíčním přehledu: doby práce, jízdy a odpočinku, porušení, statistiky.</li><li><strong>Deník</strong> – všechny záznamy v časovém pořadí, přidávání a opravy.</li></ul>"
     },
     "s13": {
       "title": "Tři různé věci",

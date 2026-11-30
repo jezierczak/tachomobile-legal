@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Descărcarea cardului prin tahograf",
-      "content": "<ol><li>Tahograf → <strong>Descărcarea cardului</strong> → <strong>Pornește citirea</strong> (butonul este activ cu conexiune).</li><li>Descărcarea durează aproximativ 4 minute. Între timp, nu scoateți cardul și nu opriți contactul.</li><li>Fișierul .ddd ajunge în arhiva citirilor (Tahograf → Arhivă citiri card), cu data descărcării scrisă pe card.</li></ol><p>Descărcarea poate fi aleasă și la sfârșitul lucrului: <strong>Descarcă mai întâi datele cardului</strong>.</p>"
+      "content": "<ol><li>Tahograf → <strong>Descărcarea cardului</strong> → <strong>Pornește citirea</strong> (butonul este activ cu conexiune).</li><li>Descărcarea durează aproximativ 4 minute. Pe toată această durată contactul trebuie să fie pornit, iar cardul nu trebuie scos din tahograf.</li><li>Fișierul .ddd ajunge în arhiva citirilor (Tahograf → Arhivă citiri card), cu data descărcării scrisă pe card.</li></ol><p>Descărcarea poate fi aleasă și la sfârșitul lucrului: <strong>Descarcă mai întâi datele cardului</strong>.</p>"
     },
     "s2": {
       "title": "Importul în aplicație",
-      "content": "<ul><li><strong>Premium:</strong> fiecare descărcare se importă imediat – înregistrările cardului completează și confirmă înregistrarea tahografului.</li><li><strong>Versiunea gratuită:</strong> fișierul rămâne în arhivă. Prima sincronizare a înregistrărilor pentru fiecare vehicul (la asociere) se importă gratuit.</li></ul><p>Termenul următoarei descărcări a cardului (28 de zile) se vede pe fișa conducătorului: meniu → Șoferi.</p>"
+      "content": "<ul><li><strong>Premium:</strong> fiecare descărcare se importă imediat – înregistrările cardului completează și confirmă înregistrarea tahografului.</li><li><strong>Basic:</strong> fișierul rămâne în arhivă, iar înregistrările lui nu ajung în aplicație. Excepție: prima sincronizare a înregistrărilor pentru fiecare vehicul (la asociere) se importă și în Basic – doar în acest caz.</li></ul><p>Termenul următoarei descărcări a cardului (28 de zile) se vede pe fișa conducătorului: meniu → Șoferi.</p>"
     },
     "s3": {
       "title": "Marcajele înregistrărilor",

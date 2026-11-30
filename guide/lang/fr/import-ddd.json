@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Lecteurs pris en charge (USB-C OTG)",
-      "content": "<p>Les mieux testés :</p><ul><li>Alcor Micro AU9540 (et les lecteurs qui se présentent comme AU9540, p. ex. Zoweetek),</li><li>Rocketek et lecteurs similaires de cette famille,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>La compatibilité USB OTG dépend aussi du téléphone. Si la lecture échoue, l'application donne une adresse d'assistance – il est utile d'indiquer le modèle du lecteur.</p>"
+      "content": "<p>L'application fonctionne avec les lecteurs de cartes USB conformes à la norme <strong>CCID</strong> – c'est le cas de la plupart des lecteurs de cartes à puce. Le lecteur se branche sur le téléphone en USB-C ou par un adaptateur OTG. Les lecteurs Bluetooth ne sont pas pris en charge.</p><p><strong>Recommandés – la lecture la plus rapide et la plus fiable (environ 15–20 s) :</strong></p><ul><li>lecteurs à puce Alcor Micro (p. ex. AU9540 : Zoweetek, Rocketek, Techly).</li></ul><p><strong>Fonctionnent – une lecture dure en général 1,5–3 min :</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – la lecture peut être lente et s'interrompt parfois ; il faut alors la recommencer.</li></ul><p><strong>Sans garantie :</strong> lecteurs multifonctions (p. ex. à puce Realtek, affichés comme « USB2.0-CRW ») et autres modèles non testés.</p><p>La compatibilité USB OTG dépend aussi du téléphone. Si la lecture échoue, l'application indique une adresse d'assistance – il est utile de préciser le modèle du lecteur.</p>"
     },
     "s3": {
       "title": "Marque de téléchargement sur la carte",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Archive des lectures et import",
-      "content": "<p>Chaque lecture est enregistrée dans l'<strong>Archive des lectures de carte</strong> (fichier .ddd à enregistrer ou exporter, aussi en ZIP).</p><ul><li><strong>Premium :</strong> les saisies de la lecture arrivent aussitôt dans l'application.</li><li><strong>Version gratuite :</strong> le fichier reste dans l'archive ; l'import des saisies nécessite Premium. Exception : la première synchronisation des saisies à l'appairage avec le tachygraphe – une fois par véhicule.</li></ul><p>Un fichier de l'archive peut être importé à nouveau (Importer à nouveau). Le même fichier n'entre pas deux fois dans l'archive.</p>"
+      "content": "<p>Chaque lecture est enregistrée dans l'<strong>Archive des lectures de carte</strong> sous forme de fichier .ddd complet, signé numériquement, au format exigé par la réglementation – à enregistrer ou exporter, aussi en ZIP. La lecture et l'archive fonctionnent dans toutes les versions de l'application.</p><ul><li><strong>Premium :</strong> les saisies de la lecture sont importées aussitôt dans l'application – on peut les parcourir et les analyser.</li><li><strong>Version Basic :</strong> le fichier reste dans l'archive et ses saisies n'entrent pas dans l'application – les données de la carte ne peuvent pas y être parcourues ni analysées. Exception : la première synchronisation des saisies à l'appairage avec le tachygraphe – une fois par véhicule.</li></ul><p>Un fichier de l'archive peut être importé à nouveau (<strong>Réimporter</strong>, Premium). Le même fichier n'entre pas deux fois dans l'archive.</p>"
     },
     "s5": {
       "title": "Conducteurs",
-      "content": "<p>La lecture d'une carte ajoute le conducteur d'elle-même (numéro de carte, nom). Menu ⋮ → <strong>Conducteurs</strong> affiche la liste, et un toucher – la fiche du conducteur :</p><ul><li>carte (validité, numéro), échéances (téléchargement de la carte tous les 28 jours),</li><li>données dans l'application par source (carte, tachygraphe, GPS, manuel) – <strong>Parcourir</strong>, <strong>Analyse</strong>,</li><li>les lectures .ddd de cette carte, événements et contrôles enregistrés sur la carte,</li><li>« Définir comme conducteur GPS » – les saisies GPS appartiennent à ce conducteur.</li></ul>"
+      "content": "<p>Le conducteur est ajouté automatiquement lors de la lecture de la carte (numéro de carte, nom) ; s'il existe déjà, ses données sont mises à jour. Menu ⋮ → <strong>Conducteurs</strong> affiche la liste, et un toucher – la fiche du conducteur :</p><ul><li>carte (validité, numéro), échéances (téléchargement de la carte tous les 28 jours),</li><li>données dans l'application par source (carte, tachygraphe, GPS, manuel) – <strong>Parcourir</strong>, <strong>Analyse</strong>,</li><li>les lectures .ddd de cette carte, événements et contrôles enregistrés sur la carte,</li><li>« Définir comme conducteur GPS » – les saisies GPS appartiennent à ce conducteur.</li></ul>"
     },
     "s6": {
       "title": "Lectures suivantes",
-      "content": "<p>Une nouvelle lecture de la même carte complète et étend les données – d'une période plus récente ou plus ancienne. Les saisies de carte que la nouvelle lecture ne contient plus dans la période qu'elle couvre sont supprimées, l'application montre donc ce que la carte contient maintenant. Des lectures tous les 28 jours forment un historique continu.</p>"
+      "content": "<p>Une nouvelle lecture de la même carte complète et étend les données – d'une période plus récente ou plus ancienne. Les données téléchargées une fois ne sont jamais supprimées. Seule exception : les insertions et retraits de carte d'une lecture faite alors que la carte était encore dans le tachygraphe – une lecture ultérieure les corrige. Des lectures tous les 28 jours forment un historique continu.</p>"
     },
     "s7": {
       "title": "Consultation des données de la carte",
-      "content": "<p>Sur l'écran principal, le bouton <strong>Carte</strong> ouvre les données de la carte choisie (« Consultation : … ») ; l'enregistrement continue en arrière-plan. <strong>Retour au direct</strong> revient à l'enregistrement en cours. Le mode <strong>GPS + Carte</strong> combine la carte et le GPS : là où il y a des données de carte, la carte compte, le reste du temps le GPS. Les données de la carte n'écrasent pas les données GPS – ce sont des sources séparées.</p>"
+      "content": "<p>La consultation nécessite des saisies importées de la carte (Premium). Sur l'écran principal, le bouton <strong>Carte</strong> ouvre les données de la carte choisie (« Consultation : … ») ; l'enregistrement continue en arrière-plan. <strong>Retour au direct</strong> revient à l'enregistrement en cours. Le mode <strong>GPS + Carte</strong> combine la carte et le GPS : là où il y a des données de carte, la carte compte, le reste du temps le GPS. Les données de la carte n'écrasent pas les données GPS – ce sont des sources séparées.</p>"
     },
     "s8": {
       "title": "Analyse",
-      "content": "<p>Les données de la carte sont calculées par le même moteur que le GPS et le tachygraphe : conduite, travail, pauses, repos, semaines et infractions. La carte peut contenir des périodes inconnues « ? » – l'application les affiche comme repos avec ? ; un réglage décide s'il est compté.</p>"
+      "content": "<p>L'analyse des données de la carte nécessite leur import dans l'application (Premium). Les données de la carte sont calculées par le même moteur que le GPS et le tachygraphe : conduite, travail, pauses, repos, semaines et infractions. La carte peut contenir des périodes inconnues « ? » – l'application les affiche comme repos avec ? ; un réglage décide s'il est compté.</p>"
     },
     "s9": {
       "title": "Suppression des données du conducteur",

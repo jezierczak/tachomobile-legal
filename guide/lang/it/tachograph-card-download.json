@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Scaricamento della carta tramite il tachigrafo",
-      "content": "<ol><li>Tachigrafo → <strong>Scaricamento della carta</strong> → <strong>Avvia lettura</strong> (pulsante attivo con il collegamento).</li><li>Lo scaricamento dura circa 4 minuti. Nel frattempo non estrarre la carta e non spegnere il quadro.</li><li>Il file .ddd va nell'archivio delle letture (Tachigrafo → Archivio letture carta), con la data di scaricamento salvata sulla carta.</li></ol><p>Lo scaricamento si può scegliere anche alla fine del lavoro: <strong>Scarica prima i dati della carta</strong>.</p>"
+      "content": "<ol><li>Tachigrafo → <strong>Scaricamento della carta</strong> → <strong>Avvia lettura</strong> (pulsante attivo con il collegamento).</li><li>Lo scaricamento dura circa 4 minuti. Per tutto questo tempo il quadro deve essere acceso e la carta non deve essere estratta dal tachigrafo.</li><li>Il file .ddd va nell'archivio delle letture (Tachigrafo → Archivio letture carta), con la data di scaricamento salvata sulla carta.</li></ol><p>Lo scaricamento si può scegliere anche alla fine del lavoro: <strong>Scarica prima i dati della carta</strong>.</p>"
     },
     "s2": {
       "title": "Importazione nell'app",
-      "content": "<ul><li><strong>Premium:</strong> ogni scaricamento viene importato subito; le registrazioni della carta completano e confermano la registrazione del tachigrafo.</li><li><strong>Versione gratuita:</strong> il file resta nell'archivio. La prima sincronizzazione delle registrazioni per ogni veicolo (all'abbinamento) viene importata gratuitamente.</li></ul><p>La scadenza del prossimo scaricamento della carta (28 giorni) è sulla scheda del conducente: menu → Conducenti.</p>"
+      "content": "<ul><li><strong>Premium:</strong> ogni scaricamento viene importato subito; le registrazioni della carta completano e confermano la registrazione del tachigrafo.</li><li><strong>Basic:</strong> il file resta nell'archivio e le sue registrazioni non entrano nell'app. Eccezione: la prima sincronizzazione delle registrazioni per ogni veicolo (all'abbinamento) viene importata anche in Basic – solo in questo caso.</li></ul><p>La scadenza del prossimo scaricamento della carta (28 giorni) è sulla scheda del conducente: menu → Conducenti.</p>"
     },
     "s3": {
       "title": "Contrassegni delle registrazioni",

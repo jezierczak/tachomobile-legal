@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Auslassen",
-      "content": "<p>Wird der Assistent ohne Senden und ohne Bestätigung geschlossen, bleiben die Einträge unbestätigt. Sie müssen dann mit dem Fahrtenschreiber abgeglichen werden – ein Kartendownload zeigt, was der Fahrtenschreiber tatsächlich gespeichert hat.</p>"
+      "content": "<p>Wird der Assistent ohne Senden und ohne Bestätigen geschlossen, bleiben die Einträge unbestätigt. Dann sollten die Kartendaten heruntergeladen werden, um die vom Fahrtenschreiber tatsächlich aufgezeichneten Einträge zu lesen (Laden der Karteneinträge – Premium).</p>"
     }
   },
   "navigation": {

@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Tachograph mode and GPS mode",
-      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. The modes keep separate data:</p><ul><li><strong>Tachograph</strong> – activities from the tachograph over Bluetooth. GPS driving detection is off.</li><li><strong>GPS</strong> or <strong>GPS + Card</strong> – the phone detects the driving.</li><li><strong>No recording</strong> – card data browsing only.</li></ul><p>Switching to another mode during work leaves the work open in the previous mode – ending work before switching is recommended.</p>"
+      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. The modes keep separate data:</p><ul><li><strong>Tachograph</strong> – activities from the tachograph over Bluetooth. GPS driving detection is off.</li><li><strong>GPS</strong> or <strong>GPS + Card</strong> – the phone detects the driving.</li><li><strong>No recording</strong> – card data browsing only.</li></ul><p>If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</p>"
     },
     "s3": {
-      "title": "Free version and Premium",
+      "title": "Basic and Premium",
       "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, card download through the tachograph to the archive (.ddd), the first sync of the card entries for each vehicle.</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and import of every card download into the app.</li></ul>"
     },
     "s4": {

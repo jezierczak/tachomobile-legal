@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Tryb GPS - TachoMobile 2",
+    "heading": "Tryb GPS",
+    "intro": "W trybie GPS TachoMobile sam rejestruje czynności na podstawie GPS telefonu – w pojazdach ze starszym tachografem (np. w przewozach krajowych) albo gdy telefon nie ma być łączony z tachografem. Własny algorytm rozpoznaje jazdę i postoje i buduje wpisy jak tachograf; czas trwania tak zapisanych czynności jest orientacyjny."
+  },
+  "sections": {
+    "s1": {
+      "title": "Spis działu",
+      "content": "<ul><li><a href=\"../driving-detection/\">Rozpoznawanie jazdy (tryb GPS)</a> – jak telefon rozpoznaje jazdę, tryby i dokładność wykrywania, ustawienia i sposób zapisu czynności.</li><li><a href=\"../activity-entry/\">Rozpoczęcie i zakończenie pracy, zmiana czynności (tryb GPS)</a> – rozpoczęcie i zakończenie pracy, zmiana czynności i wpisy.</li></ul>"
+    },
+    "s2": {
+      "title": "Tryb GPS a tryb tachografu",
+      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Każdy tryb ma osobne dane:</p><ul><li><strong>Tylko GPS</strong> albo <strong>GPS + Karta</strong> – jazdę wykrywa telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – czynności z tachografu przez Bluetooth; wykrywanie jazdy przez GPS jest wyłączone.</li><li><strong>Bez rejestracji (tylko karta)</strong> – tylko przeglądanie danych karty.</li></ul><p>Jeśli w chwili przełączenia trwa praca, po przełączeniu nadal pozostaje otwarta, natomiast rejestracja w poprzednim trybie zostaje przerwana.</p>"
+    },
+    "s3": {
+      "title": "Basic i Premium",
+      "content": "<ul><li><strong>Basic:</strong> rozpoznawanie jazdy, rejestracja czynności, wpisy ręczne i poprawki, powiadomienia o naruszeniach, historia z 2 tygodni.</li><li><strong>Premium:</strong> ostrzeżenia z wyprzedzeniem, zmiana sposobu zapisu czynności, pełna historia, analiza dwutygodniowa i raporty PDF.</li></ul>"
+    },
+    "s4": {
+      "title": "Ważne",
+      "content": "<p>W trybie GPS czynności rozpoznaje telefon i może się pomylić (sygnał GPS, ograniczenia Androida). Zapis z telefonu nie zastępuje tachografu – wpisy trzeba sprawdzać; w razie rozbieżności rozstrzygają zapisy tachografu.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

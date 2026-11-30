@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Eintragszeile",
-      "content": "<p>Jede Zeile zeigt Datum, Beginn, Dauer, Tätigkeit oder Ereignis, ein Verstoßsymbol (falls zutreffend) und Markierungen.</p>"
+      "content": "<p>Jede Zeile zeigt Datum, Startzeit, Dauer, Tätigkeit oder Ereignis, das Verstoßsymbol (falls zutreffend), den Quellbuchstaben und – bei Fahrereinträgen – eine Statusmarkierung.</p>"
     },
     "s2": {
       "title": "Quelle des Eintrags",
-      "content": "<ul><li><strong>M</strong> – manueller Eintrag.</li><li><strong>A</strong> – automatisch aufgezeichnet (GPS-Erkennung).</li><li><strong>MA</strong> – automatisch, von Hand korrigiert.</li><li>Einträge von der Fahrerkarte und vom Fahrtenschreiber haben eine eigene Quellmarkierung und sind vor Bearbeitung geschützt: „Dieses Ereignis stammt von einer Fahrerkarte“ / „Eintrag vom Fahrtenschreiber“.</li></ul>"
+      "content": "<p>Der Buchstabe im Kreis zeigt, woher der Eintrag stammt. Das hängt von der Nutzungsart der App ab:</p><p><strong>GPS-Modus</strong></p><ul><li><strong>A</strong> – Eintrag automatisch von der Fahrterkennung (GPS) aufgezeichnet.</li><li><strong>MA</strong> – Eintrag automatisch aufgezeichnet und von Hand korrigiert.</li><li><strong>M</strong> – manueller Eintrag des Fahrers.</li></ul><p><strong>Fahrtenschreiber-Modus</strong></p><ul><li><strong>T</strong> – Aufzeichnung des Fahrtenschreibers, live per Bluetooth gelesen. Sie ist sicher und gegen Bearbeitung geschützt.</li><li><strong>M</strong> – Fahrereintrag: ein an den Fahrtenschreiber gesendeter Ferneintrag oder ein Eintrag, der einen am Fahrtenschreiber vorgenommenen Eintrag bestätigt. Er hat eine Statusmarkierung (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Fahrerkarte</strong></p><ul><li><strong>C</strong> – Eintrag von der Fahrerkarte (gelesen mit USB-Leser, über den Fahrtenschreiber oder aus einer .ddd-Datei). Er ist sicher und gegen Bearbeitung geschützt. Das Laden eines Kartendownloads (Premium) ersetzt damit die Einträge des Fahrtenschreibers und bestätigt die Fahrereinträge.</li></ul>"
     },
     "s3": {
-      "title": "Weitere Markierungen",
-      "content": "<ul><li><strong>W / D / P</strong> – der Eintrag gehört zu einer wöchentlichen Ruhezeit, einer täglichen Ruhezeit oder einer Pause.</li><li><strong>MB</strong> – Mehrfahrerbetrieb; <strong>INT</strong> – internationaler Verkehr.</li><li><strong>Lenken OUT</strong> – Lenken außerhalb des Geltungsbereichs, als andere Arbeit gezählt.</li><li>Statusmarkierungen von Fahrereinträgen: ⧗ wartend, ↑ gesendet, ✎ übernommen, ≈ geschätzt, ? unsicher, ! abgelehnt – Beschreibung unter <a href=\"../tachograph-card-download/\">Eintragsmarkierungen</a>.</li></ul>"
+      "title": "Statusmarkierungen und weitere Kennzeichen",
+      "content": "<p>Fahrereinträge haben vor dem Quellbuchstaben eine runde Statusmarkierung; T- und C-Einträge sind sicher und haben keine:</p><ul><li><strong>⧗</strong> wartend, <strong>↑</strong> gesendet, <strong>✎</strong> übertragen, <strong>≈</strong> geschätzt, <strong>?</strong> unsicher, <strong>!</strong> abgelehnt, das Ruhezeitsymbol mit <strong>?</strong> – ein unbekannter, als Ruhezeit gezählter Zeitraum. Beschreibung: <a href=\"../tachograph-card-download/\">Fahrtenschreiber-Modus – Kartendownload und Eintragsmarkierungen</a>.</li></ul><p>Weitere Kennzeichen:</p><ul><li><strong>MB</strong> – Fahren im Team; <strong>INT</strong> – internationaler Verkehr.</li><li><strong>Lenken OUT</strong> – Fahrt außerhalb des Anwendungsbereichs, als andere Arbeit gezählt.</li></ul>"
     },
     "s4": {
       "title": "Details und Eintragsmenü",
       "content": "<p>Tippen auf eine Zeile öffnet die Details (Tätigkeit, Zeit, Ort, Fahrzeug, alle Markierungen mit Erklärung). Das Menü ⋮ der Zeile: <strong>Hinzufügen</strong>, <strong>Bearbeiten</strong>, <strong>Löschen</strong> – je nach Art des Eintrags. Langes Drücken auf eine Zeile schaltet die Auswahl mehrerer Einträge zum Löschen ein.</p>"
     },
     "s5": {
-      "title": "Hinzufügen: Schaltfläche +",
-      "content": "<ul><li><strong>Einzelner Eintrag</strong> – eine Tätigkeit oder ein Ereignis.</li><li><strong>Sequenz-Assistent</strong> – eine Folge: Tätigkeit → nächste Tätigkeit…</li><li><strong>Neue Schicht (Zeitraum)</strong> – eine ganze Schicht aus den Dauern der Tätigkeiten.</li></ul><p>Details: <a href=\"../journal-adding-entries/\">Einträge hinzufügen</a>, <a href=\"../journal-editing-removing-entries/\">Bearbeiten und Löschen</a>.</p>"
+      "title": "Hinzufügen im GPS-Modus: die Schaltfläche +",
+      "content": "<ul><li><strong>Einzelner Eintrag</strong> – eine Tätigkeit oder ein Ereignis.</li><li><strong>Segment hinzufügen</strong> – eine Tätigkeit mit angegebener Dauer.</li><li><strong>Sequenz-Assistent</strong> – eine Abfolge: Tätigkeit → nächste Tätigkeit…</li><li><strong>Neue Schicht (Zeitraum)</strong> – eine ganze Schicht aus den Dauern der Tätigkeiten.</li></ul><p>Details: <a href=\"../journal-adding-entries/\">Tagebuch – Einträge hinzufügen</a>, <a href=\"../journal-editing-removing-entries/\">Journal – Einträge bearbeiten und entfernen</a>.</p>"
     },
     "s6": {
       "title": "Fahrtenschreiber-Modus",

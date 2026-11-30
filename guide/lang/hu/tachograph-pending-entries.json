@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Kihagyás",
-      "content": "<p>Ha a varázslót küldés és megerősítés nélkül zárja be, a bejegyzések megerősítetlenek maradnak. Ilyenkor össze kell vetni őket a menetíróval – a kártyaletöltés megmutatja, mit mentett el valójában a menetíró.</p>"
+      "content": "<p>Ha a varázslót küldés és megerősítés nélkül zárja be, a bejegyzések megerősítetlenek maradnak. Ilyenkor le kell tölteni a kártya adatait, hogy beolvassa a menetíró által ténylegesen rögzített bejegyzéseket (a kártyabejegyzések betöltése – Premium).</p>"
     }
   },
   "navigation": {

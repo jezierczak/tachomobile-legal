@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Wiersz wpisu",
-      "content": "<p>Każdy wiersz pokazuje datę, godzinę rozpoczęcia, czas trwania, czynność lub zdarzenie, ikonę naruszenia (gdy dotyczy) oraz oznaczenia.</p>"
+      "content": "<p>Każdy wiersz pokazuje datę, godzinę rozpoczęcia, czas trwania, czynność lub zdarzenie, ikonę naruszenia (gdy dotyczy), literę źródła wpisu i – przy wpisach kierowcy – znacznik stanu.</p>"
     },
     "s2": {
-      "title": "Źródło wpisu",
-      "content": "<ul><li><strong>M</strong> – wpis ręczny.</li><li><strong>A</strong> – zapisany automatycznie (wykrywanie GPS).</li><li><strong>MA</strong> – automatyczny, poprawiony ręcznie.</li><li>Wpisy z karty kierowcy i z tachografu mają własne oznaczenie źródła i są chronione przed edycją: „To zdarzenie pochodzi z karty kierowcy” / „Zapis tachografu”.</li></ul>"
+      "title": "Źródła wpisów",
+      "content": "<p>Litera w kółku mówi, skąd pochodzi wpis. Zależy to od sposobu korzystania z aplikacji:</p><p><strong>Tryb GPS</strong></p><ul><li><strong>A</strong> – wpis zapisany automatycznie przez rozpoznawanie jazdy (GPS).</li><li><strong>MA</strong> – wpis zapisany automatycznie i poprawiony ręcznie.</li><li><strong>M</strong> – wpis ręczny kierowcy.</li></ul><p><strong>Tryb tachografu</strong></p><ul><li><strong>T</strong> – zapis tachografu, odczytany na żywo przez Bluetooth. Jest pewny i chroniony przed edycją („Zapis tachografu”).</li><li><strong>M</strong> – wpis kierowcy: wpis zdalny wysłany do tachografu albo wpis potwierdzający wpis zrobiony na tachografie. Ma znacznik stanu (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Karta kierowcy</strong></p><ul><li><strong>C</strong> – wpis z karty kierowcy (odczyt czytnikiem USB, przez tachograf albo z pliku .ddd). Jest pewny i chroniony przed edycją („To zdarzenie pochodzi z karty kierowcy”). Wczytanie odczytu karty (Premium) zastępuje nim wpisy z tachografu i potwierdza wpisy kierowcy.</li></ul>"
     },
     "s3": {
-      "title": "Pozostałe oznaczenia",
-      "content": "<ul><li><strong>T / D / P</strong> – wpis należy do odpoczynku tygodniowego, dobowego albo przerwy.</li><li><strong>ZAŁ</strong> – jazda w załodze; <strong>INT</strong> – transport międzynarodowy.</li><li><strong>Jazda OUT</strong> – jazda poza zakresem, liczona jako inna praca.</li><li>Znaczniki stanu wpisów kierowcy: ⧗ oczekuje, ↑ wysłany, ✎ przepisany, ≈ szacowany, ? niepewny, ! odrzucony – opis w <a href=\"../tachograph-card-download/\">Oznaczenia wpisów</a>.</li></ul>"
+      "title": "Znaczniki stanu i pozostałe oznaczenia",
+      "content": "<p>Wpisy kierowcy mają przed literą źródła jeden okrągły znacznik stanu; wpisy T i C są pewne i nie mają znacznika:</p><ul><li><strong>⧗</strong> oczekuje, <strong>↑</strong> wysłany, <strong>✎</strong> przepisany, <strong>≈</strong> szacowany, <strong>?</strong> niepewny, <strong>!</strong> odrzucony, ikona odpoczynku z <strong>?</strong> – okres nieznany liczony jako odpoczynek. Opis: <a href=\"../tachograph-card-download/\">Oznaczenia wpisów</a>.</li></ul><p>Pozostałe oznaczenia:</p><ul><li><strong>ZAŁ</strong> – jazda w załodze; <strong>INT</strong> – transport międzynarodowy.</li><li><strong>Jazda OUT</strong> – jazda poza zakresem, liczona jako inna praca.</li></ul>"
     },
     "s4": {
       "title": "Szczegóły i menu wpisu",
-      "content": "<p>Stuknięcie wiersza otwiera szczegóły (czynność, czas, miejsce, pojazd, wszystkie oznaczenia z wyjaśnieniem). Menu ⋮ wiersza: <strong>Dodaj</strong>, <strong>Edytuj</strong>, <strong>Usuń</strong> – zależnie od rodzaju wpisu. Przytrzymanie wiersza włącza zaznaczanie kilku wpisów do usunięcia.</p>"
+      "content": "<p>Naciśnięcie wiersza otwiera szczegóły (czynność, czas, miejsce, pojazd, wszystkie oznaczenia z wyjaśnieniem). Menu ⋮ wiersza: <strong>Dodaj</strong>, <strong>Edytuj</strong>, <strong>Usuń</strong> – zależnie od rodzaju wpisu. Przytrzymanie wiersza włącza zaznaczanie kilku wpisów do usunięcia.</p>"
     },
     "s5": {
-      "title": "Dodawanie: przycisk +",
-      "content": "<ul><li><strong>Pojedynczy wpis</strong> – jedna czynność lub zdarzenie.</li><li><strong>Wpis manualny (krok po kroku)</strong> – sekwencja: czynność → następna czynność…</li><li><strong>Nowa zmiana (Zakres)</strong> – cała zmiana z czasów trwania czynności.</li></ul><p>Szczegóły: <a href=\"../journal-adding-entries/\">Dodawanie wpisów</a>, <a href=\"../journal-editing-removing-entries/\">Edytowanie i usuwanie</a>.</p>"
+      "title": "Dodawanie w trybie GPS: przycisk +",
+      "content": "<ul><li><strong>Pojedynczy wpis</strong> – jedna czynność lub zdarzenie.</li><li><strong>Dodaj segment (z czasem trwania)</strong> – czynność o podanym czasie trwania.</li><li><strong>Wpis manualny (krok po kroku)</strong> – sekwencja: czynność → następna czynność…</li><li><strong>Nowa zmiana (Zakres)</strong> – cała zmiana z czasów trwania czynności.</li></ul><p>Szczegóły: <a href=\"../journal-adding-entries/\">Dodawanie wpisów</a>, <a href=\"../journal-editing-removing-entries/\">Edytowanie i usuwanie</a>.</p>"
     },
     "s6": {
       "title": "Tryb tachografu",

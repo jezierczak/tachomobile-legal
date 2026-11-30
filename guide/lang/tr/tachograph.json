@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Takograf modu ve GPS modu",
-      "content": "<p>Mod, ana ekranda <strong>Mod</strong> düğmesiyle seçilir. Modların verileri ayrıdır:</p><ul><li><strong>Takograf</strong> – Bluetooth ile takograftan gelen faaliyetler. GPS ile sürüş algılama kapalıdır.</li><li><strong>GPS</strong> veya <strong>GPS + Kart</strong> – sürüşü telefon algılar.</li><li><strong>Kayıt yok</strong> – yalnızca kart verilerini görüntüleme.</li></ul><p>Çalışma sırasında başka bir moda geçmek, işi önceki modda açık bırakır – geçişten önce işi bitirmeniz önerilir.</p>"
+      "content": "<p>Mod, ana ekranda <strong>Mod</strong> düğmesiyle seçilir. Modların verileri ayrıdır:</p><ul><li><strong>Takograf</strong> – Bluetooth ile takograftan gelen faaliyetler. GPS ile sürüş algılama kapalıdır.</li><li><strong>GPS</strong> veya <strong>GPS + Kart</strong> – sürüşü telefon algılar.</li><li><strong>Kayıt yok</strong> – yalnızca kart verilerini görüntüleme.</li></ul><p>Geçiş anında iş devam ediyorsa, geçişten sonra açık kalır; ancak önceki moddaki kayıt durur.</p>"
     },
     "s3": {
-      "title": "Ücretsiz sürüm ve Premium",
+      "title": "Basic ve Premium",
       "content": "<ul><li><strong>Ücretsiz:</strong> eşleştirme, takograftan faaliyet kaydı, takografta yapılan kayıtların onaylanması, bekleyen kayıtlar ⧗, takograf üzerinden kartın arşive indirilmesi (.ddd), her araç için kart kayıtlarının ilk senkronizasyonu.</li><li><strong>Premium:</strong> uzaktan kayıtlar – uygulamadan takografa gönderilir – ve her kart indirmenin uygulamaya aktarılması.</li></ul>"
     },
     "s4": {

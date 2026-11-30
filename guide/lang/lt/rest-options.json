@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Kai lapas atsidaro",
-      "text": "Lapas pasiekiamas tik tada, kai esate ne darbo metu. Esant tokiai situacijai, palietus esamą poilsio veiklą neatsidaro įprastas langas Pridėti veiklą. Vietoj to atidaromas poilsio tikslų lapas."
+      "text": "Lapas pasiekiamas ne darbe, poilsio metu. Jis atidaromas mygtuku <strong>Poilsio tikslai</strong> po dabartine veikla pagrindiniame ekrane. Paspaudus pačią veiklą atsidaro įrašų langas, o ne poilsio tikslų lapas."
     },
     "contents": {
       "title": "Ką rodo lapas",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Įvedimai rankiniu būdu ne darbo metu",
-      "text": "Rankiniai įrašai ne darbo metu tvarkomi žurnale. Atidarykite „Shift“ užbaigtą įrašą žurnale, tada atidarykite „Daugiau“ to įrašo parinkčių ir pridėkite ten naują pamainą arba seką. Šis procesas priklauso straipsniui „Veiklos įrašas“."
+      "text": "Įrašai ne darbe – pvz., laukiantis įrašas ⧗ tachografo režimu arba veiklos pridėjimas GPS režimu – atliekami paspaudus dabartinę veiklą pagrindiniame ekrane; tada atsidaro įrašų langas. Ankstesnius įrašus galima pridėti, taisyti ir šalinti Žurnale."
     }
   },
   "related": {

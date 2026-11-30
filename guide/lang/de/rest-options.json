@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Wenn das Blatt geöffnet wird",
-      "text": "Das Blatt ist nur verfügbar, wenn Sie außer Dienst sind. In dieser Situation wird durch Tippen auf die aktuelle Ruheaktivität nicht das normale Fenster „Aktivität hinzufügen“ geöffnet. Stattdessen wird das Blatt Ruhezeit-Ziele geöffnet."
+      "text": "Das Blatt ist außerhalb der Arbeit während der Ruhezeit verfügbar. Es wird mit der Schaltfläche <strong>Ruhezeit-Ziele</strong> unter der aktuellen Tätigkeit auf dem Hauptbildschirm geöffnet. Drücken auf die Tätigkeit selbst öffnet das Eintragsfenster, nicht das Blatt der Ruhezeit-Ziele."
     },
     "contents": {
       "title": "Was das Blatt zeigt",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Manuelle Eingaben außerhalb der Arbeitszeit",
-      "text": "Manuelle Einträge außerhalb der Arbeitszeit werden im Journal verarbeitet. Öffnen Sie den Eintrag „Schicht beendet“ im Journal, öffnen Sie dann „Weitere Optionen“ für diesen Eintrag und fügen Sie dort eine neue Schicht oder Sequenz hinzu. Dieser Prozess gehört zum Artikel Aktivitätseintrag."
+      "text": "Einträge außerhalb der Arbeit – z. B. ein wartender Eintrag ⧗ im Fahrtenschreiber-Modus oder das Hinzufügen einer Tätigkeit im GPS-Modus – werden durch Drücken auf die aktuelle Tätigkeit auf dem Hauptbildschirm vorgenommen; dann öffnet sich das Eintragsfenster. Frühere Einträge lassen sich im Protokoll hinzufügen, korrigieren und löschen."
     }
   },
   "related": {

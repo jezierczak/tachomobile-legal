@@ -26,19 +26,15 @@
     },
     "s5": {
       "title": "Přesnost detekce",
-      "content": "<ul><li><strong>Vysoká přesnost</strong> – nejrychlejší reakce, vyšší spotřeba baterie.</li><li><strong>Vyvážený</strong> – doporučený: rychlá reakce, malá spotřeba baterie.</li><li><strong>Spořič baterie</strong> – nejmenší spotřeba baterie, pomalejší reakce.</li><li><strong>Vlastní</strong> (Premium) – vlastní počet vzorků, interval, rychlosti a režim sledování při zastávce.</li></ul>"
-    },
-    "s6": {
-      "title": "Vlastní nastavení",
-      "content": "<p><strong>Citlivost (Vzorky)</strong> a <strong>interval vzorkování</strong> – výchozí 3 vzorky každé 4 s; z jejich průměru se počítá rychlost. <strong>Rychlosti</strong> závisí na tom, jak jistě je telefon ve vozidle: Určitě ve vozidle, Ve vozidle, Pravděpodobně venku, Mimo vozidlo. Jsou to parametry algoritmu, ne jednoduché pravidlo „nad X km/h = jízda“. <strong>Režim sledování při pozastavení</strong>: Reálný čas (4 s), Dávkování (16 s), Eko (60 s).</p>"
+      "content": "<ul><li><strong>Vysoká přesnost</strong> – nejrychlejší reakce, vyšší spotřeba baterie.</li><li><strong>Vyvážený</strong> – doporučený: rychlá reakce, malá spotřeba baterie.</li><li><strong>Spořič baterie</strong> – nejmenší spotřeba baterie, pomalejší reakce.</li></ul>"
     },
     "s7": {
       "title": "Další nastavení (Nastavení → Automatická detekce)",
-      "content": "<ul><li><strong>Logika přepínání</strong> – jak dlouho čekat po zastavení před změnou činnosti: hned, 10 s, 30 s, 1, 2 nebo 5 min. Rozjezd v této době zastávku zruší.</li><li><strong>Výchozí aktivita po zastavení</strong> – např. odpočinek nebo práce.</li><li><strong>Odpočinek po vypnutí zapalování</strong> – GPS: odpočinek po ztrátě napájení nabíječky při zastávce (jen v práci); tachograf: odpočinek po vypnutí zapalování při stání.</li><li><strong>Automatické zastavení po ztrátě GPS</strong> – přepnutí na práci, když signál GPS zmizí na nastavenou dobu.</li><li><strong>Záznam činností</strong> – na sekundu, nebo jako tachograf (pravidlo jedné minuty od 10.2011 nebo před 10.2011).</li></ul>"
+      "content": "<ul><li><strong>Aktivita po zastavení</strong> – činnost zaznamenaná po zastavení vozidla: odpočinek nebo práce.</li><li><strong>Přepnout na odpočinek při ztrátě napájení</strong> – nastavení společné pro oba režimy. V režimu tachografu se po vypnutí zapalování na místě zaznamená odpočinek. V režimu GPS se odpočinek zaznamená po odpojení napájení nabíječky na místě (jen během práce).</li><li><strong>Automatické zastavení po ztrátě GPS</strong> – když signál GPS zmizí na nastavenou dobu (<strong>Časový limit ztráty GPS</strong>), jízda skončí a zaznamená se práce.</li><li><strong>Záznam činností</strong> (režim GPS; změna – Premium) – jak se rozpoznané činnosti zaznamenávají:<ul><li><strong>Tachograf od 10/2011 (pravidlo jedné minuty)</strong> – výchozí a doporučené nastavení. Každá minuta se zaznamená tak jako v digitálních tachografech od října 2011: minuta dostane činnost, která v ní trvala nejdéle, a minuta mezi dvěma minutami jízdy se počítá jako jízda. Záznam telefonu je pak nejblíže záznamu tachografu.</li><li><strong>Tachograf před 10/2011</strong> – pravidlo starších tachografů: každá minuta, ve které vozidlo aspoň chvíli jelo, se počítá jako jízda.</li><li><strong>Přesně na sekundy (okamžitě)</strong> – každá změna činnosti se zaznamená s přesným časem, bez zaokrouhlení na minuty. Výsledek se může lišit od záznamu tachografu.</li></ul></li></ul><p>V režimu tachografu se záznam vždy řídí pravidlem jedné minuty od 10/2011 – stejně jako jej zaznamenává sám tachograf.</p>"
     },
     "s8": {
       "title": "Nezaměňovat",
-      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / GPS + karta / Bez záznamu) – tlačítko Režim.</li><li><strong>Režim detekce</strong> (AUTO / MANUAL / OFF) – jen v režimu GPS.</li><li><strong>Přesnost detekce</strong> (Vysoká / Vyvážený / Spořič baterie / Vlastní) – způsob používání GPS.</li><li><strong>Stav detekce</strong> (ve vozidle, mimo vozidlo…) – co aplikace právě ví.</li></ul>"
+      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / GPS + karta / Bez záznamu) – tlačítko Režim.</li><li><strong>Režim detekce</strong> (AUTO / MANUAL / OFF) – jen v režimu GPS.</li><li><strong>Přesnost detekce</strong> (Vysoká / Vyvážený / Spořič baterie) – způsob používání GPS.</li><li><strong>Stav detekce</strong> (ve vozidle, mimo vozidlo…) – co aplikace právě ví.</li></ul>"
     }
   },
   "navigation": {

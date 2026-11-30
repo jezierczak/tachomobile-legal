@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Leitores suportados (USB-C OTG)",
-      "content": "<p>Os mais testados:</p><ul><li>Alcor Micro AU9540 (e leitores que se identificam como AU9540, p. ex. Zoweetek),</li><li>Rocketek e leitores semelhantes desta família,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>A compatibilidade USB OTG também depende do telemóvel. Se a leitura falhar, a app indica um endereço de suporte – convém indicar o modelo do leitor.</p>"
+      "content": "<p>A app funciona com leitores de cartões USB que seguem a norma <strong>CCID</strong> – a maioria dos leitores de cartões inteligentes. O leitor liga-se ao telefone por USB-C ou por um adaptador OTG. Os leitores Bluetooth não são suportados.</p><p><strong>Recomendados – a leitura mais rápida e fiável (cerca de 15–20 s):</strong></p><ul><li>leitores com chip Alcor Micro (p. ex. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Funcionam – a leitura demora normalmente 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – a leitura pode ser lenta e às vezes interrompe-se; nesse caso, é preciso repeti-la.</li></ul><p><strong>Sem garantia:</strong> leitores multifunções (p. ex. com chip Realtek, mostrados como «USB2.0-CRW») e outros modelos não testados.</p><p>A compatibilidade USB OTG também depende do telefone. Se a leitura falhar, a app indica um endereço de apoio – convém indicar o modelo do leitor.</p>"
     },
     "s3": {
       "title": "Marca de descarga no cartão",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Arquivo de leituras e importação",
-      "content": "<p>Cada leitura é guardada no <strong>Arquivo de leituras de cartão</strong> (ficheiro .ddd para guardar ou exportar, também em ZIP).</p><ul><li><strong>Premium:</strong> os registos da leitura entram de imediato na app.</li><li><strong>Versão gratuita:</strong> o ficheiro fica no arquivo; a importação dos registos requer Premium. Exceção: a primeira sincronização dos registos no emparelhamento com o tacógrafo – uma vez por veículo.</li></ul><p>Um ficheiro do arquivo pode ser importado novamente (Importar novamente). O mesmo ficheiro não entra duas vezes no arquivo.</p>"
+      "content": "<p>Cada leitura é guardada no <strong>Arquivo de leituras de cartão</strong> como um ficheiro .ddd completo, assinado digitalmente, no formato exigido por lei – para guardar ou exportar, também em ZIP. A leitura e o arquivo funcionam em todas as versões da app.</p><ul><li><strong>Premium:</strong> os registos da leitura são importados de imediato para a app – podem ser vistos e analisados.</li><li><strong>Versão Basic:</strong> o ficheiro fica no arquivo e os seus registos não entram na app – os dados do cartão não podem ser vistos nem analisados nela. Exceção: a primeira sincronização dos registos no emparelhamento com o tacógrafo – uma vez por veículo.</li></ul><p>Um ficheiro do arquivo pode ser importado novamente (<strong>Importar novamente</strong>, Premium). O mesmo ficheiro não entra duas vezes no arquivo.</p>"
     },
     "s5": {
       "title": "Condutores",
-      "content": "<p>A leitura de um cartão adiciona o condutor sozinha (número do cartão, nome). Menu ⋮ → <strong>Condutores</strong> mostra a lista e, ao tocar, a ficha do condutor:</p><ul><li>cartão (validade, número), prazos (descarga do cartão a cada 28 dias),</li><li>dados na app por fonte (cartão, tacógrafo, GPS, manual) – <strong>Ver</strong>, <strong>Análise</strong>,</li><li>as leituras .ddd deste cartão, eventos e controlos guardados no cartão,</li><li>«Definir como condutor GPS» – os registos GPS pertencem a este condutor.</li></ul>"
+      "content": "<p>O condutor é adicionado automaticamente durante a leitura do cartão (número do cartão, nome); se já existir, os seus dados são atualizados. Menu ⋮ → <strong>Condutores</strong> mostra a lista e, ao tocar, a ficha do condutor:</p><ul><li>cartão (validade, número), prazos (descarga do cartão a cada 28 dias),</li><li>dados na app por fonte (cartão, tacógrafo, GPS, manual) – <strong>Ver</strong>, <strong>Análise</strong>,</li><li>as leituras .ddd deste cartão, eventos e controlos guardados no cartão,</li><li>«Definir como condutor GPS» – os registos GPS pertencem a este condutor.</li></ul>"
     },
     "s6": {
       "title": "Leituras seguintes",
-      "content": "<p>Uma nova leitura do mesmo cartão completa e alarga os dados – com um período mais recente ou mais antigo. Os registos do cartão que a nova leitura já não contém no tempo que abrange são eliminados, por isso a app mostra o que o cartão tem agora. Leituras a cada 28 dias formam um histórico contínuo.</p>"
+      "content": "<p>Uma nova leitura do mesmo cartão completa e alarga os dados – com um período mais recente ou mais antigo. Os dados descarregados uma vez nunca são eliminados. A única exceção são as inserções e remoções do cartão de uma leitura feita com o cartão ainda no tacógrafo – uma leitura posterior corrige-as. Leituras a cada 28 dias formam um histórico contínuo.</p>"
     },
     "s7": {
       "title": "Consulta dos dados do cartão",
-      "content": "<p>No ecrã principal, o botão <strong>Cartão</strong> abre os dados do cartão escolhido («A ver: …»); o registo continua em segundo plano. <strong>Voltar ao direto</strong> volta ao registo atual. O modo <strong>GPS + Cartão</strong> junta o cartão ao GPS: onde há dados do cartão conta o cartão, no resto do tempo o GPS. Os dados do cartão não substituem os dados GPS – são fontes separadas.</p>"
+      "content": "<p>A consulta precisa de registos importados do cartão (Premium). No ecrã principal, o botão <strong>Cartão</strong> abre os dados do cartão escolhido («A ver: …»); o registo continua em segundo plano. <strong>Voltar ao direto</strong> volta ao registo atual. O modo <strong>GPS + Cartão</strong> junta o cartão ao GPS: onde há dados do cartão conta o cartão, no resto do tempo o GPS. Os dados do cartão não substituem os dados GPS – são fontes separadas.</p>"
     },
     "s8": {
       "title": "Análise",
-      "content": "<p>Os dados do cartão são calculados pelo mesmo motor que o GPS e o tacógrafo: condução, trabalho, pausas, repousos, semanas e infrações. No cartão pode haver períodos desconhecidos «?» – a app mostra-os como repouso com ?; uma definição decide se é contado.</p>"
+      "content": "<p>A análise dos dados do cartão requer a sua importação para a app (Premium). Os dados do cartão são calculados pelo mesmo motor que o GPS e o tacógrafo: condução, trabalho, pausas, repousos, semanas e infrações. No cartão pode haver períodos desconhecidos «?» – a app mostra-os como repouso com ?; uma definição decide se é contado.</p>"
     },
     "s9": {
       "title": "Eliminar dados do condutor",

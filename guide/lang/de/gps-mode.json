@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "GPS-Modus - TachoMobile 2",
+    "heading": "GPS-Modus",
+    "intro": "Im GPS-Modus zeichnet TachoMobile die Tätigkeiten selbst anhand des GPS des Telefons auf – in Fahrzeugen mit älterem Fahrtenschreiber (z. B. im nationalen Verkehr) oder wenn das Telefon nicht mit dem Fahrtenschreiber verbunden werden soll. Ein eigener Algorithmus erkennt Fahrten und Halte und erstellt Einträge wie ein Fahrtenschreiber; die Dauer der so aufgezeichneten Tätigkeiten ist ein Näherungswert."
+  },
+  "sections": {
+    "s1": {
+      "title": "Inhalt des Bereichs",
+      "content": "<ul><li><a href=\"../driving-detection/\">Fahrterkennung (GPS-Modus)</a> – wie das Telefon Fahrten erkennt, Erkennungsmodi und Genauigkeit, Einstellungen und Art der Aufzeichnung.</li><li><a href=\"../activity-entry/\">Arbeitsbeginn und -ende, Tätigkeitswechsel (GPS-Modus)</a> – Arbeitsbeginn und -ende, Tätigkeitswechsel und Einträge.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS-Modus und Fahrtenschreiber-Modus",
+      "content": "<p>Der Modus wird auf dem Hauptbildschirm mit der Schaltfläche <strong>Modus</strong> gewählt. Jeder Modus hat eigene Daten:</p><ul><li><strong>Nur GPS</strong> oder <strong>GPS + Karte</strong> – die Fahrt erkennt das Telefon.</li><li><strong>Fahrtenschreiber (Bluetooth)</strong> – Tätigkeiten vom Fahrtenschreiber per Bluetooth; die GPS-Fahrterkennung ist aus.</li><li><strong>Keine Aufzeichnung (nur Karte)</strong> – nur Ansehen der Kartendaten.</li></ul><p>Läuft beim Wechsel gerade die Arbeit, bleibt sie nach dem Wechsel offen, die Aufzeichnung im vorherigen Modus wird jedoch beendet.</p>"
+    },
+    "s3": {
+      "title": "Basic und Premium",
+      "content": "<ul><li><strong>Basic:</strong> Fahrterkennung, Aufzeichnung der Tätigkeiten, manuelle Einträge und Korrekturen, Benachrichtigungen über Verstöße, Verlauf von 2 Wochen.</li><li><strong>Premium:</strong> Vorwarnungen, Änderung der Aufzeichnungsart, vollständiger Verlauf, Doppelwochenanalyse und PDF-Berichte.</li></ul>"
+    },
+    "s4": {
+      "title": "Wichtig",
+      "content": "<p>Im GPS-Modus erkennt das Telefon die Tätigkeiten und kann sich irren (GPS-Signal, Android-Einschränkungen). Die Aufzeichnung des Telefons ersetzt den Fahrtenschreiber nicht – die Einträge müssen geprüft werden; bei Abweichungen gelten die Aufzeichnungen des Fahrtenschreibers.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

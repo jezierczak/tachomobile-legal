@@ -5,36 +5,36 @@
   "page": {
     "title": "Primi passi - TachoMobile 2",
     "heading": "Primi passi",
-    "intro": "Al primo avvio la guida chiede cosa registra le attività e chi guida, e chiede solo i permessi necessari per la via scelta."
+    "intro": "TachoMobile 2 si usa in tre modi, a seconda del veicolo e di ciò che si vuole fare. Al primo avvio la guida chiede la scelta e solo i permessi necessari al modo scelto."
   },
   "sections": {
     "s1": {
-      "title": "1. Cosa registra?",
-      "content": "<p>Si può scegliere tra due modalità di registrazione o la sola analisi della carta:</p><ul><li><strong>GPS</strong> – il telefono rileva da solo la guida. Qualsiasi veicolo, senza hardware aggiuntivo.</li><li><strong>Tachigrafo (Bluetooth)</strong> – attività direttamente dal tachigrafo, registrazioni remote e scaricamento della carta. Tachigrafo intelligente con Bluetooth, provato sul VDO DTCO 4.1.</li><li><strong>Solo carta conducente</strong> – analisi dei dati letti dalla carta o da un file .ddd, senza registrazione.</li></ul><p>La modalità si può cambiare in qualsiasi momento con il pulsante <strong>Modalità</strong> nella schermata principale.</p>"
+      "title": "1. Modi di usare l'app",
+      "content": "<ul><li><strong>Tachigrafo (Bluetooth) – in diretta dal tachigrafo.</strong> Quando il veicolo ha un tachigrafo intelligente di 2ª generazione con Bluetooth (provato sul VDO DTCO 4.1). Attività e loro durata direttamente dal tachigrafo, registrazioni remote, analisi di queste registrazioni e scaricamento della carta, che conferma le registrazioni.</li><li><strong>GPS – in diretta dal telefono.</strong> Quando il veicolo ha un tachigrafo più vecchio (ad es. nel trasporto nazionale) o quando non si vuole collegare il telefono al tachigrafo. Il telefono riconosce da solo guida e soste, crea le registrazioni come un tachigrafo e conta gli stessi limiti. La durata delle attività registrate in questo modo è indicativa.</li><li><strong>Solo carta conducente – consultazione e analisi.</strong> Quando si vuole controllare ciò che è già sulla carta, senza registrazione in diretta. Prima occorre scaricare i dati della carta.</li></ul><p>Il modo di usare l'app si può cambiare in qualsiasi momento con il pulsante <strong>Modalità</strong> in alto nella schermata principale.</p>"
     },
     "s2": {
-      "title": "2. Chi guida?",
-      "content": "<p>Le registrazioni GPS appartengono al conducente scelto (nome, numero della carta facoltativo). Il conducente si può aggiungere più tardi o con la prima lettura della carta: allora si aggiunge da solo. In modalità tachigrafo il conducente lo fornisce la carta nel tachigrafo.</p>"
+      "title": "2. Tachigrafo (Bluetooth) – primi passi",
+      "content": "<ol><li><strong>Permessi:</strong> Bluetooth (collegamento al tachigrafo), notifiche, posizione durante l'uso dell'app (suggerisce il luogo di una registrazione).</li><li><strong>Abbinamento:</strong> veicolo fermo, quadro acceso, carta nel tachigrafo. Vedi <a href=\"../tachograph-pairing/\">Modalità tachigrafo – abbinamento</a>.</li><li><strong>Ogni giorno:</strong> dopo l'inserimento della carta l'app si collega da sola e chiede le registrazioni manuali per il tempo senza carta. Vedi <a href=\"../tachograph-daily/\">Modalità tachigrafo – lavoro quotidiano</a>.</li></ol><p>Il conducente viene riconosciuto dai dati della carta inserita nel tachigrafo – non serve sceglierlo.</p>"
     },
     "s3": {
-      "title": "3. Permessi",
-      "content": "<p>La guida chiede solo ciò che serve alla modalità scelta e spiega ogni permesso. In modalità GPS il più importante è la <strong>posizione sempre</strong>: nella pagina di sistema scegliere «Consenti sempre», altrimenti la guida non viene registrata quando l'app è in background. Dettagli: <a href=\"../permissions/\">Permessi e stato dell'app</a>.</p>"
+      "title": "3. GPS – primi passi",
+      "content": "<ol><li><strong>Dati del conducente:</strong> Le registrazioni GPS appartengono al conducente scelto (nome, numero di carta facoltativo). Il conducente si può aggiungere dopo o con la prima lettura della carta – allora i suoi dati vengono presi dalla carta.</li><li><strong>Permessi:</strong> il più importante è la <strong>posizione sempre</strong> – nella pagina di sistema scegliere «Consenti sempre», altrimenti la guida non viene registrata quando l'app è in background. Inoltre attività fisica (risparmia batteria) e notifiche. Dettagli: <a href=\"../permissions/\">Permessi e stato dell'app</a>.</li><li><strong>Lavoro:</strong> inizia con il pulsante <strong>INSERISCI CARTA</strong> nella schermata principale e finisce con <strong>ESPELLI CARTA</strong>. Guida e soste si registrano da sole. Fuori dal periodo di lavoro il rilevamento della guida è spento – si spegne all'estrazione della carta e si riaccende al suo inserimento. Vedi <a href=\"../activity-entry/\">Inizio e fine lavoro, cambio di attività (modalità GPS)</a> e <a href=\"../driving-detection/\">Rilevamento della guida (modalità GPS)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Fatto – e poi",
-      "content": "<ul><li><strong>GPS:</strong> il rilevamento della guida è attivo. Il lavoro inizia con il pulsante <strong>INSERISCI CARTA</strong> nella schermata principale e finisce con <strong>ESPELLI CARTA</strong>. Guida e soste si registrano da sole.</li><li><strong>Tachigrafo:</strong> il passo successivo è l'abbinamento – veicolo fermo, quadro acceso. Vedi <a href=\"../tachograph-pairing/\">Modalità tachigrafo – abbinamento</a>.</li><li><strong>Solo carta:</strong> lettura della carta con un lettore USB o importazione di un file .ddd. Vedi <a href=\"../import-ddd/\">Carta conducente: lettura e importazione</a>.</li></ul>"
+      "title": "4. Solo carta conducente – primi passi",
+      "content": "<ol><li><strong>Scaricare i dati della carta</strong> in uno di questi modi: lettura con un lettore USB (OTG) collegato al telefono, scaricamento da un tachigrafo di 2ª generazione via Bluetooth o caricamento di un file .ddd già pronto (Backup e sincronizzazione).</li><li><strong>Il file .ddd:</strong> la lettura della carta crea un file .ddd – una lettura completa, firmata digitalmente, nel formato richiesto dalla normativa. La lettura della carta e il salvataggio del file nell'archivio funzionano in ogni versione dell'app, anche in Basic.</li><li><strong>Il conducente</strong> viene riconosciuto dai dati della carta – non serve aggiungerlo.</li><li><strong>Consultazione e analisi – solo Premium.</strong> Premium importa i dati del file .ddd nell'app: le registrazioni della carta vanno sulla linea temporale, nell'Analisi e nei report. In Basic l'importazione dei dati nell'app non è possibile, quindi i dati della carta non si possono consultare né analizzare.</li></ol><p>Vedi <a href=\"../import-ddd/\">Carta conducente: lettura e importazione (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Consiglio",
-      "content": "<p>Telefono collegato al caricatore in cabina: GPS e Bluetooth funzionano tutto il giorno e l'app riconosce meglio il veicolo e lo spegnimento del quadro.</p>"
+      "content": "<p>GPS e Bluetooth funzionano per tutta la giornata di lavoro, il che aumenta il consumo della batteria – si consiglia di collegare il telefono a un caricatore in cabina. Il caricatore aiuta anche l'app a riconoscere lo spegnimento del quadro, così reagisce alla fine della guida in modo più rapido e preciso.</p>"
     },
     "s6": {
       "title": "Ogni giorno",
-      "content": "<ul><li>Inizio e fine lavoro – con il pulsante nella schermata principale (in modalità tachigrafo l'app chiede da sola dopo il collegamento).</li><li>Registrazioni da correggere – toccare l'attività corrente o aprire il Registro.</li><li>Limiti, pause e riposi – calcolati in tempo reale nella schermata principale; dettagli nelle schermate Conformità e Analisi.</li></ul>"
+      "content": "<ul><li>Limiti, pause e riposi – calcolati in tempo reale nella schermata principale; dettagli nelle schermate Conformità e Analisi.</li><li>Modifica e correzione delle registrazioni – l'attività corrente si può cambiare nella schermata principale; le registrazioni precedenti si possono aggiungere, correggere o eliminare nel Registro.</li></ul>"
     },
     "s7": {
-      "title": "Versione gratuita e Premium",
-      "content": "<p>La versione gratuita usa lo stesso motore di calcolo di Premium: rilevamento della guida, modalità tachigrafo e contatori di base funzionano allo stesso modo. Premium (e la prova) aggiunge tra l'altro le registrazioni remote al tachigrafo, l'importazione degli scaricamenti della carta, lo storico e le analisi completi, i report e gli avvisi sui limiti in avvicinamento.</p>"
+      "title": "Basic e Premium",
+      "content": "<p>Basic è gratuito e usa lo stesso motore di calcolo di Premium: la registrazione via GPS e manuale, il collegamento al tachigrafo con conferma delle registrazioni all'inserimento della carta, la lettura della carta nell'archivio e le notifiche delle infrazioni funzionano allo stesso modo. Premium aggiunge le registrazioni remote nel tachigrafo, il caricamento delle registrazioni .ddd nell'analisi, gli avvisi anticipati, l'analisi bisettimanale, la cronologia completa (Basic: 2 settimane) e i report PDF. Premium si può provare gratis per 7 giorni. Confronto completo: <a href=\"/it/\">pagina principale</a>.</p>"
     },
     "s8": {
       "title": "Informazione importante",

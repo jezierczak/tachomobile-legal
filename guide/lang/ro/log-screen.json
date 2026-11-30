@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Rândul unei înregistrări",
-      "content": "<p>Fiecare rând arată data, ora de început, durata, activitatea sau evenimentul, o pictogramă de încălcare (dacă e cazul) și marcaje.</p>"
+      "content": "<p>Fiecare rând arată data, ora de început, durata, activitatea sau evenimentul, pictograma de încălcare (dacă este cazul), litera sursei și – la înregistrările conducătorului – un marcaj de stare.</p>"
     },
     "s2": {
       "title": "Sursa înregistrării",
-      "content": "<ul><li><strong>M</strong> – înregistrare manuală.</li><li><strong>A</strong> – salvată automat (detectare GPS).</li><li><strong>MA</strong> – automată, corectată manual.</li><li>Înregistrările de pe cardul de conducător și de la tahograf au propriul marcaj de sursă și sunt protejate la editare: „Acest eveniment provine de pe un card de șofer” / „Înregistrare de la tahograf”.</li></ul>"
+      "content": "<p>Litera din cerc arată de unde provine înregistrarea. Depinde de modul de utilizare a aplicației:</p><p><strong>Modul GPS</strong></p><ul><li><strong>A</strong> – înregistrare făcută automat de detectarea condusului (GPS).</li><li><strong>MA</strong> – înregistrare făcută automat și corectată manual.</li><li><strong>M</strong> – înregistrare manuală a conducătorului.</li></ul><p><strong>Modul tahograf</strong></p><ul><li><strong>T</strong> – înregistrare a tahografului citită în direct prin Bluetooth. Este sigură și protejată la editare.</li><li><strong>M</strong> – înregistrare a conducătorului: înregistrare la distanță trimisă la tahograf sau înregistrare care confirmă una făcută pe tahograf. Are marcaj de stare (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Cardul de conducător</strong></p><ul><li><strong>C</strong> – înregistrare de pe cardul de conducător (citit cu un cititor USB, prin tahograf sau dintr-un fișier .ddd). Este sigură și protejată la editare. Încărcarea unei citiri a cardului (Premium) înlocuiește cu ea înregistrările tahografului și le confirmă pe cele ale conducătorului.</li></ul>"
     },
     "s3": {
-      "title": "Alte marcaje",
-      "content": "<ul><li><strong>S / Z / P</strong> – înregistrarea aparține unei odihne săptămânale, unei odihne zilnice sau unei pauze.</li><li><strong>EC</strong> – conducere în echipaj; <strong>INT</strong> – transport internațional.</li><li><strong>Conducere OUT</strong> – condus în afara domeniului, calculat ca altă muncă.</li><li>Marcajele de stare ale înregistrărilor conducătorului: ⧗ în așteptare, ↑ trimis, ✎ copiat, ≈ estimat, ? incert, ! respins – descrierea în <a href=\"../tachograph-card-download/\">Marcajele înregistrărilor</a>.</li></ul>"
+      "title": "Marcaje de stare și alte indicații",
+      "content": "<p>Înregistrările conducătorului au un marcaj de stare rotund înaintea literei sursei; înregistrările T și C sunt sigure și nu au marcaj:</p><ul><li><strong>⧗</strong> în așteptare, <strong>↑</strong> trimisă, <strong>✎</strong> copiată, <strong>≈</strong> estimată, <strong>?</strong> nesigură, <strong>!</strong> respinsă, pictograma de odihnă cu <strong>?</strong> – perioadă necunoscută socotită odihnă. Descriere: <a href=\"../tachograph-card-download/\">Modul tahograf – descărcarea cardului și marcajele înregistrărilor</a>.</li></ul><p>Alte indicații:</p><ul><li><strong>EC</strong> – conducere în echipaj; <strong>INT</strong> – transport internațional.</li><li><strong>Conducere OUT</strong> – condus în afara domeniului, socotit altă muncă.</li></ul>"
     },
     "s4": {
       "title": "Detaliile și meniul înregistrării",
       "content": "<p>Atingerea unui rând deschide detaliile (activitate, timp, loc, vehicul, toate marcajele cu explicație). Meniul ⋮ al rândului: <strong>Adaugă</strong>, <strong>Editează</strong>, <strong>Șterge</strong> – în funcție de tipul înregistrării. Apăsarea lungă pe un rând pornește selectarea mai multor înregistrări pentru ștergere.</p>"
     },
     "s5": {
-      "title": "Adăugare: butonul +",
-      "content": "<ul><li><strong>Înregistrare unică</strong> – o activitate sau un eveniment.</li><li><strong>Asistent secvență</strong> – o secvență: activitate → activitatea următoare…</li><li><strong>Tură nouă (Interval)</strong> – o tură întreagă din duratele activităților.</li></ul><p>Detalii: <a href=\"../journal-adding-entries/\">Adăugarea înregistrărilor</a>, <a href=\"../journal-editing-removing-entries/\">Editare și ștergere</a>.</p>"
+      "title": "Adăugare în modul GPS: butonul +",
+      "content": "<ul><li><strong>Înregistrare unică</strong> – o activitate sau un eveniment.</li><li><strong>Adaugă segment</strong> – o activitate cu o durată dată.</li><li><strong>Asistent secvență</strong> – o secvență: activitate → activitatea următoare…</li><li><strong>Tură nouă (Interval)</strong> – o tură întreagă din duratele activităților.</li></ul><p>Detalii: <a href=\"../journal-adding-entries/\">Jurnal – Adăugarea înregistrărilor</a>, <a href=\"../journal-editing-removing-entries/\">Jurnal – Editarea și eliminarea înregistrărilor</a>.</p>"
     },
     "s6": {
       "title": "Modul tahograf",

@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omisión",
-      "content": "<p>Cerrar el asistente sin enviar y sin confirmar deja los registros sin confirmar. Entonces hay que comprobarlos con el tacógrafo; una descarga de la tarjeta muestra lo que el tacógrafo guardó realmente.</p>"
+      "content": "<p>Cerrar el asistente sin enviar ni confirmar deja los registros sin confirmar. Entonces hay que descargar los datos de la tarjeta para leer los registros que el tacógrafo grabó realmente (carga de los registros de la tarjeta – Premium).</p>"
     }
   },
   "navigation": {

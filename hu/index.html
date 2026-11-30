@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Intelligens asszisztens hivatásos gépjárművezetőknek. Kísérje figyelemmel vezetési idejét valós időben, és importáljon .ddd fájlokat (gépjárművezetői…">
+<meta name="description" content="Sofőrasszisztens és a munkaidő ellenőrzésének eszköze. Bluetooth-on kapcsolódik a 2. generációs intelligens menetíró készülékekhez; új menetíró nélküli járművekben GPS alapján maga rögzíti a tevékenységeket. Beolvassa és elemzi a járművezetői kártya adatait.">
 <link rel="canonical" href="https://tachomobile.app/hu/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/hu/">
 <meta property="og:title" content="TachoMobile 2 - Intelligens tachográf asszisztens">
-<meta property="og:description" content="Intelligens asszisztens hivatásos gépjárművezetőknek. Kísérje figyelemmel vezetési idejét valós időben, és importáljon .ddd fájlokat (gépjárművezetői…">
+<meta property="og:description" content="Sofőrasszisztens és a munkaidő ellenőrzésének eszköze. Bluetooth-on kapcsolódik a 2. generációs intelligens menetíró készülékekhez; új menetíró nélküli járművekben GPS alapján maga rögzíti a tevékenységeket. Beolvassa és elemzi a járművezetői kártya adatait.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="hu_HU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Intelligens tachográf asszisztens">
-<meta name="twitter:description" content="Intelligens asszisztens hivatásos gépjárművezetőknek. Kísérje figyelemmel vezetési idejét valós időben, és importáljon .ddd fájlokat (gépjárművezetői…">
+<meta name="twitter:description" content="Sofőrasszisztens és a munkaidő ellenőrzésének eszköze. Bluetooth-on kapcsolódik a 2. generációs intelligens menetíró készülékekhez; új menetíró nélküli járművekben GPS alapján maga rögzíti a tevékenységeket. Beolvassa és elemzi a járművezetői kártya adatait.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -289,7 +303,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-                Intelligens asszisztens hivatásos gépjárművezetőknek. Kísérje figyelemmel vezetési idejét valós időben, és importáljon .ddd fájlokat (gépjárművezetői kártyáról vagy tachográfról letöltött adatokat) a tényleges munka- és pihenőidők automatikus elemzéséhez.
+               Sofőrasszisztens és a munkaidő ellenőrzésének eszköze. Bluetooth-on kapcsolódik a 2. generációs intelligens menetíró készülékekhez; új menetíró nélküli járművekben GPS alapján maga rögzíti a tevékenységeket. Beolvassa és elemzi a járművezetői kártya adatait.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Letöltés a Google Play-en
@@ -316,30 +330,58 @@
         <h2 class="features-title">Fő funkciók</h2>
         <div class="grid">
             <div class="card">
-                <h2>Vezetési idő</h2>
-                <p>Kövesse figyelemmel a vezetést, a munkaidőt és a pihenőidőket valós időben, nagy pontossággal, közvetlenül az alkalmazás fő kezelőfelületéről.</p>
+                <h2>Kapcsolat a menetíróval (Bluetooth)</h2>
+                <p>Az ITS-interfészen keresztül működik együtt a 2. generációs intelligens menetíró készülékekkel. Megmutatja az aktuális tevékenységet és az időket a menetíróból, bejegyzéseket küld közvetlenül a menetíróba, és kártyaolvasó nélkül tölti le a járművezetői kártyát.</p>
             </div>
 
             <div class="card">
-                <h2>Intelligens értesítések</h2>
-                <p>Maradjon naprakész, és feleljen meg a bonyolult munkaidő-szabályozásoknak az aktív és intelligens rendszerfigyelmeztetések segítségével.</p>
+                <h2>GPS mód – új menetíró nélkül</h2>
+                <p>Régebbi járművekhez, pl. belföldi fuvarozásban, ahol nem kötelező az új menetíró. Saját algoritmusa felismeri a vezetést és a megállásokat, a menetíróhoz hasonlóan készít bejegyzéseket, és közelítőleg megadja az egyes tevékenységek valós idejét.</p>
             </div>
 
             <div class="card">
-                <h2>Vezetési elemzés</h2>
-                <p>Férjen hozzá a részletes munkastatisztikákhoz, az automatizált naplókhoz és az átlátható működési jelentésekhez, hogy adatai mindig rendezettek legyenek.</p>
+                <h2>Kézi bejegyzések és javítások</h2>
+                <p>Az alkalmazás teljesen kézzel is vezethető, az automatikusan készült bejegyzések pedig javíthatók.</p>
             </div>
 
             <div class="card">
-                <h2>.ddd fájlok importálása</h2>
-                <p>Importáljon egyszerűen a gépjárművezetői kártyáról vagy tachográfról letöltött .ddd fájlokat. Az alkalmazás automatikusan elemzi a korábbi adatokat, megkönnyítve a vezetési idők ellenőrzését.</p>
+                <h2>A járművezetői kártya adatai (.ddd)</h2>
+                <p>Korábban letöltött .ddd fájl betöltése, a kártya beolvasása USB (OTG) kártyaolvasóval vagy letöltése közvetlenül egy 2. generációs menetíróból. Minden olvasás teljes, aláírt fájlként az archívumba kerül.</p>
             </div>
 
             <div class="card">
-                <h2>Adatkezelés</h2>
-                <p>Biztonságosan kezelheti adatnaplóit az egyszerű exportálási opciókkal, amelyeket a hivatásos és független fuvarozási igényekre terveztünk.</p>
+                <h2>Elemzés és figyelmeztetések</h2>
+                <p>Vezetési idő, szünetek, napi és heti pihenőidők az 561/2006/EK rendelet szerint, értesítések a szabálysértésekről, a szabálysértések listája, kompenzációk.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF-jelentések</h2>
+                <p>Heti és kéthetes összesítők, műszak- és járműösszesítők nyomtatásra vagy küldésre készen, pl. a munkáltatóval való elszámoláshoz.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic és Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Funkció</th><th class="c">Basic (ingyenes)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Tevékenységek rögzítése: GPS, kézi</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Kapcsolat a menetíróval: élő idők, bejegyzések megerősítése a kártya behelyezésekor</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Távoli bejegyzések a menetíróba: tevékenységváltás, munka kezdete és vége, kártya kivétele, kézi bejegyzések</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Kártyaolvasás (olvasó, menetíró) és a .ddd fájl mentése az archívumba</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>A .ddd fájl bejegyzéseinek betöltése az idővonalra és az elemzésbe</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Értesítések a szabálysértésekről</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Előzetes figyelmeztetések (közelgő vezetési, munkaidő- és műszakhatár)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Előzmények</td><td class="c t">2 hét, eseménynapló 3 nap</td><td class="c t">teljes</td></tr>
+                <tr><td>Kéthetes elemzés, a szabálysértések teljes listája, kompenzációk</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF-jelentések</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Felhős biztonsági mentés: automatikus, visszaállítás</td><td class="c t">kézi feltöltés, 1 visszaállítás</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">A Premium 7 napig ingyen kipróbálható. Havi vagy éves előfizetés a Google Playen.</p>
     </section>
 
     <!-- ABOUT & DEVELOPER -->
@@ -347,10 +389,10 @@
         <div class="card">
             <h2>Az alkalmazásról</h2>
             <p style="margin-bottom: 15px;">
-                A TachoMobile 2 egy Androidra tervezett alkalmazás, amely segítséget nyújt a járművezetőknek a napi közúti tevékenységeik nyomon követésében.
+                A TachoMobile 2 Android-alkalmazás, amely segít a sofőrnek folyamatosan szemmel tartani a munka- és pihenőidőt – akár új menetíró van a járműben, akár régebbi, akár egyáltalán nincs.
             </p>
             <p>
-                A projekt kiemelten fókuszál az átláthatóságra, a könnyű kezelhetőségre, a biztonságos felhőalapú szinkronizációra, valamint a felhasználói adatok titkosítására.
+                Menetíróval az alkalmazás közvetlenül a készülékből mutatja az adatokat. GPS módban az értékek tájékoztató jellegűek, és nem helyettesítik a menetíró rögzítését. A járművezetői kártya adatai bármikor beolvashatók és elemezhetők.
             </p>
         </div>
 

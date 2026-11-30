@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Kaynak çubuğu: Mod ve Kart",
-      "content": "<p>Başlığın altında ekranın ne gösterdiğini belirten bir çubuk (örn. „Takograf: sürücü“ veya „GPS: sürücü“) ve iki düğme vardır:</p><ul><li><strong>Mod</strong> – canlı olarak ne kaydediyor: <strong>Takograf (Bluetooth)</strong>, <strong>Sadece GPS</strong>, <strong>GPS + Kart</strong> veya <strong>Kayıt yok (yalnızca kart)</strong>. Mod değişikliği onay ister – modların verileri ayrıdır ve bir modda açık iş o modda açık kalır.</li><li><strong>Kart</strong> – okunmuş bir sürücü kartının verilerini görüntüleme. Çubuk o zaman „Görüntüleme: …“ ve „● kayıt: …“ gösterir (kayıt arka planda sürer); <strong>Canlıya dön</strong> mevcut kayda geri döner.</li></ul><p>GPS modunda seçili sürücü yoksa çubuk „Kim sürüyor?“ diye sorar.</p>"
+      "content": "<p>Başlığın altında ekranın ne gösterdiğini belirten bir çubuk (örn. „Takograf: sürücü“ veya „GPS: sürücü“) ve iki düğme vardır:</p><ul><li><strong>Mod</strong> – canlı olarak neyin kaydettiği: <strong>Takograf (Bluetooth)</strong>, <strong>Sadece GPS</strong>, <strong>GPS + Kart</strong> veya <strong>Kayıt yok (yalnızca kart)</strong>. Mod değişikliği onay gerektirir ve her modun kendi verileri vardır. Geçiş anında iş devam ediyorsa, geçişten sonra açık kalır; ancak önceki moddaki kayıt durur.</li><li><strong>Kart</strong> – yüklenen bir sürücü kartının verilerini görüntüleme. Kartı görüntülemek seçilen moddaki kaydı durdurmaz – kayıt arka planda devam eder ve <strong>Canlıya dön</strong> canlı kayda geri döner.</li></ul><p>GPS modunda seçili sürücü yoksa çubuk „Kim sürüyor?“ diye sorar.</p>"
     },
     "s3": {
       "title": "Takograf modu: takograf çubuğu",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Mevcut faaliyet",
-      "content": "<p>Büyük kart mevcut faaliyeti (sürüş, çalışma, hazır bulunma, dinlenme – GPS modunda kayıt sırasında REC işaretiyle), ne zamandan beri sürdüğünü ve süresini gösterir. Yanındaki simgeler gece çalışmasını ve limit ihlallerini bildirir (ayrıntılar için dokunun).</p><ul><li><strong>İş başında</strong> – faaliyete dokunmak kayıt penceresini açar: faaliyet değişikliği ve noktasal kayıtlar (takograf modunda – uzaktan kayıt veya onay).</li><li><strong>İş dışında</strong> – dokunmak <a href=\"../rest-options/\">Dinlenme hedeflerini</a> açar.</li></ul><p>Faaliyetin altında en yakın limitin çubuğu (örn. kesintisiz sürüş, gece çalışması, kalan dinlenme) ve dolacağı saat vardır.</p>"
+      "content": "<p>Büyük kart mevcut faaliyeti (sürüş, çalışma, hazır bulunma, dinlenme), ne zamandan beri sürdüğünü ve süresini gösterir. Çalışma sırasında faaliyetin yanında <strong>REC</strong> işareti yanıp söner – kayıt sürüyor (GPS modunda ve takograf modunda). Yanındaki simgeler gece çalışmasını ve limit aşımlarını da gösterir (basınca ayrıntılar açılır).</p><ul><li><strong>İşteyken</strong> – faaliyete basmak kayıt penceresini açar: faaliyet değişikliği ve nokta kayıtları (takograf modunda – uzaktan kayıt veya onay).</li><li><strong>İş dışındayken</strong> – faaliyete basmak yine kayıt penceresini açar: takograf modunda kart çıkarılmışken – bekleyen kayıt ⧗; GPS modunda – faaliyet ekleme, ör. takografta yapılan manuel kayıtları uygulamaya işlemek için.</li><li><strong>Dinlenme Hedefleri Sayfası</strong> – faaliyetin altında ayrı bir düğme, iş dışındaki dinlenme sırasında görünür. Bkz. <a href=\"../rest-options/\">Dinlenme Hedefleri Sayfası</a>.</li></ul><p>Faaliyetin altında en yakın limitin çubuğu (ör. kesintisiz sürüş, gece çalışması, kalan dinlenme) ve dolacağı saat bulunur.</p>"
     },
     "s7": {
       "title": "Molalar ve mesai sayaçları",
-      "content": "<ul><li><strong>15m / 3h</strong> – molanın ilk bölümü kullanıldı (45 dakikadan 15 dakika) ve 3 saatlik bölünmüş dinlenme (kesintisiz 9 saatlik dinlenmenin koşulu).</li><li><strong>Kesintisiz Sürüş</strong> – iş başında: son kullanılan moladan beri sürüş.</li><li><strong>Günlük Sürüş</strong> – son günlük dinlenmeden beri sürüş.</li><li><strong>Mesai</strong> – mevcut mesainin süresi.</li><li><strong>Çalışma + Sürüş (WTD)</strong> – isteğe bağlı, ayarlardan açılır.</li></ul><p>Bir sayaca dokunmak neyi saydığını açıklar. Uzun basmak kullanılan ve kalan süre arasında geçiş yapar. Çubuklar limitin kullanımını gösterir.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – molanın ilk bölümü kullanıldı (45 dakikadan 15 dakika) ve 3 saatlik bölünmüş dinlenme (kesintisiz 9 saatlik dinlenmenin koşulu).</li><li><strong>Kesintisiz Sürüş</strong> – iş başında: son kullanılan moladan beri sürüş.</li><li><strong>Günlük Sürüş</strong> – son günlük dinlenmeden beri sürüş.</li><li><strong>Mesai</strong> – mevcut mesainin süresi.</li><li><strong>Çalışma + Sürüş (WTD)</strong> – isteğe bağlı sayaç, ayarlardan açılır. Çalışma süresini (çalışma ve sürüş birlikte) 2002/15/AT sayılı çalışma süresi direktifine (WTD) göre gösterir – iş sırasında molalara uymak için gereklidir: 6 saatten sonra 30 dk ve 9 saat çalışmadan sonra 45 dk.</li></ul><p>Bir sayaca dokunmak neyi saydığını açıklar. Uzun basmak kullanılan ve kalan süre arasında geçiş yapar. Çubuklar limitin kullanımını gösterir.</p>"
     },
     "s8": {
       "title": "Haftalık limitler",
@@ -54,7 +54,7 @@
     },
     "s12": {
       "title": "Alt menü",
-      "content": "<ul><li><strong>Ana Sayfa</strong> – bu ekran.</li><li><strong>Uyumluluk</strong> – mevcut durumdaki limitler ve gereklilikler.</li><li><strong>Analiz</strong> – geçmişteki mesailer, haftalar ve ihlaller.</li><li><strong>Günlük</strong> – zaman sırasına göre tüm kayıtlar, ekleme ve düzeltme.</li></ul>"
+      "content": "<ul><li><strong>Ana Sayfa</strong> – bu ekran.</li><li><strong>Uyumluluk</strong> – kurallar açısından iki haftalık özet: haftalık ve iki haftalık sürüş limitleri, haftalık dinlenmeler ve telafiler, mevcut durumdaki gereklilikler. WTD bölümü de buradadır – 2002/15/AT direktifine göre haftalık hesaplanan çalışma süresi.</li><li><strong>Analiz</strong> – vardiyaların haftalık veya aylık özette analizi: çalışma, sürüş ve dinlenme süreleri, ihlaller, istatistikler.</li><li><strong>Günlük</strong> – zaman sırasına göre tüm kayıtlar, ekleme ve düzeltme.</li></ul>"
     },
     "s13": {
       "title": "Üç farklı şey",

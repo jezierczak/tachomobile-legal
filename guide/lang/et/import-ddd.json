@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Toetatud lugejad (USB-C OTG)",
-      "content": "<p>Kõige paremini testitud:</p><ul><li>Alcor Micro AU9540 (ja lugejad, mis esitlevad end kui AU9540, nt Zoweetek),</li><li>Rocketek ja selle perekonna sarnased lugejad,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG ühilduvus sõltub ka telefonist. Kui lugemine ebaõnnestub, annab rakendus toe aadressi – tasub märkida lugeja mudel.</p>"
+      "content": "<p>Rakendus töötab <strong>CCID</strong>-standardile vastavate USB-kaardilugejatega – selline on enamik kiipkaardilugejaid. Lugeja ühendatakse telefoniga USB-C või OTG-adapteri kaudu. Bluetooth-lugejaid ei toetata.</p><p><strong>Soovitatud – kõige kiirem ja kindlam lugemine (umbes 15–20 s):</strong></p><ul><li>Alcor Micro kiibiga lugejad (nt AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Töötavad – lugemine kestab tavaliselt 1,5–3 min:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – lugemine võib olla aeglane ja mõnikord katkeb; siis tuleb seda korrata.</li></ul><p><strong>Garantiita:</strong> multifunktsionaalsed lugejad (nt Realteki kiibiga, nähtavad kui „USB2.0-CRW“) ja muud testimata mudelid.</p><p>USB OTG ühilduvus sõltub ka telefonist. Kui lugemine ei õnnestu, näitab rakendus toe aadressi – tasub märkida lugeja mudel.</p>"
     },
     "s3": {
       "title": "Allalaadimise märge kaardil",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Lugemiste arhiiv ja import",
-      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> (.ddd fail salvestamiseks või eksportimiseks, ka ZIP-ina).</p><ul><li><strong>Premium:</strong> lugemise kirjed jõuavad rakendusse kohe.</li><li><strong>Tasuta versioon:</strong> fail jääb arhiivi; kirjete import nõuab Premiumi. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (Impordi uuesti). Sama fail ei satu arhiivi kaks korda.</p>"
+      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> täieliku, digitaalselt allkirjastatud .ddd failina õigusaktides nõutud vormingus – salvestamiseks või eksportimiseks, ka ZIP-ina. Lugemine ja arhiiv töötavad rakenduse igas versioonis.</p><ul><li><strong>Premium:</strong> lugemise kirjed imporditakse kohe rakendusse – neid saab sirvida ja analüüsida.</li><li><strong>Basic-versioon:</strong> fail jääb arhiivi ja selle kirjed rakendusse ei jõua – kaardi andmeid ei saa seal sirvida ega analüüsida. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (<strong>Impordi uuesti</strong>, Premium). Sama fail ei satu arhiivi kaks korda.</p>"
     },
     "s5": {
       "title": "Juhid",
-      "content": "<p>Kaardi lugemine lisab juhi ise (kaardi number, nimi). Menüü ⋮ → <strong>Juhid</strong> näitab loendit, puudutus – juhi lehte:</p><ul><li>kaart (kehtivus, number), tähtajad (kaardi allalaadimine iga 28 päeva järel),</li><li>andmed rakenduses allikate kaupa (kaart, sõidumeerik, GPS, käsitsi) – <strong>Sirvi</strong>, <strong>Analüüs</strong>,</li><li>selle kaardi .ddd lugemised, kaardile salvestatud sündmused ja kontrollid,</li><li>„Määra GPS-juhiks“ – GPS-kirjed kuuluvad sellele juhile.</li></ul>"
+      "content": "<p>Juht lisatakse kaardi lugemisel automaatselt (kaardi number, nimi); kui juht on juba olemas, tema andmed uuendatakse. Menüü ⋮ → <strong>Juhid</strong> näitab loendit, puudutus – juhi lehte:</p><ul><li>kaart (kehtivus, number), tähtajad (kaardi allalaadimine iga 28 päeva järel),</li><li>andmed rakenduses allikate kaupa (kaart, sõidumeerik, GPS, käsitsi) – <strong>Sirvi</strong>, <strong>Analüüs</strong>,</li><li>selle kaardi .ddd lugemised, kaardile salvestatud sündmused ja kontrollid,</li><li>„Määra GPS-juhiks“ – GPS-kirjed kuuluvad sellele juhile.</li></ul>"
     },
     "s6": {
       "title": "Järgmised lugemised",
-      "content": "<p>Sama kaardi järgmine lugemine täiendab ja laiendab andmeid – uuema või vanema perioodiga. Kaardi kirjed, mida uus lugemine hõlmatud ajal enam ei sisalda, kustutatakse, nii et rakendus näitab, mis kaardil praegu on. Lugemised iga 28 päeva järel moodustavad katkematu ajaloo.</p>"
+      "content": "<p>Sama kaardi järgmine lugemine täiendab ja laiendab andmeid – uuema või vanema perioodiga. Kord alla laaditud andmeid ei kustutata kunagi. Ainus erand on kaardi sisestamised ja väljavõtmised lugemisest, mis tehti ajal, kui kaart oli veel tahhograafis – hilisem lugemine parandab need. Lugemised iga 28 päeva järel moodustavad katkematu ajaloo.</p>"
     },
     "s7": {
       "title": "Kaardi andmete sirvimine",
-      "content": "<p>Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); salvestus jätkub taustal. <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde. Režiim <strong>GPS + kaart</strong> ühendab kaardi GPS-iga: kus on kaardi andmed, kehtib kaart, ülejäänud ajal GPS. Kaardi andmed ei kirjuta GPS-andmeid üle – need on eraldi allikad.</p>"
+      "content": "<p>Sirvimiseks on vaja kaardilt imporditud kirjeid (Premium). Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); salvestus jätkub taustal. <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde. Režiim <strong>GPS + kaart</strong> ühendab kaardi GPS-iga: kus on kaardi andmed, kehtib kaart, ülejäänud ajal GPS. Kaardi andmed ei kirjuta GPS-andmeid üle – need on eraldi allikad.</p>"
     },
     "s8": {
       "title": "Analüüs",
-      "content": "<p>Kaardi andmeid arvutab sama mootor nagu GPS-i ja sõidumeeriku omi: sõit, töö, pausid, puhkused, nädalad ja rikkumised. Kaardil võib olla teadmata perioode „?“ – rakendus näitab neid puhkusena ?-ga; seade otsustab, kas seda arvestatakse.</p>"
+      "content": "<p>Kaardi andmete analüüs eeldab nende importimist rakendusse (Premium). Kaardi andmeid arvutab sama mootor nagu GPS-i ja sõidumeeriku omi: sõit, töö, pausid, puhkused, nädalad ja rikkumised. Kaardil võib olla teadmata perioode „?“ – rakendus näitab neid puhkusena ?-ga; seade otsustab, kas seda arvestatakse.</p>"
     },
     "s9": {
       "title": "Juhi andmete kustutamine",

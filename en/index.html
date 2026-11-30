@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Smart assistant for professional drivers. Monitor driving time in real-time and import .ddd files (data downloaded from a driver card or tachograph) to…">
+<meta name="description" content="A driver&#x27;s assistant and a tool for keeping working time under control. Connects to 2nd generation smart tachographs over Bluetooth; in vehicles without a new tachograph it records activities on its own from GPS. Reads and analyses driver card data.">
 <link rel="canonical" href="https://tachomobile.app/en/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/en/">
 <meta property="og:title" content="TachoMobile 2 - Smart Tachograph Assistant">
-<meta property="og:description" content="Smart assistant for professional drivers. Monitor driving time in real-time and import .ddd files (data downloaded from a driver card or tachograph) to…">
+<meta property="og:description" content="A driver&#x27;s assistant and a tool for keeping working time under control. Connects to 2nd generation smart tachographs over Bluetooth; in vehicles without a new tachograph it records activities on its own from GPS. Reads and analyses driver card data.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Smart Tachograph Assistant">
-<meta name="twitter:description" content="Smart assistant for professional drivers. Monitor driving time in real-time and import .ddd files (data downloaded from a driver card or tachograph) to…">
+<meta name="twitter:description" content="A driver&#x27;s assistant and a tool for keeping working time under control. Connects to 2nd generation smart tachographs over Bluetooth; in vehicles without a new tachograph it records activities on its own from GPS. Reads and analyses driver card data.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -288,7 +302,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-              Smart assistant for professional drivers. Monitor driving time in real-time and import .ddd files (data downloaded from a driver card or tachograph) to automatically analyze your actual working hours and rest periods.
+               A driver's assistant and a tool for keeping working time under control. Connects to 2nd generation smart tachographs over Bluetooth; in vehicles without a new tachograph it records activities on its own from GPS. Reads and analyses driver card data.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Download on Google Play
@@ -313,40 +327,68 @@
         <h2 class="features-title">Main Features</h2>
         <div class="grid">
             <div class="card">
-                <h2>Driving Time</h2>
-                <p>Monitor your driving, working time, and breaks in real-time with high precision directly from the main application interface.</p>
+                <h2>Tachograph link (Bluetooth)</h2>
+                <p>Works with 2nd generation smart tachographs through the ITS interface. Shows the current activity and times from the tachograph, sends entries straight to the tachograph and downloads the driver card without a card reader.</p>
             </div>
 
             <div class="card">
-                <h2>Smart Notifications</h2>
-                <p>Stay on track and comply with complex working hours regulations through active and intelligent system alerts.</p>
+                <h2>GPS mode – no new tachograph needed</h2>
+                <p>For older vehicles, e.g. in national transport where a new tachograph is not required. Its own algorithm recognises driving and stops, builds entries the way a tachograph does and gives an approximate real time of each activity.</p>
             </div>
 
             <div class="card">
-                <h2>Driving Analysis</h2>
-                <p>Access detailed work statistics, automated logs, and clear operational reports to keep your tracking organized.</p>
+                <h2>Manual entries and corrections</h2>
+                <p>Use the app fully by hand or correct the entries made automatically.</p>
             </div>
 
             <div class="card">
-                <h2>Import .ddd Files</h2>
-                <p>Easily import .ddd files downloaded from your driver card or tachograph. The app automatically analyzes historical data, giving you seamless control over your driving time.</p>
+                <h2>Driver card data (.ddd)</h2>
+                <p>Load a .ddd file downloaded earlier, read the card with a USB (OTG) card reader or download it straight from a 2nd generation tachograph. Every read is kept in the archive as a complete, signed file.</p>
             </div>
 
             <div class="card">
-                <h2>Data Management</h2>
-                <p>Securely manage your data logs with easy export options designed for professional and independent transport operations.</p>
+                <h2>Analysis and alerts</h2>
+                <p>Driving time, breaks, daily and weekly rests under Regulation (EC) No 561/2006, violation notifications, a list of violations, compensations.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF reports</h2>
+                <p>Weekly and two-week summaries, shift and vehicle summaries – ready to print or send, e.g. for settlements with the employer.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic and Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Feature</th><th class="c">Basic (free)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Recording of activities: GPS, manual</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Tachograph link: live times, confirming entries at card insertion</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Remote entries to the tachograph: activity change, start and end of work, card withdrawal, manual entries</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Card read (card reader, tachograph) and saving the .ddd file in the archive</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Loading the .ddd entries onto the timeline and into the analysis</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Violation notifications</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Advance warnings (approaching driving, work and shift limits)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>History</td><td class="c t">2 weeks, event log of 3 days</td><td class="c t">full</td></tr>
+                <tr><td>Two-week analysis, full list of violations, compensations</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF reports</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Cloud backup: automatic, restore</td><td class="c t">manual upload, 1 restore</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premium can be tried free for 7 days. Monthly or annual subscription through Google Play.</p>
     </section>
 
     <div class="grid">
         <div class="card">
             <h2>About the App</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 is an Android application designed to assist drivers in monitoring their daily on-road activities.
+                TachoMobile 2 is an Android app that helps the driver keep track of working and rest time as it happens – whether the vehicle has a new tachograph, an older one or none at all.
             </p>
             <p>
-                The project focuses on readability, ease of use, secure cloud synchronization, and user data encryption.
+                With the tachograph the app shows the data straight from the device. In GPS mode the values are approximate and do not replace the tachograph record. Driver card data can be read and analysed at any time.
             </p>
         </div>
 

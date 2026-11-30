@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Vynechání",
-      "content": "<p>Zavření průvodce bez odeslání a bez potvrzení nechá záznamy nepotvrzené. Je pak třeba je porovnat s tachografem – stažení karty ukáže, co tachograf skutečně uložil.</p>"
+      "content": "<p>Zavření průvodce bez odeslání a bez potvrzení nechá záznamy nepotvrzené. Je pak třeba stáhnout data z karty a načíst záznamy, které tachograf skutečně zaznamenal (načtení záznamů z karty – Premium).</p>"
     }
   },
   "navigation": {

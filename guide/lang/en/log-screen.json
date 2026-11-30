@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Entry row",
-      "content": "<p>Each row shows the date, start time, duration, the activity or event, a violation icon (when it applies) and marks.</p>"
+      "content": "<p>Each row shows the date, start time, duration, activity or event, the violation icon (when relevant), the entry source letter and – for driver entries – a status mark.</p>"
     },
     "s2": {
       "title": "Entry source",
-      "content": "<ul><li><strong>M</strong> – manual entry.</li><li><strong>A</strong> – recorded automatically (GPS detection).</li><li><strong>MA</strong> – automatic, corrected by hand.</li><li>Entries from the driver card and from the tachograph have their own source mark and are protected from editing: “This event comes from a driver card” / “Tachograph record”.</li></ul>"
+      "content": "<p>The letter in the circle tells where the entry comes from. It depends on the way the app is used:</p><p><strong>GPS mode</strong></p><ul><li><strong>A</strong> – entry recorded automatically by driving detection (GPS).</li><li><strong>MA</strong> – entry recorded automatically and corrected by hand.</li><li><strong>M</strong> – the driver's manual entry.</li></ul><p><strong>Tachograph mode</strong></p><ul><li><strong>T</strong> – tachograph record read live over Bluetooth. It is certain and protected from editing.</li><li><strong>M</strong> – driver entry: a remote entry sent to the tachograph or an entry confirming one made on the tachograph. It has a status mark (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Driver card</strong></p><ul><li><strong>C</strong> – entry from the driver card (read with a USB reader, through the tachograph or from a .ddd file). It is certain and protected from editing. Loading a card read (Premium) replaces the tachograph entries with it and confirms the driver entries.</li></ul>"
     },
     "s3": {
-      "title": "Other marks",
-      "content": "<ul><li><strong>W / D / B</strong> – the entry belongs to a weekly rest, a daily rest or a break.</li><li><strong>DM</strong> – double manning; <strong>INT</strong> – international transport.</li><li><strong>Driving OUT</strong> – driving out of scope, counted as other work.</li><li>State marks of driver entries: ⧗ pending, ↑ sent, ✎ copied, ≈ estimated, ? uncertain, ! rejected – described in <a href=\"../tachograph-card-download/\">Entry marks</a>.</li></ul>"
+      "title": "Status marks and other labels",
+      "content": "<p>Driver entries have one round status mark before the source letter; T and C entries are certain and have no mark:</p><ul><li><strong>⧗</strong> pending, <strong>↑</strong> sent, <strong>✎</strong> copied, <strong>≈</strong> estimated, <strong>?</strong> uncertain, <strong>!</strong> rejected, the rest icon with <strong>?</strong> – an unknown period counted as rest. Description: <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</li></ul><p>Other labels:</p><ul><li><strong>DM</strong> – team driving; <strong>INT</strong> – international transport.</li><li><strong>Driving OUT</strong> – driving out of scope, counted as other work.</li></ul>"
     },
     "s4": {
       "title": "Details and entry menu",
       "content": "<p>Tapping a row opens the details (activity, time, place, vehicle, all marks with an explanation). The row's ⋮ menu: <strong>Add</strong>, <strong>Edit</strong>, <strong>Delete</strong> – depending on the entry type. A long press on a row turns on selecting several entries to delete.</p>"
     },
     "s5": {
-      "title": "Adding: the + button",
-      "content": "<ul><li><strong>Single Entry</strong> – one activity or event.</li><li><strong>Manual entry (step-by-step)</strong> – a sequence: activity → next activity…</li><li><strong>New Shift (Range)</strong> – a whole shift from activity durations.</li></ul><p>Details: <a href=\"../journal-adding-entries/\">Adding entries</a>, <a href=\"../journal-editing-removing-entries/\">Editing and removing</a>.</p>"
+      "title": "Adding in GPS mode: the + button",
+      "content": "<ul><li><strong>Single Entry</strong> – one activity or event.</li><li><strong>Add segment (with duration)</strong> – an activity with a given duration.</li><li><strong>Manual entry (step-by-step)</strong> – a sequence: activity → next activity…</li><li><strong>New Shift (Range)</strong> – a whole shift from the activity durations.</li></ul><p>Details: <a href=\"../journal-adding-entries/\">Journal – Adding Entries</a>, <a href=\"../journal-editing-removing-entries/\">Journal – Editing and Removing Entries</a>.</p>"
     },
     "s6": {
       "title": "Tachograph mode",

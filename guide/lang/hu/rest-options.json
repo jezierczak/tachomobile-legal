@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Amikor kinyílik a lap",
-      "text": "A lap csak akkor érhető el, ha Ön szolgálaton kívül van. Ebben a helyzetben az aktuális pihenőtevékenység megérintése nem nyitja meg a szokásos Tevékenység hozzáadása ablakot. Ehelyett megnyitja a pihenőcélok lapját."
+      "text": "A lap munkán kívül, pihenő közben érhető el. A főképernyőn az aktuális tevékenység alatti <strong>Pihenőcélok</strong> gombbal nyílik meg. Magának a tevékenységnek a megnyomása a bejegyzések ablakát nyitja meg, nem a pihenőcélok lapját."
     },
     "contents": {
       "title": "Amit a lap mutat",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Kézi bevitel munkaidőn kívül",
-      "text": "A munkaidőn kívüli kézi bejegyzéseket a Napló kezeli. Nyissa meg az Eltolás befejezett bejegyzést a Naplóban, majd nyissa meg a További beállítások lehetőséget az adott bejegyzéshez, és adjon hozzá egy új műszakot vagy sorozatot. Ez a folyamat a Tevékenységbejegyzés cikkhez tartozik."
+      "text": "A munkán kívüli bejegyzések – pl. várakozó bejegyzés ⧗ menetíró módban vagy tevékenység hozzáadása GPS módban – a főképernyőn az aktuális tevékenység megnyomásával készülnek, ami megnyitja a bejegyzések ablakát. A korábbi bejegyzések a Naplóban adhatók hozzá, javíthatók és törölhetők."
     }
   },
   "related": {

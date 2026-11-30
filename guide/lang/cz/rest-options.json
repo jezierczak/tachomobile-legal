@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Když se list otevře",
-      "text": "List je k dispozici pouze tehdy, když jste mimo službu. V této situaci se klepnutím na aktuální odpočinkovou aktivitu neotevře normální okno Přidat aktivitu. Místo toho otevře list cílů odpočinku."
+      "text": "List je dostupný mimo práci, během odpočinku. Otevírá ho tlačítko <strong>Cíle odpočinku</strong> pod aktuální činností na hlavní obrazovce. Stisknutí samotné činnosti otevře okno záznamů, ne list cílů odpočinku."
     },
     "contents": {
       "title": "Co ukazuje list",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Ruční zadávání mimo pracovní dobu",
-      "text": "Ruční zápisy mimo pracovní dobu jsou řešeny v Deníku. Otevřete položku Shift dokončena v deníku, poté otevřete Další možnosti pro tuto položku a přidejte tam novou směnu nebo sekvenci. Tento proces patří do článku Aktivita."
+      "text": "Záznamy mimo práci – např. čekající záznam ⧗ v režimu tachografu nebo přidání činnosti v režimu GPS – se provádějí stisknutím aktuální činnosti na hlavní obrazovce; otevře se okno záznamů. Dřívější záznamy lze přidávat, opravovat a mazat v Deníku."
     }
   },
   "related": {

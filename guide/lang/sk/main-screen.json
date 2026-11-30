@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Lišta zdroja: Režim a Karta",
-      "content": "<p>Pod hlavičkou je lišta s tým, čo obrazovka ukazuje (napr. „Tachograf: vodič“ alebo „GPS: vodič“), a dve tlačidlá:</p><ul><li><strong>Režim</strong> – čo zaznamenáva naživo: <strong>Tachograf (Bluetooth)</strong>, <strong>Iba GPS</strong>, <strong>GPS + Karta</strong> alebo <strong>Bez záznamu (len karta)</strong>. Zmena režimu sa pýta na potvrdenie – režimy majú oddelené údaje a práca otvorená v jednom režime v ňom zostáva otvorená.</li><li><strong>Karta</strong> – prehliadanie údajov načítanej karty vodiča. Lišta potom ukazuje „Prehliadanie: …“ a „● záznam: …“ (záznam beží ďalej na pozadí); <strong>Späť na živo</strong> vráti k aktuálnemu záznamu.</li></ul><p>V režime GPS bez zvoleného vodiča sa lišta pýta „Kto šoféruje?“.</p>"
+      "content": "<p>Pod hlavičkou je lišta s tým, čo obrazovka ukazuje (napr. „Tachograf: vodič“ alebo „GPS: vodič“), a dve tlačidlá:</p><ul><li><strong>Režim</strong> – čo zaznamenáva naživo: <strong>Tachograf (Bluetooth)</strong>, <strong>Iba GPS</strong>, <strong>GPS + Karta</strong> alebo <strong>Bez záznamu (len karta)</strong>. Zmena režimu vyžaduje potvrdenie a každý režim má vlastné údaje. Ak v okamihu prepnutia prebieha práca, zostane po prepnutí otvorená, ale záznam v predchádzajúcom režime sa preruší.</li><li><strong>Karta</strong> – prehliadanie údajov načítanej karty vodiča. Prehliadanie karty nepreruší záznam vo zvolenom režime – záznam beží ďalej na pozadí a <strong>Späť na živo</strong> sa vráti k prebiehajúcemu záznamu.</li></ul><p>V režime GPS bez zvoleného vodiča sa lišta pýta „Kto šoféruje?“.</p>"
     },
     "s3": {
       "title": "Režim tachografu: lišta tachografu",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Aktuálna činnosť",
-      "content": "<p>Veľká karta ukazuje aktuálnu činnosť (jazda, práca, pohotovosť, odpočinok – v režime GPS so značkou REC počas záznamu), odkedy trvá a jej čas. Ikony vedľa informujú okrem iného o nočnej práci a o porušení limitov (ťuknutie ukáže podrobnosti).</p><ul><li><strong>V práci</strong> – ťuknutie na činnosť otvorí okno záznamov: zmena činnosti a bodové záznamy (v režime tachografu – vzdialený záznam alebo potvrdenie).</li><li><strong>Mimo služby</strong> – ťuknutie otvorí <a href=\"../rest-options/\">Ciele odpočinku</a>.</li></ul><p>Pod činnosťou je lišta najbližšieho limitu (napr. nepretržitá jazda, nočná práca, zostávajúci odpočinok) s časom, kedy nastane.</p>"
+      "content": "<p>Veľká karta ukazuje aktuálnu činnosť (jazda, práca, pohotovosť, odpočinok), odkedy trvá a čas jej trvania. Počas práce vedľa činnosti bliká označenie <strong>REC</strong> – záznam prebieha (v režime GPS aj v režime tachografu). Ikony vedľa ukazujú okrem iného nočnú prácu a porušenia limitov (stlačenie ukáže podrobnosti).</p><ul><li><strong>V práci</strong> – stlačenie činnosti otvorí okno záznamov: zmena činnosti a bodové záznamy (v režime tachografu – záznam na diaľku alebo potvrdenie).</li><li><strong>Mimo práce</strong> – stlačenie činnosti tiež otvorí okno záznamov: v režime tachografu s vybratou kartou – čakajúci záznam ⧗; v režime GPS – pridanie činnosti, napr. na zaznamenanie ručných záznamov urobených na tachografe.</li><li><strong>Hárok cieľov odpočinku</strong> – samostatné tlačidlo pod činnosťou, viditeľné počas odpočinku mimo práce. Pozri <a href=\"../rest-options/\">Hárok cieľov odpočinku</a>.</li></ul><p>Pod činnosťou je pruh najbližšieho limitu (napr. nepretržitá jazda, nočná práca, zostávajúci odpočinok) s časom, kedy vyprší.</p>"
     },
     "s7": {
       "title": "Prestávky a počítadlá zmeny",
-      "content": "<ul><li><strong>15m / 3h</strong> – vyčerpaná prvá časť prestávky (15 min zo 45 min) a 3 h deleného odpočinku (podmienka odpočinku 9 h bez odpočtu).</li><li><strong>Nepretržitá jazda</strong> – v práci: jazda od poslednej vyčerpanej prestávky.</li><li><strong>Denná jazda</strong> – jazda od posledného denného odpočinku.</li><li><strong>Zmena</strong> – dĺžka aktuálnej zmeny.</li><li><strong>Práca + Jazda (WTD)</strong> – voliteľné, zapína sa v nastaveniach.</li></ul><p>Ťuknutie na počítadlo vysvetlí, čo počíta. Podržanie prepína využitý a zostávajúci čas. Pruhy ukazujú využitie limitu.</p>"
+      "content": "<ul><li><strong>15m / 3h</strong> – vyčerpaná prvá časť prestávky (15 min zo 45 min) a 3 h deleného odpočinku (podmienka odpočinku 9 h bez odpočtu).</li><li><strong>Nepretržitá jazda</strong> – v práci: jazda od poslednej vyčerpanej prestávky.</li><li><strong>Denná jazda</strong> – jazda od posledného denného odpočinku.</li><li><strong>Zmena</strong> – dĺžka aktuálnej zmeny.</li><li><strong>Práca + Jazda (WTD)</strong> – voliteľné počítadlo, zapína sa v nastaveniach. Ukazuje pracovný čas (práca a jazda spolu) počítaný podľa smernice 2002/15/ES o pracovnom čase (WTD) – potrebný na dodržanie prestávok počas práce: 30 min po 6 h a 45 min po 9 h práce.</li></ul><p>Ťuknutie na počítadlo vysvetlí, čo počíta. Podržanie prepína využitý a zostávajúci čas. Pruhy ukazujú využitie limitu.</p>"
     },
     "s8": {
       "title": "Týždenné limity",
@@ -54,7 +54,7 @@
     },
     "s12": {
       "title": "Spodné menu",
-      "content": "<ul><li><strong>Hlavná</strong> – táto obrazovka.</li><li><strong>Predpisy</strong> – limity a požiadavky v aktuálnej situácii.</li><li><strong>Analýza</strong> – zmeny, týždne a porušenia v histórii.</li><li><strong>Denník</strong> – všetky záznamy v časovom poradí, pridávanie a opravy.</li></ul>"
+      "content": "<ul><li><strong>Hlavná</strong> – táto obrazovka.</li><li><strong>Predpisy</strong> – dvojtýždenný prehľad z hľadiska predpisov: týždenné a dvojtýždenné limity jazdy, týždenné odpočinky a náhrady, požiadavky v aktuálnej situácii. Je tu aj sekcia WTD – pracovný čas podľa smernice 2002/15/ES, počítaný po týždňoch.</li><li><strong>Analýza</strong> – analýza zmien v týždennom alebo mesačnom prehľade: časy práce, jazdy a odpočinku, porušenia, štatistiky.</li><li><strong>Denník</strong> – všetky záznamy v časovom poradí, pridávanie a opravy.</li></ul>"
     },
     "s13": {
       "title": "Tri rôzne veci",

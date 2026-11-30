@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Bejegyzés sora",
-      "content": "<p>Minden sor mutatja a dátumot, a kezdési időt, az időtartamot, a tevékenységet vagy eseményt, a szabálysértés ikonját (ha van) és a jelöléseket.</p>"
+      "content": "<p>Minden sor mutatja a dátumot, a kezdési időt, az időtartamot, a tevékenységet vagy eseményt, a szabálysértés ikonját (ha van), a forrás betűjét és – a járművezető bejegyzéseinél – egy állapotjelzést.</p>"
     },
     "s2": {
       "title": "A bejegyzés forrása",
-      "content": "<ul><li><strong>M</strong> – kézi bejegyzés.</li><li><strong>A</strong> – automatikusan rögzítve (GPS-felismerés).</li><li><strong>MA</strong> – automatikus, kézzel javítva.</li><li>A járművezetői kártyáról és a menetíróról származó bejegyzéseknek saját forrásjelölésük van, és szerkesztés ellen védettek: „Ez az esemény egy sofőrkártyáról származik” / „Menetíró-bejegyzés”.</li></ul>"
+      "content": "<p>A körben lévő betű mutatja, honnan származik a bejegyzés. Ez az alkalmazás használati módjától függ:</p><p><strong>GPS mód</strong></p><ul><li><strong>A</strong> – a vezetésfelismerés (GPS) által automatikusan rögzített bejegyzés.</li><li><strong>MA</strong> – automatikusan rögzített, majd kézzel javított bejegyzés.</li><li><strong>M</strong> – a járművezető kézi bejegyzése.</li></ul><p><strong>Menetíró mód</strong></p><ul><li><strong>T</strong> – a menetíró élőben, Bluetooth-on beolvasott rögzítése. Biztos, és szerkesztés ellen védett.</li><li><strong>M</strong> – a járművezető bejegyzése: a menetírónak küldött távoli bejegyzés vagy a menetírón végzett bejegyzést megerősítő bejegyzés. Állapotjelzése van (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Járművezetői kártya</strong></p><ul><li><strong>C</strong> – a járművezetői kártyáról származó bejegyzés (USB-olvasóval, a menetírón keresztül vagy .ddd fájlból olvasva). Biztos, és szerkesztés ellen védett. Egy kártyaolvasás betöltése (Premium) lecseréli vele a menetíró bejegyzéseit, és megerősíti a járművezető bejegyzéseit.</li></ul>"
     },
     "s3": {
-      "title": "Egyéb jelölések",
-      "content": "<ul><li><strong>H / N / S</strong> – a bejegyzés heti pihenőhöz, napi pihenőhöz vagy szünethez tartozik.</li><li><strong>CSA</strong> – csapatvezetés; <strong>NEMZ</strong> – nemzetközi szállítás.</li><li><strong>Vezetés OUT</strong> – hatókörön kívüli vezetés, egyéb munkaként számolva.</li><li>A járművezető bejegyzéseinek állapotjelölései: ⧗ várakozik, ↑ elküldve, ✎ átírva, ≈ becsült, ? bizonytalan, ! elutasítva – leírás: <a href=\"../tachograph-card-download/\">A bejegyzések jelölései</a>.</li></ul>"
+      "title": "Állapotjelzések és egyéb jelölések",
+      "content": "<p>A járművezető bejegyzéseinek a forrásbetű előtt egy kerek állapotjelzése van; a T és C bejegyzések biztosak, nincs jelzésük:</p><ul><li><strong>⧗</strong> várakozik, <strong>↑</strong> elküldve, <strong>✎</strong> átmásolva, <strong>≈</strong> becsült, <strong>?</strong> bizonytalan, <strong>!</strong> elutasítva, a pihenő ikon <strong>?</strong>-lel – pihenőnek számított ismeretlen időszak. Leírás: <a href=\"../tachograph-card-download/\">Menetíró mód – kártyaletöltés és a bejegyzések jelölései</a>.</li></ul><p>Egyéb jelölések:</p><ul><li><strong>CSA</strong> – vezetés személyzetben; <strong>NEMZ</strong> – nemzetközi fuvarozás.</li><li><strong>Vezetés OUT</strong> – hatályon kívüli vezetés, egyéb munkának számítva.</li></ul>"
     },
     "s4": {
       "title": "Részletek és a bejegyzés menüje",
       "content": "<p>Egy sor megérintése megnyitja a részleteket (tevékenység, idő, hely, jármű, minden jelölés magyarázattal). A sor ⋮ menüje: <strong>Hozzáadás</strong>, <strong>Szerkesztés</strong>, <strong>Törlés</strong> – a bejegyzés típusától függően. Egy sor hosszan nyomva bekapcsolja több bejegyzés kijelölését törléshez.</p>"
     },
     "s5": {
-      "title": "Hozzáadás: a + gomb",
-      "content": "<ul><li><strong>Egyedi bejegyzés</strong> – egy tevékenység vagy esemény.</li><li><strong>Szekvencia varázsló</strong> – sorozat: tevékenység → következő tevékenység…</li><li><strong>Új műszak (Időtartam)</strong> – egy teljes műszak a tevékenységek időtartamaiból.</li></ul><p>Részletek: <a href=\"../journal-adding-entries/\">Bejegyzések hozzáadása</a>, <a href=\"../journal-editing-removing-entries/\">Szerkesztés és törlés</a>.</p>"
+      "title": "Hozzáadás GPS módban: a + gomb",
+      "content": "<ul><li><strong>Egyedi bejegyzés</strong> – egy tevékenység vagy esemény.</li><li><strong>Szakasz hozzáadása</strong> – egy megadott időtartamú tevékenység.</li><li><strong>Szekvencia varázsló</strong> – sorozat: tevékenység → következő tevékenység…</li><li><strong>Új műszak (Időtartam)</strong> – egy teljes műszak a tevékenységek időtartamaiból.</li></ul><p>Részletek: <a href=\"../journal-adding-entries/\">Napló – Bejegyzések hozzáadása</a>, <a href=\"../journal-editing-removing-entries/\">Napló – Bejegyzések szerkesztése és törlése</a>.</p>"
     },
     "s6": {
       "title": "Menetíró mód",

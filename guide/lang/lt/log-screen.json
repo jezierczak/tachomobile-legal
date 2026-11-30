@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Įrašo eilutė",
-      "content": "<p>Kiekviena eilutė rodo datą, pradžios laiką, trukmę, veiklą arba įvykį, pažeidimo piktogramą (jei taikoma) ir žymas.</p>"
+      "content": "<p>Kiekvienoje eilutėje rodoma data, pradžios laikas, trukmė, veikla arba įvykis, pažeidimo piktograma (jei taikoma), šaltinio raidė ir – vairuotojo įrašuose – būsenos žyma.</p>"
     },
     "s2": {
       "title": "Įrašo šaltinis",
-      "content": "<ul><li><strong>M</strong> – rankinis įrašas.</li><li><strong>A</strong> – įrašytas automatiškai (GPS aptikimas).</li><li><strong>MA</strong> – automatinis, pataisytas rankiniu būdu.</li><li>Įrašai iš vairuotojo kortelės ir iš tachografo turi savo šaltinio žymą ir yra apsaugoti nuo redagavimo: „Šis įvykis gautas iš vairuotojo kortelės“ / „Tachografo įrašas“.</li></ul>"
+      "content": "<p>Raidė apskritime rodo, iš kur įrašas. Tai priklauso nuo programėlės naudojimo būdo:</p><p><strong>GPS režimas</strong></p><ul><li><strong>A</strong> – įrašas, automatiškai užregistruotas važiavimo aptikimo (GPS).</li><li><strong>RA</strong> – automatiškai užregistruotas ir ranka pataisytas įrašas.</li><li><strong>R</strong> – rankinis vairuotojo įrašas.</li></ul><p><strong>Tachografo režimas</strong></p><ul><li><strong>T</strong> – tachografo įrašas, nuskaitytas tiesiogiai per Bluetooth. Jis patikimas ir apsaugotas nuo redagavimo.</li><li><strong>R</strong> – vairuotojo įrašas: į tachografą išsiųstas nuotolinis įrašas arba įrašas, patvirtinantis tachografe atliktą įrašą. Turi būsenos žymą (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Vairuotojo kortelė</strong></p><ul><li><strong>C</strong> – įrašas iš vairuotojo kortelės (nuskaityta USB skaitytuvu, per tachografą arba iš .ddd failo). Jis patikimas ir apsaugotas nuo redagavimo. Įkėlus kortelės nuskaitymą (Premium), juo pakeičiami tachografo įrašai ir patvirtinami vairuotojo įrašai.</li></ul>"
     },
     "s3": {
-      "title": "Kitos žymos",
-      "content": "<ul><li><strong>S / D / P</strong> – įrašas priklauso savaitės poilsiui, kasdieniam poilsiui arba pertraukai.</li><li><strong>EK</strong> – vairavimas ekipaže; <strong>INT</strong> – tarptautinis vežimas.</li><li><strong>Vairavimas OUT</strong> – vairavimas už taikymo srities, skaičiuojamas kaip kitas darbas.</li><li>Vairuotojo įrašų būsenos žymos: ⧗ laukia, ↑ išsiųsta, ✎ perrašyta, ≈ įvertinta, ? neaišku, ! atmesta – aprašymas <a href=\"../tachograph-card-download/\">Įrašų žymos</a>.</li></ul>"
+      "title": "Būsenos žymos ir kiti žymėjimai",
+      "content": "<p>Vairuotojo įrašai prieš šaltinio raidę turi vieną apvalią būsenos žymą; T ir C įrašai patikimi ir žymos neturi:</p><ul><li><strong>⧗</strong> laukia, <strong>↑</strong> išsiųstas, <strong>✎</strong> perrašytas, <strong>≈</strong> apskaičiuotas, <strong>?</strong> neaiškus, <strong>!</strong> atmestas, poilsio piktograma su <strong>?</strong> – nežinomas laikotarpis, laikomas poilsiu. Aprašymas: <a href=\"../tachograph-card-download/\">Tachografo režimas – kortelės atsisiuntimas ir įrašų žymos</a>.</li></ul><p>Kiti žymėjimai:</p><ul><li><strong>EK</strong> – vairavimas įgulos sudėtyje; <strong>INT</strong> – tarptautinis vežimas.</li><li><strong>Vairavimas OUT</strong> – vairavimas ne taikymo srityje, laikomas kitu darbu.</li></ul>"
     },
     "s4": {
       "title": "Įrašo informacija ir meniu",
       "content": "<p>Palietus eilutę atidaroma išsami informacija (veikla, laikas, vieta, transporto priemonė, visos žymos su paaiškinimu). Eilutės meniu ⋮: <strong>Pridėti</strong>, <strong>Redaguoti</strong>, <strong>Ištrinti</strong> – pagal įrašo tipą. Ilgai paspaudus eilutę įjungiamas kelių įrašų žymėjimas trynimui.</p>"
     },
     "s5": {
-      "title": "Pridėjimas: mygtukas +",
-      "content": "<ul><li><strong>Vienkartinis įrašas</strong> – viena veikla arba įvykis.</li><li><strong>Sekos vedlys</strong> – seka: veikla → kita veikla…</li><li><strong>Nauja pamaina (Intervalas)</strong> – visa pamaina iš veiklų trukmių.</li></ul><p>Išsamiau: <a href=\"../journal-adding-entries/\">Įrašų pridėjimas</a>, <a href=\"../journal-editing-removing-entries/\">Redagavimas ir trynimas</a>.</p>"
+      "title": "Pridėjimas GPS režimu: mygtukas +",
+      "content": "<ul><li><strong>Vienkartinis įrašas</strong> – viena veikla arba įvykis.</li><li><strong>Pridėti segmentą</strong> – nurodytos trukmės veikla.</li><li><strong>Sekos vedlys</strong> – seka: veikla → kita veikla…</li><li><strong>Nauja pamaina (Intervalas)</strong> – visa pamaina iš veiklų trukmių.</li></ul><p>Išsamiau: <a href=\"../journal-adding-entries/\">Žurnalas – Įrašų pridėjimas</a>, <a href=\"../journal-editing-removing-entries/\">Žurnalas – Įrašų redagavimas ir šalinimas</a>.</p>"
     },
     "s6": {
       "title": "Tachografo režimas",

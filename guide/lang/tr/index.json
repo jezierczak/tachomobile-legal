@@ -67,6 +67,11 @@
       "title": "Takograf modu (Bluetooth)",
       "description": "Takografa Bluetooth ile bağlantı: eşleştirme, günlük çalışma, uzaktan kayıtlar ve onaylar, bekleyen kayıtlar, kart indirme.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "GPS modu",
+      "description": "Faaliyetlerin telefon GPS'iyle kaydı: sürüş algılama, işin başlangıcı ve bitişi, faaliyet değişikliği.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

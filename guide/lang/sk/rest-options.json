@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Keď sa list otvorí",
-      "text": "Hárok je k dispozícii iba vtedy, keď ste mimo služby. V takejto situácii sa ťuknutím na aktuálnu oddychovú aktivitu neotvorí normálne okno Pridať aktivitu. Namiesto toho otvorí hárok cieľov odpočinku."
+      "text": "Hárok je dostupný mimo práce, počas odpočinku. Otvára ho tlačidlo <strong>Ciele odpočinku</strong> pod aktuálnou činnosťou na hlavnej obrazovke. Stlačenie samotnej činnosti otvorí okno záznamov, nie hárok cieľov odpočinku."
     },
     "contents": {
       "title": "Čo ukazuje hárok",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Manuálne zadávanie mimo pracovného času",
-      "text": "Manuálne zápisy mimo pracovného času sú spracované v denníku. Otvorte položku Shift dokončená v denníku, potom otvorte Ďalšie možnosti pre túto položku a pridajte tam novú zmenu alebo sekvenciu. Tento proces patrí do článku Aktivita."
+      "text": "Záznamy mimo práce – napr. čakajúci záznam ⧗ v režime tachografu alebo pridanie činnosti v režime GPS – sa robia stlačením aktuálnej činnosti na hlavnej obrazovke; otvorí sa okno záznamov. Skoršie záznamy možno pridávať, opravovať a odstraňovať v Denníku."
     }
   },
   "related": {

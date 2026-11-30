@@ -5,36 +5,36 @@
   "page": {
     "title": "Esimesed sammud - TachoMobile 2",
     "heading": "Esimesed sammud",
-    "intro": "Esimesel käivitamisel küsib juhend, mis salvestab tegevusi ja kes sõidab, ning küsib ainult valitud viisi jaoks vajalikke lube."
+    "intro": "TachoMobile 2 saab kasutada kolmel viisil – olenevalt sõidukist ja sellest, mida soovite teha. Esimesel käivitamisel küsib juhend valikut ja ainult neid lube, mida valitud viis vajab."
   },
   "sections": {
     "s1": {
-      "title": "1. Mis salvestab?",
-      "content": "<p>Valida saab kahe salvestusrežiimi või ainult kaardi analüüsi vahel:</p><ul><li><strong>GPS</strong> – telefon tuvastab sõidu ise. Iga sõiduk, ilma lisaseadmeteta.</li><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevused otse sõidumeerikust, kaugkirjed ja kaardi allalaadimine. Bluetoothiga nutikas sõidumeerik, testitud VDO DTCO 4.1-ga.</li><li><strong>Ainult juhikaart</strong> – kaardilt või .ddd failist loetud andmete analüüs, ilma salvestuseta.</li></ul><p>Režiimi saab igal ajal muuta avakuva nupuga <strong>Režiim</strong>.</p>"
+      "title": "1. Rakenduse kasutamise viisid",
+      "content": "<ul><li><strong>Sõidumeerik (Bluetooth) – otse sõidumeerikust.</strong> Kui sõidukis on Bluetoothiga 2. põlvkonna arukas sõidumeerik (testitud VDO DTCO 4.1-ga). Tegevused ja nende kestus otse sõidumeerikust, kaugkanded, nende kannete analüüs ja kaardi allalaadimine, millega kanded kinnitatakse.</li><li><strong>GPS – otse telefonist.</strong> Kui sõidukis on vanem sõidumeerik (nt siseriiklikus veos) või kui te ei soovi telefoni sõidumeerikuga ühendada. Telefon tuvastab sõidu ja peatused ise, loob kanded nagu sõidumeerik ja arvutab samu piiranguid. Nii salvestatud tegevuste kestus on ligikaudne.</li><li><strong>Ainult juhikaart – vaatamine ja analüüs.</strong> Kui soovite kontrollida, mis kaardil juba on, ilma reaalajas registreerimiseta. Kõigepealt tuleb kaardi andmed alla laadida.</li></ul><p>Kasutamise viisi saab igal ajal muuta nupuga <strong>Režiim</strong> avakuva ülaosas.</p>"
     },
     "s2": {
-      "title": "2. Kes sõidab?",
-      "content": "<p>GPS-kirjed kuuluvad valitud juhile (nimi, kaardi number valikuline). Juhi saab lisada hiljem või koos esimese kaardi lugemisega – siis lisatakse ta ise. Sõidumeeriku režiimis määrab juhi sõidumeerikus olev kaart.</p>"
+      "title": "2. Sõidumeerik (Bluetooth) – esimesed sammud",
+      "content": "<ol><li><strong>Load:</strong> Bluetooth (ühendus sõidumeerikuga), teavitused, asukoht rakenduse kasutamise ajal (pakub kande kohta).</li><li><strong>Sidumine:</strong> sõiduk seisab, süüde on sees, kaart on sõidumeerikus. Vt <a href=\"../tachograph-pairing/\">Sõidumeeriku režiim – sidumine</a>.</li><li><strong>Igapäevaselt:</strong> pärast kaardi sisestamist ühendub rakendus ise ja küsib käsitsi kandeid kaardita aja kohta. Vt <a href=\"../tachograph-daily/\">Sõidumeeriku režiim – igapäevane töö</a>.</li></ol><p>Juht tuvastatakse sõidumeerikusse sisestatud kaardi andmete põhjal – valida pole vaja.</p>"
     },
     "s3": {
-      "title": "3. Load",
-      "content": "<p>Juhend küsib ainult seda, mida valitud režiim vajab, ja selgitab iga luba. GPS-režiimis on kõige olulisem <strong>asukoht kogu aeg</strong> – süsteemi lehel tuleb valida „Luba alati“, muidu sõit ei salvestu, kui rakendus on taustal. Üksikasjad: <a href=\"../permissions/\">Load ja rakenduse olek</a>.</p>"
+      "title": "3. GPS – esimesed sammud",
+      "content": "<ol><li><strong>Juhi andmed:</strong> GPS-kanded kuuluvad valitud juhile (nimi, kaardi number valikuline). Juhi saab lisada hiljem või esimese kaardi lugemisega – siis võetakse tema andmed kaardilt.</li><li><strong>Load:</strong> kõige olulisem on <strong>asukoht kogu aeg</strong> – süsteemi lehel tuleb valida „Luba alati“, muidu sõit ei salvestu, kui rakendus on taustal. Lisaks kehaline tegevus (säästab akut) ja teavitused. Üksikasjad: <a href=\"../permissions/\">Load ja rakenduse olek</a>.</li><li><strong>Töö:</strong> algab avakuva nupuga <strong>SISESTA KAART</strong> ja lõpeb nupuga <strong>VÄLJASTA KAART</strong>. Sõit ja peatused salvestuvad ise. Väljaspool tööaega on sõidu tuvastamine välja lülitatud – see lülitub välja kaardi väljavõtmisel ja uuesti sisse kaardi sisestamisel. Vt <a href=\"../activity-entry/\">Töö algus ja lõpp, tegevuse muutmine (GPS-režiim)</a> ja <a href=\"../driving-detection/\">Sõidu tuvastamine (GPS-režiim)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Valmis – mis edasi",
-      "content": "<ul><li><strong>GPS:</strong> sõidu tuvastamine on sees. Töö algab avakuva nupuga <strong>SISESTA KAART</strong> ja lõpeb nupuga <strong>VÄLJASTA KAART</strong>. Sõit ja peatused salvestuvad ise.</li><li><strong>Sõidumeerik:</strong> järgmine samm on sidumine – sõiduk seisab, süüde on sees. Vt <a href=\"../tachograph-pairing/\">Sõidumeeriku režiim – sidumine</a>.</li><li><strong>Ainult kaart:</strong> kaardi lugemine USB-lugejaga või .ddd faili import. Vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import</a>.</li></ul>"
+      "title": "4. Ainult juhikaart – esimesed sammud",
+      "content": "<ol><li><strong>Laadige kaardi andmed alla</strong> ühel neist viisidest: lugemine telefoniga ühendatud USB (OTG) kaardilugejaga, allalaadimine 2. põlvkonna sõidumeerikust Bluetoothi kaudu või valmis .ddd-faili laadimine (Varukoopia ja sünkroonimine).</li><li><strong>.ddd-fail:</strong> kaardi lugemine loob .ddd-faili – tervikliku, digitaalselt allkirjastatud lugemise õigusaktidega nõutud vormingus. Kaardi lugemine ja faili salvestamine arhiivi töötab rakenduse igas versioonis, ka Basicus.</li><li><strong>Juht</strong> tuvastatakse kaardi andmete põhjal – lisada pole vaja.</li><li><strong>Vaatamine ja analüüs – ainult Premium.</strong> Premium impordib .ddd-faili andmed rakendusse: kaardi kanded lähevad ajajoonele, Analüüsi ja aruannetesse. Basicus ei saa andmeid rakendusse importida, seega ei saa kaardi andmeid seal vaadata ega analüüsida.</li></ol><p>Vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Nõuanne",
-      "content": "<p>Kabiinis laadijaga ühendatud telefon: GPS ja Bluetooth töötavad terve päeva ning rakendus tunneb sõiduki ja süüte väljalülitamise paremini ära.</p>"
+      "content": "<p>GPS ja Bluetooth töötavad kogu tööpäeva, mis suurendab akukulu – soovitatav on ühendada telefon kabiinis laadijaga. Laadijaga ühendus aitab rakendusel ka süüte väljalülitamist tuvastada, nii et see reageerib sõidu lõpule kiiremini ja täpsemalt.</p>"
     },
     "s6": {
       "title": "Igapäevaselt",
-      "content": "<ul><li>Töö algus ja lõpp – avakuva nupuga (sõidumeeriku režiimis küsib rakendus pärast ühendumist ise).</li><li>Parandamist vajavad kirjed – praeguse tegevuse puudutamine või Logi.</li><li>Piirangud, pausid ja puhkused – arvutatakse jooksvalt avakuval; üksikasjad kuvadel Vastavus ja Analüüs.</li></ul>"
+      "content": "<ul><li>Piirangud, pausid ja puhkused – arvutatakse jooksvalt avakuval; üksikasjad kuvadel Vastavus ja Analüüs.</li><li>Kannete muutmine ja parandamine – praegust tegevust saab muuta avakuval; varasemaid kandeid saab Logis lisada, parandada või kustutada.</li></ul>"
     },
     "s7": {
-      "title": "Tasuta versioon ja Premium",
-      "content": "<p>Tasuta versioon kasutab sama arvutusmootorit kui Premium: sõidu tuvastamine, sõidumeeriku režiim ja põhiloendurid töötavad samamoodi. Premium (ja prooviperiood) lisab muu hulgas kaugkirjed sõidumeerikusse, kaardi allalaadimiste impordi, täieliku ajaloo ja analüüsid, aruanded ning hoiatused lähenevate piirangute kohta.</p>"
+      "title": "Basic ja Premium",
+      "content": "<p>Basic on tasuta ja kasutab sama arvutusmootorit kui Premium: GPS- ja käsitsi registreerimine, ühendus sõidumeerikuga koos kannete kinnitamisega kaardi sisestamisel, kaardi lugemine arhiivi ja teavitused rikkumistest töötavad samamoodi. Premium lisab kaugkanded sõidumeerikusse, .ddd-kannete laadimise analüüsi, eelhoiatused, kahe nädala analüüsi, täieliku ajaloo (Basic: 2 nädalat) ja PDF-aruanded. Premiumi saab 7 päeva tasuta proovida. Täielik võrdlus: <a href=\"/et/\">avaleht</a>.</p>"
     },
     "s8": {
       "title": "Oluline teave",

@@ -10,23 +10,23 @@
   "sections": {
     "s1": {
       "title": "Fila de un registro",
-      "content": "<p>Cada fila muestra la fecha, la hora de inicio, la duración, la actividad o el evento, un icono de infracción (si procede) y marcas.</p>"
+      "content": "<p>Cada fila muestra la fecha, la hora de inicio, la duración, la actividad o el evento, el icono de infracción (si procede), la letra de origen y, en los registros del conductor, una marca de estado.</p>"
     },
     "s2": {
       "title": "Fuente del registro",
-      "content": "<ul><li><strong>M</strong> – registro manual.</li><li><strong>A</strong> – guardado automáticamente (detección GPS).</li><li><strong>MA</strong> – automático, corregido a mano.</li><li>Los registros de la tarjeta de conductor y del tacógrafo tienen su propia marca de fuente y están protegidos contra la edición: «Este evento proviene de una tarjeta de conductor» / «Registro del tacógrafo».</li></ul>"
+      "content": "<p>La letra en el círculo indica de dónde procede el registro. Depende de la forma de usar la aplicación:</p><p><strong>Modo GPS</strong></p><ul><li><strong>A</strong> – registro grabado automáticamente por la detección de conducción (GPS).</li><li><strong>MA</strong> – registro grabado automáticamente y corregido a mano.</li><li><strong>M</strong> – registro manual del conductor.</li></ul><p><strong>Modo tacógrafo</strong></p><ul><li><strong>T</strong> – registro del tacógrafo leído en directo por Bluetooth. Es seguro y está protegido contra la edición.</li><li><strong>M</strong> – registro del conductor: un registro remoto enviado al tacógrafo o un registro que confirma uno hecho en el tacógrafo. Tiene marca de estado (⧗ ↑ ✎ ≈ ? !).</li></ul><p><strong>Tarjeta de conductor</strong></p><ul><li><strong>C</strong> – registro de la tarjeta de conductor (leída con un lector USB, a través del tacógrafo o desde un archivo .ddd). Es seguro y está protegido contra la edición. Cargar una lectura de tarjeta (Premium) sustituye con él los registros del tacógrafo y confirma los del conductor.</li></ul>"
     },
     "s3": {
-      "title": "Otras marcas",
-      "content": "<ul><li><strong>S / D / P</strong> – el registro pertenece a un descanso semanal, un descanso diario o una pausa.</li><li><strong>EQ</strong> – conducción en equipo; <strong>INT</strong> – transporte internacional.</li><li><strong>Conducción OUT</strong> – conducción fuera de ámbito, contada como otro trabajo.</li><li>Marcas de estado de los registros del conductor: ⧗ pendiente, ↑ enviado, ✎ copiado, ≈ estimado, ? incierto, ! rechazado; descritas en <a href=\"../tachograph-card-download/\">Marcas de los registros</a>.</li></ul>"
+      "title": "Marcas de estado y otras indicaciones",
+      "content": "<p>Los registros del conductor tienen una marca de estado redonda antes de la letra de origen; los registros T y C son seguros y no tienen marca:</p><ul><li><strong>⧗</strong> pendiente, <strong>↑</strong> enviado, <strong>✎</strong> copiado, <strong>≈</strong> estimado, <strong>?</strong> incierto, <strong>!</strong> rechazado, el icono de descanso con <strong>?</strong>: periodo desconocido contado como descanso. Descripción: <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga de la tarjeta y marcas de los registros</a>.</li></ul><p>Otras indicaciones:</p><ul><li><strong>EQ</strong> – conducción en equipo; <strong>INT</strong> – transporte internacional.</li><li><strong>Conducción OUT</strong> – conducción fuera de ámbito, contada como otro trabajo.</li></ul>"
     },
     "s4": {
       "title": "Detalles y menú del registro",
       "content": "<p>Tocar una fila abre los detalles (actividad, tiempo, lugar, vehículo, todas las marcas con su explicación). El menú ⋮ de la fila: <strong>Añadir</strong>, <strong>Editar</strong>, <strong>Eliminar</strong>, según el tipo de registro. Mantener pulsada una fila activa la selección de varios registros para eliminarlos.</p>"
     },
     "s5": {
-      "title": "Añadir: el botón +",
-      "content": "<ul><li><strong>Entrada individual</strong> – una actividad o un evento.</li><li><strong>Asistente de secuencias</strong> – una secuencia: actividad → siguiente actividad…</li><li><strong>Nuevo turno (Rango)</strong> – un turno entero a partir de las duraciones de las actividades.</li></ul><p>Detalles: <a href=\"../journal-adding-entries/\">Añadir registros</a>, <a href=\"../journal-editing-removing-entries/\">Editar y eliminar</a>.</p>"
+      "title": "Añadir en modo GPS: el botón +",
+      "content": "<ul><li><strong>Entrada individual</strong> – una actividad o evento.</li><li><strong>Añadir segmento</strong> – una actividad con una duración dada.</li><li><strong>Asistente de secuencias</strong> – una secuencia: actividad → siguiente actividad…</li><li><strong>Nuevo turno (Rango)</strong> – un turno completo a partir de las duraciones de las actividades.</li></ul><p>Detalles: <a href=\"../journal-adding-entries/\">Diario – Añadir registros</a>, <a href=\"../journal-editing-removing-entries/\">Diario – Editar y eliminar registros</a>.</p>"
     },
     "s6": {
       "title": "Modo tacógrafo",

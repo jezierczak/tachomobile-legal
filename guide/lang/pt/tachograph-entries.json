@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Confirmar registos",
-      "content": "<p>Um registo feito à mão no tacógrafo. A app apenas o guarda – a hora pode ser ajustada à do tacógrafo (ao segundo). Nada é enviado ao tacógrafo. Esta forma também está disponível na versão gratuita.</p>"
+      "content": "<p>Os registos fazem-se à mão no tacógrafo. Para ficarem visíveis na aplicação, é preciso fazer também à mão um registo de confirmação na aplicação – ou seja, copiar para a aplicação o que foi introduzido no tacógrafo. A hora pode ser ajustada à do tacógrafo (ao segundo). Nada é enviado ao tacógrafo. Esta forma está disponível também no Basic.</p>"
     },
     "s3": {
       "title": "Registos disponíveis",
-      "content": "<ul><li>Mudança de atividade: repouso, disponibilidade, trabalho (a condução é registada pelo próprio tacógrafo).</li><li><strong>Início do trabalho</strong> e <strong>Fim do trabalho</strong> – com o país; a localização do telemóvel sugere o país, escolha na lista de países.</li><li><strong>Ferry / comboio</strong> – início e fim.</li><li><strong>Fora do âmbito (OUT)</strong> – início e fim.</li><li><strong>Carga e descarga</strong>.</li></ul>"
+      "content": "<ul><li>Mudança de atividade: repouso, disponibilidade, trabalho (a condução é registada pelo próprio tacógrafo).</li><li><strong>Início do trabalho</strong> e <strong>Fim do trabalho</strong> – com o país; a localização do telemóvel sugere o país, escolha na lista de países.</li><li><strong>Ferry / comboio</strong> – início e fim.</li><li><strong>Fora do âmbito (OUT)</strong> – início e fim.</li><li><strong>Carga e descarga</strong>.</li><li><strong>Passagem de fronteira</strong> – não é preciso introduzi-la: a aplicação regista-a sozinha ou recebe-a da leitura do cartão de condutor.</li></ul>"
     },
     "s4": {
       "title": "Fim do trabalho",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Sem ligação",
-      "content": "<p>Sem ligação, o botão da barra é <strong>CONFIRMAR AÇÃO</strong>. Guarda uma ação feita no tacógrafo (também a retirada e a inserção do cartão) com uma hora a ajustar. Quando a ligação volta, os dados do tacógrafo corrigem o registo.</p>"
+      "content": "<p>Sem ligação, o botão na barra é <strong>CONFIRMAR AÇÃO</strong>. Regista uma atividade feita no tacógrafo (também a retirada e inserção do cartão) com uma hora a ajustar.</p><p>Quando a ligação volta, os dados do tacógrafo só podem corrigir o último registo. O tacógrafo não fornece por Bluetooth vários registos para trás – se a falha de ligação foi mais longa, os registos em falta têm de ser lidos do cartão: descarregar os dados do cartão e atualizar com eles o registo da aplicação (carregamento dos registos do cartão – Premium). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</p>"
     },
     "s7": {
       "title": "Registo em modo tacógrafo",

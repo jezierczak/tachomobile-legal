@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Confirm entries",
-      "content": "<p>An entry made by hand on the tachograph. The app only records it – the time can be matched to the one on the tachograph (to the second). Nothing is sent to the tachograph. This way is also available in the free version.</p>"
+      "content": "<p>Entries are made by hand on the tachograph. To be visible in the app, a confirming entry has to be made by hand in the app as well – that is, what was entered on the tachograph is copied into the app. The time can be matched to the one on the tachograph (to the second). Nothing is sent to the tachograph. This way is available in Basic too.</p>"
     },
     "s3": {
       "title": "Available entries",
-      "content": "<ul><li>Activity change: rest, availability, work (the tachograph records driving by itself).</li><li><strong>Start of work</strong> and <strong>End of work</strong> – with the country; the phone location suggests the country, choice from the country list.</li><li><strong>Ferry / train</strong> – begin and end.</li><li><strong>Out of scope (OUT)</strong> – begin and end.</li><li><strong>Loading and unloading</strong>.</li></ul>"
+      "content": "<ul><li>Activity change: rest, availability, work (the tachograph records driving by itself).</li><li><strong>Start of work</strong> and <strong>End of work</strong> – with the country; the phone location suggests the country, choice from the country list.</li><li><strong>Ferry / train</strong> – begin and end.</li><li><strong>Out of scope (OUT)</strong> – begin and end.</li><li><strong>Loading and unloading</strong>.</li><li><strong>Border crossing</strong> – does not have to be entered: the app records it by itself or gets it from the driver card read.</li></ul>"
     },
     "s4": {
       "title": "End of work",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Without a connection",
-      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an action done on the tachograph (also card removal and insertion) with a time to match. When the connection comes back, the tachograph data corrects the record.</p>"
+      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an activity made on the tachograph (card withdrawal and insertion too) with a time to match.</p><p>When the connection comes back, the tachograph data can correct only the last entry. The tachograph does not provide several entries back over Bluetooth – if the connection gap was longer, the missing entries have to be read from the card: download the card data and update the app record with it (loading the card entries – Premium). See <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</p>"
     },
     "s7": {
       "title": "Log in tachograph mode",

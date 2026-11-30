@@ -5,36 +5,36 @@
   "page": {
     "title": "Primeros pasos - TachoMobile 2",
     "heading": "Primeros pasos",
-    "intro": "En el primer inicio, la guía pregunta qué registra las actividades y quién conduce, y solo pide los permisos necesarios para la opción elegida."
+    "intro": "TachoMobile 2 se puede usar de tres formas, según el vehículo y lo que quiera hacer. En el primer inicio, la guía pide elegir y solo solicita los permisos que necesita la forma elegida."
   },
   "sections": {
     "s1": {
-      "title": "1. ¿Qué registra?",
-      "content": "<p>Hay dos modos de registro o solo el análisis de la tarjeta:</p><ul><li><strong>GPS</strong> – el teléfono detecta la conducción solo. Cualquier vehículo, sin equipo adicional.</li><li><strong>Tacógrafo (Bluetooth)</strong> – actividades directamente del tacógrafo, registros remotos y descarga de la tarjeta. Tacógrafo inteligente con Bluetooth, probado en el VDO DTCO 4.1.</li><li><strong>Solo tarjeta de conductor</strong> – análisis de los datos leídos de la tarjeta o de un archivo .ddd, sin registro.</li></ul><p>El modo puede cambiarse en cualquier momento con el botón <strong>Modo</strong> de la pantalla principal.</p>"
+      "title": "1. Formas de usar la aplicación",
+      "content": "<ul><li><strong>Tacógrafo (Bluetooth) – en directo desde el tacógrafo.</strong> Cuando el vehículo tiene un tacógrafo inteligente de 2.ª generación con Bluetooth (probado en el VDO DTCO 4.1). Actividades y su duración directamente del tacógrafo, registros remotos, análisis de esos registros y descarga de la tarjeta, que confirma los registros.</li><li><strong>GPS – en directo desde el teléfono.</strong> Cuando el vehículo tiene un tacógrafo más antiguo (p. ej. en transporte nacional) o cuando no quiere conectar el teléfono al tacógrafo. El teléfono reconoce solo la conducción y las paradas, crea los registros como un tacógrafo y cuenta los mismos límites. La duración de las actividades registradas así es aproximada.</li><li><strong>Solo tarjeta de conductor – consulta y análisis.</strong> Cuando quiere comprobar lo que ya hay en la tarjeta, sin registro en directo. Primero hay que descargar los datos de la tarjeta.</li></ul><p>La forma de usar la aplicación se puede cambiar en cualquier momento con el botón <strong>Modo</strong> en la parte superior de la pantalla principal.</p>"
     },
     "s2": {
-      "title": "2. ¿Quién conduce?",
-      "content": "<p>Los registros GPS pertenecen al conductor elegido (nombre, número de tarjeta opcional). El conductor puede añadirse más tarde o con la primera lectura de la tarjeta; entonces se añade solo. En modo tacógrafo, el conductor lo da la tarjeta del tacógrafo.</p>"
+      "title": "2. Tacógrafo (Bluetooth) – primeros pasos",
+      "content": "<ol><li><strong>Permisos:</strong> Bluetooth (conexión con el tacógrafo), notificaciones, ubicación mientras se usa la aplicación (sugiere el lugar de un registro).</li><li><strong>Emparejamiento:</strong> vehículo parado, contacto puesto, tarjeta en el tacógrafo. Véase <a href=\"../tachograph-pairing/\">Modo tacógrafo – emparejamiento</a>.</li><li><strong>Día a día:</strong> al insertar la tarjeta, la aplicación se conecta sola y pide los registros manuales del tiempo sin tarjeta. Véase <a href=\"../tachograph-daily/\">Modo tacógrafo – trabajo diario</a>.</li></ol><p>El conductor se reconoce a partir de los datos de la tarjeta insertada en el tacógrafo; no hace falta elegirlo.</p>"
     },
     "s3": {
-      "title": "3. Permisos",
-      "content": "<p>La guía solo pide lo que necesita el modo elegido y explica cada permiso. En modo GPS lo más importante es la <strong>ubicación todo el tiempo</strong>: en la página del sistema hay que elegir «Permitir todo el tiempo»; si no, la conducción no se registra cuando la aplicación está en segundo plano. Detalles: <a href=\"../permissions/\">Permisos y estado de la aplicación</a>.</p>"
+      "title": "3. GPS – primeros pasos",
+      "content": "<ol><li><strong>Datos del conductor:</strong> Los registros GPS pertenecen al conductor elegido (nombre, número de tarjeta opcional). El conductor se puede añadir más tarde o con la primera lectura de la tarjeta; entonces sus datos se toman de la tarjeta.</li><li><strong>Permisos:</strong> lo más importante es la <strong>ubicación todo el tiempo</strong>: en la página del sistema hay que elegir «Permitir todo el tiempo»; si no, la conducción no se registra cuando la aplicación está en segundo plano. Además, actividad física (ahorra batería) y notificaciones. Detalles: <a href=\"../permissions/\">Permisos y estado de la aplicación</a>.</li><li><strong>Trabajo:</strong> empieza con el botón <strong>INSERTAR TARJETA</strong> de la pantalla principal y termina con <strong>EXPULSAR TARJETA</strong>. La conducción y las paradas se registran solas. Fuera del periodo de trabajo la detección de conducción está desactivada: se apaga al extraer la tarjeta y se vuelve a encender al insertarla. Véase <a href=\"../activity-entry/\">Inicio y fin del trabajo, cambio de actividad (modo GPS)</a> y <a href=\"../driving-detection/\">Detección de conducción (modo GPS)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Listo: ¿y ahora?",
-      "content": "<ul><li><strong>GPS:</strong> la detección de conducción está activada. El trabajo empieza con el botón <strong>INSERTAR TARJETA</strong> de la pantalla principal y termina con <strong>EXPULSAR TARJETA</strong>. La conducción y las paradas se registran solas.</li><li><strong>Tacógrafo:</strong> el siguiente paso es el emparejamiento, con el vehículo parado y el contacto puesto. Véase <a href=\"../tachograph-pairing/\">Modo tacógrafo – emparejamiento</a>.</li><li><strong>Solo tarjeta:</strong> lectura de la tarjeta con un lector USB o importación de un archivo .ddd. Véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
+      "title": "4. Solo tarjeta de conductor – primeros pasos",
+      "content": "<ol><li><strong>Descargue los datos de la tarjeta</strong> de una de estas formas: lectura con un lector USB (OTG) conectado al teléfono, descarga desde un tacógrafo de 2.ª generación por Bluetooth o carga de un archivo .ddd ya existente (Copia de seguridad y sincronización).</li><li><strong>El archivo .ddd:</strong> la lectura de la tarjeta crea un archivo .ddd, una lectura completa y firmada digitalmente en el formato exigido por la normativa. La lectura de la tarjeta y el guardado del archivo en el archivo de lecturas funcionan en todas las versiones de la aplicación, también en Basic.</li><li><strong>El conductor</strong> se reconoce a partir de los datos de la tarjeta; no hace falta añadirlo.</li><li><strong>Consulta y análisis – solo Premium.</strong> Premium importa los datos del archivo .ddd a la aplicación: los registros de la tarjeta pasan a la línea de tiempo, al Análisis y a los informes. En Basic no es posible importar los datos a la aplicación, por lo que los datos de la tarjeta no se pueden consultar ni analizar en ella.</li></ol><p>Véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Consejo",
-      "content": "<p>Teléfono conectado al cargador de la cabina: GPS y Bluetooth funcionan todo el día y la aplicación reconoce mejor el vehículo y el contacto quitado.</p>"
+      "content": "<p>El GPS y el Bluetooth funcionan durante toda la jornada, lo que aumenta el consumo de batería; se recomienda conectar el teléfono a un cargador en la cabina. Estar conectado al cargador también ayuda a la aplicación a reconocer el apagado del contacto, por lo que reacciona al final de la conducción más rápido y con más precisión.</p>"
     },
     "s6": {
-      "title": "En el día a día",
-      "content": "<ul><li>Inicio y fin del trabajo: con el botón de la pantalla principal (en modo tacógrafo la aplicación pregunta sola tras la conexión).</li><li>Registros que corregir: tocar la actividad actual o abrir el Registro.</li><li>Límites, pausas y descansos: calculados en directo en la pantalla principal; detalles en las pantallas Cumplimiento y Análisis.</li></ul>"
+      "title": "Día a día",
+      "content": "<ul><li>Límites, pausas y descansos: calculados en directo en la pantalla principal; detalles en las pantallas Cumplimiento y Análisis.</li><li>Cambiar y corregir registros: la actividad actual se puede cambiar en la pantalla principal; los registros anteriores se pueden añadir, corregir o eliminar en el Registro.</li></ul>"
     },
     "s7": {
-      "title": "Versión gratuita y Premium",
-      "content": "<p>La versión gratuita usa el mismo motor de cálculo que Premium: la detección de conducción, el modo tacógrafo y los contadores básicos funcionan igual. Premium (y la prueba) añade, entre otros, registros remotos al tacógrafo, importación de descargas de la tarjeta, historial y análisis completos, informes y avisos de límites próximos.</p>"
+      "title": "Basic y Premium",
+      "content": "<p>Basic es gratuito y usa el mismo motor de cálculo que Premium: el registro por GPS y manual, la conexión con el tacógrafo con confirmación de registros al insertar la tarjeta, la lectura de la tarjeta al archivo y las notificaciones de infracciones funcionan igual. Premium añade registros remotos en el tacógrafo, la carga de los registros .ddd en el análisis, avisos anticipados, el análisis de dos semanas, el historial completo (Basic: 2 semanas) e informes PDF. Premium se puede probar gratis durante 7 días. Comparación completa: <a href=\"/es/\">página principal</a>.</p>"
     },
     "s8": {
       "title": "Información importante",

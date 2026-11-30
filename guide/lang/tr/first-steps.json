@@ -5,36 +5,36 @@
   "page": {
     "title": "İlk adımlar - TachoMobile 2",
     "heading": "İlk adımlar",
-    "intro": "İlk açılışta rehber, faaliyetleri neyin kaydedeceğini ve kimin sürdüğünü sorar ve yalnızca seçilen yol için gereken izinleri ister."
+    "intro": "TachoMobile 2 üç şekilde kullanılabilir – araca ve ne yapmak istediğinize göre. İlk açılışta rehber seçim yapmanızı ister ve yalnızca seçilen yolun gerektirdiği izinleri sorar."
   },
   "sections": {
     "s1": {
-      "title": "1. Ne kaydediyor?",
-      "content": "<p>İki kayıt modu veya yalnızca kart analizi seçilebilir:</p><ul><li><strong>GPS</strong> – telefon sürüşü kendisi algılar. Her araç, ek donanım olmadan.</li><li><strong>Takograf (Bluetooth)</strong> – faaliyetler doğrudan takograftan, uzaktan kayıtlar ve kart indirme. Bluetooth'lu akıllı takograf, VDO DTCO 4.1 üzerinde test edildi.</li><li><strong>Yalnızca sürücü kartı</strong> – karttan veya .ddd dosyasından okunan verilerin analizi, kayıt olmadan.</li></ul><p>Mod, ana ekrandaki <strong>Mod</strong> düğmesiyle her zaman değiştirilebilir.</p>"
+      "title": "1. Uygulamayı kullanma yolları",
+      "content": "<ul><li><strong>Takograf (Bluetooth) – takograftan canlı.</strong> Araçta Bluetooth'lu 2. nesil akıllı takograf varsa (VDO DTCO 4.1 ile denendi). Faaliyetler ve süreleri doğrudan takograftan, uzaktan kayıtlar, bu kayıtların analizi ve kayıtları onaylayan kart indirme.</li><li><strong>GPS – telefondan canlı.</strong> Araçta eski bir takograf varsa (ör. yurt içi taşımacılıkta) veya telefonu takografa bağlamak istemiyorsanız. Telefon sürüşü ve duruşları kendisi tanır, kayıtları bir takograf gibi oluşturur ve aynı limitleri hesaplar. Bu şekilde kaydedilen faaliyetlerin süresi yaklaşıktır.</li><li><strong>Yalnızca sürücü kartı – görüntüleme ve analiz.</strong> Kartta zaten olanı canlı kayıt olmadan kontrol etmek istiyorsanız. Önce kart verilerinin indirilmesi gerekir.</li></ul><p>Kullanım yolu, ana ekranın üstündeki <strong>Mod</strong> düğmesiyle her zaman değiştirilebilir.</p>"
     },
     "s2": {
-      "title": "2. Kim sürüyor?",
-      "content": "<p>GPS kayıtları seçilen sürücüye aittir (ad, kart numarası isteğe bağlı). Sürücü daha sonra veya ilk kart okumasıyla eklenebilir – o zaman kendiliğinden eklenir. Takograf modunda sürücüyü takograftaki kart belirler.</p>"
+      "title": "2. Takograf (Bluetooth) – ilk adımlar",
+      "content": "<ol><li><strong>İzinler:</strong> Bluetooth (takograf bağlantısı), bildirimler, uygulama kullanılırken konum (kaydın yerini önerir).</li><li><strong>Eşleştirme:</strong> araç duruyor, kontak açık, kart takografta. Bkz. <a href=\"../tachograph-pairing/\">Takograf modu – eşleştirme</a>.</li><li><strong>Günlük:</strong> kart takıldıktan sonra uygulama kendisi bağlanır ve kartsız geçen süre için manuel kayıtları ister. Bkz. <a href=\"../tachograph-daily/\">Takograf modu – günlük çalışma</a>.</li></ol><p>Sürücü, takografa takılı kartın verilerinden tanınır – seçmek gerekmez.</p>"
     },
     "s3": {
-      "title": "3. İzinler",
-      "content": "<p>Rehber yalnızca seçilen modun gerektirdiğini ister ve her izni açıklar. GPS modunda en önemlisi <strong>her zaman konum</strong> iznidir – sistem sayfasında „Her zaman izin ver“ seçilmelidir, aksi halde uygulama arka plandayken sürüş kaydedilmez. Ayrıntılar: <a href=\"../permissions/\">İzinler ve Uygulama Durumu</a>.</p>"
+      "title": "3. GPS – ilk adımlar",
+      "content": "<ol><li><strong>Sürücü bilgileri:</strong> GPS kayıtları seçilen sürücüye aittir (ad soyad, kart numarası isteğe bağlı). Sürücü daha sonra veya ilk kart okumasıyla eklenebilir – o zaman bilgileri karttan alınır.</li><li><strong>İzinler:</strong> en önemlisi <strong>her zaman konum</strong> iznidir – sistem sayfasında „Her zaman izin ver“ seçilmelidir, aksi halde uygulama arka plandayken sürüş kaydedilmez. Ayrıca fiziksel etkinlik (pil tasarrufu) ve bildirimler. Ayrıntılar: <a href=\"../permissions/\">İzinler ve Uygulama Durumu</a>.</li><li><strong>İş:</strong> ana ekrandaki <strong>KARTI TAK</strong> düğmesiyle başlar, <strong>KARTI ÇIKAR</strong> ile biter. Sürüş ve duruşlar kendiliğinden kaydedilir. Bkz. Çalışma süresi dışında sürüş algılama kapalıdır – kart çıkarıldığında kapanır, kart yeniden takıldığında açılır. <a href=\"../activity-entry/\">İş başlangıcı ve bitimi, faaliyet değişikliği (GPS modu)</a> ve <a href=\"../driving-detection/\">Sürüş algılama (GPS modu)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Hazır – sırada ne var",
-      "content": "<ul><li><strong>GPS:</strong> sürüş algılama açıktır. İş, ana ekrandaki <strong>KARTI TAK</strong> düğmesiyle başlar, <strong>KARTI ÇIKAR</strong> ile biter. Sürüş ve duruşlar kendiliğinden kaydedilir.</li><li><strong>Takograf:</strong> sonraki adım eşleştirmedir – araç duruyor, kontak açık. Bkz. <a href=\"../tachograph-pairing/\">Takograf modu – eşleştirme</a>.</li><li><strong>Yalnızca kart:</strong> USB okuyucuyla kart okuma veya .ddd dosyası içe aktarma. Bkz. <a href=\"../import-ddd/\">Sürücü kartı: okuma ve içe aktarma</a>.</li></ul>"
+      "title": "4. Yalnızca sürücü kartı – ilk adımlar",
+      "content": "<ol><li><strong>Kart verilerini indirin</strong>: telefona bağlı USB (OTG) kart okuyucuyla okuma, 2. nesil takograftan Bluetooth ile indirme veya hazır bir .ddd dosyasını yükleme (Yedekleme ve senkronizasyon).</li><li><strong>.ddd dosyası:</strong> kart okuma bir .ddd dosyası oluşturur – mevzuatın gerektirdiği biçimde, eksiksiz ve dijital olarak imzalı bir okuma. Kartın okunması ve dosyanın arşive kaydedilmesi, Basic dahil uygulamanın her sürümünde çalışır.</li><li><strong>Sürücü</strong> kart verilerinden tanınır – eklemek gerekmez.</li><li><strong>Görüntüleme ve analiz – yalnızca Premium.</strong> Premium, .ddd dosyasındaki verileri uygulamaya aktarır: kart kayıtları zaman çizelgesine, Analize ve raporlara gider. Basic sürümde veriler uygulamaya aktarılamaz, bu yüzden kart verileri orada görüntülenemez ve analiz edilemez.</li></ol><p>Bkz. <a href=\"../import-ddd/\">Sürücü kartı: okuma ve içe aktarma (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "İpucu",
-      "content": "<p>Kabindeki şarj cihazına bağlı telefon: GPS ve Bluetooth gün boyu çalışır, uygulama aracı ve kontağın kapatılmasını daha iyi tanır.</p>"
+      "content": "<p>GPS ve Bluetooth tüm iş günü boyunca çalışır, bu da pil tüketimini artırır – telefonun kabinde bir şarj cihazına bağlanması önerilir. Şarja bağlı olmak, uygulamanın kontağın kapandığını tanımasına da yardımcı olur; böylece sürüşün bitişine daha hızlı ve doğru tepki verir.</p>"
     },
     "s6": {
-      "title": "Günlük kullanım",
-      "content": "<ul><li>İş başlangıcı ve bitimi – ana ekrandaki düğmeyle (takograf modunda uygulama bağlantıdan sonra kendisi sorar).</li><li>Düzeltilecek kayıtlar – mevcut faaliyete dokunun veya Günlüğü açın.</li><li>Limitler, molalar ve dinlenmeler – ana ekranda canlı hesaplanır; ayrıntılar Uyumluluk ve Analiz ekranlarında.</li></ul>"
+      "title": "Günlük",
+      "content": "<ul><li>Limitler, molalar ve dinlenmeler – ana ekranda canlı hesaplanır; ayrıntılar Uyumluluk ve Analiz ekranlarında.</li><li>Kayıtları değiştirme ve düzeltme – mevcut faaliyet ana ekranda değiştirilebilir; önceki kayıtlar Günlük'te eklenebilir, düzeltilebilir veya silinebilir.</li></ul>"
     },
     "s7": {
-      "title": "Ücretsiz sürüm ve Premium",
-      "content": "<p>Ücretsiz sürüm, Premium ile aynı hesaplama motorunu kullanır: sürüş algılama, takograf modu ve temel sayaçlar aynı şekilde çalışır. Premium (ve deneme süresi) diğerlerinin yanı sıra takografa uzaktan kayıtlar, kart indirmelerinin içe aktarılması, tam geçmiş ve analizler, raporlar ve yaklaşan limit uyarıları ekler.</p>"
+      "title": "Basic ve Premium",
+      "content": "<p>Basic ücretsizdir ve Premium ile aynı hesaplama motorunu kullanır: GPS ile ve elle kayıt, kart takılırken kayıtların onaylandığı takograf bağlantısı, kartın arşive okunması ve ihlal bildirimleri aynı şekilde çalışır. Premium; takografa uzaktan kayıtlar, .ddd kayıtlarının analize yüklenmesi, önceden uyarılar, iki haftalık analiz, tam geçmiş (Basic: 2 hafta) ve PDF raporları ekler. Premium 7 gün ücretsiz denenebilir. Tam karşılaştırma: <a href=\"/tr/\">ana sayfa</a>.</p>"
     },
     "s8": {
       "title": "Önemli bilgi",

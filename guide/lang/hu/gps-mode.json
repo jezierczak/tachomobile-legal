@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "GPS mód - TachoMobile 2",
+    "heading": "GPS mód",
+    "intro": "GPS módban a TachoMobile maga rögzíti a tevékenységeket a telefon GPS-e alapján – régebbi menetíróval felszerelt járművekben (pl. belföldi fuvarozásban), vagy ha a telefont nem kell a menetíróhoz kapcsolni. Saját algoritmusa felismeri a vezetést és a megállásokat, és a menetíróhoz hasonlóan készít bejegyzéseket; az így rögzített tevékenységek időtartama tájékoztató jellegű."
+  },
+  "sections": {
+    "s1": {
+      "title": "A rész tartalma",
+      "content": "<ul><li><a href=\"../driving-detection/\">Vezetésfelismerés (GPS mód)</a> – hogyan ismeri fel a telefon a vezetést, felismerési módok és pontosság, beállítások és a tevékenységek rögzítésének módja.</li><li><a href=\"../activity-entry/\">Munka kezdete és vége, tevékenységváltás (GPS mód)</a> – munka kezdete és vége, tevékenységváltás és bejegyzések.</li></ul>"
+    },
+    "s2": {
+      "title": "GPS mód és menetíró mód",
+      "content": "<p>A mód a főképernyőn a <strong>Mód</strong> gombbal választható. Minden módnak saját adatai vannak:</p><ul><li><strong>Csak GPS</strong> vagy <strong>GPS + Kártya</strong> – a vezetést a telefon ismeri fel.</li><li><strong>Menetíró (Bluetooth)</strong> – tevékenységek a menetíróból Bluetooth-on; a GPS-es vezetésfelismerés ki van kapcsolva.</li><li><strong>Nincs rögzítés (csak kártya)</strong> – csak a kártyaadatok megtekintése.</li></ul><p>Ha a váltás pillanatában munka folyik, a váltás után nyitva marad, az előző mód rögzítése viszont leáll.</p>"
+    },
+    "s3": {
+      "title": "Basic és Premium",
+      "content": "<ul><li><strong>Basic:</strong> vezetésfelismerés, tevékenységek rögzítése, kézi bejegyzések és javítások, szabálysértési értesítések, 2 heti előzmény.</li><li><strong>Premium:</strong> előzetes figyelmeztetések, a rögzítés módjának módosítása, teljes előzmények, kéthetes elemzés és PDF-jelentések.</li></ul>"
+    },
+    "s4": {
+      "title": "Fontos",
+      "content": "<p>GPS módban a tevékenységeket a telefon ismeri fel, és tévedhet (GPS-jel, az Android korlátai). A telefon rögzítése nem helyettesíti a menetírót – a bejegyzéseket ellenőrizni kell; eltérés esetén a menetíró rögzítései az irányadók.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

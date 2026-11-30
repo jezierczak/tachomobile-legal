@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Quando il foglio si apre",
-      "text": "Il foglio è disponibile solo quando sei fuori servizio. In questa situazione, toccando l'attività Riposo corrente non si apre la normale finestra Aggiungi attività. Apre invece il foglio degli obiettivi di riposo."
+      "text": "Il foglio è disponibile fuori dal lavoro, durante il riposo. Si apre con il pulsante <strong>Obiettivi di riposo</strong> sotto l'attività corrente nella schermata principale. Premere l'attività stessa apre la finestra delle registrazioni, non il foglio degli obiettivi di riposo."
     },
     "contents": {
       "title": "Cosa mostra il foglio",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Inserimento manuale al di fuori dell'orario di lavoro",
-      "text": "Le registrazioni manuali al di fuori dell'orario di lavoro vengono gestite nel Giornale. Apri la voce Turno terminato nel Diario, quindi apri Altre opzioni per quella voce e aggiungi un nuovo turno o sequenza lì. Questo processo appartiene all'articolo Immissione attività."
+      "text": "Le registrazioni fuori dal lavoro – ad es. una registrazione in attesa ⧗ in modalità tachigrafo o l'aggiunta di un'attività in modalità GPS – si fanno premendo l'attività corrente nella schermata principale, che apre la finestra delle registrazioni. Le registrazioni precedenti si possono aggiungere, correggere ed eliminare nel Registro."
     }
   },
   "related": {

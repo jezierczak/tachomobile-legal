@@ -10,31 +10,31 @@
   "sections": {
     "s1": {
       "title": "Ühendus",
-      "content": "<p>Süüte sisselülitamisel ühendub rakendus sõidumeerikuga taustal – seda pole vaja avada. Ühenduse olekut näitavad avakuva sõidumeeriku riba (Ühendatud / Ühendamine… / Lahutatud) ja teavitus praeguse tegevusega.</p><p>Pärast kaardi väljavõtmist taastub ühendus alles kaardi sisestamisel.</p>"
+      "content": "<p>Süüte sisselülitamisel ühendub rakendus sõidumeerikuga taustal – seda pole vaja avada. Ühenduse olekut näitavad avakuva sõidumeeriku riba (Ühendatud / Ühendamine… / Lahutatud) ja teavitus praeguse tegevusega.</p><p>Püsiteavitus näitab praegust tegevust ja selle kestust, valitud teist loendurit ja läbitud kilomeetreid. Teine loendur valitakse: Seaded → Üldine → <strong>Teine loendur teavituses</strong>: Vahetus, Päevane sõit, Pidev sõit, Päevane töö või Puudub. Hoiatused lähenevate piiride kohta ja teavitused rikkumistest töötavad samamoodi kui GPS-režiimis.</p><p>Pärast kaardi väljavõtmist taastub ühendus alles kaardi sisestamisel.</p>"
     },
     "s2": {
       "title": "Sõidumeeriku riba",
       "content": "<p>Avakuva riba näitab: toidet, ühenduse olekut koos registreerimisnumbriga, kaarti pesas, praegust tegevust ja kiirust sõidumeerikust. Riba nupp viib olukorrast olenevalt kirjete juurde:</p><ul><li>kaart sõidumeerikus, ühendus olemas – töö algus / lõpp ja muud kirjed,</li><li>kaart välja võetud – <strong>KIRJETE VIISARD</strong> (ootel kirjed ⧗),</li><li>ühendus puudub – <strong>KINNITA TOIMING</strong> (sõidumeerikus tehtu salvestamine).</li></ul><p>Praeguse tegevuse puudutamine avab samad kirjed.</p>"
     },
     "s3": {
-      "title": "Töö alustamine",
-      "content": "<p>Kui juht on töövälisel ajal ja ühendus sõidumeerikuga luuakse, küsib rakendus: <strong>„Ühendatud sõidumeerikuga – kas alustada tööd?“</strong>. Töö algus salvestatakse koos riigiga; riigi soovitab telefoni asukoht.</p><p>Kui kaart oli välja võetud, avaneb kaardi sisestamisel käsitsi kirjete viisard kaardita aja kohta – vt <a href=\"../tachograph-pending-entries/\">Ootel kirjed ⧗</a>.</p>"
+      "title": "Kaardi sisestamine ja töö algus",
+      "content": "<div class=\"warn\" style=\"margin:0 0 14px\"><p><strong>Oluline – pärast kaardi sisestamist tuleb ühendust oodata.</strong> Pärast kaardi sisestamist küsib sõidumeerik käsitsi kandeid aja kohta alates viimasest kaardi väljavõtmisest. Käsitsi kandeid ei tohiks sõidumeerikusse teha enne, kui rakendus on sõidumeerikuga ühendunud – tavaliselt võtab see umbes 30 sekundit. Ainult siis saab rakendus sõidumeerikult kaardi väljavõtmise ja sisestamise täpse aja (tööväline aeg), loeb kanded õigesti ja võimaldab teha neid kaugelt.</p></div><p>Pärast ühendumist tuvastab rakendus ise kanderežiimi ja avab kaardita aja käsitsi kannete viisardi – <strong>„Ootel kirjed ⧗ selle kaardi sisestamise jaoks“</strong>. Kui rakendus töötab taustal, annab sellest teada teavitus <strong>„Ühendatud sõidumeerikuga – tee käsikanded“</strong>. Kandeid saab seejärel teha kahel viisil:</p><ol><li><strong>Saada sõidumeerikule</strong> (Premium) – rakendus saadab kanded sõidumeerikusse; sõidumeerikus ei pea päringu ajal midagi valima.</li><li><strong>Sisestamine sõidumeerikus ja kinnitamine rakenduses</strong> (ka Basic) – viisard näitab kandeid spikrina, kanded tehakse sõidumeerikus ja kinnitatakse seejärel rakenduses: <strong>Juba sõidumeerikusse sisestatud</strong> → <strong>Jah – kinnita</strong>.</li></ol><p>Kandeid saab ette valmistada juba siis, kui kaart on väljas – ootel kannetena ⧗. Ettevalmistuseta saab need viisardis lisada kohe pärast ühendumist.</p><p>Kui käsitsi kanded tehti sõidumeerikusse enne rakenduse ühendumist, avaneb viisard pärast ühendumist ainult nende kinnitamiseks – kaugsaatmine pole enam võimalik.</p><p>Lõpuks pakub viisard töö algust koos riigiga; riigi pakub telefoni asukoht. Kui kaart on juba sõidumeerikus ja juht on tööväliselt, küsib rakendus pärast ühendumist: <strong>„Ühendatud sõidumeerikuga – kas alustada tööd?“</strong>.</p><p>Üksikasjad: <a href=\"../tachograph-pending-entries/\">Sõidumeeriku režiim – ootel kirjed ⧗</a> ja <a href=\"../tachograph-entries/\">Sõidumeeriku režiim – kirjed</a>.</p>"
     },
     "s4": {
       "title": "Tegevused",
-      "content": "<p>Sõit, töö, valmisolek ja puhkus tulevad sõidumeerikust. Tegevuse muutus sõidumeerikus (sõidumeeriku nupp või kaugkirje) on rakenduses kohe näha. Sõidumeeriku kirjed on muutmise eest lukustatud – nagu kaardi andmed.</p>"
+      "content": "<p>Sõit, töö, valmisolek ja puhkus tulevad sõidumeerikust koos nende kestusega. Tegevuse muutmine töötab mõlemas suunas: sõidumeeriku nupuga tehtud muutus on rakenduses kohe näha ja Premiumis saab tegevust muuta ka rakenduses – kaugkanne muudab siis tegevuse sõidumeerikus (ainult seisval sõidukil). Sõidumeeriku salvestusi ei saa muuta – nagu kaardi andmeidki.</p>"
     },
     "s5": {
       "title": "Ühenduse kadu ja süüte väljalülitamine",
-      "content": "<ul><li><strong>Seisu ajal:</strong> mõni sekund pärast ühenduse kadu küsib rakendus <strong>„Sõidumeerikust lahutatud“</strong> – puhkus, töö, töö lõpp või töö lõpp ja kaardi väljavõtmine.</li><li><strong>Seade „Puhkus pärast süüte väljalülitamist“</strong> (Sõidumeerik → Seaded): kui ühendus kaob seisu ajal koos laadijaga, salvestub puhkus ise. Teavitus võimaldab muuta selle tööks või töö lõpuks.</li><li><strong>Sõidu ajal:</strong> riba teatab, et salvestust täiendatakse. Ühenduseta aeg on märgitud ebakindlaks (?), kuni sõidumeerik oma andmed annab.</li></ul>"
+      "content": "<ul><li><strong>Seisu ajal:</strong> mõni sekund pärast ühenduse kadu küsib rakendus <strong>„Sõidumeerikust lahutatud“</strong> – puhkus, töö, töö lõpp või töö lõpp ja kaardi väljavõtmine.</li><li><strong>Seadistus „Puhkus pärast süüte väljalülitamist“</strong> (Sõidumeerik → Seaded): kui seisval sõidukil kaob ühendus koos laadija toitega, salvestub puhkus ise. Teavitus lubab selle muuta tööks või töö lõpuks.</li><li><strong>Seadistus „Puhkus pärast ühenduse katkemist sõidumeerikuga“</strong> (Sõidumeerik → Seaded): Bluetoothi ühenduse katkemine seisval sõidukil salvestab kohe puhkuse, küsimata. Toide on ülimuslik: kui laadija saab veel toidet (süüde on sees), puhkus ise ei salvestu – rakendus küsib. Seismise tuvastab rakendus sõidumeeriku kiiruse või marsruudi kaardi GPS-i järgi; sõidu ajal ei muutu midagi.</li><li><strong>Sõidu ajal:</strong> riba teatab, et salvestust täiendatakse. Ühenduseta aeg on märgitud ebakindlaks (?), kuni sõidumeerik oma andmed annab.</li></ul>"
     },
     "s6": {
       "title": "Marsruudi kaart (GPS)",
-      "content": "<p>Valik <strong>Marsruudi kaart</strong> joonistab marsruudi telefoni GPS-iga, kuid ainult siis, kui sõidumeerik salvestab sõitu. Väljaspool sõitu on GPS välja lülitatud. Valik suurendab aku- ja andmekasutust; välja lülitatuna GPS ei tööta üldse.</p>"
+      "content": "<p><strong>Marsruudi kaart (GPS)</strong> on valik menüüs Sõidumeerik → Seaded – vaikimisi välja lülitatud. Sisselülitatuna joonistab see marsruudi telefoni GPS-i järgi, kuid ainult siis, kui sõidumeerik registreerib sõitu. Kanded (töö, töö algus ja lõpp, kaardi sisestamine ja väljavõtmine) saavad siis asukoha telefoni GPS-ist. Väljaspool sõitu on GPS välja lülitatud. Valik suurendab aku- ja andmekulu; kui see on välja lülitatud, GPS üldse ei tööta.</p>"
     },
     "s7": {
       "title": "Nõuanne",
-      "content": "<p>Kabiinis laadijaga ühendatud telefon tuvastab süüte väljalülitamise paremini ja säästab akut.</p>"
+      "content": "<p>Bluetooth töötab kogu tööpäeva, mis suurendab akukulu – soovitatav on ühendada telefon kabiinis laadijaga. Laadijaga ühendus aitab rakendusel ka süüte väljalülitamist tuvastada.</p>"
     }
   },
   "navigation": {

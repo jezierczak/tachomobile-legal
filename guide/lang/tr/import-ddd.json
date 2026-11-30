@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Desteklenen okuyucular (USB-C OTG)",
-      "content": "<p>En iyi test edilenler:</p><ul><li>Alcor Micro AU9540 (ve kendini AU9540 olarak tanıtan okuyucular, örn. Zoweetek),</li><li>Rocketek ve bu ailenin benzer okuyucuları,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG uyumluluğu telefona da bağlıdır. Okuma başarısız olursa uygulama bir destek adresi verir – okuyucu modelini belirtmek faydalıdır.</p>"
+      "content": "<p>Uygulama, <strong>CCID</strong> standardına uyan USB kart okuyucularla çalışır – akıllı kart okuyucuların çoğu böyledir. Okuyucu telefona USB-C veya OTG adaptörüyle bağlanır. Bluetooth okuyucular desteklenmez.</p><p><strong>Önerilen – en hızlı ve en güvenilir okuma (yaklaşık 15–20 sn):</strong></p><ul><li>Alcor Micro çipli okuyucular (ör. AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Çalışır – okuma genellikle 1,5–3 dk sürer:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – okuma yavaş olabilir ve bazen kesilir; bu durumda tekrarlanmalıdır.</li></ul><p><strong>Garantisiz:</strong> çok işlevli okuyucular (ör. Realtek çipli, „USB2.0-CRW” olarak görünen) ve denenmemiş diğer modeller.</p><p>USB OTG uyumluluğu telefona da bağlıdır. Okuma başarısız olursa uygulama bir destek adresi verir – okuyucu modelini belirtmekte yarar vardır.</p>"
     },
     "s3": {
       "title": "Kartta indirme işareti",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Okuma arşivi ve içe aktarma",
-      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne kaydedilir (kaydedilecek veya dışa aktarılacak .ddd dosyası, ZIP olarak da).</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya gelir.</li><li><strong>Ücretsiz sürüm:</strong> dosya arşivde kalır; kayıtların içe aktarılması Premium gerektirir. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (Yeniden içe aktar). Aynı dosya arşive iki kez girmez.</p>"
+      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne, mevzuatın istediği biçimde eksiksiz ve dijital imzalı bir .ddd dosyası olarak kaydedilir – kaydetmek veya dışa aktarmak için, ZIP olarak da. Okuma ve arşiv uygulamanın her sürümünde çalışır.</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya aktarılır – göz atılabilir ve analiz edilebilir.</li><li><strong>Basic sürüm:</strong> dosya arşivde kalır, kayıtları uygulamaya girmez – kart verilerine uygulamada göz atılamaz ve analiz edilemez. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (<strong>Yeniden içe aktar</strong>, Premium). Aynı dosya arşive iki kez girmez.</p>"
     },
     "s5": {
       "title": "Sürücüler",
-      "content": "<p>Kart okuma sürücüyü kendiliğinden ekler (kart numarası, ad). ⋮ menüsü → <strong>Sürücüler</strong> listeyi gösterir, dokunmak ise sürücü sayfasını:</p><ul><li>kart (geçerlilik, numara), son tarihler (her 28 günde bir kart indirme),</li><li>uygulamadaki veriler kaynağa göre (kart, takograf, GPS, manuel) – <strong>Göz at</strong>, <strong>Analiz</strong>,</li><li>bu kartın .ddd okumaları, kartta kayıtlı olaylar ve denetimler,</li><li>„GPS sürücüsü olarak ayarla“ – GPS kayıtları bu sürücüye aittir.</li></ul>"
+      "content": "<p>Sürücü kart okunurken otomatik olarak eklenir (kart numarası, ad); zaten varsa bilgileri güncellenir. ⋮ menüsü → <strong>Sürücüler</strong> listeyi gösterir, dokunmak ise sürücü sayfasını:</p><ul><li>kart (geçerlilik, numara), son tarihler (her 28 günde bir kart indirme),</li><li>uygulamadaki veriler kaynağa göre (kart, takograf, GPS, manuel) – <strong>Göz at</strong>, <strong>Analiz</strong>,</li><li>bu kartın .ddd okumaları, kartta kayıtlı olaylar ve denetimler,</li><li>„GPS sürücüsü olarak ayarla“ – GPS kayıtları bu sürücüye aittir.</li></ul>"
     },
     "s6": {
       "title": "Sonraki okumalar",
-      "content": "<p>Aynı kartın sonraki okuması verileri tamamlar ve genişletir – daha yeni veya daha eski bir dönemle. Yeni okumanın kapsadığı sürede artık içermediği kart kayıtları silinir, böylece uygulama kartın şu anda içerdiğini gösterir. Her 28 günde bir yapılan okumalar kesintisiz bir geçmiş oluşturur.</p>"
+      "content": "<p>Aynı kartın sonraki okuması verileri tamamlar ve genişletir – daha yeni veya daha eski bir dönemle. Bir kez indirilen veriler asla silinmez. Tek istisna, kart henüz takograftayken yapılan bir okumadaki kart takma ve çıkarma kayıtlarıdır – sonraki bir okuma bunları düzeltir. Her 28 günde bir yapılan okumalar kesintisiz bir geçmiş oluşturur.</p>"
     },
     "s7": {
       "title": "Kart verilerini görüntüleme",
-      "content": "<p>Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar („Görüntüleme: …“); kayıt arka planda sürer. <strong>Canlıya dön</strong> mevcut kayda geri döner. <strong>GPS + Kart</strong> modu kartı GPS ile birleştirir: kart verisi olan yerde kart, kalan sürede GPS sayılır. Kart verileri GPS verilerinin üzerine yazmaz – bunlar ayrı kaynaklardır.</p>"
+      "content": "<p>Göz atmak için karttan içe aktarılmış kayıtlar gerekir (Premium). Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar („Görüntüleme: …“); kayıt arka planda sürer. <strong>Canlıya dön</strong> mevcut kayda geri döner. <strong>GPS + Kart</strong> modu kartı GPS ile birleştirir: kart verisi olan yerde kart, kalan sürede GPS sayılır. Kart verileri GPS verilerinin üzerine yazmaz – bunlar ayrı kaynaklardır.</p>"
     },
     "s8": {
       "title": "Analiz",
-      "content": "<p>Kart verilerini GPS ve takografla aynı motor hesaplar: sürüş, çalışma, molalar, dinlenmeler, haftalar ve ihlaller. Kartta bilinmeyen „?“ süreler olabilir – uygulama bunları ? ile dinlenme olarak gösterir; bir ayar sayılıp sayılmayacağına karar verir.</p>"
+      "content": "<p>Kart verilerinin analizi, verilerin uygulamaya aktarılmasını gerektirir (Premium). Kart verilerini GPS ve takografla aynı motor hesaplar: sürüş, çalışma, molalar, dinlenmeler, haftalar ve ihlaller. Kartta bilinmeyen „?“ süreler olabilir – uygulama bunları ? ile dinlenme olarak gösterir; bir ayar sayılıp sayılmayacağına karar verir.</p>"
     },
     "s9": {
       "title": "Sürücü verilerini silme",

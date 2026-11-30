@@ -10,7 +10,7 @@
   "sections": {
     "when": {
       "title": "Sayfa açıldığında",
-      "text": "Bu sayfa yalnızca İş Dışında olduğunuzda kullanılabilir. Bu durumda mevcut Dinlenme etkinliğine dokunulduğunda normal Etkinlik Ekle penceresi açılmaz. Bunun yerine Dinlenme Hedefleri Sayfasını açar."
+      "text": "Sayfa iş dışında, dinlenme sırasında kullanılabilir. Ana ekranda mevcut faaliyetin altındaki <strong>Dinlenme hedefleri</strong> düğmesiyle açılır. Faaliyetin kendisine basmak dinlenme hedefleri sayfasını değil, kayıt penceresini açar."
     },
     "contents": {
       "title": "Sayfada neler gösteriliyor?",
@@ -45,7 +45,7 @@
     },
     "manual": {
       "title": "Çalışma süresi dışında manuel girişler",
-      "text": "Çalışma süresi dışındaki manuel girişler Günlük'te işlenir. Günlük'te Vardiya tamamlandı girişini açın, ardından bu giriş için Diğer seçenekler'i açın ve buraya yeni bir vardiya veya sıra ekleyin. Bu işlem Etkinlik Girişi makalesine aittir."
+      "text": "İş dışındaki kayıtlar – ör. takograf modunda bekleyen kayıt ⧗ veya GPS modunda faaliyet ekleme – ana ekranda mevcut faaliyete basılarak yapılır; bu, kayıt penceresini açar. Önceki kayıtlar Günlük'te eklenebilir, düzeltilebilir ve silinebilir."
     }
   },
   "related": {

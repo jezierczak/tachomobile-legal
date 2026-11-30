@@ -246,19 +246,33 @@
             font-size: 0.9rem;
             border-top: 1px solid #1a1b26;
         }
+
+        /* --- PLANS TABLE --- */
+        .plans { margin-bottom: 60px; }
+        .plans-scroll { overflow-x: auto; }
+        .plans table { width: 100%; border-collapse: collapse; background-color: var(--bg-card); border: 1px solid #222533; border-radius: 16px; overflow: hidden; font-size: 0.95rem; }
+        .plans th, .plans td { padding: 12px 14px; border-bottom: 1px solid #222533; text-align: left; vertical-align: top; }
+        .plans th { color: #ffffff; font-weight: 700; }
+        .plans td { color: var(--text-muted); }
+        .plans td.c, .plans th.c { text-align: center; white-space: nowrap; }
+        .plans th.c + th.c, .plans td.c + td.c { color: #c084fc; }
+        .plans td.t { white-space: normal; min-width: 90px; }
+        .plans tr:last-child td { border-bottom: none; }
+        .plans .note { text-align: center; color: var(--text-muted); margin-top: 16px; font-size: 0.95rem; }
+        @media (max-width: 600px) { .plans th, .plans td { padding: 10px 8px; font-size: 0.85rem; } }
     </style>
 <!-- SEO:START -->
-<meta name="description" content="Nutikas assistent professionaalsetele juhtidele. Jälgi sõiduaega reaalajas ja impordi .ddd faile (juhikaardilt või sõidumeerikult loetud andmed), et…">
+<meta name="description" content="Juhi assistent ja tööaja kontrollimise tööriist. Ühendub Bluetoothi kaudu 2. põlvkonna arukate sõidumeerikutega; uue sõidumeerikuta sõidukites registreerib tegevused ise GPS-i põhjal. Loeb ja analüüsib juhikaardi andmeid.">
 <link rel="canonical" href="https://tachomobile.app/et/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tachomobile.app/et/">
 <meta property="og:title" content="TachoMobile 2 - Intelligentne sõidumeeriku assistent">
-<meta property="og:description" content="Nutikas assistent professionaalsetele juhtidele. Jälgi sõiduaega reaalajas ja impordi .ddd faile (juhikaardilt või sõidumeerikult loetud andmed), et…">
+<meta property="og:description" content="Juhi assistent ja tööaja kontrollimise tööriist. Ühendub Bluetoothi kaudu 2. põlvkonna arukate sõidumeerikutega; uue sõidumeerikuta sõidukites registreerib tegevused ise GPS-i põhjal. Loeb ja analüüsib juhikaardi andmeid.">
 <meta property="og:image" content="https://tachomobile.app/promo_en.png">
 <meta property="og:locale" content="et_EE">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="TachoMobile 2 - Intelligentne sõidumeeriku assistent">
-<meta name="twitter:description" content="Nutikas assistent professionaalsetele juhtidele. Jälgi sõiduaega reaalajas ja impordi .ddd faile (juhikaardilt või sõidumeerikult loetud andmed), et…">
+<meta name="twitter:description" content="Juhi assistent ja tööaja kontrollimise tööriist. Ühendub Bluetoothi kaudu 2. põlvkonna arukate sõidumeerikutega; uue sõidumeerikuta sõidukites registreerib tegevused ise GPS-i põhjal. Loeb ja analüüsib juhikaardi andmeid.">
 <meta name="twitter:image" content="https://tachomobile.app/promo_en.png">
 <link rel="alternate" hreflang="cs" href="https://tachomobile.app/cz/">
 <link rel="alternate" hreflang="de" href="https://tachomobile.app/de/">
@@ -288,7 +302,7 @@
             <img src="../predkosciomierz_moj.png" alt="TachoMobile 2 Logo" class="hero-logo" />
             <h1>TachoMobile 2</h1>
             <p class="subtitle">
-              Nutikas assistent professionaalsetele juhtidele. Jälgi sõiduaega reaalajas ja impordi .ddd faile (juhikaardilt või sõidumeerikult loetud andmed), et automaatselt analüüsida oma tegelikku tööaega ja puhkeperioode.
+               Juhi assistent ja tööaja kontrollimise tööriist. Ühendub Bluetoothi kaudu 2. põlvkonna arukate sõidumeerikutega; uue sõidumeerikuta sõidukites registreerib tegevused ise GPS-i põhjal. Loeb ja analüüsib juhikaardi andmeid.
             </p>
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Laadi alla Google Play poest
@@ -313,40 +327,68 @@
         <h2 class="features-title">Peamised funktsioonid</h2>
         <div class="grid">
             <div class="card">
-                <h2>Sõiduaeg</h2>
-                <p>Jälgi sõitu, tööaega ja pause reaalajas suure täpsusega otse rakenduse peamisest kasutajaliidesest.</p>
+                <h2>Ühendus sõidumeerikuga (Bluetooth)</h2>
+                <p>Töötab 2. põlvkonna arukate sõidumeerikutega ITS-liidese kaudu. Näitab sõidumeerikust praegust tegevust ja aegu, saadab kanded otse sõidumeerikusse ja laadib juhikaardi alla ilma kaardilugejata.</p>
             </div>
 
             <div class="card">
-                <h2>Nutikad teavitused</h2>
-                <p>Ole kursis ja täida keerulisi tööaja eeskirju aktiivsete ja intelligentsete süsteemihoiatuste abil.</p>
+                <h2>GPS-režiim – ilma uue sõidumeerikuta</h2>
+                <p>Vanematele sõidukitele, nt siseriiklikus veos, kus uus sõidumeerik ei ole nõutav. Oma algoritm tuvastab sõidu ja peatused, loob kanded nagu sõidumeerik ja annab ligikaudu iga tegevuse tegeliku aja.</p>
             </div>
 
             <div class="card">
-                <h2>Sõidu analüüs</h2>
-                <p>Vaata üksikasjalikku tööstatistikat, automaatseid logisid ja selgeid tegevusraporteid, et hoida oma jälgimine korras.</p>
+                <h2>Käsitsi kanded ja parandused</h2>
+                <p>Rakendust saab pidada täiesti käsitsi või parandada automaatselt loodud kandeid.</p>
             </div>
 
             <div class="card">
-                <h2>.ddd failide import</h2>
-                <p>Impordi hõlpsasti juhikaardilt või sõidumeerikult laaditud .ddd failid. Rakendus analüüsib automaatselt ajaloolisi andmeid, andes sulle sujuva kontrolli oma sõiduaja üle.</p>
+                <h2>Juhikaardi andmed (.ddd)</h2>
+                <p>Varem alla laaditud .ddd-faili laadimine, kaardi lugemine USB (OTG) kaardilugejaga või allalaadimine otse 2. põlvkonna sõidumeerikust. Iga lugemine jääb arhiivi tervikliku allkirjastatud failina.</p>
             </div>
 
             <div class="card">
-                <h2>Andmehaldus</h2>
-                <p>Halda oma andmelogisid turvaliselt lihtsate eksportimisvalikutega, mis on loodud professionaalse ja sõltumatu veonduse jaoks.</p>
+                <h2>Analüüs ja hoiatused</h2>
+                <p>Sõiduaeg, vaheajad, ööpäevane ja iganädalane puhkeaeg määruse (EÜ) nr 561/2006 järgi, teavitused rikkumistest, rikkumiste loend, hüvitised.</p>
+            </div>
+
+            <div class="card">
+                <h2>PDF-aruanded</h2>
+                <p>Nädala ja kahe nädala kokkuvõtted, vahetuste ja sõidukite kokkuvõtted – valmis printimiseks või saatmiseks, nt arveldusteks tööandjaga.</p>
             </div>
         </div>
+    </section>
+
+    <section class="plans">
+        <h2 class="features-title">Basic ja Premium</h2>
+        <div class="plans-scroll">
+            <table>
+                <thead><tr><th>Funktsioon</th><th class="c">Basic (tasuta)</th><th class="c">Premium</th></tr></thead>
+                <tbody>
+                <tr><td>Tegevuste registreerimine: GPS, käsitsi</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Ühendus sõidumeerikuga: ajad reaalajas, kannete kinnitamine kaardi sisestamisel</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Kaugkanded sõidumeerikusse: tegevuse muutmine, töö algus ja lõpp, kaardi väljavõtmine, käsitsi kanded</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Kaardi lugemine (lugeja, sõidumeerik) ja .ddd-faili salvestamine arhiivi</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Kannete laadimine .ddd-failist ajajoonele ja analüüsi</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Teavitused rikkumistest</td><td class="c">✓</td><td class="c">✓</td></tr>
+                <tr><td>Eelhoiatused (lähenev sõiduaja, tööaja ja vahetuse piir)</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Ajalugu</td><td class="c t">2 nädalat, sündmuste logi 3 päeva</td><td class="c t">täielik</td></tr>
+                <tr><td>Kahe nädala analüüs, täielik rikkumiste loend, hüvitised</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>PDF-aruanded</td><td class="c">–</td><td class="c">✓</td></tr>
+                <tr><td>Varukoopia pilves: automaatne, taastamine</td><td class="c t">käsitsi üleslaadimine, 1 taastamine</td><td class="c">✓</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="note">Premiumi saab 7 päeva tasuta proovida. Kuu- või aastatellimus Google Play kaudu.</p>
     </section>
 
     <div class="grid">
         <div class="card">
             <h2>Rakendusest</h2>
             <p style="margin-bottom: 15px;">
-                TachoMobile 2 on Androidi rakendus, mis on loodud aitama juhte oma igapäevaste liiklustegevuste jälgimisel.
+                TachoMobile 2 on Androidi rakendus, mis aitab juhil pidevalt jälgida töö- ja puhkeaega – olgu sõidukis uus sõidumeerik, vanem või üldse mitte.
             </p>
             <p>
-                Projekt keskendub loetavusele, lihtsale kasutusele, turvalisele pilvesünkroonimisele ja kasutajaandmete krüpteerimisele.
+                Sõidumeerikuga näitab rakendus andmeid otse seadmest. GPS-režiimis on väärtused ligikaudsed ega asenda sõidumeeriku salvestust. Juhikaardi andmeid saab igal ajal lugeda ja analüüsida.
             </p>
         </div>
 

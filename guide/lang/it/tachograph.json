@@ -14,10 +14,10 @@
     },
     "s2": {
       "title": "Modalità tachigrafo e modalità GPS",
-      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Le modalità hanno dati separati:</p><ul><li><strong>Tachigrafo</strong> – attività dal tachigrafo via Bluetooth. Il rilevamento della guida tramite GPS è disattivato.</li><li><strong>GPS</strong> o <strong>GPS + Carta</strong> – la guida è rilevata dal telefono.</li><li><strong>Nessuna registrazione</strong> – solo consultazione dei dati della carta.</li></ul><p>Passare a un'altra modalità durante il lavoro lascia il lavoro aperto nella modalità precedente: si consiglia di terminare il lavoro prima del passaggio.</p>"
+      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Le modalità hanno dati separati:</p><ul><li><strong>Tachigrafo</strong> – attività dal tachigrafo via Bluetooth. Il rilevamento della guida tramite GPS è disattivato.</li><li><strong>GPS</strong> o <strong>GPS + Carta</strong> – la guida è rilevata dal telefono.</li><li><strong>Nessuna registrazione</strong> – solo consultazione dei dati della carta.</li></ul><p>Se al momento del cambio è in corso il lavoro, dopo il cambio resta aperto, mentre la registrazione nella modalità precedente si interrompe.</p>"
     },
     "s3": {
-      "title": "Versione gratuita e Premium",
+      "title": "Basic e Premium",
       "content": "<ul><li><strong>Gratis:</strong> abbinamento, registrazione delle attività dal tachigrafo, conferma delle registrazioni fatte sul tachigrafo, registrazioni in attesa ⧗, scaricamento della carta tramite il tachigrafo nell'archivio (.ddd), prima sincronizzazione delle registrazioni della carta per ogni veicolo.</li><li><strong>Premium:</strong> registrazioni remote – inviate dall'app al tachigrafo – e importazione di ogni scaricamento della carta nell'app.</li></ul>"
     },
     "s4": {

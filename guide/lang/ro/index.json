@@ -67,6 +67,11 @@
       "title": "Modul tahograf (Bluetooth)",
       "description": "Conectare la tahograf prin Bluetooth: asociere, lucrul zilnic, înregistrări de la distanță și confirmări, înregistrări în așteptare, descărcarea cardului.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "Modul GPS",
+      "description": "Înregistrarea activităților cu GPS-ul telefonului: detectarea condusului, începutul și sfârșitul lucrului, schimbarea activității.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {

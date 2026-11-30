@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Kartendownload über den Fahrtenschreiber",
-      "content": "<ol><li>Fahrtenschreiber → <strong>Kartendownload</strong> → <strong>Auslesen starten</strong> (Schaltfläche aktiv bei Verbindung).</li><li>Der Download dauert ca. 4 Minuten. In dieser Zeit die Karte nicht entnehmen und die Zündung nicht ausschalten.</li><li>Die .ddd-Datei kommt ins Kartenlese-Archiv (Fahrtenschreiber → Kartenlese-Archiv), mit dem auf der Karte gespeicherten Downloaddatum.</li></ol><p>Der Download lässt sich auch beim Arbeitsende wählen: <strong>Zuerst Kartendaten herunterladen</strong>.</p>"
+      "content": "<ol><li>Fahrtenschreiber → <strong>Kartendownload</strong> → <strong>Auslesen starten</strong> (Schaltfläche aktiv bei Verbindung).</li><li>Der Download dauert etwa 4 Minuten. Während der ganzen Zeit muss die Zündung eingeschaltet sein, und die Karte darf nicht aus dem Fahrtenschreiber entnommen werden.</li><li>Die .ddd-Datei kommt ins Kartenlese-Archiv (Fahrtenschreiber → Kartenlese-Archiv), mit dem auf der Karte gespeicherten Downloaddatum.</li></ol><p>Der Download lässt sich auch beim Arbeitsende wählen: <strong>Zuerst Kartendaten herunterladen</strong>.</p>"
     },
     "s2": {
       "title": "Import in die App",
-      "content": "<ul><li><strong>Premium:</strong> jeder Download wird sofort importiert – die Karteneinträge ergänzen und bestätigen die Aufzeichnung vom Fahrtenschreiber.</li><li><strong>Kostenlose Version:</strong> die Datei bleibt im Archiv. Die erste Synchronisierung der Einträge für jedes Fahrzeug (bei der Kopplung) wird kostenlos importiert.</li></ul><p>Den Termin des nächsten Kartendownloads (28 Tage) zeigt die Fahrerseite: Menü → Fahrer.</p>"
+      "content": "<ul><li><strong>Premium:</strong> jeder Download wird sofort importiert – die Karteneinträge ergänzen und bestätigen die Aufzeichnung vom Fahrtenschreiber.</li><li><strong>Basic:</strong> die Datei bleibt im Archiv, ihre Einträge kommen nicht in die App. Ausnahme: die erste Synchronisierung der Einträge für jedes Fahrzeug (bei der Kopplung) wird auch in Basic importiert – nur in diesem Fall.</li></ul><p>Den Termin des nächsten Kartendownloads (28 Tage) zeigt die Fahrerseite: Menü → Fahrer.</p>"
     },
     "s3": {
       "title": "Eintragsmarkierungen",

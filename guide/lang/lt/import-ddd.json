@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Palaikomi skaitytuvai (USB-C OTG)",
-      "content": "<p>Geriausiai išbandyti:</p><ul><li>Alcor Micro AU9540 (ir skaitytuvai, prisistatantys kaip AU9540, pvz., Zoweetek),</li><li>Rocketek ir panašūs šios šeimos skaitytuvai,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG suderinamumas priklauso ir nuo telefono. Jei nuskaityti nepavyksta, programėlė nurodo pagalbos adresą – verta nurodyti skaitytuvo modelį.</p>"
+      "content": "<p>Programėlė veikia su <strong>CCID</strong> standartą atitinkančiais USB kortelių skaitytuvais – tokie yra dauguma lustinių kortelių skaitytuvų. Skaitytuvas prie telefono jungiamas per USB-C arba OTG adapterį. Bluetooth skaitytuvai nepalaikomi.</p><p><strong>Rekomenduojami – greičiausias ir patikimiausias nuskaitymas (apie 15–20 s):</strong></p><ul><li>skaitytuvai su Alcor Micro lustu (pvz., AU9540: Zoweetek, Rocketek, Techly).</li></ul><p><strong>Veikia – nuskaitymas paprastai trunka 1,5–3 min.:</strong></p><ul><li>HID Global OMNIKEY 3x21,</li><li>Gemalto USB SmartCard Reader,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U – nuskaitymas gali būti lėtas ir kartais nutrūksta; tada jį reikia pakartoti.</li></ul><p><strong>Be garantijos:</strong> daugiafunkciai skaitytuvai (pvz., su Realtek lustu, matomi kaip „USB2.0-CRW“) ir kiti neišbandyti modeliai.</p><p>USB OTG suderinamumas priklauso ir nuo telefono. Jei nuskaityti nepavyksta, programėlė nurodo pagalbos adresą – verta nurodyti skaitytuvo modelį.</p>"
     },
     "s3": {
       "title": "Atsisiuntimo žyma kortelėje",
@@ -22,23 +22,23 @@
     },
     "s4": {
       "title": "Nuskaitymų archyvas ir importas",
-      "content": "<p>Kiekvienas nuskaitymas išsaugomas <strong>Kortelių nuskaitymų archyve</strong> (.ddd failas išsaugoti ar eksportuoti, taip pat ZIP).</p><ul><li><strong>Premium:</strong> nuskaitymo įrašai iš karto patenka į programėlę.</li><li><strong>Nemokama versija:</strong> failas lieka archyve; įrašų importui reikia Premium. Išimtis: pirmasis įrašų sinchronizavimas susiejant su tachografu – vieną kartą kiekvienai transporto priemonei.</li></ul><p>Failą iš archyvo galima importuoti dar kartą (Importuoti dar kartą). Tas pats failas į archyvą nepatenka du kartus.</p>"
+      "content": "<p>Kiekvienas nuskaitymas išsaugomas <strong>Kortelių nuskaitymų archyve</strong> kaip pilnas, skaitmeniniu parašu pasirašytas .ddd failas teisės aktų reikalaujamu formatu – išsaugoti ar eksportuoti, taip pat ZIP. Nuskaitymas ir archyvas veikia kiekvienoje programėlės versijoje.</p><ul><li><strong>Premium:</strong> nuskaitymo įrašai iš karto importuojami į programėlę – juos galima naršyti ir analizuoti.</li><li><strong>Basic versija:</strong> failas lieka archyve, o jo įrašai į programėlę nepatenka – kortelės duomenų joje negalima naršyti ar analizuoti. Išimtis: pirmasis įrašų sinchronizavimas susiejant su tachografu – vieną kartą kiekvienai transporto priemonei.</li></ul><p>Failą iš archyvo galima importuoti dar kartą (<strong>Importuoti iš naujo</strong>, Premium). Tas pats failas į archyvą nepatenka du kartus.</p>"
     },
     "s5": {
       "title": "Vairuotojai",
-      "content": "<p>Nuskaičius kortelę vairuotojas pridedamas pats (kortelės numeris, vardas ir pavardė). Meniu ⋮ → <strong>Vairuotojai</strong> rodo sąrašą, o palietus – vairuotojo kortelę:</p><ul><li>kortelė (galiojimas, numeris), terminai (kortelės atsisiuntimas kas 28 dienas),</li><li>duomenys programėlėje pagal šaltinius (kortelė, tachografas, GPS, rankiniai) – <strong>Naršyti</strong>, <strong>Analizė</strong>,</li><li>šios kortelės .ddd nuskaitymai, kortelėje įrašyti įvykiai ir patikrinimai,</li><li>„Nustatyti GPS vairuotoju“ – GPS įrašai priklauso šiam vairuotojui.</li></ul>"
+      "content": "<p>Vairuotojas pridedamas automatiškai nuskaitant kortelę (kortelės numeris, vardas ir pavardė); jei jis jau yra, jo duomenys atnaujinami. Meniu ⋮ → <strong>Vairuotojai</strong> rodo sąrašą, o palietus – vairuotojo kortelę:</p><ul><li>kortelė (galiojimas, numeris), terminai (kortelės atsisiuntimas kas 28 dienas),</li><li>duomenys programėlėje pagal šaltinius (kortelė, tachografas, GPS, rankiniai) – <strong>Naršyti</strong>, <strong>Analizė</strong>,</li><li>šios kortelės .ddd nuskaitymai, kortelėje įrašyti įvykiai ir patikrinimai,</li><li>„Nustatyti GPS vairuotoju“ – GPS įrašai priklauso šiam vairuotojui.</li></ul>"
     },
     "s6": {
       "title": "Kiti nuskaitymai",
-      "content": "<p>Kitas tos pačios kortelės nuskaitymas papildo ir išplečia duomenis – naujesniu arba senesniu laikotarpiu. Kortelės įrašai, kurių naujas nuskaitymas jo apimamu laiku nebeturi, ištrinami, todėl programėlė rodo tai, ką kortelė turi dabar. Nuskaitymai kas 28 dienas sudaro nenutrūkstamą istoriją.</p>"
+      "content": "<p>Kitas tos pačios kortelės nuskaitymas papildo ir išplečia duomenis – naujesniu arba senesniu laikotarpiu. Kartą atsisiųsti duomenys niekada netrinami. Vienintelė išimtis – kortelės įdėjimai ir išėmimai iš nuskaitymo, atlikto kortelei dar esant tachografe; vėlesnis nuskaitymas juos pataiso. Nuskaitymai kas 28 dienas sudaro nenutrūkstamą istoriją.</p>"
     },
     "s7": {
       "title": "Kortelės duomenų peržiūra",
-      "content": "<p>Pagrindiniame ekrane mygtukas <strong>Kortelė</strong> atidaro pasirinktos kortelės duomenis („Peržiūra: …“); registravimas tęsiasi fone. <strong>Grįžti į tiesioginį</strong> grąžina į dabartinį registravimą. Režimas <strong>GPS + Kortelė</strong> sujungia kortelę su GPS: kur yra kortelės duomenys, galioja kortelė, likusiu laiku – GPS. Kortelės duomenys neperrašo GPS duomenų – tai atskiri šaltiniai.</p>"
+      "content": "<p>Peržiūrai reikia iš kortelės importuotų įrašų (Premium). Pagrindiniame ekrane mygtukas <strong>Kortelė</strong> atidaro pasirinktos kortelės duomenis („Peržiūra: …“); registravimas tęsiasi fone. <strong>Grįžti į tiesioginį</strong> grąžina į dabartinį registravimą. Režimas <strong>GPS + Kortelė</strong> sujungia kortelę su GPS: kur yra kortelės duomenys, galioja kortelė, likusiu laiku – GPS. Kortelės duomenys neperrašo GPS duomenų – tai atskiri šaltiniai.</p>"
     },
     "s8": {
       "title": "Analizė",
-      "content": "<p>Kortelės duomenis skaičiuoja tas pats variklis kaip GPS ir tachografo: vairavimas, darbas, pertraukos, poilsis, savaitės ir pažeidimai. Kortelėje gali būti nežinomų laikotarpių „?“ – programėlė rodo juos kaip poilsį su ?; nustatymas lemia, ar jis įskaičiuojamas.</p>"
+      "content": "<p>Kortelės duomenų analizei reikia juos importuoti į programėlę (Premium). Kortelės duomenis skaičiuoja tas pats variklis kaip GPS ir tachografo: vairavimas, darbas, pertraukos, poilsis, savaitės ir pažeidimai. Kortelėje gali būti nežinomų laikotarpių „?“ – programėlė rodo juos kaip poilsį su ?; nustatymas lemia, ar jis įskaičiuojamas.</p>"
     },
     "s9": {
       "title": "Vairuotojo duomenų trynimas",

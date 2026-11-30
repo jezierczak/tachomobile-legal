@@ -5,36 +5,36 @@
   "page": {
     "title": "Erste Schritte - TachoMobile 2",
     "heading": "Erste Schritte",
-    "intro": "Beim ersten Start fragt der Assistent, was die Tätigkeiten aufzeichnet und wer fährt, und bittet nur um die Berechtigungen, die für den gewählten Weg nötig sind."
+    "intro": "TachoMobile 2 lässt sich auf drei Arten nutzen – je nach Fahrzeug und danach, was Sie tun möchten. Beim ersten Start fragt der Assistent nach der Wahl und bittet nur um die Berechtigungen, die dafür nötig sind."
   },
   "sections": {
     "s1": {
-      "title": "1. Was zeichnet auf?",
-      "content": "<p>Zur Wahl stehen zwei Aufzeichnungsmodi oder nur die Kartenanalyse:</p><ul><li><strong>GPS</strong> – das Telefon erkennt die Fahrt selbst. Jedes Fahrzeug, ohne zusätzliche Hardware.</li><li><strong>Fahrtenschreiber (Bluetooth)</strong> – Tätigkeiten direkt vom Fahrtenschreiber, Ferneinträge und Kartendownload. Intelligenter Fahrtenschreiber mit Bluetooth, getestet mit dem VDO DTCO 4.1.</li><li><strong>Nur Fahrerkarte</strong> – Analyse der von der Karte oder aus einer .ddd-Datei gelesenen Daten, ohne Aufzeichnung.</li></ul><p>Der Modus lässt sich jederzeit mit der Schaltfläche <strong>Modus</strong> auf dem Hauptbildschirm ändern.</p>"
+      "title": "1. Nutzungsarten der App",
+      "content": "<ul><li><strong>Fahrtenschreiber (Bluetooth) – live vom Fahrtenschreiber.</strong> Wenn das Fahrzeug einen intelligenten Fahrtenschreiber der 2. Generation mit Bluetooth hat (getestet mit dem VDO DTCO 4.1). Tätigkeiten und ihre Dauer direkt vom Fahrtenschreiber, Ferneinträge, Analyse dieser Einträge und Kartendownload, mit dem die Einträge bestätigt werden.</li><li><strong>GPS – live vom Telefon.</strong> Wenn das Fahrzeug einen älteren Fahrtenschreiber hat (z. B. im nationalen Verkehr) oder wenn Sie das Telefon nicht mit dem Fahrtenschreiber verbinden möchten. Das Telefon erkennt Fahrten und Halte selbst, erstellt Einträge wie ein Fahrtenschreiber und rechnet dieselben Limits. Die Dauer der so aufgezeichneten Tätigkeiten ist ein Näherungswert.</li><li><strong>Nur Fahrerkarte – Ansehen und Analyse.</strong> Wenn Sie prüfen möchten, was bereits auf der Karte ist, ohne Live-Aufzeichnung. Zuerst müssen die Kartendaten heruntergeladen werden.</li></ul><p>Die Nutzungsart lässt sich jederzeit mit der Schaltfläche <strong>Modus</strong> oben auf dem Hauptbildschirm ändern.</p>"
     },
     "s2": {
-      "title": "2. Wer fährt?",
-      "content": "<p>GPS-Einträge gehören dem gewählten Fahrer (Name, Kartennummer optional). Der Fahrer kann später oder mit dem ersten Auslesen der Karte hinzugefügt werden – dann wird er automatisch angelegt. Im Fahrtenschreiber-Modus liefert die Karte im Fahrtenschreiber den Fahrer.</p>"
+      "title": "2. Fahrtenschreiber (Bluetooth) – erste Schritte",
+      "content": "<ol><li><strong>Berechtigungen:</strong> Bluetooth (Verbindung mit dem Fahrtenschreiber), Benachrichtigungen, Standort während der Nutzung der App (schlägt den Ort eines Eintrags vor).</li><li><strong>Kopplung:</strong> Fahrzeug im Stillstand, Zündung ein, Karte im Fahrtenschreiber. Siehe <a href=\"../tachograph-pairing/\">Fahrtenschreiber-Modus – Kopplung</a>.</li><li><strong>Im Alltag:</strong> nach dem Stecken der Karte verbindet sich die App selbst und fragt nach den manuellen Einträgen für die Zeit ohne Karte. Siehe <a href=\"../tachograph-daily/\">Fahrtenschreiber-Modus – tägliche Arbeit</a>.</li></ol><p>Der Fahrer wird anhand der Daten der in den Fahrtenschreiber gesteckten Karte erkannt – keine Auswahl nötig.</p>"
     },
     "s3": {
-      "title": "3. Berechtigungen",
-      "content": "<p>Der Assistent bittet nur um das, was der gewählte Modus braucht, und erklärt jede Berechtigung. Im GPS-Modus ist der <strong>Standort immer</strong> am wichtigsten – auf der Systemseite „Immer zulassen“ wählen, sonst wird die Fahrt nicht aufgezeichnet, wenn die App im Hintergrund ist. Details: <a href=\"../permissions/\">Berechtigungen und App-Status</a>.</p>"
+      "title": "3. GPS – erste Schritte",
+      "content": "<ol><li><strong>Fahrerdaten:</strong> GPS-Einträge gehören dem gewählten Fahrer (Name, Kartennummer optional). Der Fahrer kann später oder mit dem ersten Kartendownload hinzugefügt werden – dann werden seine Daten von der Karte übernommen.</li><li><strong>Berechtigungen:</strong> am wichtigsten ist der <strong>Standort immer</strong> – auf der Systemseite „Immer zulassen“ wählen, sonst wird die Fahrt nicht aufgezeichnet, wenn die App im Hintergrund ist. Dazu körperliche Aktivität (spart Akku) und Benachrichtigungen. Details: <a href=\"../permissions/\">Berechtigungen und App-Status</a>.</li><li><strong>Arbeit:</strong> beginnt mit der Schaltfläche <strong>KARTE EINFÜHREN</strong> auf dem Hauptbildschirm und endet mit <strong>KARTE AUSWERFEN</strong>. Fahrt und Halte werden selbst aufgezeichnet. Außerhalb der Arbeitszeit ist die Fahrterkennung aus – sie schaltet sich bei der Kartenentnahme ab und beim erneuten Stecken der Karte wieder ein. Siehe <a href=\"../activity-entry/\">Arbeitsbeginn und -ende, Tätigkeitswechsel (GPS-Modus)</a> und <a href=\"../driving-detection/\">Fahrterkennung (GPS-Modus)</a>.</li></ol>"
     },
     "s4": {
-      "title": "4. Fertig – wie weiter",
-      "content": "<ul><li><strong>GPS:</strong> die Fahrterkennung ist an. Die Arbeit beginnt mit der Schaltfläche <strong>KARTE EINFÜHREN</strong> auf dem Hauptbildschirm und endet mit <strong>KARTE AUSWERFEN</strong>. Fahrt und Halte werden selbst aufgezeichnet.</li><li><strong>Fahrtenschreiber:</strong> nächster Schritt ist die Kopplung – Fahrzeug im Stillstand, Zündung ein. Siehe <a href=\"../tachograph-pairing/\">Fahrtenschreiber-Modus – Kopplung</a>.</li><li><strong>Nur Karte:</strong> Auslesen der Karte mit einem USB-Leser oder Import einer .ddd-Datei. Siehe <a href=\"../import-ddd/\">Fahrerkarte: Auslesen und Import</a>.</li></ul>"
+      "title": "4. Nur Fahrerkarte – erste Schritte",
+      "content": "<ol><li><strong>Kartendaten herunterladen</strong> auf eine dieser Arten: Auslesen mit einem USB-Kartenleser (OTG) am Telefon, Download aus einem Fahrtenschreiber der 2. Generation per Bluetooth oder Laden einer fertigen .ddd-Datei (Sicherung und Synchronisierung).</li><li><strong>Die .ddd-Datei:</strong> der Kartendownload erzeugt eine .ddd-Datei – einen vollständigen, digital signierten Download im vorgeschriebenen Format. Auslesen der Karte und Speichern der Datei im Archiv funktionieren in jeder Version der App, auch in Basic.</li><li><strong>Der Fahrer</strong> wird anhand der Kartendaten erkannt – kein Hinzufügen nötig.</li><li><strong>Ansehen und Analyse – nur Premium.</strong> Premium importiert die Daten der .ddd-Datei in die App: die Karteneinträge kommen in die Zeitleiste, die Analyse und die Berichte. In Basic ist kein Import in die App möglich, daher lassen sich die Kartendaten dort weder ansehen noch analysieren.</li></ol><p>Siehe <a href=\"../import-ddd/\">Fahrerkarte: Auslesen und Import (.ddd)</a>.</p>"
     },
     "s5": {
       "title": "Tipp",
-      "content": "<p>Telefon am Ladegerät in der Kabine: GPS und Bluetooth laufen den ganzen Tag, und die App erkennt Fahrzeug und ausgeschaltete Zündung besser.</p>"
+      "content": "<p>GPS und Bluetooth arbeiten den ganzen Arbeitstag, was den Akkuverbrauch erhöht – es wird empfohlen, das Telefon in der Kabine an ein Ladegerät anzuschließen. Am Ladegerät erkennt die App außerdem das Ausschalten der Zündung und reagiert schneller und genauer auf das Fahrtende.</p>"
     },
     "s6": {
       "title": "Im Alltag",
-      "content": "<ul><li>Arbeitsbeginn und -ende – mit der Schaltfläche auf dem Hauptbildschirm (im Fahrtenschreiber-Modus fragt die App nach der Verbindung selbst).</li><li>Einträge zum Korrigieren – Tippen auf die aktuelle Tätigkeit oder das Protokoll.</li><li>Limits, Pausen und Ruhezeiten – laufend auf dem Hauptbildschirm berechnet; Details auf den Bildschirmen Vorschriften und Analyse.</li></ul>"
+      "content": "<ul><li>Limits, Pausen und Ruhezeiten – laufend auf dem Hauptbildschirm berechnet; Details auf den Bildschirmen Vorschriften und Analyse.</li><li>Einträge ändern und korrigieren – die aktuelle Tätigkeit lässt sich auf dem Hauptbildschirm ändern; frühere Einträge lassen sich im Protokoll hinzufügen, korrigieren oder löschen.</li></ul>"
     },
     "s7": {
-      "title": "Kostenlose Version und Premium",
-      "content": "<p>Die kostenlose Version nutzt dieselbe Berechnungs-Engine wie Premium: Fahrterkennung, Fahrtenschreiber-Modus und Grundzähler funktionieren gleich. Premium (und die Testphase) bietet u. a. Ferneinträge an den Fahrtenschreiber, Import von Kartendownloads, den vollen Verlauf und Analysen, Berichte sowie Warnungen vor nahenden Limits.</p>"
+      "title": "Basic und Premium",
+      "content": "<p>Basic ist kostenlos und nutzt dieselbe Berechnungs-Engine wie Premium: Aufzeichnung per GPS und manuell, Verbindung mit dem Fahrtenschreiber mit Bestätigen der Einträge beim Stecken der Karte, Kartendownload ins Archiv und Benachrichtigungen über Verstöße funktionieren gleich. Premium bietet zusätzlich Ferneinträge in den Fahrtenschreiber, das Laden der .ddd-Einträge in die Analyse, Vorwarnungen, die Doppelwochenanalyse, den vollständigen Verlauf (Basic: 2 Wochen) und PDF-Berichte. Premium lässt sich 7 Tage kostenlos testen. Vollständiger Vergleich: <a href=\"/de/\">Startseite</a>.</p>"
     },
     "s8": {
       "title": "Wichtiger Hinweis",

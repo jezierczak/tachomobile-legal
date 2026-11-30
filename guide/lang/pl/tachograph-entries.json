@@ -14,11 +14,11 @@
     },
     "s2": {
       "title": "Potwierdzenie wpisów",
-      "content": "<p>Wpis wykonany ręcznie na tachografie. Aplikacja tylko go zapisuje – godzinę można dopasować do tej na tachografie (z dokładnością do sekundy). Do tachografu nic nie jest wysyłane. Ten sposób jest dostępny także w wersji darmowej.</p>"
+      "content": "<p>Wpis wykonuje się ręcznie na tachografie. Żeby był widoczny w aplikacji, trzeba w niej ręcznie wykonać wpis potwierdzający – czyli przepisać do aplikacji to, co wpisano na tachografie. Godzinę można dopasować do tej na tachografie (z dokładnością do sekundy). Do tachografu nic nie jest wysyłane. Ten sposób jest dostępny także w wersji Basic.</p>"
     },
     "s3": {
       "title": "Dostępne wpisy",
-      "content": "<ul><li>Zmiana czynności: odpoczynek, dyspozycyjność, praca (jazdę rejestruje tachograf sam).</li><li><strong>Rozpoczęcie pracy</strong> i <strong>Zakończenie pracy</strong> – z krajem; kraj podpowiada lokalizacja telefonu, wybór z listy krajów.</li><li><strong>Prom / pociąg</strong> – początek i koniec.</li><li><strong>Poza zakresem (OUT)</strong> – początek i koniec.</li><li><strong>Załadunek i rozładunek</strong>.</li></ul>"
+      "content": "<ul><li>Zmiana czynności: odpoczynek, dyspozycyjność, praca (jazdę rejestruje tachograf sam).</li><li><strong>Rozpoczęcie pracy</strong> i <strong>Zakończenie pracy</strong> – z krajem; kraj podpowiada lokalizacja telefonu, wybór z listy krajów.</li><li><strong>Prom / pociąg</strong> – początek i koniec.</li><li><strong>Poza zakresem (OUT)</strong> – początek i koniec.</li><li><strong>Załadunek i rozładunek</strong>.</li><li><strong>Przekroczenie granicy</strong> – nie trzeba go wpisywać: aplikacja rejestruje je sama albo otrzymuje je z odczytu karty kierowcy.</li></ul>"
     },
     "s4": {
       "title": "Zakończenie pracy",
@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Bez połączenia",
-      "content": "<p>Gdy połączenia nie ma, przycisk na pasku to <strong>POTWIERDŹ CZYNNOŚĆ</strong>. Zapisuje czynność wykonaną na tachografie (także wyjęcie i włożenie karty) z godziną do dopasowania. Gdy połączenie wróci, dane tachografu poprawiają zapis.</p>"
+      "content": "<p>Gdy połączenia nie ma, przycisk na pasku to <strong>POTWIERDŹ CZYNNOŚĆ</strong>. Zapisuje czynność wykonaną na tachografie (także wyjęcie i włożenie karty) z godziną do dopasowania.</p><p>Gdy połączenie wróci, dane tachografu mogą poprawić tylko ostatni wpis. Tachograf nie udostępnia przez Bluetooth kilku wpisów wstecz – jeśli przerwa w połączeniu była dłuższa, brakujące wpisy trzeba odczytać z karty: pobrać dane z karty i zaktualizować nimi zapis w aplikacji (wczytanie wpisów z karty – Premium). Zobacz <a href=\"../tachograph-card-download/\">Tryb tachografu – pobieranie karty i oznaczenia wpisów</a>.</p>"
     },
     "s7": {
       "title": "Dziennik w trybie tachografu",

@@ -67,6 +67,11 @@
       "title": "Sõidumeeriku režiim (Bluetooth)",
       "description": "Ühendus sõidumeerikuga Bluetoothi kaudu: sidumine, igapäevane töö, kaugkirjed ja kinnitused, ootel kirjed, kaardi allalaadimine.",
       "url": "tachograph/"
+    },
+    "gpsMode": {
+      "title": "GPS-režiim",
+      "description": "Tegevuste registreerimine telefoni GPS-i järgi: sõidu tuvastamine, töö algus ja lõpp, tegevuse muutmine.",
+      "url": "gps-mode/"
     }
   },
   "navigation": {
