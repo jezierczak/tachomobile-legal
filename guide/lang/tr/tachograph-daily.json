@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Takograf modu – günlük çalışma - TachoMobile 2",
+    "heading": "Takograf modu – günlük çalışma",
+    "intro": "Eşleştirmeden sonra uygulama takografa kendiliğinden bağlanır ve takografın karta kaydettiği faaliyetleri saklar."
+  },
+  "sections": {
+    "s1": {
+      "title": "Bağlantı",
+      "content": "<p>Kontak açıldığında uygulama takografa arka planda bağlanır – açmaya gerek yoktur. Bağlantı durumunu ana ekrandaki takograf çubuğu (Bağlı / Bağlanılıyor… / Bağlantı kesildi) ve mevcut faaliyeti gösteren bir bildirim gösterir.</p><p>Kart çıkarıldıktan sonra bağlantı ancak kart takıldığında geri gelir.</p>"
+    },
+    "s2": {
+      "title": "Takograf çubuğu",
+      "content": "<p>Ana ekrandaki çubuk şunları gösterir: güç, plakayla birlikte bağlantı durumu, yuvadaki kart, mevcut faaliyet ve takograftan hız. Çubuktaki düğme duruma göre kayıtlara götürür:</p><ul><li>kart takografta, bağlı – iş başlangıcı / bitimi ve diğer kayıtlar,</li><li>kart çıkarılmış – <strong>KAYIT SİHİRBAZI</strong> (bekleyen kayıtlar ⧗),</li><li>bağlantı yok – <strong>İŞLEMİ ONAYLA</strong> (takografta yapılanın kaydı).</li></ul><p>Mevcut faaliyete dokunmak aynı kayıtları açar.</p>"
+    },
+    "s3": {
+      "title": "İşe başlama",
+      "content": "<p>Sürücü iş dışındayken takografla bağlantı kurulduğunda uygulama sorar: <strong>„Takografa bağlı – işe başlansın mı?“</strong>. İş başlangıcı ülkeyle birlikte kaydedilir; ülkeyi telefonun konumu önerir.</p><p>Kart çıkarılmışsa, kart takıldığında kartsız süre için manuel kayıt sihirbazı açılır – bkz. <a href=\"../tachograph-pending-entries/\">Bekleyen kayıtlar ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Faaliyetler",
+      "content": "<p>Sürüş, çalışma, hazır bulunma ve dinlenme takograftan gelir. Takografta yapılan faaliyet değişikliği (takograf düğmesi veya uzaktan kayıt) uygulamada hemen görünür. Takograf kayıtları düzenlemeye kapalıdır – tıpkı kart verileri gibi.</p>"
+    },
+    "s5": {
+      "title": "Bağlantı kaybı ve kontağın kapatılması",
+      "content": "<ul><li><strong>Dururken:</strong> bağlantı kesildikten birkaç saniye sonra uygulama sorar: <strong>„Takograf bağlantısı kesildi“</strong> – dinlenme, çalışma, iş bitimi veya iş bitimi ve kartın çıkarılması.</li><li><strong>„Kontak kapatıldıktan sonra dinlenme“ ayarı</strong> (Takograf → Ayarlar): araç dururken bağlantı şarj cihazıyla birlikte kesilirse dinlenme kendiliğinden kaydedilir. Bildirim, bunu çalışma veya iş bitimi olarak değiştirmeye izin verir.</li><li><strong>Sürüş sırasında:</strong> çubuk, kaydın tamamlanacağını bildirir. Bağlantısız süre, takograf verilerini verene kadar belirsiz (?) olarak işaretlenir.</li></ul>"
+    },
+    "s6": {
+      "title": "Rota haritası (GPS)",
+      "content": "<p><strong>Rota haritası</strong> seçeneği rotayı telefonun GPS'iyle çizer, ancak yalnızca takograf sürüş kaydederken. Sürüş dışında GPS kapalıdır. Seçenek pil ve veri kullanımını artırır; kapalıyken GPS hiç çalışmaz.</p>"
+    },
+    "s7": {
+      "title": "İpucu",
+      "content": "<p>Kabindeki şarj cihazına bağlı telefon, kontağın kapatılmasını daha iyi algılar ve pili korur.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

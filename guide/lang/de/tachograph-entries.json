@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "Fahrtenschreiber-Modus – Einträge - TachoMobile 2",
+    "heading": "Fahrtenschreiber-Modus – Einträge",
+    "intro": "Mit Verbindung zum Fahrtenschreiber lässt sich ein Eintrag auf zwei Arten machen. Die Wahl steht oben im Eintragsfenster: „Art der Dateneingabe wählen“."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ferneintrag (Premium)",
+      "content": "<p>Ein Eintrag, der aus der App an den Fahrtenschreiber gesendet wird. Der Fahrtenschreiber speichert ihn mit seiner aktuellen Uhrzeit auf der Karte.</p><ul><li>Nur im Stillstand – während der Fahrt sind Einträge nicht verfügbar („Einträge im Stillstand verfügbar“).</li><li>Erfordert die Zustimmung <strong>Fernbedienung</strong> und den 8-stelligen Code aus der Kopplung.</li><li>Nach dem Senden erhält der Eintrag eine Markierung: gesendet (vom Fahrtenschreiber angenommen), abgelehnt (mit Grund) oder unsicher (keine Antwort – am Fahrtenschreiber prüfen).</li></ul>"
+    },
+    "s2": {
+      "title": "Einträge bestätigen",
+      "content": "<p>Ein von Hand am Fahrtenschreiber vorgenommener Eintrag. Die App speichert ihn nur – die Uhrzeit lässt sich an die des Fahrtenschreibers anpassen (sekundengenau). An den Fahrtenschreiber wird nichts gesendet. Diese Art ist auch in der kostenlosen Version verfügbar.</p>"
+    },
+    "s3": {
+      "title": "Verfügbare Einträge",
+      "content": "<ul><li>Tätigkeitswechsel: Ruhezeit, Bereitschaft, Arbeit (Lenken zeichnet der Fahrtenschreiber selbst auf).</li><li><strong>Arbeitsbeginn</strong> und <strong>Arbeitsende</strong> – mit Land; das Land schlägt der Standort des Telefons vor, Auswahl aus der Länderliste.</li><li><strong>Fähre / Zug</strong> – Beginn und Ende.</li><li><strong>Außerhalb des Geltungsbereichs (OUT)</strong> – Beginn und Ende.</li><li><strong>Beladen und Entladen</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "Arbeitsende",
+      "content": "<p>Zuerst die Wahl der Art (Ferneintrag oder Bestätigung), dann:</p><ul><li><strong>Arbeit beenden</strong> – die Karte bleibt im Fahrtenschreiber,</li><li><strong>Arbeitsende und Kartenentnahme</strong> – beim Ferneintrag speichert der Fahrtenschreiber das Land des Arbeitsendes und wirft die Karte aus; bei der Bestätigung wird die Karte am Fahrtenschreiber entnommen, die App erkennt die Entnahme und bittet um Bestätigung,</li><li><strong>Zuerst Kartendaten herunterladen</strong> – Option: Kartendownload vor dem Auswerfen.</li></ul>"
+    },
+    "s5": {
+      "title": "Kartenentnahme",
+      "content": "<p>Die Kartenentnahme am Fahrtenschreiber erkennt die App selbst: <strong>„Kartenentnahme erkannt“</strong> mit der Uhrzeit vom Fahrtenschreiber und der Frage nach dem Land des Arbeitsendes – demselben, das am Fahrtenschreiber eingegeben wurde.</p>"
+    },
+    "s6": {
+      "title": "Ohne Verbindung",
+      "content": "<p>Ohne Verbindung heißt die Schaltfläche auf der Leiste <strong>AKTION BESTÄTIGEN</strong>. Sie speichert eine am Fahrtenschreiber ausgeführte Aktion (auch Entnahme und Stecken der Karte) mit anpassbarer Uhrzeit. Kommt die Verbindung zurück, korrigieren die Daten des Fahrtenschreibers die Aufzeichnung.</p>"
+    },
+    "s7": {
+      "title": "Protokoll im Fahrtenschreiber-Modus",
+      "content": "<p>Im Protokoll öffnet <strong>+</strong> dasselbe Eintragsfenster wie der Hauptbildschirm. <strong>Eintrag einfügen</strong> nach einem eigenen Eintrag des Fahrers erlaubt, einen ausgelassenen Eintrag vom Fahrtenschreiber oder einen wartenden Eintrag hinzuzufügen. Aufzeichnungen von Fahrtenschreiber und Karte lassen sich weder bearbeiten noch löschen.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

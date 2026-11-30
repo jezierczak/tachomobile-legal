@@ -3,125 +3,38 @@
     "htmlLang": "de"
   },
   "page": {
-    "title": "Arbeitsbeginn und Eingabe der aktuellen Aktivitäten – TachoMobile 2",
-    "heading": "Arbeitsbeginn und Eingabe der aktuellen Aktivitäten",
-    "intro": "Bei Arbeitsbeginn und Arbeitsende zeigt TachoMobile 2 ein Formular an, in dem Sie die wichtigsten Informationen zur Schicht eintragen können.<br><br>Die Anwendung kann die meisten Daten automatisch vervollständigen, Sie haben jedoch jederzeit die Möglichkeit, diese vor dem Speichern der Eingabe zu überprüfen und zu korrigieren."
+    "title": "Arbeitsbeginn und -ende, Tätigkeitswechsel (GPS-Modus) - TachoMobile 2",
+    "heading": "Arbeitsbeginn und -ende, Tätigkeitswechsel (GPS-Modus)",
+    "intro": "Im GPS-Modus beginnt die Arbeit mit der Schaltfläche KARTE EINFÜHREN und endet mit KARTE AUSWERFEN. Tippen auf die aktuelle Tätigkeit wechselt die Tätigkeit. Im Fahrtenschreiber-Modus beschreibt die Seite Fahrtenschreiber-Modus – Einträge die Einträge."
   },
   "sections": {
-    "start": {
-      "title": "Erste Schritte",
-      "intro": "Nach der Auswahl<strong>„Los geht’s / Fahrerkarte einstecken“</strong>Es erscheint ein Startformular.",
-      "initialActivity": {
-        "title": "Erste Aktivität",
-        "text": "Wählen Sie eine Aktivität, mit der Sie Ihren Tag beginnen möchten. Die Standardeinstellung ist diese<strong>Arbeiten</strong>, aber Sie können eine andere Aktivität wählen, wenn Ihr Tag anders beginnt."
-      },
-      "vehicle": {
-        "title": "Registrierungsnummer",
-        "text": "Wählen Sie das Fahrzeug aus, mit dem Sie Ihre Arbeit beginnen.<br><br>Nach der ersten Nutzung wird das Kennzeichen in der Fahrzeugliste gespeichert, so dass Sie es an den Folgetagen nicht erneut eingeben müssen."
-      },
-      "location": {
-        "title": "Land und Stadt des Starts",
-        "text": "Land und Stadt werden automatisch anhand des aktuellen Standorts des Telefons ermittelt.<br><br>Sollten die Daten fehlerhaft sein, können Sie diese vor dem Speichern des Eintrags korrigieren."
-      },
-      "odometer": {
-        "title": "Zählerstatus",
-        "text": "Geben Sie den aktuellen Kilometerstand des Fahrzeugs ein.<br><br>Der eingegebene Wert dient dann als Referenzpunkt für nachfolgende Aktivitäten und kann auf Basis des zuletzt gespeicherten Standes automatisch vervollständigt werden."
-      },
-      "dateTime": {
-        "title": "Startdatum und -uhrzeit",
-        "text": "Standardmäßig sind das aktuelle Datum und die aktuelle Uhrzeit eingestellt.<br><br>Sie können es ändern, wenn Sie früher mit der Arbeit begonnen haben, z.B. ein paar oder ein Dutzend Minuten, bevor Sie die Anwendung öffnen."
-      },
-      "notes": {
-        "title": "Kommentare",
-        "text": "Hier können Sie zusätzliche Informationen zum Einstieg hinzufügen.<br><br>Das Feld ist optional."
-      }
+    "s1": {
+      "title": "Eintragsfenster",
+      "content": "<p>Ein Eintrag öffnet sich in einem kleinen Fenster mit dem, was am häufigsten gebraucht wird:</p><ul><li><strong>Land und Ort</strong> – vom Standort des Telefons vorgeschlagen; die Schaltfläche daneben holt den aktuellen Standort,</li><li><strong>Fahrzeug-ID</strong> und <strong>Kilometerstand</strong> (bei Arbeitsbeginn und -ende),</li><li><strong>Datum & Zeit</strong> – standardmäßig jetzt; lässt sich zurücksetzen, z. B. wenn die Arbeit vor dem Öffnen der App begann,</li><li><strong>Mehr</strong> – seltener genutzt: Fahrzeug und Kilometerstand (wenn oben nicht sichtbar), genaue Zeitkorrektur, Fähre, Notizen,</li><li><strong>Eintrag speichern</strong> / <strong>Abbrechen</strong>.</li></ul>"
     },
-    "transport": {
-      "title": "⚙️ Einstellungen zur Durchführung des Transports",
-      "intro": "Das Jobstartformular enthält außerdem drei Optionen, die sich darauf auswirken, wie die Einträge interpretiert und die entsprechenden Regeln angewendet werden.",
-      "crew": {
-        "title": "Reiten in einer Crew",
-        "text": "Die Aktivierung dieser Option bedeutet, dass die gesamte Schicht als Mannschaftsarbeit interpretiert wird.<br><br>Dies betrifft die Art und Weise der Berechnung von Arbeitszeit, Lenkzeit, Ruhezeiten und anderen Grenzwerten, die sich aus den Regelungen zum Mannschaftsfahren ergeben."
-      },
-      "international": {
-        "title": "Internationaler Transport",
-        "text": "Wenn Sie diese Option aktivieren, können Sie die entsprechenden internationalen Versandregeln anwenden.<br><br>Dies ist unter anderem für die Auslegung wöchentlicher Ruhezeiten und die Rückkehr des Fahrers zum Stützpunkt wichtig."
-      },
-      "passenger": {
-        "title": "Gelegentlicher Personentransport",
-        "text": "Bei gelegentlicher Personenbeförderung, z. Bustransport.<br><br>Dadurch können Sie für diese Transportart entsprechende Regelungen zu Lenk- und Ruhezeiten anwenden."
-      },
-      "warning": {
-        "title": "Wichtig",
-        "text": "Diese Optionen sollten der tatsächlichen Art des durchgeführten Transports entsprechen. Sie wirken sich darauf aus, wie das Compliance-Modul Daten interpretiert."
-      },
-      "actions": {
-        "title": "✅ Bestätigen/Stornieren",
-        "text": "<strong>Bestätigen</strong>speichert den Arbeitsbeginn.<br><br><strong>Stornieren</strong>Schließt das Formular, ohne die Änderungen zu speichern."
-      }
+    "s2": {
+      "title": "Arbeitsbeginn",
+      "content": "<p>Die Schaltfläche <strong>KARTE EINFÜHREN</strong> speichert den Arbeitsbeginn zusammen mit dem Stecken der Karte. Im Fenster:</p><ul><li><strong>Tätigkeit nach Arbeitsbeginn</strong> – standardmäßig Arbeit,</li><li>Ort, Fahrzeug, Kilometerstand, Datum und Uhrzeit,</li><li><strong>Spezielle Aktionen</strong>: <strong>Mehrfahrerbetrieb</strong> (Regeln für Mehrfahrerbetrieb: 21 Std. Schicht / 30 Std. Fenster) und <strong>Gelegenheitsverkehr Reisebus</strong> (Busregeln).</li></ul><p>Das Fahrzeug wird in der Fahrzeugliste gemerkt; der Kilometerstand wird aus der letzten Aufzeichnung vorgeschlagen. Internationaler Verkehr wird in der Schichtzusammenfassung eingestellt.</p>"
     },
-    "finish": {
-      "title": "Abschluss der Arbeiten",
-      "intro": "Nach der Auswahl<strong>„Karte entfernen/Auftrag beenden“</strong>Es erscheint ein Formular zum Abschluss des Auftrags.<br><br>Die Funktionsweise ähnelt der des Startformulars.",
-      "vehicle": {
-        "title": "Fahrzeug",
-        "text": "Die Registrierungsnummer wird aufgrund der veranlassten Änderung automatisch vervollständigt."
-      },
-      "location": {
-        "title": "Land und Stadt",
-        "text": "Die Daten werden basierend auf Ihrem aktuellen Standort automatisch vervollständigt.<br><br>Sie können sie bei Bedarf korrigieren."
-      },
-      "odometer": {
-        "title": "Zählerstatus",
-        "text": "Die Anwendung verwendet den letzten bekannten Zählerstand. Sie können es vor dem Speichern überprüfen und korrigieren."
-      },
-      "dateTime": {
-        "title": "Enddatum und -uhrzeit",
-        "text": "Standardmäßig sind das aktuelle Datum und die aktuelle Uhrzeit eingestellt.<br><br>Sie können es ändern, wenn die eigentliche Arbeit früher abgeschlossen wurde oder Sie den Datensatz korrigieren möchten."
-      },
-      "notes": {
-        "title": "Kommentare",
-        "text": "Optionales Feld für zusätzliche Informationen zum Abschluss des Auftrags."
-      },
-      "actions": {
-        "title": "✅ Bestätigen/Stornieren",
-        "text": "<strong>Bestätigen</strong>beendet die Änderung und speichert die Daten.<br><br><strong>Stornieren</strong>Schließt das Formular, ohne die Änderungen zu speichern.<br><br>Sobald es fertig ist, beginnt auch TachoMobile 2 zu arbeiten<strong>Restabgrenzung</strong>. An dieser Stelle können Sie feststellen bzw. prüfen<strong>der Zweck der Ruhe</strong>, wenn Sie diese Funktion nutzen."
-      }
+    "s3": {
+      "title": "Arbeitsende",
+      "content": "<p>Die Schaltfläche <strong>KARTE AUSWERFEN</strong> öffnet <strong>Arbeitsende</strong>: Ort, Fahrzeug, Kilometerstand, Datum und Uhrzeit. Das Speichern beendet die Schicht und entnimmt die Karte; ab diesem Moment zählt die Ruhezeit, und Tippen auf die Tätigkeit öffnet <a href=\"../rest-options/\">Ruhezeit-Ziele</a>.</p>"
     },
-    "quickChange": {
-      "title": "Schneller Tätigkeitswechsel",
-      "intro": "Während der Arbeit müssen Sie nicht jedes Mal das vollständige Formular öffnen.<br><br>Auf dem Startbildschirm können Sie auf Ihre aktuelle Aktivität tippen, um schnell die nächste auszuwählen.",
-      "available": {
-        "title": "Verfügbare Aktivitäten",
-        "items": [
-          "🚗 Fahren",
-          "Arbeiten",
-          "⏱️ Verfügbarkeit",
-          "Ausruhen"
-        ]
-      },
-      "special": {
-        "title": "Sondereinträge",
-        "items": [
-          "⛴️ Einsteigen in die Fähre / Aussteigen aus der Fähre",
-          "Laden/Entladen"
-        ]
-      },
-      "quickSave": {
-        "title": "⚡ Schnell speichern",
-        "text": "Wenn es aktiviert ist<strong>schnell speichern</strong>, wird die ausgewählte Aktivität sofort gespeichert.<br><br>Wenn das Schnellspeichern deaktiviert ist, erscheint nach der Auswahl einer Aktivität ein Formular, in dem Sie die Details des Eintrags überprüfen oder vervollständigen können.",
-        "fields": "Das Formular enthält die gleichen grundlegenden Informationen:",
-        "summary": "<strong>Fahrzeug → Land → Stadt → Kilometerzähler → Datum und Uhrzeit → Kommentare</strong><br><br>Dadurch können Sie Ihre Aktivität schnell ändern und den Zeitpunkt und Ort ihres Beginns genau bestimmen."
-      }
+    "s4": {
+      "title": "Tätigkeitswechsel",
+      "content": "<p>Tippen auf die aktuelle Tätigkeit öffnet <strong>Aktivität wählen</strong>:</p><ul><li><strong>Lenkzeit</strong>, <strong>Arbeit</strong>, <strong>Bereitschaft</strong>, <strong>Ruhezeit</strong>,</li><li><strong>Spezielle Aktionen</strong>: Auffahrt Fähre/Zug, Außerhalb des Geltungsbereichs – Beginn, Beladen, Entladen.</li></ul><p><strong>Schnellbestätigung</strong> (Schalter im Fenster) speichert die gewählte Tätigkeit sofort mit der aktuellen Uhrzeit. Ausgeschaltet öffnet sich das Eintragsfenster zur Prüfung der Details.</p>"
     },
-    "important": {
-      "title": "Es ist wissenswert",
-      "text1": "TachoMobile 2 versucht, Daten, die bereits aus früheren Aufzeichnungen bekannt sind, automatisch zu vervollständigen. Das heißt aber nicht, dass Sie sie nicht verbessern können.",
-      "text2": "<strong>Sollte der Datensatz nicht der Realität entsprechen, überprüfen Sie die Daten und korrigieren Sie diese vor der Freigabe.</strong>"
+    "s5": {
+      "title": "Außerhalb des Geltungsbereichs (OUT)",
+      "content": "<p>OUT ist ein Zustand: von „Außerhalb des Geltungsbereichs – Beginn“ bis „Außerhalb des Geltungsbereichs – Ende“. Bei der Arbeit zählt Lenken in dieser Zeit als andere Arbeit; nach dem Arbeitsende wird die Zeit nicht gezählt und unterbricht die Ruhezeit.</p>"
+    },
+    "s6": {
+      "title": "Gut zu wissen",
+      "content": "<p>Die App ergänzt bereits bekannte Daten (Fahrzeug, Kilometerstand, Ort), aber alles lässt sich vor dem Speichern oder später im Protokoll korrigieren.</p>"
     }
   },
   "navigation": {
-    "back": "← Zurück zur Anleitung"
+    "back": "← Zurück zum Leitfaden"
   },
   "footer": "© TachoMobile 2"
 }

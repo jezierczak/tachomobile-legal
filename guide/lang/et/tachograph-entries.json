@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim – kirjed - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim – kirjed",
+    "intro": "Ühenduse korral sõidumeerikuga saab kirje teha kahel viisil. Valik on kirjete akna ülaosas: „Valige andmete sisestamise viis“."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kaugkirje (Premium)",
+      "content": "<p>Rakendusest sõidumeerikule saadetud kirje. Sõidumeerik salvestab selle kaardile oma praeguse kellaajaga.</p><ul><li>Ainult seisu ajal – sõidu ajal kirjed pole saadaval („Kirjed on saadaval seisu ajal“).</li><li>Nõuab nõusolekut <strong>Kaugjuhtimine</strong> ja sidumisel saadud 8-kohalist koodi.</li><li>Pärast saatmist saab kirje märgise: saadetud (sõidumeerik võttis vastu), tagasi lükatud (koos põhjusega) või ebakindel (vastust pole – kontrollida sõidumeerikus).</li></ul>"
+    },
+    "s2": {
+      "title": "Kinnita kirjed",
+      "content": "<p>Sõidumeerikus käsitsi tehtud kirje. Rakendus ainult salvestab selle – kellaaja saab sobitada sõidumeeriku omaga (sekundi täpsusega). Sõidumeerikule ei saadeta midagi. See viis on saadaval ka tasuta versioonis.</p>"
+    },
+    "s3": {
+      "title": "Saadaolevad kirjed",
+      "content": "<ul><li>Tegevuse muutmine: puhkus, valmisolek, töö (sõitu salvestab sõidumeerik ise).</li><li><strong>Töö algus</strong> ja <strong>Töö lõpp</strong> – koos riigiga; riigi soovitab telefoni asukoht, valik riikide loendist.</li><li><strong>Praam / rong</strong> – algus ja lõpp.</li><li><strong>Reguleerimisalast väljas (OUT)</strong> – algus ja lõpp.</li><li><strong>Laadimine ja mahalaadimine</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "Töö lõpp",
+      "content": "<p>Kõigepealt viisi valik (kaugkirje või kinnitus), seejärel:</p><ul><li><strong>Lõpeta töö</strong> – kaart jääb sõidumeerikusse,</li><li><strong>Töö lõpp ja kaardi väljavõtmine</strong> – kaugkirje korral salvestab sõidumeerik lõpuriigi ja väljastab kaardi; kinnituse korral võetakse kaart sõidumeerikust välja, rakendus tuvastab väljavõtmise ja palub kinnitust,</li><li><strong>Laadi esmalt alla kaardi andmed</strong> – valik: kaardi allalaadimine enne selle väljastamist.</li></ul>"
+    },
+    "s5": {
+      "title": "Kaardi väljavõtmine",
+      "content": "<p>Kaardi väljavõtmise sõidumeerikust tuvastab rakendus ise: <strong>„Kaardi väljavõtmine tuvastatud“</strong> koos sõidumeeriku kellaajaga ja küsimusega töö lõpu riigi kohta – sama, mis sõidumeerikusse sisestati.</p>"
+    },
+    "s6": {
+      "title": "Ühenduseta",
+      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab sõidumeerikus tehtud toimingu (ka kaardi väljavõtmise ja sisestamise) sobitatava kellaajaga. Kui ühendus taastub, parandavad sõidumeeriku andmed salvestust.</p>"
+    },
+    "s7": {
+      "title": "Logi sõidumeeriku režiimis",
+      "content": "<p>Logis avab <strong>+</strong> sama kirjete akna kui avakuva. <strong>Lisa kirje</strong> juhi enda kirje järel võimaldab lisada vahele jäänud sõidumeeriku kirje või ootel kirje. Sõidumeeriku ja kaardi kirjeid ei saa muuta ega kustutada.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,74 +1,48 @@
 {
-    "meta":  {
-                 "htmlLang":  "cz"
-             },
-    "page":  {
-                 "title":  "Jak funguje TachoMobile 2?",
-                 "heading":  "📖 Jak funguje TachoMobile 2?"
-             },
-    "intro":  {
-                  "1":  "TachoMobile 2 je inteligentní asistent řidiče, který pomáhá sledovat dobu jízdy, přestávky, odpočinky a dodržování předpisů.",
-                  "2":  "Aplikace funguje podobně jako tachograf – automaticky rozpoznává činnost řidiče na základě údajů GPS a vede elektronický záznam pracovního dne."
-              },
-    "sections":  {
-                     "start":  {
-                                   "title":  "🚀 1. Začínáme",
-                                   "text1":  "Udělte všechna požadovaná oprávnění a zkontrolujte obrazovku \u003cb\u003eStav aplikace\u003c/b\u003e.",
-                                   "text2":  "Poté vyberte \u003cb\u003eZahájit práci / Vložit kartu řidiče\u003c/b\u003e. Od této chvíle aplikace pracuje automaticky na pozadí.",
-                                   "tip":  {
-                                               "title":  "💡 Tip",
-                                               "text":  "Během práce doporučujeme připojit telefon k nabíječce. Nepřetržité používání GPS zvyšuje spotřebu baterie."
-                                           }
-                               },
-                     "detection":  {
-                                       "title":  "🚚 2. Automatické rozpoznání jízdy",
-                                       "text1":  "TachoMobile automaticky rozpozná začátek a konec jízdy a mění aktivity řidiče.",
-                                       "text2":  "Algoritmus analyzuje údaje GPS a chování zařízení, aby co nejpřesněji rozpoznal jízdu."
-                                   },
-                     "breaks":  {
-                                    "title":  "☕ 3. Přestávky",
-                                    "text1":  "Během delších přestávek doporučujeme vypnout funkci rozpoznávání jízdy.",
-                                    "text2":  "Tím se předejde náhodným záznamům způsobeným chůzí, pohybem mimo vozidlo nebo dočasnou ztrátou GPS signálu.",
-                                    "text3":  "Není to však povinné – aplikace využívá algoritmy, které omezují chybné rozpoznání."
-                                },
-                     "edit":  {
-                                  "title":  "✏️ 4. Úprava aktivit",
-                                  "text1":  "Každý záznam lze upravit, odstranit nebo změnit jeho typ. Pokud je aktivita rozpoznána nesprávně, lze ji snadno opravit ručně.",
-                                  "text2":  ""
-                              },
-                     "finish":  {
-                                    "title":  "🏁 5. Ukončení práce",
-                                    "text1":  "Na konci dne vyberte \u003cb\u003eVyjmout kartu / Ukončit práci\u003c/b\u003e. Aplikace zastaví sledování GPS, aby snížila spotřebu energie.",
-                                    "text2":  ""
-                                },
-                     "premium":  {
-                                     "title":  "📊 6. Analýza a funkce Premium",
-                                     "text1":  "Na základě shromážděných údajů aplikace analyzuje dobu jízdy, přestávky, odpočinky, limity a možná porušení předpisů.",
-                                     "items":  [
-
-                                               ],
-                                     "free":  "\u003cb\u003eBezplatná verze\u003c/b\u003e používá stejný výpočetní engine jako Premium. Automatické rozpoznávání jízdy i základní sledování fungují stejně.",
-                                     "premium":  "\u003cb\u003ePremium\u003c/b\u003e a \u003cb\u003ezkušební období\u003c/b\u003e odemykají všechny pokročilé funkce, včetně podrobných analýz, kompletní historie, statistik, reportů a upozornění na blížící se limity a možná porušení."
-                                 },
-                     "done":  {
-                                  "title":  "✅ To je vše!",
-                                  "automatic":  "Řidič by měl každý den pouze:",
-                                  "daily":  "O vše ostatní se postará TachoMobile 2.",
-                                  "items":  {
-                                                "1":  "Zahájit práci.",
-                                                "2":  "Po skončení dne ukončit práci."
-                                            },
-                                  "text":  "O vše ostatní se postará TachoMobile 2."
-                              },
-                     "warning":  {
-                                     "title":  "⚠️ Důležité informace",
-                                     "text1":  "\u003cb\u003eTachoMobile 2 je nástroj podporující práci řidiče.\u003c/b\u003e Nenahrazuje tachograf ani zařízení vyžadovaná platnými právními předpisy.",
-                                     "text2":  "Aplikace využívá údaje GPS a vlastní algoritmy rozpoznávání aktivit. Přes neustálý vývoj může výjimečně nesprávně rozpoznat aktivitu kvůli omezením GPS signálu, systému Android nebo specifikům zařízení.",
-                                     "text3":  "Řidič by měl vždy zkontrolovat zaznamenaná data. V případě nesrovnalostí mají přednost údaje z tachografu a platné právní předpisy."
-                                 }
-                 },
-    "navigation":  {
-                       "back":  "← Zpět na hlavní stránku"
-                   },
-    "footer":  "© TachoMobile 2"
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "První kroky - TachoMobile 2",
+    "heading": "První kroky",
+    "intro": "Při prvním spuštění se průvodce zeptá, co má zaznamenávat činnosti a kdo řídí, a požádá jen o oprávnění potřebná pro zvolenou cestu."
+  },
+  "sections": {
+    "s1": {
+      "title": "1. Co zaznamenává?",
+      "content": "<p>Na výběr jsou dva režimy záznamu nebo jen analýza karty:</p><ul><li><strong>GPS</strong> – telefon sám rozpozná jízdu. Jakékoli vozidlo, bez dalšího vybavení.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti přímo z tachografu, vzdálené záznamy a stažení karty. Inteligentní tachograf s Bluetooth, ověřeno na VDO DTCO 4.1.</li><li><strong>Jen karta řidiče</strong> – analýza dat načtených z karty nebo souboru .ddd, bez záznamu.</li></ul><p>Režim lze kdykoli změnit tlačítkem <strong>Režim</strong> na hlavní obrazovce.</p>"
+    },
+    "s2": {
+      "title": "2. Kdo řídí?",
+      "content": "<p>Záznamy z GPS patří zvolenému řidiči (jméno, číslo karty volitelně). Řidiče lze přidat později nebo s prvním načtením karty – pak se přidá sám. V režimu tachografu řidiče určí karta v tachografu.</p>"
+    },
+    "s3": {
+      "title": "3. Oprávnění",
+      "content": "<p>Průvodce žádá jen o to, co zvolený režim vyžaduje, a každé oprávnění vysvětlí. V režimu GPS je nejdůležitější <strong>poloha neustále</strong> – na systémové stránce je třeba zvolit „Povolit vždy“, jinak se jízda nezaznamená, když je aplikace na pozadí. Podrobnosti: <a href=\"../permissions/\">Oprávnění a stav aplikace</a>.</p>"
+    },
+    "s4": {
+      "title": "4. Hotovo – co dál",
+      "content": "<ul><li><strong>GPS:</strong> detekce jízdy je zapnutá. Práci zahájí tlačítko <strong>VLOŽIT KARTU</strong> na hlavní obrazovce, ukončí <strong>VYJMOUT KARTU</strong>. Jízda a zastávky se zaznamenají samy.</li><li><strong>Tachograf:</strong> dalším krokem je párování – vozidlo stojí, zapalování zapnuté. Viz <a href=\"../tachograph-pairing/\">Režim tachografu – párování</a>.</li><li><strong>Jen karta:</strong> načtení karty čtečkou USB nebo import souboru .ddd. Viz <a href=\"../import-ddd/\">Karta řidiče: načtení a import</a>.</li></ul>"
+    },
+    "s5": {
+      "title": "Tip",
+      "content": "<p>Telefon připojený k nabíječce v kabině: GPS a Bluetooth běží celý den a aplikace lépe rozpozná vozidlo i vypnutí zapalování.</p>"
+    },
+    "s6": {
+      "title": "Každý den",
+      "content": "<ul><li>Začátek a konec práce – tlačítkem na hlavní obrazovce (v režimu tachografu se aplikace po připojení zeptá sama).</li><li>Záznamy k opravě – klepnutí na aktuální činnost nebo Deník.</li><li>Limity, přestávky a odpočinky – počítané průběžně na hlavní obrazovce; podrobnosti na obrazovkách Předpisy a Analýza.</li></ul>"
+    },
+    "s7": {
+      "title": "Bezplatná verze a Premium",
+      "content": "<p>Bezplatná verze používá stejný výpočetní engine jako Premium: detekce jízdy, režim tachografu i základní počítadla fungují stejně. Premium (a zkušební období) přidává mj. vzdálené záznamy do tachografu, import stažení karet, celou historii a analýzy, reporty a upozornění na blížící se limity.</p>"
+    },
+    "s8": {
+      "title": "Důležitá informace",
+      "content": "<p>TachoMobile 2 pomáhá řidiči v práci. Nenahrazuje tachograf ani zařízení vyžadovaná předpisy. V režimu GPS činnosti rozpoznává telefon a může se splést (signál GPS, omezení Androidu). Záznamy je třeba kontrolovat; v případě rozdílu rozhodují záznamy tachografu a předpisy.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
 }

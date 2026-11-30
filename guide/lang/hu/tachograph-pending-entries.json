@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "Menetíró mód – várakozó bejegyzések ⧗ - TachoMobile 2",
+    "heading": "Menetíró mód – várakozó bejegyzések ⧗",
+    "intro": "A menetíróban kártya nélkül töltött időt a következő kártyabehelyezéskor kézi bejegyzésekkel kell kiegészíteni. Az alkalmazással ezek előre elkészíthetők – várakozó bejegyzésként ⧗ –, és a következő munkakezdéskor elküldhetők a menetírónak, vagy kézzel bevitelként megerősíthetők."
+  },
+  "sections": {
+    "s1": {
+      "title": "Mikor jönnek létre várakozó bejegyzések",
+      "content": "<p>A kártya kivétele után a menetíró nem fogad bejegyzéseket. A menetíró-sávon ilyenkor a <strong>BEJEGYZÉS-VARÁZSLÓ</strong> gomb látható; a bejegyzésablak a „Várakozó bejegyzések módja ⧗” feliratot mutatja.</p><p>A varázslóban azt kell megadni, ami kártya nélkül történt – folyamatosan vagy a végén:</p><ul><li>tevékenységek: munka, készenlét, pihenő, ismeretlen (?),</li><li>munka kezdete / vége országgal (felváltva – a kártya kivétele után előbb kezdet, utána vég).</li></ul><p>Minden bejegyzésnek van ideje (nappal). Az utolsó bejegyzés a kártya behelyezéséig tart. A <strong>Várakozó bejegyzések mentése</strong> mindent elment.</p>"
+    },
+    "s2": {
+      "title": "Időszámítás",
+      "content": "<p>A várakozó bejegyzések azonnal beszámítanak a munka-, vezetési és pihenőidőkbe – az alkalmazás a számítással nem vár a kártya behelyezésére. Az idővonalon és a Naplóban ⧗ jelölésük van.</p><p>A kártya kivétele utáni, bejegyzés nélküli időt az alkalmazás pihenőnek veszi, ismeretlen időszakként (?) jelölve. Az <strong>Ismeretlen időszakok (?) pihenőként</strong> beállítás (Menetíró → Beállítások) dönti el, hogy beszámít-e.</p>"
+    },
+    "s3": {
+      "title": "A következő kártyabehelyezéskor",
+      "content": "<p>A kártya behelyezése után a menetíró kéri a kártya kivétele óta eltelt idő kézi bejegyzéseit, a végén megerősítéssel. Ezalatt az alkalmazás megnyitja a varázslót az adott kártyakivétel várakozó bejegyzéseivel: <strong>„Várakozó bejegyzések ⧗ ehhez a kártyabehelyezéshez”</strong>. Három mód van:</p><ol><li><strong>Küldés a menetírónak</strong> (Premium) – a menetíró kérése közben semmit sem kell kiválasztani. Az alkalmazásban történő megerősítés után a bejegyzések a menetíróba kerülnek, és a menetírón a munkamenet normálisan elindul.</li><li><strong>Puska a kézi bevitelhez</strong> (az ingyenes verzióban is) – a varázsló mutatja a várakozó bejegyzéseket, a járművezető pedig a kérés közben beviszi őket a menetíróba. Ezután <strong>Már bevitték a menetíróba</strong> → „Ugyanezt vitték be a menetíróba?” → <strong>Igen – megerősítés</strong>. Az alkalmazás bejegyzései ekkor a menetíró bejegyzéseit tükrözik.</li><li><strong>Bejegyzések csak a menetírón</strong> – a kézi bejegyzések az alkalmazásban történő előkészítés nélkül is elvégezhetők a menetírón. Ha az alkalmazás nem tud időben csatlakozni a kérés alatt, ugyanezeket a bejegyzéseket később kell megadni az alkalmazásban – a kártya nélküli idő varázslója a csatlakozás után megnyílik.</li></ol><p>A <strong>Bejegyzések javítása</strong> a küldés vagy megerősítés előtt módosítja a bejegyzéseket. A végén a varázsló országgal együtt munkakezdést javasol – ahogy a menetíró is a kézi bejegyzések után.</p>"
+    },
+    "s4": {
+      "title": "Kártyabehelyezés kapcsolat nélkül",
+      "content": "<p>Ha a kártya behelyezésekor nincs kapcsolat a menetíróval, a sáv a <strong>MŰVELET MEGERŐSÍTÉSE</strong> gombot mutatja: <strong>Kártya behelyezésének megerősítése</strong> (a menetíró szerinti idővel), majd a kártya nélküli idő varázslója – a megerősítendő várakozó bejegyzésekkel.</p><p>Ha a kapcsolat csak a kártya behelyezése után jön létre, a behelyezés ideje és a bejegyzések bizonytalanok. A varázsló ezt jelzi; a <strong>Kártyaadatok letöltése</strong> bizonyosságot ad (opcionális).</p>"
+    },
+    "s5": {
+      "title": "Tippek",
+      "content": "<ul><li>A várakozó bejegyzések a kártya behelyezéséig szerkeszthetők: BEJEGYZÉS-VARÁZSLÓ gomb vagy a Napló.</li><li>A <strong>Várakozó bejegyzések törlése</strong> törli az adott kártyakivétel előkészített bejegyzéseit.</li><li>A varázsló nem enged két egymást követő munkakezdést, sem a kártya nélküli időn kívüli időpontokat.</li></ul>"
+    },
+    "s6": {
+      "title": "Kihagyás",
+      "content": "<p>Ha a varázslót küldés és megerősítés nélkül zárja be, a bejegyzések megerősítetlenek maradnak. Ilyenkor össze kell vetni őket a menetíróval – a kártyaletöltés megmutatja, mit mentett el valójában a menetíró.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

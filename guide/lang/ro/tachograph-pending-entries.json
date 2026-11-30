@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Modul tahograf – înregistrări în așteptare ⧗ - TachoMobile 2",
+    "heading": "Modul tahograf – înregistrări în așteptare ⧗",
+    "intro": "Timpul fără card în tahograf trebuie completat cu înregistrări manuale la următoarea introducere a cardului. Aplicația permite pregătirea lor din timp – ca înregistrări în așteptare ⧗ – și, la următoarea începere a lucrului, trimiterea lor la tahograf sau confirmarea ca introduse manual."
+  },
+  "sections": {
+    "s1": {
+      "title": "Când apar înregistrările în așteptare",
+      "content": "<p>După scoaterea cardului, tahograful nu acceptă înregistrări. Bara tahografului afișează atunci butonul <strong>ASISTENT ÎNREGISTRĂRI</strong>; fereastra de înregistrări indică „Mod înregistrări în așteptare ⧗”.</p><p>În asistent se adaugă ce s-a întâmplat fără card – pe parcurs sau la final:</p><ul><li>activități: lucru, disponibilitate, odihnă, necunoscut (?),</li><li>începutul / sfârșitul lucrului cu țara (alternativ – după scoaterea cardului întâi un început, apoi un sfârșit).</li></ul><p>Fiecare înregistrare are o oră (cu ziua). Ultima înregistrare durează până la introducerea cardului. <strong>Salvează înregistrările în așteptare</strong> salvează totul.</p>"
+    },
+    "s2": {
+      "title": "Calculul timpului",
+      "content": "<p>Înregistrările în așteptare se iau imediat în calcul la timpii de lucru, condus și odihnă – aplicația nu așteaptă introducerea cardului pentru calcul. Pe linia temporală și în Jurnal au marcajul ⧗.</p><p>Timpul de după scoaterea cardului fără nicio înregistrare este considerat de aplicație odihnă, marcată ca perioadă necunoscută (?). Setarea <strong>Perioade necunoscute (?) ca odihnă</strong> (Tahograf → Setări) decide dacă este luat în calcul.</p>"
+    },
+    "s3": {
+      "title": "La următoarea introducere a cardului",
+      "content": "<p>După introducerea cardului, tahograful cere înregistrările manuale pentru timpul de la scoaterea cardului, cu o confirmare la final. În acest timp, aplicația deschide asistentul cu înregistrările în așteptare ale acelei scoateri a cardului: <strong>„Înregistrări în așteptare ⧗ pentru această introducere a cardului”</strong>. Există trei moduri:</p><ol><li><strong>Trimite la tahograf</strong> (Premium) – în timpul solicitării pe tahograf nu trebuie ales nimic. După confirmarea în aplicație, înregistrările ajung în tahograf, iar sesiunea pe tahograf începe normal.</li><li><strong>Fițuică pentru introducerea manuală</strong> (și versiunea gratuită) – asistentul afișează înregistrările în așteptare, iar conducătorul le introduce pe tahograf în timpul solicitării. Apoi <strong>Deja introdus pe tahograf</strong> → „S-a introdus același lucru pe tahograf?” → <strong>Da – confirmă</strong>. Înregistrările din aplicație reflectă atunci înregistrările de pe tahograf.</li><li><strong>Înregistrări doar pe tahograf</strong> – înregistrările manuale se pot face pe tahograf fără pregătire în aplicație. Dacă aplicația nu reușește să se conecteze în timpul solicitării, aceleași înregistrări se introduc mai târziu în aplicație – asistentul pentru timpul fără card se deschide după conectare.</li></ol><p><strong>Corectează înregistrările</strong> modifică înregistrările înainte de trimitere sau confirmare. La final, asistentul propune începerea lucrului cu țara – la fel ca tahograful după înregistrările manuale.</p>"
+    },
+    "s4": {
+      "title": "Introducerea cardului fără conexiune",
+      "content": "<p>Dacă la introducerea cardului nu există conexiune cu tahograful, bara afișează <strong>CONFIRMĂ ACȚIUNEA</strong>: <strong>Confirmă introducerea cardului</strong> (ora ca pe tahograf), apoi asistentul pentru timpul fără card – cu înregistrările în așteptare de confirmat.</p><p>Când conexiunea se stabilește abia după introducerea cardului, ora introducerii și înregistrările sunt incerte. Asistentul arată acest lucru; <strong>Descarcă datele cardului</strong> oferă certitudinea (opțional).</p>"
+    },
+    "s5": {
+      "title": "Sfaturi",
+      "content": "<ul><li>Înregistrările în așteptare pot fi editate până la introducerea cardului: butonul ASISTENT ÎNREGISTRĂRI sau Jurnalul.</li><li><strong>Șterge înregistrările în așteptare</strong> șterge înregistrările pregătite ale acelei scoateri a cardului.</li><li>Asistentul nu permite două începuturi de lucru la rând și nici ore în afara timpului fără card.</li></ul>"
+    },
+    "s6": {
+      "title": "Omiterea",
+      "content": "<p>Închiderea asistentului fără trimitere și fără confirmare lasă înregistrările neconfirmate. Trebuie atunci verificate cu tahograful – o descărcare a cardului arată ce a salvat de fapt tahograful.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

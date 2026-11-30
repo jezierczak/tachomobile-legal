@@ -8,9 +8,13 @@
     "description": "See juhend sisaldab teavet, mis aitab Sul TachoMobile 2 rakendust õigesti seadistada ja kasutada."
   },
   "modules": {
-    "backupAndSync": { "title": "Varundamine ja sünkroonimine", "description": "Kaitse oma rakenduse andmeid krüptitud kohaliku faili või pilvevarunduse abil.", "url": "backup-and-sync/" },
+    "backupAndSync": {
+      "title": "Varundamine ja sünkroonimine",
+      "description": "Kaitse oma rakenduse andmeid krüptitud kohaliku faili või pilvevarunduse abil.",
+      "url": "backup-and-sync/"
+    },
     "logScreen": {
-      "title": "Logi ekraan",
+      "title": "Logi",
       "description": "Vaata ja halda oma tegevuskirjeid kronoloogilisest tegevuste ajaloost.",
       "url": "log-screen/"
     },
@@ -24,8 +28,16 @@
       "description": "Õpi, kuidas muuta ja eemaldada kirjeid logiraamatust.",
       "url": "journal-editing-removing-entries/"
     },
-    "activityEntry": { "title": "Töö alustamine ja praeguste tegevuste sisestamine", "description": "Õpi, kuidas alustada ja lõpetada tööd ning kiiresti sisestada juhi tegevusi.", "url": "activity-entry/" },
-    "restOptions": { "title": "Puhkuse valikute leht", "description": "Õpi, kuidas vaadata ja hallata päevaseid ja nädalaseid puhkuse eesmärke, kui oled töölt eemal.", "url": "rest-options/" },
+    "activityEntry": {
+      "title": "Töö algus ja lõpp, tegevuse muutmine (GPS-režiim)",
+      "description": "Õpi, kuidas alustada ja lõpetada tööd ning kiiresti sisestada juhi tegevusi.",
+      "url": "activity-entry/"
+    },
+    "restOptions": {
+      "title": "Puhkuse eesmärgid",
+      "description": "Õpi, kuidas vaadata ja hallata päevaseid ja nädalaseid puhkuse eesmärke, kui oled töölt eemal.",
+      "url": "rest-options/"
+    },
     "firstSteps": {
       "title": "Esimesed sammud",
       "description": "Kiire sissejuhatus TachoMobile 2 kasutamise alustamiseks.",
@@ -37,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Sõidu tuvastamine",
+      "title": "Sõidu tuvastamine (GPS-režiim)",
       "description": "Õpi, kuidas automaatne sõidu tuvastamine töötab ja kuidas seda oma vajadustele kohandada.",
       "url": "driving-detection/"
     },
@@ -45,8 +57,17 @@
       "title": "Põhiekraan",
       "description": "Tutvu TachoMobile 2 põhiekraanil olevate elementide, teabe ja toimingutega.",
       "url": "main-screen/"
+    },
+    "importDdd": {
+      "title": "Juhikaart: lugemine ja import (.ddd)",
+      "description": "Kaardi lugemine USB-lugejaga või sõidumeeriku kaudu, .ddd failide import, lugemiste arhiiv, juhid.",
+      "url": "import-ddd/"
+    },
+    "tachograph": {
+      "title": "Sõidumeeriku režiim (Bluetooth)",
+      "description": "Ühendus sõidumeerikuga Bluetoothi kaudu: sidumine, igapäevane töö, kaugkirjed ja kinnitused, ootel kirjed, kaardi allalaadimine.",
+      "url": "tachograph/"
     }
-    ,"importDdd": { "title": "Juhikaardi andmete importimine (.ddd)", "description": "Impordi päris juhikaardi andmed .ddd failist.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Tagasi avalehele",

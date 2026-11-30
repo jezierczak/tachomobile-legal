@@ -3,82 +3,62 @@
     "htmlLang": "hu"
   },
   "page": {
-    "title": "TachoMobile 2 — Főképernyő",
-    "heading": "TachoMobile 2 — Főképernyő",
-    "intro": "Útmutató az alkalmazás főképernyőjén elérhető információkhoz, kártyákhoz, számlálókhoz és műveletekhez."
+    "title": "Főképernyő - TachoMobile 2",
+    "heading": "Főképernyő",
+    "intro": "A főképernyő mutatja, mi rögzít éppen, az aktuális tevékenységet és a legfontosabb korlátokat. A megjelenés a módtól függ: menetíró vagy GPS."
   },
   "sections": {
-    "header": {
-      "title": "Alkalmazás fejléc",
-      "content": "<p>A fejléc tartalmazza a TachoMobile logóját, az alkalmazás verzióját, a Standard vagy Premium állapotot és a programbeállítások elérését.Állandó hozzáférést ad az alapvető információkhoz és beállításokhoz.</p>"
+    "s1": {
+      "title": "Fejléc",
+      "content": "<p>Logó, az alkalmazás neve és a fiók típusa (BASIC / PREMIUM). A ⋮ menü ide vezet: Beállítások, Alkalmazás állapota, Fiók és Felhő, Tárhely és adatok, Kártya olvasása (USB), Menetíró (Bluetooth), Járművek, Sofőrök, Névjegy.</p>"
     },
-    "dataSource": {
-      "title": "Adatforrás",
-      "content": "<p>Ez az elem a vezetőkártya adatainak betöltése után jelenik meg.A</p><ul><li><strong>GPS</strong> az aktuális <strong>GPS</strong>-követést és az alkalmazás által rögzített tevékenységeket mutatja.A</li><li><strong>MIX</strong> a kártya- és <strong>GPS</strong>-adatokat egyesíti, a hiányzó adatokat <strong>GPS</strong>-szel pótolja.A</li><li><strong>KARTA</strong> kizárólag a kártya DDD-fájlját használja.A <strong>GPS</strong>, <strong>MIX</strong> és <strong>KARTA</strong> adatforrások, nem detektálási módok.Az <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> és <strong>AUTO</strong> módokat a Vezetésfelismerés modul ismerteti.Ez az elem a vezetőkártya adatainak betöltése után jelenik meg.A <strong>GPS</strong> az aktuális <strong>GPS</strong>-követést és az alkalmazás által rögzített tevékenységeket mutatja.A <strong>MIX</strong> a kártya- és <strong>GPS</strong>-adatokat egyesíti, a hiányzó adatokat <strong>GPS</strong>-szel pótolja.A <strong>KARTA</strong> kizárólag a kártya DDD-fájlját használja.A</li></ul><p>GPS, MIX és KARTA adatforrások, nem detektálási módok.Az OFF, MANUAL, STANDBY és AUTO módokat a Vezetésfelismerés modul ismerteti.</p>"
+    "s2": {
+      "title": "Forrássáv: Mód és Kártya",
+      "content": "<p>A fejléc alatt egy sáv mutatja, mit lát a képernyőn (pl. „Menetíró: járművezető” vagy „GPS: járművezető”), két gombbal:</p><ul><li><strong>Mód</strong> – mi rögzít élőben: <strong>Menetíró (Bluetooth)</strong>, <strong>Csak GPS</strong>, <strong>GPS + Kártya</strong> vagy <strong>Nincs rögzítés (csak kártya)</strong>. A módváltás megerősítést kér – a módok adatai külön vannak, és az egyik módban megnyitott munka abban nyitva marad.</li><li><strong>Kártya</strong> – egy beolvasott járművezetői kártya adatainak böngészése. A sáv ekkor „Böngészés: …” és „● rögzítés: …” feliratot mutat (a rögzítés a háttérben folytatódik); a <strong>Vissza az élőhöz</strong> visszatér az aktuális rögzítéshez.</li></ul><p>GPS módban kiválasztott járművezető nélkül a sáv megkérdezi: „Ki vezet?”.</p>"
     },
-    "detection": {
-      "title": "Észlelési állapot",
-      "content": "<p>A detektálási állapot az automatikus vezetésfelismerés aktuális állapotát mutatja, és innen módosítható a detektálási mód.Kártyaadatok nélkül a <strong>GPS</strong>/<strong>MIX</strong>/<strong>KARTA</strong> választó nem jelenik meg.A részletek a Vezetésfelismerés modulban találhatók.</p>"
+    "s3": {
+      "title": "Menetíró mód: a menetíró-sáv",
+      "content": "<p>Menetíró módban a forrássáv alatt a menetíró-sáv látható: tápellátás, a kapcsolat állapota a rendszámmal (Csatlakozva / Csatlakozás… / Leválasztva, Csatlakozás gomb), kártya a nyílásban (pl. Kártya behelyezve) és a munka állapota (Munkában / Szolgálaton kívül). A nagy gomb a helyzettől függően változik:</p><ul><li>szolgálaton kívül – <strong>MUNKA KEZDÉSE</strong>, munkában – <strong>MUNKA BEFEJEZÉSE</strong>,</li><li>kártya kivéve – <strong>BEJEGYZÉS-VARÁZSLÓ</strong> (várakozó bejegyzések ⧗),</li><li>nincs kapcsolat – <strong>MŰVELET MEGERŐSÍTÉSE</strong>.</li></ul><p>Részletek: <a href=\"../tachograph-daily/\">Menetíró mód – napi munka</a>.</p>"
     },
-    "work": {
-      "title": "▶️ Munka kezdése és befejezése",
-      "content": "<p>A gomb az aktuális állapottól függően a munka megkezdésén és a kártya behelyezésén, vagy a munka befejezésén és a kártya kivételén vezeti végig a felhasználót.Két külön műveletre nincs szükség.</p>"
+    "s4": {
+      "title": "GPS mód: vezetésfelismerés és munka",
+      "content": "<p>GPS módban a sáv a GPS-sebességet és a vezetésfelismerés módját mutatja – <strong>AUTO</strong>, <strong>MANUAL</strong> vagy <strong>OFF</strong> (a nyíl megérintése módot vált, az állapot megérintése elmagyarázza, mit csinál éppen az alkalmazás). Alatta a munkagomb: állapot <strong>MUNKA</strong> / <strong>SZABADNAP</strong> és a művelet <strong>KÁRTYA KIADÁSA</strong> (munka vége) / <strong>KÁRTYA BEHELYEZÉSE</strong> (munka kezdete). A módok részletei: <a href=\"../driving-detection/\">Vezetésfelismerés</a>.</p>"
     },
-    "currentActivity": {
+    "s5": {
+      "title": "Kártyaadatok",
+      "content": "<p>Kártya böngészésekor (vagy ha az adatok kártyáról származnak) a számlálók felett kártyafejléc látható:</p><ul><li><strong>Kártyaadatok eddig</strong> – az utolsó olvasás adatainak vége,</li><li><strong>Utolsó kártyaletöltés</strong> – a kártyára írt letöltési dátum; 28 nap után határidő-figyelmeztetés,</li><li><strong>Utolsó bejegyzés</strong>,</li><li><strong>Friss adatok letöltése</strong> – a menetírón (Bluetooth), kártyaolvasón (USB) keresztül vagy .ddd fájl importálásával.</li></ul><p>Régi adatoknál a képernyő emlékeztet, hogy az idők az utolsó bejegyzéstől tovább számolódnak.</p>"
+    },
+    "s6": {
       "title": "Aktuális tevékenység",
-      "content": "<p>A kártya a <strong>Vezetés</strong>, <strong>Munka</strong>, <strong>Rendelkezésre állás</strong> vagy <strong>Pihenés</strong> tevékenységet mutatja.Megérintve módosítható.Munkaidőn kívül a megérintés a pihenési célokról szóló információkhoz vezet; ezt külön GUIDE-modul ismerteti.</p>"
+      "content": "<p>A nagy kártya az aktuális tevékenységet mutatja (vezetés, munka, készenlét, pihenő – GPS módban rögzítés közben REC jelöléssel), hogy mióta tart és mennyi ideje. A mellette lévő ikonok többek között az éjszakai munkát és a korlátsértéseket jelzik (érintésre részletek).</p><ul><li><strong>Munkában</strong> – a tevékenység megérintése megnyitja a bejegyzésablakot: tevékenységváltás és pontbejegyzések (menetíró módban – távoli bejegyzés vagy megerősítés).</li><li><strong>Szolgálaton kívül</strong> – érintésre megnyílnak a <a href=\"../rest-options/\">Pihenőcélok</a>.</li></ul><p>A tevékenység alatt a legközelebbi korlát sávja látható (pl. folyamatos vezetés, éjszakai munka, hátralévő pihenő) azzal az idővel, amikor eléri.</p>"
     },
-    "breaks": {
-      "title": "☕ Szünetek és pihenők ellenőrzése",
-      "content": "<p>A fő kártya többek között jelzi, hogy elszámolták-e a teljes 45 perces szünethez szükséges első 15 perces szünetet, valamint a 9 órás pihenés limitlevonás nélküli alkalmazását lehetővé tevő 3 órás pihenést.Itt csak a funkció szerepel.A fő kártya többek között jelzi, hogy elszámolták-e a teljes 45 perces szünethez szükséges első 15 perces szünetet, valamint a 9 órás pihenés limitlevonás nélküli alkalmazását lehetővé tevő 3 órás pihenést.Itt csak a funkció szerepel.</p><ul></ul><p>A fő kártya többek között jelzi, hogy elszámolták-e a teljes 45 perces szünethez szükséges első 15 perces szünetet, valamint a 9 órás pihenés limitlevonás nélküli alkalmazását lehetővé tevő 3 órás pihenést.Itt csak a funkció szerepel.A fő kártya többek között jelzi, hogy elszámolták-e a teljes 45 perces szünethez szükséges első 15 perces szünetet, valamint a 9 órás pihenés limitlevonás nélküli alkalmazását lehetővé tevő 3 órás pihenést.Itt csak a funkció szerepel.</p>"
+    "s7": {
+      "title": "Szünetek és műszakszámlálók",
+      "content": "<ul><li><strong>15m / 3h</strong> – a szünet első része letöltve (15 perc a 45-ből) és 3 óra osztott pihenő (a levonás nélküli 9 órás pihenő feltétele).</li><li><strong>Folyamatos vezetés</strong> – munkában: vezetés az utolsó letöltött szünet óta.</li><li><strong>Napi vezetés</strong> – vezetés az utolsó napi pihenő óta.</li><li><strong>Műszak</strong> – az aktuális műszak hossza.</li><li><strong>Munka + Vezetés (WTD)</strong> – opcionális, a beállításokban kapcsolható be.</li></ul><p>A számláló megérintése elmagyarázza, mit számol. Hosszan nyomva a felhasznált és a hátralévő idő között vált. A sávok a korlát kihasználtságát mutatják.</p>"
     },
-    "drivingCounter": {
-      "title": "Vezetési idő számláló",
-      "content": "<p>A számláló az aktuális műszakban felhasznált vezetési időt mutatja.</p>"
+    "s8": {
+      "title": "Heti korlátok",
+      "content": "<p>A <strong>Heti korlátok</strong> sor mutatja, hány 10 órás vezetési meghosszabbítás (<strong>10h: n</strong>) és csökkentett 9 órás pihenő (<strong>9h: n</strong>) maradt ezen a héten. Érintésre kétheti nézet nyílik: heti és kétheti vezetés, valamint a heti pihenő a határidővel.</p>"
     },
-    "shiftCounter": {
-      "title": "⏱️ A műszak teljes hossza",
-      "content": "<p>A második számláló az aktuális műszak teljes hosszát mutatja.A vezetési idő számlálójával együtt gyorsan megmutatja a műszak és a vezetés időtartamát.</p>"
+    "s9": {
+      "title": "Jármű",
+      "content": "<p>Rendszám, kilométeróra-állás és a műszakban megtett távolság. Menetíró módban a kilométeróra a menetíróról jön (egy tizedesjeggyel), a kártyáról és a GPS-ből – egész kilométerben. Járműcsere a műszak alatt hozzáadja a „Korábbi járművek (+n)” sort.</p>"
     },
-    "progress": {
-      "title": "Folyamatjelzők",
-      "content": "<p>A folyamatjelzők a megfelelő számlálók maximálisan rendelkezésre álló idejét mutatják.A számláló megérintése magyarázatot ad, hosszan nyomva pedig a felhasznált és a hátralévő idő között lehet váltani.Például 2 felhasznált vagy 8 hátralévő órát láthat.</p>"
+    "s10": {
+      "title": "Hatókörön kívül (OUT)",
+      "content": "<p>Amíg az OUT tart, a képernyő állapotként mutatja az idővel és a számítás módjával:</p><ul><li>munkában – a vezetés egyéb munkaként számít,</li><li>szolgálaton kívül – az idő nem számít; megszakítja a pihenőt.</li></ul>"
     },
-    "wdt": {
-      "title": "⚒️ WDT",
-      "content": "<p>A WDT-szakasz opcionális, a programbeállításokban kapcsolható be.Itt a WDT-határok túllépése előtti figyelmeztetések is engedélyezhetők.Kikapcsolt WDT esetén a szakasz nem látható.</p>"
+    "s11": {
+      "title": "A műszak idővonala",
+      "content": "<p>A képernyő alján egy felhúzható lap van az aktuális műszak tevékenységeivel (MŰSZAK KEZDETE-től). Felfelé húzva a teljes lista látszik, egy sor megérintése a részleteket mutatja. A járművezető bejegyzéseinek állapotjelölései vannak (⧗ ↑ ✎ ≈ ? !) – leírás: <a href=\"../tachograph-card-download/\">A bejegyzések jelölései</a>.</p>"
     },
-    "rests": {
-      "title": "Pihenők",
-      "content": "<p>A főképernyő a már elszámolt és az adott pillanatban szükséges pihenések számát mutatja.Ez gyors állapotjelzés; a részletes szabályokat külön ismertetjük.</p>"
-    },
-    "workAndDriving": {
-      "title": "Munka + vezetés",
-      "content": "<p>A <strong>Munka + vezetés</strong> számláló az aktuális műszak teljes munka- és vezetési idejét mutatja.</p>"
-    },
-    "continuous": {
-      "title": "Folyamatos munka + vezetés",
-      "content": "<p>Ez a számláló a megszakítás nélküli munka- és vezetési időt mutatja: azt az időszakot, amelyet hat óra letelte előtt nem szakított meg 15 perces pihenés.A számláló funkcióját magyarázza, nem az összes szabályt.</p>"
-    },
-    "weekly": {
-      "title": "Heti felhasználás",
-      "content": "<p>A heti számláló a 9 órás pihenés és a 10 órás vezetés felhasználását mutatja.Megérintve gyors áttekintést nyit a két heti vezetési időről és a hétvégi vagy heti pihenés állapotáról.</p>"
-    },
-    "vehicle": {
-      "title": "Aktuális jármű",
-      "content": "<p>A képernyő az aktuális járművet, a kilométeróra állását és a megtett távolságot mutatja.Járműváltáskor új bejegyzések jelennek meg, például A jármű, majd B jármű.Egy műszak több járművet is tartalmazhat.A képernyő az aktuális járművet, a kilométeróra állását és a megtett távolságot mutatja.Járműváltáskor új bejegyzések jelennek meg, például A jármű, majd B jármű.Egy műszak több járművet is tartalmazhat.</p><ul></ul><p>A képernyő az aktuális járművet, a kilométeróra állását és a megtett távolságot mutatja.Járműváltáskor új bejegyzések jelennek meg, például A jármű, majd B jármű.Egy műszak több járművet is tartalmazhat.A képernyő az aktuális járművet, a kilométeróra állását és a megtett távolságot mutatja.Járműváltáskor új bejegyzések jelennek meg, például A jármű, majd B jármű.Egy műszak több járművet is tartalmazhat.</p>"
-    },
-    "timeline": {
-      "title": "Az aktuális műszak tevékenységei",
-      "content": "<p>A lista az aktuális műszak tevékenységeit tartalmazza.Megérintve vagy felfelé görgetve további bejegyzések láthatók.A beállításokban az aktuális tevékenység megjelenítése is bekapcsolható; a szerkesztést külön ismertetjük.</p>"
-    },
-    "bottomMenu": {
+    "s12": {
       "title": "Alsó menü",
-      "content": "<ul><li><strong>Main</strong> — megnyitja az alkalmazás főképernyőjét.</li><li><strong>Szabályok</strong> — az aktuális helyzetet a limitek és követelmények alapján ellenőrzi.</li><li><strong>Elemzés</strong> — a munkaidő, a műszakok és a rögzített időszakok elemzésére szolgál.</li><li><strong>Napló</strong> — az aktivitások időrendi listáját mutatja. Az aktivitások módosíthatók és új bejegyzések adhatók hozzá.</li></ul><p>A Napló részletes szerkesztését külön modul ismerteti.</p>"
+      "content": "<ul><li><strong>Főoldal</strong> – ez a képernyő.</li><li><strong>Szabályok</strong> – korlátok és követelmények az aktuális helyzetben.</li><li><strong>Elemzés</strong> – műszakok, hetek és szabálysértések az előzményekben.</li><li><strong>Napló</strong> – minden bejegyzés időrendben, hozzáadás és javítás.</li></ul>"
     },
-    "distinction": {
-      "title": "⚠️ Fontos különbségek",
-      "content": "<p>A <strong>GPS</strong>, <strong>MIX</strong> és <strong>KARTA</strong> adatforrások.Az <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> és <strong>AUTO</strong> detektálási módok.A Vezetés, Munka, Rendelkezésre állás és Pihenés aktuális tevékenységek.A három fogalomcsoportot nem szabad összekeverni.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</p><h3>GPS / MIX / KARTA</h3><ul><li><strong>GPS</strong></li><li><strong>MIX</strong></li><li><strong>KARTA</strong></li></ul><h3>OFF / MANUAL / STANDBY / AUTO</h3><ul><li><strong>OFF</strong></li><li><strong>MANUAL</strong></li><li><strong>STANDBY</strong></li><li><strong>AUTO</strong></li></ul><h3>A <strong>GPS</strong>, <strong>MIX</strong> és <strong>KARTA</strong> adatforrások.Az <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> és <strong>AUTO</strong> detektálási módok.A Vezetés, Munka, Rendelkezésre állás és Pihenés aktuális tevékenységek.A három fogalomcsoportot nem szabad összekeverni.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</h3>"
+    "s13": {
+      "title": "Három különböző dolog",
+      "content": "<ul><li><strong>Mód</strong> (Menetíró / GPS / GPS + Kártya / Nincs rögzítés) – honnan származnak az adatok.</li><li><strong>Vezetésfelismerés módja</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Tevékenység</strong> (vezetés / munka / készenlét / pihenő) – mit csinál most a járművezető.</li></ul>"
     }
   },
   "navigation": {

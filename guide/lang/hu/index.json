@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Napló képernyő",
+      "title": "Napló",
       "description": "Tekintse meg és kezelje tevékenységbejegyzéseit a kronologikus előzményekben.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Pihenési lehetőségek",
+      "title": "Pihenőcélok",
       "description": "Ismerje meg a napi és heti pihenési célok megtekintését és kezelését munkaidőn kívül.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "A munka megkezdése és az aktuális tevékenységek rögzítése",
+      "title": "Munka kezdete és vége, tevékenységváltás (GPS mód)",
       "description": "Ismerje meg a munka megkezdését, befejezését és a sofőr tevékenységeinek gyors rögzítését.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Vezetésfelismerés",
+      "title": "Vezetésfelismerés (GPS mód)",
       "description": "Ismerje meg az automatikus vezetésfelismerés működését és testreszabási lehetőségeit.",
       "url": "driving-detection/"
     },
@@ -57,8 +57,17 @@
       "title": "Főképernyő",
       "description": "Ismerje meg a TachoMobile 2 főképernyőjén elérhető elemeket, információkat és műveleteket.",
       "url": "main-screen/"
+    },
+    "importDdd": {
+      "title": "Járművezetői kártya: olvasás és importálás (.ddd)",
+      "description": "Kártyaolvasás USB-olvasóval vagy a menetírón keresztül, .ddd fájlok importálása, kártyaolvasási archívum, sofőrök.",
+      "url": "import-ddd/"
+    },
+    "tachograph": {
+      "title": "Menetíró mód (Bluetooth)",
+      "description": "Kapcsolat a menetíróval Bluetooth-on: párosítás, napi munka, távoli bejegyzések és megerősítések, várakozó bejegyzések, kártyaletöltés.",
+      "url": "tachograph/"
     }
-    ,"importDdd": { "title": "Vezetőkártya-adatok importálása (.ddd)", "description": "Valódi vezetőkártya-adatok importálása.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Vissza a főoldalra",

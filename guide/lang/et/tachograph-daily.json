@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim – igapäevane töö - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim – igapäevane töö",
+    "intro": "Pärast sidumist ühendub rakendus sõidumeerikuga ise ja salvestab tegevused, mida sõidumeerik kaardile salvestab."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ühendus",
+      "content": "<p>Süüte sisselülitamisel ühendub rakendus sõidumeerikuga taustal – seda pole vaja avada. Ühenduse olekut näitavad avakuva sõidumeeriku riba (Ühendatud / Ühendamine… / Lahutatud) ja teavitus praeguse tegevusega.</p><p>Pärast kaardi väljavõtmist taastub ühendus alles kaardi sisestamisel.</p>"
+    },
+    "s2": {
+      "title": "Sõidumeeriku riba",
+      "content": "<p>Avakuva riba näitab: toidet, ühenduse olekut koos registreerimisnumbriga, kaarti pesas, praegust tegevust ja kiirust sõidumeerikust. Riba nupp viib olukorrast olenevalt kirjete juurde:</p><ul><li>kaart sõidumeerikus, ühendus olemas – töö algus / lõpp ja muud kirjed,</li><li>kaart välja võetud – <strong>KIRJETE VIISARD</strong> (ootel kirjed ⧗),</li><li>ühendus puudub – <strong>KINNITA TOIMING</strong> (sõidumeerikus tehtu salvestamine).</li></ul><p>Praeguse tegevuse puudutamine avab samad kirjed.</p>"
+    },
+    "s3": {
+      "title": "Töö alustamine",
+      "content": "<p>Kui juht on töövälisel ajal ja ühendus sõidumeerikuga luuakse, küsib rakendus: <strong>„Ühendatud sõidumeerikuga – kas alustada tööd?“</strong>. Töö algus salvestatakse koos riigiga; riigi soovitab telefoni asukoht.</p><p>Kui kaart oli välja võetud, avaneb kaardi sisestamisel käsitsi kirjete viisard kaardita aja kohta – vt <a href=\"../tachograph-pending-entries/\">Ootel kirjed ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Tegevused",
+      "content": "<p>Sõit, töö, valmisolek ja puhkus tulevad sõidumeerikust. Tegevuse muutus sõidumeerikus (sõidumeeriku nupp või kaugkirje) on rakenduses kohe näha. Sõidumeeriku kirjed on muutmise eest lukustatud – nagu kaardi andmed.</p>"
+    },
+    "s5": {
+      "title": "Ühenduse kadu ja süüte väljalülitamine",
+      "content": "<ul><li><strong>Seisu ajal:</strong> mõni sekund pärast ühenduse kadu küsib rakendus <strong>„Sõidumeerikust lahutatud“</strong> – puhkus, töö, töö lõpp või töö lõpp ja kaardi väljavõtmine.</li><li><strong>Seade „Puhkus pärast süüte väljalülitamist“</strong> (Sõidumeerik → Seaded): kui ühendus kaob seisu ajal koos laadijaga, salvestub puhkus ise. Teavitus võimaldab muuta selle tööks või töö lõpuks.</li><li><strong>Sõidu ajal:</strong> riba teatab, et salvestust täiendatakse. Ühenduseta aeg on märgitud ebakindlaks (?), kuni sõidumeerik oma andmed annab.</li></ul>"
+    },
+    "s6": {
+      "title": "Marsruudi kaart (GPS)",
+      "content": "<p>Valik <strong>Marsruudi kaart</strong> joonistab marsruudi telefoni GPS-iga, kuid ainult siis, kui sõidumeerik salvestab sõitu. Väljaspool sõitu on GPS välja lülitatud. Valik suurendab aku- ja andmekasutust; välja lülitatuna GPS ei tööta üldse.</p>"
+    },
+    "s7": {
+      "title": "Nõuanne",
+      "content": "<p>Kabiinis laadijaga ühendatud telefon tuvastab süüte väljalülitamise paremini ja säästab akut.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

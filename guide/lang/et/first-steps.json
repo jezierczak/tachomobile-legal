@@ -1,80 +1,48 @@
 {
-    "meta":  {
-                 "htmlLang":  "et"
-             },
-    "page":  {
-                 "title":  "Kuidas TachoMobile 2 töötab",
-                 "heading":  "📖 Kuidas TachoMobile 2 töötab"
-             },
-    "intro":  {
-                  "1":  "TachoMobile 2 on intelligentne juhiassistent, mis aitab jälgida sõiduaega, pause, puhkeperioode ja vastavust ELi sõidueeskirjadele.",
-                  "2":  "Rakendus töötab sarnaselt digitaalsele sõidumeerikule, tuvastades GPS-andmete abil automaatselt juhi tegevused ja pidades elektroonilist arvestust tööpäeva kohta."
-              },
-    "sections":  {
-                     "start":  {
-                                   "title":  "🚀 1. Tööpäeva alustamine",
-                                   "text1":  "Anna kõik vajalikud load ja kontrolli, et kõik oleks õigesti seadistatud ekraanil <b>Rakenduse olek</b>.",
-                                   "text2":  "Seejärel vali <b>Alusta tööd / Sisesta juhikaart</b>. Sellest hetkest töötab TachoMobile taustal automaatselt.",
-                                   "tip":  {
-                                               "title":  "💡 Nõuanne",
-                                               "text":  "Soovitatav on hoida telefon töö ajal laadijaga ühendatud, kuna pidev GPS-i kasutamine võib suurendada aku kulu."
-                                           }
-                               },
-                     "detection":  {
-                                       "title":  "🚚 2. Automaatne sõidu tuvastamine",
-                                       "text1":  "TachoMobile tuvastab automaatselt sõidu alguse ja lõpu, uuendades juhi tegevusi ilma käsitsi sisestamiseta.",
-                                       "text2":  "Rakendus analüüsib GPS-andmeid koos seadme käitumisega, et tuvastada sõidutegevus võimalikult täpselt."
-                                   },
-                     "breaks":  {
-                                    "title":  "☕ 3. Pausid",
-                                    "text1":  "Pikemate pauside ajal on soovitatav automaatne sõidu tuvastamine välja lülitada.",
-                                    "text2":  "See aitab vältida juhuslikke tegevuskirjeid, mis on tingitud kõndimisest, sõidukist väljaspool liikumisest või ajutisest GPS-signaali kadumisest.",
-                                    "text3":  "See ei ole siiski kohustuslik. TachoMobile sisaldab intelligentseid algoritme, mis on loodud valede sõidutuvastuste minimeerimiseks."
-                                },
-                     "edit":  {
-                                  "title":  "✏️ 4. Tegevuste muutmine",
-                                  "text1":  "Iga tegevust saab igal ajal muuta, kustutada või vahetada.",
-                                  "text2":  "Kui tegevus on valesti tuvastatud, saab seda hõlpsasti käsitsi parandada."
-                              },
-                     "finish":  {
-                                    "title":  "🏁 5. Tööpäeva lõpetamine",
-                                    "text1":  "Vahetuse lõpus vali <b>Eemalda juhikaart / Lõpeta töö</b>.",
-                                    "text2":  "Rakendus peatab GPS-jälgimise, et vähendada tarbetut aku kulu."
-                                },
-                     "premium":  {
-                                     "title":  "📊 6. Analüüs ja Premium-funktsioonid",
-                                     "text1":  "Kogutud andmete põhjal analüüsib TachoMobile automaatselt:",
-                                     "items":  [
-                                                   "Sõiduaeg",
-                                                   "Pausid",
-                                                   "Päevased puhkeperioodid",
-                                                   "Nädalased puhkeperioodid",
-                                                   "Sõidupiirangud",
-                                                   "Võimalikud rikkumised",
-                                                   "Tööaja statistika"
-                                               ],
-                                     "free":  "<b>Tasuta versioon</b> kasutab täpselt sama arvutusmootorit kui Premium-versioon. Automaatne sõidu tuvastamine ja põhilised jälgimisfunktsioonid töötavad mõlemas versioonis identselt.",
-                                     "premium":  "<b>Premium</b> ja <b>tasuta prooviperiood</b> avavad kõik täiustatud funktsioonid, sealhulgas üksikasjaliku analüüsi, täieliku ajaloo, täpsema statistika, aruanded ning seadistatavad hoiatused ja teavitused enne sõidupiirangute või võimalike rikkumiste saabumist."
-                                 },
-                     "done":  {
-                                  "title":  "✅ Sellega oli kõik!",
-                                  "automatic":  "Kui rakendus on seadistatud, töötab peaaegu kõik automaatselt.",
-                                  "daily":  "Igapäevases kasutuses peab juht tegema vaid järgmist:",
-                                  "items":  {
-                                                "1":  "Alusta tööpäeva.",
-                                                "2":  "Lõpeta töö vahetuse lõpus."
-                                            },
-                                  "text":  "TachoMobile 2 hoolitseb kõige ülejäänu eest."
-                              },
-                     "warning":  {
-                                     "title":  "⚠️ Tähtis teave",
-                                     "text1":  "<b>TachoMobile 2 on juhi abivahend.</b> See ei asenda digitaalset sõidumeerikut ega ühtegi kehtivate seaduste ja eeskirjadega nõutavat salvestusseadet.",
-                                     "text2":  "Rakendus kasutab GPS-andmeid koos omaenda tegevuste tuvastamise algoritmidega. Kuigi rakendust pidevalt täiustatakse, võib aeg-ajalt esineda ebatäpset tegevuste tuvastamist GPS-i piirangute, Androidi süsteemi piirangute või konkreetse seadme omaduste tõttu.",
-                                     "text3":  "Juhid peaksid alati salvestatud tegevusi kontrollima. Lahknevuste korral on alati ülimuslikud ametlikud sõidumeeriku andmed ja kehtiv seadusandlus."
-                                 }
-                 },
-    "navigation":  {
-                       "back":  "← Tagasi avalehele"
-                   },
-    "footer":  "© TachoMobile 2"
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Esimesed sammud - TachoMobile 2",
+    "heading": "Esimesed sammud",
+    "intro": "Esimesel käivitamisel küsib juhend, mis salvestab tegevusi ja kes sõidab, ning küsib ainult valitud viisi jaoks vajalikke lube."
+  },
+  "sections": {
+    "s1": {
+      "title": "1. Mis salvestab?",
+      "content": "<p>Valida saab kahe salvestusrežiimi või ainult kaardi analüüsi vahel:</p><ul><li><strong>GPS</strong> – telefon tuvastab sõidu ise. Iga sõiduk, ilma lisaseadmeteta.</li><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevused otse sõidumeerikust, kaugkirjed ja kaardi allalaadimine. Bluetoothiga nutikas sõidumeerik, testitud VDO DTCO 4.1-ga.</li><li><strong>Ainult juhikaart</strong> – kaardilt või .ddd failist loetud andmete analüüs, ilma salvestuseta.</li></ul><p>Režiimi saab igal ajal muuta avakuva nupuga <strong>Režiim</strong>.</p>"
+    },
+    "s2": {
+      "title": "2. Kes sõidab?",
+      "content": "<p>GPS-kirjed kuuluvad valitud juhile (nimi, kaardi number valikuline). Juhi saab lisada hiljem või koos esimese kaardi lugemisega – siis lisatakse ta ise. Sõidumeeriku režiimis määrab juhi sõidumeerikus olev kaart.</p>"
+    },
+    "s3": {
+      "title": "3. Load",
+      "content": "<p>Juhend küsib ainult seda, mida valitud režiim vajab, ja selgitab iga luba. GPS-režiimis on kõige olulisem <strong>asukoht kogu aeg</strong> – süsteemi lehel tuleb valida „Luba alati“, muidu sõit ei salvestu, kui rakendus on taustal. Üksikasjad: <a href=\"../permissions/\">Load ja rakenduse olek</a>.</p>"
+    },
+    "s4": {
+      "title": "4. Valmis – mis edasi",
+      "content": "<ul><li><strong>GPS:</strong> sõidu tuvastamine on sees. Töö algab avakuva nupuga <strong>SISESTA KAART</strong> ja lõpeb nupuga <strong>VÄLJASTA KAART</strong>. Sõit ja peatused salvestuvad ise.</li><li><strong>Sõidumeerik:</strong> järgmine samm on sidumine – sõiduk seisab, süüde on sees. Vt <a href=\"../tachograph-pairing/\">Sõidumeeriku režiim – sidumine</a>.</li><li><strong>Ainult kaart:</strong> kaardi lugemine USB-lugejaga või .ddd faili import. Vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import</a>.</li></ul>"
+    },
+    "s5": {
+      "title": "Nõuanne",
+      "content": "<p>Kabiinis laadijaga ühendatud telefon: GPS ja Bluetooth töötavad terve päeva ning rakendus tunneb sõiduki ja süüte väljalülitamise paremini ära.</p>"
+    },
+    "s6": {
+      "title": "Igapäevaselt",
+      "content": "<ul><li>Töö algus ja lõpp – avakuva nupuga (sõidumeeriku režiimis küsib rakendus pärast ühendumist ise).</li><li>Parandamist vajavad kirjed – praeguse tegevuse puudutamine või Logi.</li><li>Piirangud, pausid ja puhkused – arvutatakse jooksvalt avakuval; üksikasjad kuvadel Vastavus ja Analüüs.</li></ul>"
+    },
+    "s7": {
+      "title": "Tasuta versioon ja Premium",
+      "content": "<p>Tasuta versioon kasutab sama arvutusmootorit kui Premium: sõidu tuvastamine, sõidumeeriku režiim ja põhiloendurid töötavad samamoodi. Premium (ja prooviperiood) lisab muu hulgas kaugkirjed sõidumeerikusse, kaardi allalaadimiste impordi, täieliku ajaloo ja analüüsid, aruanded ning hoiatused lähenevate piirangute kohta.</p>"
+    },
+    "s8": {
+      "title": "Oluline teave",
+      "content": "<p>TachoMobile 2 toetab juhi tööd. See ei asenda sõidumeerikut ega õigusaktidega nõutud seadmeid. GPS-režiimis tuvastab tegevused telefon ja see võib eksida (GPS-signaal, Androidi piirangud). Kirjeid tuleb kontrollida; erinevuse korral kehtivad sõidumeeriku kirjed ja õigusaktid.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
 }

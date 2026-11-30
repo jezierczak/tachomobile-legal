@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim – kaardi allalaadimine ja kirjete märgised - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim – kaardi allalaadimine ja kirjete märgised",
+    "intro": "Juhikaardi saab alla laadida sõidumeeriku kaudu, ilma lugejata. Tulemuseks on .ddd fail – sama, mis kaardilugejast."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kaardi allalaadimine sõidumeeriku kaudu",
+      "content": "<ol><li>Sõidumeerik → <strong>Kaardi allalaadimine</strong> → <strong>Alusta lugemist</strong> (nupp on ühenduse korral aktiivne).</li><li>Allalaadimine kestab umbes 4 minutit. Selle aja jooksul ärge võtke kaarti välja ega lülitage süüdet välja.</li><li>.ddd fail läheb lugemiste arhiivi (Sõidumeerik → Kaardilugemiste arhiiv) koos kaardile kirjutatud allalaadimise kuupäevaga.</li></ol><p>Allalaadimise saab valida ka töö lõpus: <strong>Laadi esmalt alla kaardi andmed</strong>.</p>"
+    },
+    "s2": {
+      "title": "Import rakendusse",
+      "content": "<ul><li><strong>Premium:</strong> iga allalaadimine imporditakse kohe – kaardi kirjed täiendavad ja kinnitavad sõidumeeriku salvestust.</li><li><strong>Tasuta versioon:</strong> fail jääb arhiivi. Kirjete esimene sünkroonimine iga sõiduki jaoks (sidumisel) imporditakse tasuta.</li></ul><p>Järgmise kaardi allalaadimise tähtaeg (28 päeva) on näha juhi lehel: menüü → Juhid.</p>"
+    },
+    "s3": {
+      "title": "Kirjete märgised",
+      "content": "<p>Sõidumeerikust otse või kaardilt loetud kirjed on kindlad ja märgiseta. Juhi kirjetel ja rakenduse tuletatud kirjetel on allika tähe ees üks ümmargune märgis. Märgise puudutamine näitab selle nime ja tähendust; kirje üksikasjad selgitavad kõiki selle märgiseid.</p><ul><li><strong>⧗ Ootel</strong> – ootab saatmist sõidumeerikule või kaardi sisestamist. Arvestatakse aegadesse.</li><li><strong>↑ Saadetud</strong> – sõidumeerik võttis kaugkirje vastu.</li><li><strong>✎ Ümber kirjutatud</strong> – juht kinnitas sõidumeerikus tehtud kirje. Kaardi allalaadimine kinnitab selle.</li><li><strong>≈ Hinnanguline</strong> – rakenduse tuletatud, nt kaardi väljavõtmine või puhkus pärast süüte väljalülitamist. Täpsed andmed annab sõidumeerik, kaardi allalaadimine kinnitab need.</li><li><strong>? Ebakindel</strong> – sõidumeerik ei vastanud või ühendus katkes. Kontrollida sõidumeerikus või kaardi allalaadimisega.</li><li><strong>! Tagasi lükatud</strong> – sõidumeerik ei võtnud kirjet vastu. Kirje jääb rakendusse parandamiseks.</li><li><strong>Puhkus ?-ga</strong> – teadmata periood: kirje puudub pärast kaardi väljavõtmist / töö lõppu või kaardile salvestatud „?“. Arvestatakse puhkusena; kontroll ei pruugi seda tunnustada.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

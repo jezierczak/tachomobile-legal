@@ -3,14 +3,14 @@
     "htmlLang": "hu"
   },
   "page": {
-    "title": "Pihenési lehetőségek lap – TachoMobile 2",
-    "heading": "Pihenési lehetőségek lap",
-    "intro": "A pihenési beállítások lapja akkor jelenik meg, ha Ön <strong>munkaidőn kívül van</strong>, és jelenlegi/fő tevékenysége <strong>Pihenés</strong>. Lehetővé teszi a rendelkezésre álló pihenési célok megtekintését és azok felhasználásának kezelését."
+    "title": "Pihenőcélok lap – TachoMobile 2",
+    "heading": "Pihenőcélok lap",
+    "intro": "A pihenőcélok lapja akkor jelenik meg, ha Ön <strong>szolgálaton kívül van</strong>, és jelenlegi/fő tevékenysége <strong>Pihenés</strong>. Lehetővé teszi a rendelkezésre álló pihenési célok megtekintését és azok felhasználásának kezelését."
   },
   "sections": {
     "when": {
       "title": "Amikor kinyílik a lap",
-      "text": "A lap csak akkor érhető el, ha Ön nem dolgozik. Ebben a helyzetben az aktuális pihenőtevékenység megérintése nem nyitja meg a szokásos Tevékenység hozzáadása ablakot. Ehelyett megnyitja a többi beállítási lapot."
+      "text": "A lap csak akkor érhető el, ha Ön szolgálaton kívül van. Ebben a helyzetben az aktuális pihenőtevékenység megérintése nem nyitja meg a szokásos Tevékenység hozzáadása ablakot. Ehelyett megnyitja a pihenőcélok lapját."
     },
     "contents": {
       "title": "Amit a lap mutat",

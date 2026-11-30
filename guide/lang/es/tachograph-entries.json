@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Modo tacógrafo – registros - TachoMobile 2",
+    "heading": "Modo tacógrafo – registros",
+    "intro": "Con conexión al tacógrafo, un registro puede hacerse de dos formas. La elección está en la parte superior de la ventana de registros: «Elegir la forma de introducir datos»."
+  },
+  "sections": {
+    "s1": {
+      "title": "Registro remoto (Premium)",
+      "content": "<p>Un registro enviado desde la aplicación al tacógrafo. El tacógrafo lo guarda en la tarjeta con su hora actual.</p><ul><li>Solo con el vehículo parado; durante la conducción los registros no están disponibles («Registros disponibles con el vehículo parado»).</li><li>Requiere el consentimiento <strong>Control remoto</strong> y el código de 8 cifras del emparejamiento.</li><li>Tras el envío, el registro recibe una marca: enviado (aceptado por el tacógrafo), rechazado (con el motivo) o incierto (sin respuesta; a comprobar en el tacógrafo).</li></ul>"
+    },
+    "s2": {
+      "title": "Confirmar registros",
+      "content": "<p>Un registro hecho a mano en el tacógrafo. La aplicación solo lo guarda; la hora puede ajustarse a la del tacógrafo (al segundo). No se envía nada al tacógrafo. Esta forma también está disponible en la versión gratuita.</p>"
+    },
+    "s3": {
+      "title": "Registros disponibles",
+      "content": "<ul><li>Cambio de actividad: descanso, disponibilidad, trabajo (la conducción la registra el tacógrafo solo).</li><li><strong>Inicio del trabajo</strong> y <strong>Fin del trabajo</strong> – con el país; la ubicación del teléfono sugiere el país, elección de la lista de países.</li><li><strong>Ferry / tren</strong> – inicio y fin.</li><li><strong>Fuera de ámbito (OUT)</strong> – inicio y fin.</li><li><strong>Carga y descarga</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "Fin del trabajo",
+      "content": "<p>Primero se elige la forma (registro remoto o confirmación), después:</p><ul><li><strong>Terminar trabajo</strong> – la tarjeta se queda en el tacógrafo,</li><li><strong>Fin del trabajo y extracción de la tarjeta</strong> – con un registro remoto el tacógrafo guarda el país de fin y expulsa la tarjeta; con una confirmación la tarjeta se extrae en el tacógrafo, y la aplicación detecta la extracción y pide confirmarla,</li><li><strong>Descargar antes los datos de la tarjeta</strong> – opción: descarga de la tarjeta antes de expulsarla.</li></ul>"
+    },
+    "s5": {
+      "title": "Extracción de la tarjeta",
+      "content": "<p>La aplicación detecta sola la extracción de la tarjeta en el tacógrafo: <strong>«Extracción de tarjeta detectada»</strong> con la hora del tacógrafo y la pregunta por el país de fin del trabajo, el mismo que se introdujo en el tacógrafo.</p>"
+    },
+    "s6": {
+      "title": "Sin conexión",
+      "content": "<p>Sin conexión, el botón de la barra es <strong>CONFIRMAR ACCIÓN</strong>. Guarda una acción hecha en el tacógrafo (también la extracción y la inserción de la tarjeta) con una hora ajustable. Cuando vuelve la conexión, los datos del tacógrafo corrigen el registro.</p>"
+    },
+    "s7": {
+      "title": "Registro en modo tacógrafo",
+      "content": "<p>En la pantalla Registro, <strong>+</strong> abre la misma ventana de registros que la pantalla principal. <strong>Insertar registro</strong> tras un registro propio del conductor permite añadir un registro del tacógrafo omitido o un registro pendiente. Los registros del tacógrafo y de la tarjeta no se pueden editar ni eliminar.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -3,63 +3,34 @@
     "htmlLang": "et"
   },
   "page": {
-    "title": "Load ja rakenduse olek",
-    "heading": "Load ja rakenduse olek"
-  },
-  "intro": {
-    "1": "TachoMobile kasutab sõidu automaatseks tuvastamiseks telefoni GPS-i ja Google Activity Recognitioni.",
-    "2": "GPS aitab määrata sõiduki liikumist, kiirust ja marsruuti, samas kui tegevuse tuvastamine aitab kindlaks teha, kas telefon on sõidukis või väljaspool seda. See võimaldab rakendusel kohandada ka GPS-mõõtmist praeguste tingimustega.",
-    "3": "Et jälgimine töötaks õigesti ka siis, kui TachoMobile ei ole ekraanil kuvatud, on vaja vastavaid lubasid ja telefoni seadeid."
+    "title": "Load ja rakenduse olek - TachoMobile 2",
+    "heading": "Load ja rakenduse olek",
+    "intro": "Lubade ja telefoni seadete olek: menüü ⋮ → Rakenduse olek. Iga elemendi juures on olek (OK / PUUDUB / PIIRATUD / VÄLJAS); PARANDA avab õiged telefoni seaded."
   },
   "sections": {
-    "status": {
-      "title": "Rakenduse olek",
-      "text1": "Kõigi vajalike lubade ja seadete olekut saad kontrollida rakenduses:",
-      "text2": "Jaotis Rakenduse olek sisaldab järgmisi elemente:",
-      "items": [
-        "Täpne asukoht",
-        "Taustal asukoht",
-        "Tegevuse tuvastamine",
-        "Teavitused",
-        "Aku optimeerimine",
-        "GPS-signaal"
-      ]
+    "s1": {
+      "title": "Load",
+      "content": "<ul><li><strong>Täpne asukoht</strong> – sõidu kiirus ja vahemaa (GPS), kirje koht sõidumeeriku režiimis.</li><li><strong>Asukoht taustal</strong> – sõidu tuvastamine suletud rakendusega. Nõutav GPS-režiimis (valik „Luba alati“).</li><li><strong>Tegevuse tuvastamine</strong> – tuvastab sõiduki liikumise enne GPS-i sisselülitamist ja säästab akut.</li><li><strong>Läheduses olevad seadmed (Bluetooth)</strong> – vajalik ühenduseks sõidumeerikuga. GPS-režiimis valikuline: tunneb sõiduki ära selle Bluetooth-heli järgi, nii et peatus ei lõpeta sõitu.</li><li><strong>Teavitused</strong> – piirangud, rikkumised, salvestuse olek ja sõidumeeriku küsimused.</li></ul>"
     },
-    "location": {
-      "title": "Täpne asukoht",
-      "text": "TachoMobile kasutab täpset asukohta, et määrata sõiduki kiirust ja marsruuti ning tagada GPS-jälgimise korrektne toimimine."
+    "s2": {
+      "title": "Aku",
+      "content": "<p><strong>Aku optimeerimine</strong> – piirangu korral võib süsteem taustal salvestamise peatada (GPS ja sõidumeerik). Mõnes telefonis tuleb ka rakenduse akurežiim seada „Piiramata“. Mõne tootja telefonides näitab rakendus lisanõuandeid.</p>"
     },
-    "backgroundLocation": {
-      "title": "Taustal asukoht",
-      "text1": "Taustal asukoht võimaldab rakendusel jätkata GPS-i jälgimist, kui TachoMobile töötab taustal.",
-      "text2": "Ilma selle loata võib jälgimine peatuda, kui rakendus ei ole avaekraanil."
-    },
-    "activityRecognition": {
-      "title": "Tegevuse tuvastamine",
-      "text1": "TachoMobile kasutab Google Activity Recognitioni, et määrata, kas telefon on sõidukis või väljaspool seda.",
-      "text2": "See teave aitab rakendusel GPS-mõõtmise sagedust sobivalt kohandada."
-    },
-    "notifications": {
-      "title": "Teavitused",
-      "text": "Teavitused on vajalikud, et taustal töötav asukohateenus toimiks korrektselt."
-    },
-    "battery": {
-      "title": "Aku optimeerimine",
-      "text1": "Mõned seadmed võivad taustal töötavaid rakendusi aku säästmiseks piirata. See võib piirata või peatada GPS-i toimimise ja põhjustada seega jälgimise katkemise.",
-      "text2": "Seetõttu veendu, et aku optimeerimine ei piira TachoMobile'i."
-    },
-    "gps": {
+    "s3": {
       "title": "GPS-signaal",
-      "text": "GPS-signaali olek võimaldab kiiresti kontrollida, kas telefon saab hetkel kehtivaid asukohaandmeid."
+      "content": "<p>Signaali kvaliteet: suurepärane, hea, nõrk, väga nõrk. Sõidumeeriku režiimis GPS-i salvestamiseks ei kasutata – olek „EI KASUTATA“ on siis õige.</p>"
     },
-    "troubleshooting": {
-      "title": "⚠️ Mida teha, kui midagi ei tööta?",
-      "text1": "Kui mõni vajalik seade ei ole õigesti seadistatud, näitab Rakenduse olek vastavat olekut.",
-      "text2": "Elemendil klõpsamine viib sind vastavatesse telefoni seadetesse, kus saad nõutava seade kontrollida või muuta."
+    "s4": {
+      "title": "Mida millises režiimis vaja on",
+      "content": "<ul><li><strong>GPS:</strong> täpne asukoht, asukoht taustal, tegevuse tuvastamine, teavitused, ilma aku optimeerimiseta; Bluetooth valikuline.</li><li><strong>Sõidumeerik:</strong> Läheduses olevad seadmed (Bluetooth), teavitused, ilma aku optimeerimiseta; asukoht rakenduse kasutamise ajal (soovitab kirje riigi), taustal – ainult marsruudi kaardi jaoks.</li></ul>"
+    },
+    "s5": {
+      "title": "Kui midagi ei tööta",
+      "content": "<p>Rakenduse olek näitab iga puuduvat elementi. Elemendi puudutamine (PARANDA) viib telefoni seadetesse. Rakenduse oleku kuvalt saab saata ka diagnostikaaruande.</p>"
     }
   },
   "navigation": {
-    "back": "← Tagasi avalehele"
+    "back": "← Tagasi juhendisse"
   },
   "footer": "© TachoMobile 2"
 }

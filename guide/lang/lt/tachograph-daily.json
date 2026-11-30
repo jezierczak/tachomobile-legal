@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "Tachografo režimas – kasdienis darbas - TachoMobile 2",
+    "heading": "Tachografo režimas – kasdienis darbas",
+    "intro": "Po susiejimo programėlė pati jungiasi prie tachografo ir išsaugo veiklą, kurią tachografas registruoja kortelėje."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ryšys",
+      "content": "<p>Įjungus degimą, programėlė jungiasi prie tachografo fone – jos atidaryti nereikia. Ryšio būseną rodo tachografo juosta pagrindiniame ekrane (Prisijungta / Jungiamasi… / Atjungta) ir pranešimas su dabartine veikla.</p><p>Ištraukus kortelę, ryšys atsistato tik įdėjus kortelę.</p>"
+    },
+    "s2": {
+      "title": "Tachografo juosta",
+      "content": "<p>Pagrindinio ekrano juosta rodo: maitinimą, ryšio būseną su valstybiniu numeriu, kortelę lizde, dabartinę veiklą ir greitį iš tachografo. Juostos mygtukas veda į įrašus pagal situaciją:</p><ul><li>kortelė tachografe, ryšys yra – darbo pradžia / pabaiga ir kiti įrašai,</li><li>kortelė ištraukta – <strong>ĮRAŠŲ VEDLYS</strong> (laukiantys įrašai ⧗),</li><li>ryšio nėra – <strong>PATVIRTINTI VEIKSMĄ</strong> (to, kas padaryta tachografe, įrašymas).</li></ul><p>Palietus dabartinę veiklą atidaromi tie patys įrašai.</p>"
+    },
+    "s3": {
+      "title": "Darbo pradžia",
+      "content": "<p>Kai vairuotojas yra ne darbo metu ir užmezgamas ryšys su tachografu, programėlė klausia: <strong>„Prisijungta prie tachografo – pradėti darbą?“</strong>. Darbo pradžia išsaugoma su šalimi; šalį pasiūlo telefono vieta.</p><p>Jei kortelė buvo ištraukta, ją įdėjus atidaromas rankinių įrašų vedlys laikui be kortelės – žr. <a href=\"../tachograph-pending-entries/\">Laukiantys įrašai ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Veikla",
+      "content": "<p>Vairavimas, darbas, pasiruošimas ir poilsis gaunami iš tachografo. Veiklos pakeitimas tachografe (tachografo mygtukas arba nuotolinis įrašas) programėlėje matomas iš karto. Tachografo įrašai užrakinti redagavimui – kaip ir kortelės duomenys.</p>"
+    },
+    "s5": {
+      "title": "Ryšio praradimas ir degimo išjungimas",
+      "content": "<ul><li><strong>Stovint:</strong> praėjus kelioms sekundėms po ryšio praradimo programėlė klausia <strong>„Atsijungta nuo tachografo“</strong> – poilsis, darbas, darbo pabaiga arba darbo pabaiga ir kortelės ištraukimas.</li><li><strong>Nustatymas „Poilsis išjungus degimą“</strong> (Tachografas → Nustatymai): kai ryšys dingsta stovint kartu su krovikliu, poilsis išsaugomas pats. Pranešime jį galima pakeisti į darbą arba darbo pabaigą.</li><li><strong>Važiuojant:</strong> juosta praneša, kad įrašas bus papildytas. Laikas be ryšio pažymimas kaip neaiškus (?), kol tachografas pateiks savo duomenis.</li></ul>"
+    },
+    "s6": {
+      "title": "Maršruto žemėlapis (GPS)",
+      "content": "<p>Parinktis <strong>Maršruto žemėlapis</strong> braižo maršrutą telefono GPS, bet tik tada, kai tachografas registruoja vairavimą. Ne vairavimo metu GPS išjungtas. Parinktis didina akumuliatoriaus ir duomenų sąnaudas; išjungus GPS neveikia visai.</p>"
+    },
+    "s7": {
+      "title": "Patarimas",
+      "content": "<p>Telefonas, prijungtas prie kroviklio kabinoje, geriau atpažįsta degimo išjungimą ir taupo akumuliatorių.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

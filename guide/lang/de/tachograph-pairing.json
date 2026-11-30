@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "Fahrtenschreiber-Modus – Kopplung - TachoMobile 2",
+    "heading": "Fahrtenschreiber-Modus – Kopplung",
+    "intro": "Die Kopplung erfolgt einmal für einen Fahrtenschreiber und eine Karte. Der Assistent führt Schritt für Schritt; dieselbe Beschreibung steht in der App: Fahrtenschreiber → Fahrtenschreiber koppeln – so geht es."
+  },
+  "sections": {
+    "s1": {
+      "title": "Was nötig ist",
+      "content": "<ul><li>Ein intelligenter Fahrtenschreiber mit Bluetooth (getestet: VDO DTCO 4.1).</li><li>Fahrzeug im Stillstand, Zündung ein.</li><li>Gültige Fahrerkarte in Steckplatz 1, Dialog zum Stecken der Karte abgeschlossen.</li><li>Bluetooth im Telefon an und die Berechtigung <strong>Geräte in der Nähe</strong> für TachoMobile.</li></ul>"
+    },
+    "s2": {
+      "title": "Zustimmungen am Fahrtenschreiber",
+      "content": "<p>Am Fahrtenschreiber (Fahrer 1 = Steckplatz mit der Karte):</p><ul><li><strong>ITS-Daten freigeben</strong> – ohne diese Zustimmung gibt der Fahrtenschreiber keine Fahrer- oder Kartendaten heraus.<br><code>Menü → Eingabe Fahrer 1 → Einstellungen → ITS-Daten freigeben → Ja → OK</code></li><li><strong>Fernbedienung</strong> – nur für Ferneinträge vom Telefon nötig.<br><code>Menü → Eingabe Fahrer 1 → Einstellungen → Fernbedienung → Ja → OK</code></li></ul><p>Die Pfade stammen aus dem Menü des VDO DTCO 4.1. In anderen Sprachen und Versionen des Fahrtenschreibers können die Bezeichnungen leicht abweichen.</p>"
+    },
+    "s3": {
+      "title": "Kopplung Schritt für Schritt",
+      "content": "<ol><li>In der App: <strong>Fahrtenschreiber → Meine Fahrtenschreiber → Fahrtenschreiber hinzufügen</strong>.</li><li>Am Fahrtenschreiber den Kopplungsmodus: <code>Menü → Eingabe Fahrer 1 → Bluetooth → Kopplung</code>. Ohne Kopplungsmodus ist der Fahrtenschreiber in der Liste sichtbar, lehnt die Verbindung aber ab.</li><li>In der App: <strong>Fahrtenschreiber suchen</strong> und Auswahl aus der Liste. Bei mehreren Fahrtenschreibern in Reichweite – der mit der passenden Nummer; das stärkste Signal ist als nächstgelegen markiert.</li><li>Kopplungscode: derselbe 6-stellige Code auf Telefon und Fahrtenschreiber – Bestätigung auf beiden („Ja“ am Fahrtenschreiber) innerhalb weniger Sekunden.</li><li>Das Menü des Fahrtenschreibers bis zum Hauptbildschirm verlassen.</li><li>Bei eingeschalteter Fernbedienung zeigt der Fahrtenschreiber sofort einen 8-stelligen Code – die Eingabe in der App schaltet die Ferneinträge ein. Ohne Fernbedienung: <strong>Überspringen – ohne Ferneinträge</strong>; Live-Daten und Kartendownload funktionieren.</li><li>Prüfung von Karte und Fahrzeug: Fahrer, Kartennummer, Kennzeichen. Das Fahrzeug wird zur Fahrzeugliste hinzugefügt.</li><li>Synchronisierung der Einträge: Download der ganzen Karte über den Fahrtenschreiber (ca. 4 Minuten). In dieser Zeit die Karte nicht entnehmen und die Zündung nicht ausschalten. Kann übersprungen und später erledigt werden.</li></ol>"
+    },
+    "s4": {
+      "title": "Nach der Kopplung",
+      "content": "<ul><li>Der Modus auf dem Hauptbildschirm wechselt zu <strong>Fahrtenschreiber</strong>.</li><li>Die Verbindung kommt bei eingeschalteter Zündung von selbst zurück – ohne erneute Kopplung.</li><li>Ferneinträge lassen sich später einschalten: Zustimmung <strong>Fernbedienung</strong> am Fahrtenschreiber, dann <strong>Meine Fahrtenschreiber → Ferneinträge</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Wenn etwas nicht funktioniert",
+      "content": "<ul><li><strong>Fahrtenschreiber nicht in der Liste</strong> – Zündung ein, Telefon nah an der Kabine, erneut suchen.</li><li><strong>„Der Fahrtenschreiber hat die Kopplung abgebrochen“</strong> – Kopplungsmodus am Fahrtenschreiber, dann erneut versuchen; der Code muss innerhalb weniger Sekunden bestätigt werden.</li><li><strong>„Keine ITS-Zustimmung“</strong> – Zustimmung ITS-Daten freigeben, dann „Erneut versuchen“.</li><li><strong>„Fernzugriff abgelehnt“</strong> – Zustimmung Fernbedienung oder „Überspringen – ohne Ferneinträge“.</li><li><strong>„Der Fahrtenschreiber hat ein Menü offen“</strong> – Zurück-Taste am Fahrtenschreiber bis zum Hauptbildschirm; der Assistent macht selbst weiter.</li><li><strong>„Der Fahrtenschreiber erlaubt jetzt keinen Fernzugriff“</strong> – das Fahrzeug muss stehen und der Dialog zum Stecken der Karte muss abgeschlossen sein.</li><li><strong>„Der Fahrtenschreiber hat den Schlüssel nicht angenommen“</strong> – erneut versuchen; der 8-stellige Code gilt nur für diese Karte und dieses Telefon.</li><li><strong>Anderer Fahrtenschreiber oder Fahrzeugwechsel</strong> – Meine Fahrtenschreiber → Fahrtenschreiber hinzufügen; den alten: Menü ⋮ → Fahrtenschreiber vergessen.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

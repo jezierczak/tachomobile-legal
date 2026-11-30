@@ -3,86 +3,66 @@
     "htmlLang": "pt"
   },
   "page": {
-    "title": "TachoMobile 2 — Ecrã principal",
-    "heading": "TachoMobile 2 — Ecrã principal",
-    "intro": "Um guia das informações, cartões, contadores e ações disponíveis no ecrã principal da aplicação."
+    "title": "Ecrã principal - TachoMobile 2",
+    "heading": "Ecrã principal",
+    "intro": "O ecrã principal mostra o que está a ser registado, a atividade atual e os limites mais importantes. O aspeto depende do modo: tacógrafo ou GPS."
   },
   "sections": {
-    "header": {
-      "title": "Cabeçalho da aplicação",
-      "content": "<p>O cabeçalho apresenta o logótipo TachoMobile, a versão da aplicação, o estado Standard ou Premium e o acesso às opções.É um ponto permanente de acesso às informações e definições básicas.</p>"
+    "s1": {
+      "title": "Cabeçalho",
+      "content": "<p>Logótipo, nome da app e tipo de conta (BASIC / PREMIUM). O menu ⋮ leva a: Definições, Estado da App, Conta e Nuvem, Armazenamento e dados, Ler cartão (USB), Tacógrafo (Bluetooth), Veículos, Condutores, Sobre.</p>"
     },
-    "dataSource": {
-      "title": "Fonte dos dados",
-      "content": "<p>Este elemento aparece depois de os dados do cartão do condutor serem carregados.</p><ul><li><strong>GPS</strong> mostra o acompanhamento <strong>GPS</strong> atual e as atividades registadas pela aplicação.</li><li><strong>MIX</strong> combina dados do cartão e <strong>GPS</strong>, usando <strong>GPS</strong> quando faltam dados do cartão.</li><li><strong>KARTA</strong> usa apenas o ficheiro DDD do cartão.<strong>GPS</strong>, <strong>MIX</strong> e <strong>KARTA</strong> são fontes de dados, não modos de deteção.<strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> e <strong>AUTO</strong> são explicados no módulo Deteção de condução.Este elemento aparece depois de os dados do cartão do condutor serem carregados.<strong>GPS</strong> mostra o acompanhamento <strong>GPS</strong> atual e as atividades registadas pela aplicação.<strong>MIX</strong> combina dados do cartão e <strong>GPS</strong>, usando</li></ul><p>GPS quando faltam dados do cartão.KARTA usa apenas o ficheiro DDD do cartão.GPS, MIX e KARTA são fontes de dados, não modos de deteção.OFF, MANUAL, STANDBY e AUTO são explicados no módulo Deteção de condução.</p>"
+    "s2": {
+      "title": "Barra da fonte: Modo e Cartão",
+      "content": "<p>Por baixo do cabeçalho há uma barra com o que o ecrã mostra (p. ex. «Tacógrafo: condutor» ou «GPS: condutor») e dois botões:</p><ul><li><strong>Modo</strong> – o que regista em direto: <strong>Tacógrafo (Bluetooth)</strong>, <strong>Apenas GPS</strong>, <strong>GPS + Cartão</strong> ou <strong>Sem registo (só cartão)</strong>. A mudança de modo pede confirmação – os modos têm dados separados e um trabalho aberto num modo continua aberto nele.</li><li><strong>Cartão</strong> – consulta dos dados de um cartão de condutor lido. A barra mostra então «A ver: …» e «● a registar: …» (o registo continua em segundo plano); <strong>Voltar ao direto</strong> volta ao registo atual.</li></ul><p>No modo GPS sem condutor escolhido, a barra pergunta «Quem conduz?».</p>"
     },
-    "detection": {
-      "title": "Estado da deteção",
-      "content": "<p>O estado de deteção mostra o estado atual do reconhecimento automático e permite mudar o modo.Sem dados do cartão, o seletor <strong>GPS</strong>/<strong>MIX</strong>/<strong>KARTA</strong> não é apresentado.Os detalhes estão no módulo Deteção de condução.</p>"
+    "s3": {
+      "title": "Modo tacógrafo: barra do tacógrafo",
+      "content": "<p>No modo tacógrafo, por baixo da barra da fonte está a barra do tacógrafo: alimentação, estado da ligação com a matrícula (Ligado / A ligar… / Desligado, botão Ligar), cartão na ranhura (p. ex. Cartão inserido) e estado do trabalho (A trabalhar / Fora de serviço). O botão grande muda conforme a situação:</p><ul><li>fora de serviço – <strong>INICIAR TRABALHO</strong>, a trabalhar – <strong>TERMINAR TRABALHO</strong>,</li><li>cartão retirado – <strong>ASSISTENTE DE REGISTOS</strong> (registos pendentes ⧗),</li><li>sem ligação – <strong>CONFIRMAR AÇÃO</strong>.</li></ul><p>Detalhes: <a href=\"../tachograph-daily/\">Modo tacógrafo – trabalho diário</a>.</p>"
     },
-    "work": {
-      "title": "▶️ Iniciar e terminar o trabalho",
-      "content": "<p>O botão conduz o utilizador, conforme o estado atual, ao início do trabalho e inserção do cartão ou ao fim do trabalho e remoção do cartão.Não são necessárias duas operações separadas.</p>"
+    "s4": {
+      "title": "Modo GPS: deteção de condução e trabalho",
+      "content": "<p>No modo GPS, a barra mostra a velocidade GPS e o modo de deteção de condução – <strong>AUTO</strong>, <strong>MANUAL</strong> ou <strong>OFF</strong> (tocar na seta muda o modo, tocar no estado explica o que a app está a fazer). Por baixo, o botão de trabalho: estado <strong>TRABALHO</strong> / <strong>FORA DE SERVIÇO</strong> e a ação <strong>EJECTAR CARTÃO</strong> (fim do trabalho) / <strong>INSERIR CARTÃO</strong> (início do trabalho). Detalhes dos modos: <a href=\"../driving-detection/\">Deteção de condução</a>.</p>"
     },
-    "currentActivity": {
+    "s5": {
+      "title": "Dados do cartão",
+      "content": "<p>Ao consultar um cartão (ou quando os dados vêm de um cartão), há um cabeçalho do cartão por cima dos contadores:</p><ul><li><strong>Dados do cartão até</strong> – fim dos dados da última leitura,</li><li><strong>Última descarga do cartão</strong> – data de descarga guardada no cartão; após 28 dias, um aviso de prazo,</li><li><strong>Último registo</strong>,</li><li><strong>Descarregar dados recentes</strong> – através do tacógrafo (Bluetooth), de um leitor de cartões (USB) ou importando um ficheiro .ddd.</li></ul><p>Com dados antigos, o ecrã lembra que os tempos continuam a contar desde o último registo.</p>"
+    },
+    "s6": {
       "title": "Atividade atual",
-      "content": "<p>O cartão mostra <strong>Condução</strong>, <strong>Trabalho</strong>, <strong>Disponibilidade</strong> ou <strong>Descanso</strong>.Toque nele para alterar a atividade.Fora do trabalho, o toque abre informações sobre objetivos de descanso, descritas noutro módulo GUIDE.</p>"
+      "content": "<p>O cartão grande mostra a atividade atual (condução, trabalho, disponibilidade, repouso – no modo GPS com a marca REC durante o registo), desde quando dura e o seu tempo. Os ícones ao lado indicam, entre outros, trabalho noturno e infrações de limites (tocar para ver detalhes).</p><ul><li><strong>A trabalhar</strong> – tocar na atividade abre a janela de registos: mudança de atividade e registos pontuais (no modo tacógrafo – registo remoto ou confirmação).</li><li><strong>Fora de serviço</strong> – tocar abre <a href=\"../rest-options/\">Objetivos de repouso</a>.</li></ul><p>Por baixo da atividade está a barra do limite mais próximo (p. ex. condução contínua, trabalho noturno, repouso restante) com a hora em que é atingido.</p>"
     },
-    "breaks": {
-      "title": "☕ Controlo de pausas e descansos",
-      "content": "<p>O cartão principal indica, entre outras coisas, se foi contabilizada a primeira pausa de 15 minutos necessária para uma pausa completa de 45 minutos e o descanso de 3 horas que permite um descanso de 9 horas sem descontar o limite.Aqui é explicada apenas a função.O cartão principal indica, entre outras coisas, se foi contabilizada a primeira pausa de 15 minutos necessária para uma pausa completa de 45 minutos e o descanso de 3 horas que permite um descanso de 9 horas sem descontar o limite.Aqui é explicada apenas a função.</p><ul></ul><p>O cartão principal indica, entre outras coisas, se foi contabilizada a primeira pausa de 15 minutos necessária para uma pausa completa de 45 minutos e o descanso de 3 horas que permite um descanso de 9 horas sem descontar o limite.Aqui é explicada apenas a função.O cartão principal indica, entre outras coisas, se foi contabilizada a primeira pausa de 15 minutos necessária para uma pausa completa de 45 minutos e o descanso de 3 horas que permite um descanso de 9 horas sem descontar o limite.Aqui é explicada apenas a função.</p>"
+    "s7": {
+      "title": "Pausas e contadores do turno",
+      "content": "<ul><li><strong>15m / 3h</strong> – primeira parte da pausa feita (15 min de 45 min) e 3 h de repouso repartido (condição para um repouso de 9 h sem dedução).</li><li><strong>Condução Contínua</strong> – a trabalhar: condução desde a última pausa feita.</li><li><strong>Condução Diária</strong> – condução desde o último repouso diário.</li><li><strong>Turno</strong> – duração do turno atual.</li><li><strong>Trabalho + Condução (WTD)</strong> – opcional, ativado nas definições.</li></ul><p>Tocar num contador explica o que conta. Manter premido alterna entre tempo usado e restante. As barras mostram a utilização do limite.</p>"
     },
-    "drivingCounter": {
-      "title": "Contador do tempo de condução",
-      "content": "<p>O contador mostra o tempo de condução utilizado no turno atual.</p>"
+    "s8": {
+      "title": "Limites semanais",
+      "content": "<p>A linha <strong>Limites semanais</strong> mostra quantos prolongamentos da condução para 10 h (<strong>10h: n</strong>) e repousos reduzidos de 9 h (<strong>9h: n</strong>) restam esta semana. Tocar abre uma vista de duas semanas: condução semanal e bissemanal e o repouso semanal com o prazo.</p>"
     },
-    "shiftCounter": {
-      "title": "⏱️ Duração total do turno",
-      "content": "<p>O segundo contador mostra a duração total do turno atual.Juntamente com o contador de condução, permite avaliar rapidamente a duração do turno e o tempo conduzido.</p>"
+    "s9": {
+      "title": "Veículo",
+      "content": "<p>Matrícula, conta-quilómetros e distância no turno. No modo tacógrafo o conta-quilómetros vem do tacógrafo (com uma casa decimal); do cartão e do GPS – em quilómetros inteiros. Uma troca de veículo durante o turno acrescenta «Veículos anteriores (+n)».</p>"
     },
-    "progress": {
-      "title": "Barras de progresso",
-      "content": "<p>As barras mostram o tempo máximo disponível.Toque num contador para ver o que mede; mantenha-o premido para alternar entre tempo utilizado e tempo restante.Por exemplo, pode mostrar 2 horas utilizadas ou 8 restantes.</p>"
+    "s10": {
+      "title": "Fora do âmbito (OUT)",
+      "content": "<p>Enquanto dura OUT, o ecrã mostra-o como estado com o tempo e a forma de contagem:</p><ul><li>a trabalhar – condução contada como outro trabalho,</li><li>fora de serviço – tempo não contado; interrompe o repouso.</li></ul>"
     },
-    "wdt": {
-      "title": "⚒️ WDT",
-      "content": "<p>A secção WDT é opcional e pode ser ativada nas opções.Também é possível ativar avisos antes de exceder os limites WDT.Se estiver desligada, não é apresentada.</p>"
+    "s11": {
+      "title": "Linha temporal do turno",
+      "content": "<p>Na parte inferior do ecrã há uma folha deslizante com as atividades do turno atual (desde INÍCIO DO TURNO). Deslizar para cima mostra toda a lista, tocar numa linha – os detalhes. Os registos do condutor têm marcas de estado (⧗ ↑ ✎ ≈ ? !) – descritas em <a href=\"../tachograph-card-download/\">Marcas dos registos</a>.</p>"
     },
-    "rests": {
-      "title": "Descansos",
-      "content": "<p>O ecrã principal mostra o número de descansos já contabilizados e o número necessário nesse momento.É um resumo rápido; as regras detalhadas serão explicadas separadamente.</p>"
-    },
-    "workAndDriving": {
-      "title": "Trabalho + condução",
-      "content": "<p>O contador <strong>Trabalho + condução</strong> mostra o tempo total de trabalho e condução do turno atual.</p>"
-    },
-    "continuous": {
-      "title": "Trabalho + condução contínuo",
-      "content": "<p>Este contador mostra o tempo contínuo de trabalho e condução: um período que não foi interrompido por um descanso de 15 minutos antes de passarem seis horas.Explica a função do contador, não todas as regras.</p>"
-    },
-    "weekly": {
-      "title": "Utilização semanal",
-      "content": "<p>O contador semanal mostra a utilização de 9 horas de descanso e 10 horas de condução.Toque nele para ver rapidamente a condução de duas semanas e o estado do descanso de fim de semana ou semanal.</p>"
-    },
-    "vehicle": {
-      "title": "Veículo atual",
-      "content": "<p>São mostrados o veículo atual, o odómetro e a distância percorrida.Se o veículo mudar, aparecem novas entradas, por exemplo Veículo A e depois Veículo B.Um turno pode incluir vários veículos.São mostrados o veículo atual, o odómetro e a distância percorrida.Se o veículo mudar, aparecem novas entradas, por exemplo Veículo A e depois Veículo B.Um turno pode incluir vários veículos.</p><ul></ul><p>São mostrados o veículo atual, o odómetro e a distância percorrida.Se o veículo mudar, aparecem novas entradas, por exemplo Veículo A e depois Veículo B.Um turno pode incluir vários veículos.São mostrados o veículo atual, o odómetro e a distância percorrida.Se o veículo mudar, aparecem novas entradas, por exemplo Veículo A e depois Veículo B.Um turno pode incluir vários veículos.</p>"
-    },
-    "timeline": {
-      "title": "Atividades do turno atual",
-      "content": "<p>A lista contém as atividades do turno atual.Toque ou deslize para cima para ver outras atividades guardadas.Nas opções pode ativar a apresentação da atividade atual neste local; a edição será explicada separadamente.</p>"
-    },
-    "bottomMenu": {
+    "s12": {
       "title": "Menu inferior",
-      "content": "<ul><li><strong>Main</strong> — abre o ecrã principal da aplicação.</li><li><strong>Regras</strong> — verifica a situação atual em relação aos limites e requisitos.</li><li><strong>Análise</strong> — permite analisar tempos de trabalho, turnos e períodos registados.</li><li><strong>Log</strong> — mostra a lista cronológica de atividades. No Log é possível alterar atividades e adicionar novos registos.</li></ul><p>As instruções detalhadas para editar o Log serão descritas num módulo separado.</p>"
+      "content": "<ul><li><strong>Principal</strong> – este ecrã.</li><li><strong>Conformidade</strong> – limites e requisitos na situação atual.</li><li><strong>Análise</strong> – turnos, semanas e infrações no histórico.</li><li><strong>Registo</strong> – todos os registos por ordem cronológica, adição e correção.</li></ul>"
     },
-    "distinction": {
-      "title": "⚠️ Distinções importantes",
-      "content": "<p><strong>GPS</strong>, <strong>MIX</strong> e <strong>KARTA</strong> são fontes de dados; <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> e <strong>AUTO</strong> são modos de deteção; Condução, Trabalho, Disponibilidade e Descanso são atividades.Não confunda estes grupos.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</p><h3>GPS / MIX / KARTA</h3><ul><li><strong>GPS</strong></li><li><strong>MIX</strong></li><li><strong>KARTA</strong></li></ul><h3>OFF / MANUAL / STANDBY / AUTO</h3><ul><li><strong>OFF</strong></li><li><strong>MANUAL</strong></li><li><strong>STANDBY</strong></li><li><strong>AUTO</strong></li></ul><h3><strong>GPS</strong>, <strong>MIX</strong> e <strong>KARTA</strong> são fontes de dados; <strong>OFF</strong>, <strong>MANUAL</strong>, <strong>STANDBY</strong> e <strong>AUTO</strong> são modos de deteção; Condução, Trabalho, Disponibilidade e Descanso são atividades.Não confunda estes grupos.<strong>GPS</strong> / <strong>MIX</strong> / KARTAGPSMIXKARTAOFF / <strong>MANUAL</strong> / <strong>STANDBY</strong> / AUTOOFFMANUALSTANDBYAUTO</h3>"
+    "s13": {
+      "title": "Três coisas diferentes",
+      "content": "<ul><li><strong>Modo</strong> (Tacógrafo / GPS / GPS + Cartão / Sem registo) – de onde vêm os dados.</li><li><strong>Modo de deteção de condução</strong> (AUTO / MANUAL / OFF) – só no modo GPS.</li><li><strong>Atividade</strong> (condução / trabalho / disponibilidade / repouso) – o que o condutor está a fazer agora.</li></ul>"
     }
   },
   "navigation": {
-    "back": "← Voltar ao guia"
+    "back": "← Voltar ao Guia"
   },
   "footer": "© TachoMobile 2"
 }

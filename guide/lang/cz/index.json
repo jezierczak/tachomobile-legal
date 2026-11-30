@@ -14,7 +14,7 @@
       "url": "backup-and-sync/"
     },
     "logScreen": {
-      "title": "Ekran deníku",
+      "title": "Deník",
       "description": "Prohlížejte a spravujte záznamy aktivit v chronologické historii aktivit.",
       "url": "log-screen/"
     },
@@ -29,12 +29,12 @@
       "url": "journal-editing-removing-entries/"
     },
     "restOptions": {
-      "title": "Možnosti odpočinku",
+      "title": "Cíle odpočinku",
       "description": "Zjistěte, jak zobrazit a spravovat cíle denního a týdenního odpočinku, když jste mimo práci.",
       "url": "rest-options/"
     },
     "activityEntry": {
-      "title": "Zahájení práce a zadávání aktuálních aktivit",
+      "title": "Začátek a konec práce, změna činnosti (režim GPS)",
       "description": "Zjistěte, jak zahájit a ukončit práci a rychle zadávat aktivity řidiče.",
       "url": "activity-entry/"
     },
@@ -49,7 +49,7 @@
       "url": "permissions/"
     },
     "drivingDetection": {
-      "title": "Rozpoznávání jízdy",
+      "title": "Rozpoznávání jízdy (režim GPS)",
       "description": "Zjistěte, jak funguje automatické rozpoznávání jízdy a jak jej přizpůsobit svým potřebám.",
       "url": "driving-detection/"
     },
@@ -57,8 +57,17 @@
       "title": "Hlavní obrazovka",
       "description": "Poznejte prvky, informace a akce dostupné na hlavní obrazovce TachoMobile 2.",
       "url": "main-screen/"
+    },
+    "importDdd": {
+      "title": "Karta řidiče: načtení a import (.ddd)",
+      "description": "Načtení karty čtečkou USB nebo přes tachograf, import souborů .ddd, archiv čtení, řidiči.",
+      "url": "import-ddd/"
+    },
+    "tachograph": {
+      "title": "Režim tachografu (Bluetooth)",
+      "description": "Připojení k tachografu přes Bluetooth: párování, každodenní práce, vzdálené záznamy a potvrzení, čekající záznamy, stažení karty.",
+      "url": "tachograph/"
     }
-    ,"importDdd": { "title": "Import údajů karty (.ddd)", "description": "Importujte skutečná data z karty řidiče.", "url": "import-ddd/" }
   },
   "navigation": {
     "back": "← Zpět na hlavní stránku",

@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Mode tachygraphe – travail quotidien - TachoMobile 2",
+    "heading": "Mode tachygraphe – travail quotidien",
+    "intro": "Après l'appairage, l'application se connecte d'elle-même au tachygraphe et enregistre les activités que le tachygraphe enregistre sur la carte."
+  },
+  "sections": {
+    "s1": {
+      "title": "Connexion",
+      "content": "<p>Une fois le contact mis, l'application se connecte au tachygraphe en arrière-plan – inutile de l'ouvrir. L'état de la connexion est affiché par la barre du tachygraphe sur l'écran principal (Connecté / Connexion… / Déconnecté) et par une notification avec l'activité en cours.</p><p>Après le retrait de la carte, la connexion ne revient qu'avec l'insertion de la carte.</p>"
+    },
+    "s2": {
+      "title": "Barre du tachygraphe",
+      "content": "<p>La barre sur l'écran principal affiche : l'alimentation, l'état de la connexion avec l'immatriculation, la carte dans le lecteur, l'activité en cours et la vitesse du tachygraphe. Le bouton de la barre mène aux saisies selon la situation :</p><ul><li>carte dans le tachygraphe, connecté – début / fin du travail et autres saisies,</li><li>carte retirée – <strong>ASSISTANT DE SAISIE</strong> (saisies en attente ⧗),</li><li>pas de connexion – <strong>CONFIRMER L'ACTION</strong> (enregistrement de ce qui a été fait sur le tachygraphe).</li></ul><p>Toucher l'activité en cours ouvre les mêmes saisies.</p>"
+    },
+    "s3": {
+      "title": "Début du travail",
+      "content": "<p>Quand le conducteur est hors service et que la connexion avec le tachygraphe s'établit, l'application demande : <strong>« Connecté au tachygraphe – commencer le travail ? »</strong>. Le début du travail est enregistré avec le pays ; la localisation du téléphone propose le pays.</p><p>Si la carte était retirée, à l'insertion de la carte l'assistant des saisies manuelles pour le temps sans carte s'ouvre – voir <a href=\"../tachograph-pending-entries/\">Saisies en attente ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Activités",
+      "content": "<p>Conduite, travail, disponibilité et repos viennent du tachygraphe. Un changement d'activité sur le tachygraphe (touche du tachygraphe ou saisie à distance) apparaît aussitôt dans l'application. Les enregistrements du tachygraphe sont verrouillés en modification – comme les données de la carte.</p>"
+    },
+    "s5": {
+      "title": "Perte de connexion et coupure du contact",
+      "content": "<ul><li><strong>À l'arrêt :</strong> quelques secondes après la perte de connexion, l'application demande <strong>« Déconnecté du tachygraphe »</strong> – repos, travail, fin du travail, ou fin du travail et retrait de la carte.</li><li><strong>Réglage « Repos après la coupure du contact »</strong> (Tachygraphe → Paramètres) : quand la connexion disparaît à l'arrêt en même temps que le chargeur, le repos s'enregistre de lui-même. La notification permet de le changer en travail ou en fin du travail.</li><li><strong>Pendant la conduite :</strong> la barre indique que l'enregistrement sera complété. Le temps sans connexion est marqué incertain (?) jusqu'à ce que le tachygraphe fournisse ses données.</li></ul>"
+    },
+    "s6": {
+      "title": "Carte de l'itinéraire (GPS)",
+      "content": "<p>L'option <strong>Carte de l'itinéraire</strong> trace l'itinéraire avec le GPS du téléphone, mais seulement quand le tachygraphe enregistre de la conduite. Hors conduite, le GPS est éteint. L'option augmente la consommation de batterie et de données ; désactivée, le GPS ne fonctionne pas du tout.</p>"
+    },
+    "s7": {
+      "title": "Conseil",
+      "content": "<p>Un téléphone branché au chargeur de la cabine améliore la détection de la coupure du contact et protège la batterie.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

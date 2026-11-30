@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Mode tachygraphe – appairage - TachoMobile 2",
+    "heading": "Mode tachygraphe – appairage",
+    "intro": "L'appairage se fait une seule fois pour un tachygraphe et une carte donnés. L'assistant guide pas à pas ; la même description se trouve dans l'application : Tachygraphe → Comment appairer un tachygraphe."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ce qu'il faut",
+      "content": "<ul><li>Un tachygraphe intelligent avec Bluetooth (testé : VDO DTCO 4.1).</li><li>Véhicule à l'arrêt, contact mis.</li><li>Une carte conducteur valide dans le lecteur 1, dialogue d'insertion de la carte terminé.</li><li>Bluetooth activé sur le téléphone et l'autorisation <strong>Appareils à proximité</strong> pour TachoMobile.</li></ul>"
+    },
+    "s2": {
+      "title": "Autorisations sur le tachygraphe",
+      "content": "<p>Sur le tachygraphe (Conducteur 1 = lecteur avec la carte) :</p><ul><li><strong>Partager les données ITS</strong> – sans cette autorisation, le tachygraphe ne donne ni les données du conducteur ni celles de la carte.<br><code>Menu → Saisie conducteur 1 → Réglages → Partager les données ITS → Oui → OK</code></li><li><strong>Commande à distance</strong> – nécessaire uniquement pour les saisies à distance depuis le téléphone.<br><code>Menu → Saisie conducteur 1 → Réglages → Commande à distance → Oui → OK</code></li></ul><p>Les chemins viennent du menu du VDO DTCO 4.1. Dans d'autres langues et versions du tachygraphe, les noms peuvent légèrement différer.</p>"
+    },
+    "s3": {
+      "title": "Appairage pas à pas",
+      "content": "<ol><li>Dans l'application : <strong>Tachygraphe → Mes tachygraphes → Ajouter un tachygraphe</strong>.</li><li>Sur le tachygraphe, le mode d'appairage : <code>Menu → Saisie conducteur 1 → Bluetooth → Appairage</code>. Sans mode d'appairage, le tachygraphe est visible dans la liste mais refuse la connexion.</li><li>Dans l'application : <strong>Rechercher un tachygraphe</strong> et choix dans la liste. Avec plusieurs tachygraphes à portée – celui dont le numéro correspond ; le signal le plus fort est marqué comme le plus proche.</li><li>Code d'appairage : le même code à 6 chiffres sur le téléphone et sur le tachygraphe – confirmation sur les deux (« Oui » sur le tachygraphe) en quelques secondes.</li><li>Sortie du menu du tachygraphe jusqu'à l'écran principal.</li><li>Avec la commande à distance activée, le tachygraphe affiche aussitôt un code à 8 chiffres – le saisir dans l'application active les saisies à distance. Sans commande à distance : <strong>Passer – sans saisies à distance</strong> ; les données en direct et le téléchargement de la carte fonctionnent.</li><li>Vérification de la carte et du véhicule : conducteur, numéro de carte, immatriculation. Le véhicule est ajouté à la liste des véhicules.</li><li>Synchronisation des saisies : téléchargement de toute la carte par le tachygraphe (environ 4 minutes). Pendant ce temps, ne pas retirer la carte ni couper le contact. Peut être passée et faite plus tard.</li></ol>"
+    },
+    "s4": {
+      "title": "Après l'appairage",
+      "content": "<ul><li>Le mode sur l'écran principal passe à <strong>Tachygraphe</strong>.</li><li>La connexion revient d'elle-même quand le contact est mis – sans nouvel appairage.</li><li>Les saisies à distance peuvent être activées plus tard : autorisation <strong>Commande à distance</strong> sur le tachygraphe, puis <strong>Mes tachygraphes → Saisies à distance</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Quand quelque chose ne marche pas",
+      "content": "<ul><li><strong>Le tachygraphe n'est pas dans la liste</strong> – contact mis, téléphone près de la cabine, nouvelle recherche.</li><li><strong>« Le tachygraphe a interrompu l'appairage »</strong> – mode d'appairage sur le tachygraphe, puis nouvel essai ; le code doit être confirmé en quelques secondes.</li><li><strong>« Pas de consentement ITS »</strong> – autorisation Partager les données ITS, puis « Réessayer ».</li><li><strong>« Accès à distance refusé »</strong> – autorisation Commande à distance ou « Passer – sans saisies à distance ».</li><li><strong>« Le tachygraphe a un menu ouvert »</strong> – touche retour du tachygraphe jusqu'à l'écran principal ; l'assistant continue seul.</li><li><strong>« Le tachygraphe n'autorise pas l'accès à distance maintenant »</strong> – le véhicule doit être à l'arrêt et le dialogue d'insertion de la carte doit être terminé.</li><li><strong>« Le tachygraphe n'a pas accepté la clé »</strong> – nouvel essai ; le code à 8 chiffres n'est valable que pour cette carte et ce téléphone.</li><li><strong>Autre tachygraphe ou changement de véhicule</strong> – Mes tachygraphes → Ajouter un tachygraphe ; l'ancien : menu ⋮ → Oublier le tachygraphe.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

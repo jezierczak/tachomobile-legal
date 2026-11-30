@@ -1,1 +1,44 @@
-{"meta":{"htmlLang":"tr"},"page":{"title":"Günlük Ekranı - TachoMobile 2","heading":"Günlük Ekranı","intro":"Günlük Ekranı etkinlik girişlerinizi görüntüler ve etkinlik geçmişini görüntülemek ve yönetmek için araçlar sağlar."},"sections":{"entries":{"title":"Etkinlik girişleri","content":"\u003cp\u003eEtkinlik girişleri ters kronolojik sırada görüntülenir, böylece en yeni giriş en üstte gösterilir. Varsayılan olarak mevcut girişlere göz atabilirsiniz. Zamanda geriye gidin ve belirli bir günü seçerek o noktadan geriye doğru girişlere göz atın.\u003c/p\u003e\u003cp\u003eHer girişte etkinlik açıklaması, başlangıç ​​zamanı, süre ve ilgili rozetler gösterilir.\u003c/p\u003e"},"badges":{"title":"Rozetler","content":"\u003cp\u003eRozetler, bir etkinlik veya etkinliğin durumu hakkında ek bilgi sağlar. Bazı rozetler, bir etkinliğin gerekli dinlenme süresine (ör. 45 saatlik haftalık dinlenme) katkıda bulunduğunu gösterebilir.\u003c/p\u003e\u003cp\u003eÖzel rozetler, bir girişin nasıl kaydedildiğini gösterir:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eM\u003c/strong\u003e – manuel olarak girilen aktivite.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eA\u003c/strong\u003e – otomatik olarak kaydedilen aktivite.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMA\u003c/strong\u003e – otomatik olarak kaydedilen ve daha sonra düzeltilen aktivite. manuel olarak.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCard\u003c/strong\u003e – içe aktarılan sürücü kartı verilerinden kaynaklanan etkinlik.\u003c/li\u003e\u003c/ul\u003e"},"synchronization":{"title":"Senkronizasyon durumu","content":"\u003cp\u003eSenkronizasyon etkinleştirildiğinde girişler için bir bulut simgesi gösterilir. Girişin senkronizasyon durumunu gösterir.\u003c/p\u003e"},"viewing":{"title":"Bir girişi görüntüleme","content":"\u003cp\u003eAyrıntılarını açmak için herhangi bir girişe dokunun. Ayrıntılar görünümü, seçilen etkinlik hakkında daha fazla bilgi gösterir.\u003c/p\u003e\u003cp\u003eHer girişte ayrıca üç noktalı bir bağlam menüsü bulunur. Kullanılabilir işlemler, seçilen girişin türüne ve konumuna bağlıdır.\u003c/p\u003e"},"actions":{"title":"Bağlamsal eylemler","addSingle":{"title":"Tek bir giriş ekleyin","text":"Seçilen giriş ile bir sonraki giriş arasına tek bir aktivite eklenebilir. Mevcut girişin süresi buna göre kısaltılır."},"edit":{"title":"Düzenlemek","text":"Mevcut bir aktivite düzenlenebilir. Ayrıntılı düzenleme kuralları ayrı olarak açıklanmaktadır."},"delete":{"title":"Silmek","text":"Bir aktivite silinebilir."},"multiple":{"title":"Silmek için çoklu seçim","text":"Seçim moduna girmek ve birden fazla giriş seçmek için bir girişe uzun basın. Bu, birden fazla girişin aynı anda silinmesine olanak sağlar."}},"workAndShift":{"title":"İş ve vardiya girişleriyle ilgili ek seçenekler","newShift":{"title":"Yeni Vardiya","text":"Yeni Vardiya, işten sonra tamamlanmış bir vardiyayı eklemenin hızlı bir yoludur. Her bir etkinliği manuel olarak yeniden yapılandırmak yerine, bireysel etkinliklerin sürelerini sağlayın. Sistem daha sonra otomatik olarak uyumlu bir vardiya oluşturur. Bu, tam aktivite sırasının yeniden yapılandırılmasına gerek olmadığında ve önemli bilginin, örneğin haftalık hesaplamalar için, aktivitelerin toplam süresi olduğu durumlarda kullanışlıdır."},"sequential":{"title":"Sıralı giriş","text":"Sıralı aktivite girişi sürekli bir sırayı takip eder: \u003cstrong\u003eaktivite – sonraki aktivite – sonraki aktivite\u003c/strong\u003e. Her yeni aktivitenin başlangıç ​​zamanı otomatik olarak bir önceki aktivitenin bitiş saatine ayarlanır. Bu, her başlangıç ​​zamanını manuel olarak girmeden sürekli bir dizi oluşturmanıza olanak tanır."}},"global":{"title":"Genel ekleme seçenekleri","content":"\u003cp\u003eEtkinlikler, belirli bir girişin bağlamsal menüsü yerine Günlük Ekranından da genel olarak eklenebilir. Tek bir aktivite, aktivite aralığı veya manuel sıralı girişler ekleyebilirsiniz.\u003c/p\u003e\u003cp\u003eGenel ekleme seçeneğini kullandığınızda uygulama, yeni aktivitenin mevcut aktivite geçmişinin başına mı yoksa sonuna mı eklenmesi gerektiğini sorar. Her ekleme yöntemi için ayrıntılı prosedürler, zaman sınırları ve kısıtlamalar ayrı ayrı açıklanmaktadır.\u003c/p\u003e"}},"navigation":{"back":"† Kılavuza geri dön"},"footer":"© TachoMobile 2"}
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Günlük - TachoMobile 2",
+    "heading": "Günlük",
+    "intro": "Günlük, tüm kayıtları zaman sırasına göre içerir – en yenisi üstte. Takvim simgesi seçilen güne gider."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kayıt satırı",
+      "content": "<p>Her satır tarihi, başlangıç saatini, süreyi, faaliyeti veya olayı, ihlal simgesini (varsa) ve işaretleri gösterir.</p>"
+    },
+    "s2": {
+      "title": "Kaydın kaynağı",
+      "content": "<ul><li><strong>M</strong> – manuel kayıt.</li><li><strong>A</strong> – otomatik kaydedildi (GPS algılama).</li><li><strong>MA</strong> – otomatik, elle düzeltilmiş.</li><li>Sürücü kartından ve takograftan gelen kayıtların kendi kaynak işareti vardır ve düzenlemeye karşı korunur: „Bu etkinlik bir sürücü kartından gelmektedir“ / „Takograf kaydı“.</li></ul>"
+    },
+    "s3": {
+      "title": "Diğer işaretler",
+      "content": "<ul><li><strong>H / G / M</strong> – kayıt haftalık dinlenmeye, günlük dinlenmeye veya molaya aittir.</li><li><strong>ES</strong> – ekip sürüşü; <strong>INT</strong> – uluslararası taşımacılık.</li><li><strong>Sürüş OUT</strong> – kapsam dışı sürüş, başka iş olarak sayılır.</li><li>Sürücü kayıtlarının durum işaretleri: ⧗ bekliyor, ↑ gönderildi, ✎ aktarıldı, ≈ tahmini, ? belirsiz, ! reddedildi – açıklama <a href=\"../tachograph-card-download/\">Kayıt işaretleri</a> sayfasında.</li></ul>"
+    },
+    "s4": {
+      "title": "Ayrıntılar ve kayıt menüsü",
+      "content": "<p>Bir satıra dokunmak ayrıntıları açar (faaliyet, süre, yer, araç, açıklamalarıyla tüm işaretler). Satırın ⋮ menüsü: <strong>Ekle</strong>, <strong>Düzenle</strong>, <strong>Sil</strong> – kaydın türüne göre. Bir satıra uzun basmak silmek için birden fazla kaydın seçilmesini açar.</p>"
+    },
+    "s5": {
+      "title": "Ekleme: + düğmesi",
+      "content": "<ul><li><strong>Tekli Giriş</strong> – tek bir faaliyet veya olay.</li><li><strong>Sıralama Sihirbazı</strong> – bir dizi: faaliyet → sonraki faaliyet…</li><li><strong>Yeni Vardiya (Aralık)</strong> – faaliyet sürelerinden tam bir mesai.</li></ul><p>Ayrıntılar: <a href=\"../journal-adding-entries/\">Kayıt ekleme</a>, <a href=\"../journal-editing-removing-entries/\">Düzenleme ve silme</a>.</p>"
+    },
+    "s6": {
+      "title": "Takograf modu",
+      "content": "<p>Takograf modunda <strong>+</strong>, ana ekrandakiyle aynı kayıt penceresini açar (uzaktan kayıt, onay veya bekleyen kayıtlar ⧗). Sürücünün kendi kaydından sonra <strong>Kayıt ekle</strong> atlanmış bir kaydı ekler. Takograf ve kart kayıtları düzenlenemez ve silinemez. Bkz. <a href=\"../tachograph-entries/\">Takograf modu – kayıtlar</a>.</p>"
+    },
+    "s7": {
+      "title": "Süreklilik uyarıları",
+      "content": "<p>Günlük, kapatılmamış bir mesai hakkında uyarır (bitimi olmadan başlatılmış, çıkarılmadan takılmış kart vb.); <strong>DÜZELT</strong> eksik kaydı ekler.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

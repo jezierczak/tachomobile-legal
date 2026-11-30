@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Tachograph mode – entries - TachoMobile 2",
+    "heading": "Tachograph mode – entries",
+    "intro": "With a connection to the tachograph an entry can be made in two ways. The choice is at the top of the entry window: “Choose the way of entering data”."
+  },
+  "sections": {
+    "s1": {
+      "title": "Remote entry (Premium)",
+      "content": "<p>An entry sent from the app to the tachograph. The tachograph stores it on the card at its own current time.</p><ul><li>Only at a standstill – while driving entries are not available (“Entries available at a standstill”).</li><li>Requires the <strong>Remote control</strong> consent and the 8-digit code from the pairing.</li><li>After sending, the entry gets a mark: sent (the tachograph accepted it), rejected (with the reason) or uncertain (no answer – to be checked on the tachograph).</li></ul>"
+    },
+    "s2": {
+      "title": "Confirm entries",
+      "content": "<p>An entry made by hand on the tachograph. The app only records it – the time can be matched to the one on the tachograph (to the second). Nothing is sent to the tachograph. This way is also available in the free version.</p>"
+    },
+    "s3": {
+      "title": "Available entries",
+      "content": "<ul><li>Activity change: rest, availability, work (the tachograph records driving by itself).</li><li><strong>Start of work</strong> and <strong>End of work</strong> – with the country; the phone location suggests the country, choice from the country list.</li><li><strong>Ferry / train</strong> – begin and end.</li><li><strong>Out of scope (OUT)</strong> – begin and end.</li><li><strong>Loading and unloading</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "End of work",
+      "content": "<p>First the choice of the way (remote entry or confirmation), then:</p><ul><li><strong>End work</strong> – the card stays in the tachograph,</li><li><strong>End of work and card removal</strong> – with a remote entry the tachograph stores the end country and ejects the card; with a confirmation the card is removed on the tachograph, and the app detects the removal and asks for a confirmation,</li><li><strong>Download the card data first</strong> – option: card download before it is ejected.</li></ul>"
+    },
+    "s5": {
+      "title": "Card removal",
+      "content": "<p>The app detects a card removal on the tachograph by itself: <strong>“Card removal detected”</strong> with the time from the tachograph and a question about the end-of-work country – the same as entered on the tachograph.</p>"
+    },
+    "s6": {
+      "title": "Without a connection",
+      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an action done on the tachograph (also card removal and insertion) with a time to match. When the connection comes back, the tachograph data corrects the record.</p>"
+    },
+    "s7": {
+      "title": "Log in tachograph mode",
+      "content": "<p>In the Log, <strong>+</strong> opens the same entry window as the main screen. <strong>Insert entry</strong> after the driver's own entry lets you add a skipped tachograph entry or a pending entry. Tachograph and card records cannot be edited or deleted.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

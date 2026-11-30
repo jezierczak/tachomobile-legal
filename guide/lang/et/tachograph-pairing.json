@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Sõidumeeriku režiim – sidumine - TachoMobile 2",
+    "heading": "Sõidumeeriku režiim – sidumine",
+    "intro": "Sidumine tehakse antud sõidumeeriku ja kaardi jaoks üks kord. Viisard juhendab samm-sammult; sama kirjeldus on rakenduses: Sõidumeerik → Kuidas sõidumeerikut siduda."
+  },
+  "sections": {
+    "s1": {
+      "title": "Mida on vaja",
+      "content": "<ul><li>Bluetoothiga nutikas sõidumeerik (testitud: VDO DTCO 4.1).</li><li>Sõiduk seisab, süüde on sees.</li><li>Kehtiv juhikaart pesas 1, kaardi sisestamise dialoog lõpetatud.</li><li>Telefonis Bluetooth sees ja TachoMobile'ile luba <strong>Läheduses olevad seadmed</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Nõusolekud sõidumeerikus",
+      "content": "<p>Sõidumeerikus (Juht 1 = kaardiga pesa):</p><ul><li><strong>Jaga ITS-andmeid</strong> – ilma selle nõusolekuta ei anna sõidumeerik juhi ega kaardi andmeid.<br><code>Menüü → Sisestus juht 1 → Seaded → Jaga ITS-andmeid → Jah → OK</code></li><li><strong>Kaugjuhtimine</strong> – vaja ainult telefonist tehtavate kaugkirjete jaoks.<br><code>Menüü → Sisestus juht 1 → Seaded → Kaugjuhtimine → Jah → OK</code></li></ul><p>Teed pärinevad VDO DTCO 4.1 menüüst. Teistes keeltes ja sõidumeeriku versioonides võivad nimetused veidi erineda.</p>"
+    },
+    "s3": {
+      "title": "Sidumine samm-sammult",
+      "content": "<ol><li>Rakenduses: <strong>Sõidumeerik → Minu sõidumeerikud → Lisa sõidumeerik</strong>.</li><li>Sõidumeerikus sidumisrežiim: <code>Menüü → Sisestus juht 1 → Bluetooth → Sidumine</code>. Ilma sidumisrežiimita on sõidumeerik loendis näha, kuid keeldub ühendusest.</li><li>Rakenduses: <strong>Otsi sõidumeerikut</strong> ja valik loendist. Mitme sõidumeeriku korral leviulatuses – see, mille number sobib; tugevaim signaal on märgitud lähimaks.</li><li>Sidumiskood: sama 6-kohaline kood telefonis ja sõidumeerikus – kinnitus mõlemas („Jah“ sõidumeerikus) mõne sekundi jooksul.</li><li>Sõidumeeriku menüüst väljumine avakuvale.</li><li>Kui kaugjuhtimine on sees, näitab sõidumeerik kohe 8-kohalist koodi – selle sisestamine rakendusse lülitab kaugkirjed sisse. Ilma kaugjuhtimiseta: <strong>Jäta vahele – kaugkirjeteta</strong>; otseandmed ja kaardi allalaadimine töötavad.</li><li>Kaardi ja sõiduki kontroll: juht, kaardi number, registreerimisnumber. Sõiduk lisatakse sõidukite loendisse.</li><li>Kirjete sünkroonimine: kogu kaardi allalaadimine sõidumeeriku kaudu (umbes 4 minutit). Selle aja jooksul ärge võtke kaarti välja ega lülitage süüdet välja. Võib vahele jätta ja hiljem teha.</li></ol>"
+    },
+    "s4": {
+      "title": "Pärast sidumist",
+      "content": "<ul><li>Avakuva režiim lülitub <strong>Sõidumeerikule</strong>.</li><li>Ühendus taastub süüte sisselülitamisel ise – uut sidumist pole vaja.</li><li>Kaugkirjed saab sisse lülitada hiljem: nõusolek <strong>Kaugjuhtimine</strong> sõidumeerikus, seejärel <strong>Minu sõidumeerikud → Kaugkirjed</strong>.</li></ul>"
+    },
+    "s5": {
+      "title": "Kui midagi ei tööta",
+      "content": "<ul><li><strong>Sõidumeerikut pole loendis</strong> – süüde sees, telefon kabiini lähedal, uus otsing.</li><li><strong>„Sõidumeerik katkestas sidumise“</strong> – sidumisrežiim sõidumeerikus, seejärel uus katse; kood tuleb kinnitada mõne sekundi jooksul.</li><li><strong>„ITS-nõusolek puudub“</strong> – nõusolek Jaga ITS-andmeid, seejärel „Proovi uuesti“.</li><li><strong>„Kaugjuurdepääs keelatud“</strong> – nõusolek Kaugjuhtimine või „Jäta vahele – kaugkirjeteta“.</li><li><strong>„Sõidumeerikus on menüü avatud“</strong> – sõidumeeriku tagasinupp kuni avakuvani; viisard jätkab ise.</li><li><strong>„Sõidumeerik ei luba praegu kaugjuurdepääsu“</strong> – sõiduk peab seisma ja kaardi sisestamise dialoog peab olema lõpetatud.</li><li><strong>„Sõidumeerik ei võtnud võtit vastu“</strong> – uus katse; 8-kohaline kood kehtib ainult selle kaardi ja selle telefoni jaoks.</li><li><strong>Teine sõidumeerik või sõiduki vahetus</strong> – Minu sõidumeerikud → Lisa sõidumeerik; vana: menüü ⋮ → Unusta sõidumeerik.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

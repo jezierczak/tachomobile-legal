@@ -3,125 +3,50 @@
     "htmlLang": "sk"
   },
   "page": {
-    "title": "Zálohovanie a synchronizácia - TachoMobile 2",
-    "heading": "Zálohovanie a synchronizácia",
-    "intro": "Túto funkciu otvorte z hlavnej ponuky -> Zálohovanie a synchronizácia. Pomáha vám chrániť údaje uložené vo vašom zariadení a pomocou Premium ich obnoviť."
+    "title": "Záloha a synchronizácia - TachoMobile 2",
+    "heading": "Záloha a synchronizácia",
+    "intro": "Menu ⋮ → Účet a cloud. Dve záložky: Súbory (záloha .tacho, import) a Cloud (šifrovaná záloha na účte Google)."
   },
   "sections": {
-    "version": {
-      "title": "Standard a Premium",
-      "text": "Bezplatná verzia Standard vám umožňuje exportovať všetky vaše údaje do lokálneho šifrovaného súboru a vykonávať manuálnu synchronizáciu s cloudom. To znamená, že aj používatelia bezplatnej verzie môžu chrániť svoje dáta. Premium obsahuje všetky štandardné funkcie a navyše vám umožňuje importovať a obnovovať dáta zo záložného súboru. Štandardné vám umožňuje zabezpečiť vaše dáta, ale import alebo obnovenie dát zo zálohy vyžaduje Premium.",
-      "items": [
-        "Štandard: exportujte všetky údaje do lokálneho šifrovaného súboru a vykonajte manuálnu synchronizáciu s cloudom.",
-        "Premium: všetky štandardné funkcie plus import a obnova dát zo záložného súboru.",
-        "Dôležité: Štandardné vám umožňuje chrániť vaše údaje, ale na import alebo obnovenie údajov zo zálohy sa vyžaduje Premium."
-      ]
+    "s1": {
+      "title": "Súbory: záloha (.tacho)",
+      "content": "<p><strong>Exportovať</strong> uloží všetky údaje – vodičov, vozidlá, záznamy, mapy – do súboru .tacho šifrovaného heslom. Export je zadarmo.</p><ul><li><strong>Zahrnúť súbory kariet vodiča (.ddd)</strong> – záloha obsahuje aj archív čítaní. Staršie verzie aplikácie zálohu so súbormi kariet neotvoria.</li><li>Heslo si treba zapamätať – bez neho sa súbor nedá prečítať.</li></ul>"
     },
-    "local": {
-      "title": "Miestny súbor",
-      "text": "Časť Lokálny súbor sa používa na vytvorenie záložného súboru alebo obnovenie údajov z jedného súboru."
+    "s2": {
+      "title": "Súbory: import",
+      "content": "<p><strong>Importovať</strong> sa spýta, čo sa importuje:</p><ul><li><strong>Záloha programu (.tacho)</strong> – údaje z iného telefónu alebo spred preinštalovania (Premium). Po zadaní hesla, keď telefón už údaje má, voľba: <strong>Priorita pre súbor</strong> alebo <strong>Ponechať údaje v telefóne</strong> pri prekrytí času. Zo súborov kariet v zálohe sa do archívu pridajú len chýbajúce.</li><li><strong>Súbor karty vodiča (.ddd)</strong> – pozri <a href=\"../import-ddd/\">Karta vodiča: načítanie a import</a>.</li></ul>"
     },
-    "export": {
-      "title": "Exportovať",
-      "text": "Export uloží každý záznam aktuálne uložený v databáze zariadenia. Pred exportovaním zadajte ochranné heslo. Súbor je zašifrovaný týmto heslom. Bez hesla nie je možné prečítať jeho obsah. Heslo uchovávajte na bezpečnom mieste. Export obsahuje nasledujúce údaje:",
-      "items": [
-        "záznamy tachografu vrátane údajov GPS",
-        "mapové údaje",
-        "záznamy vodiča vrátane údajov načítaných z kariet vodičov",
-        "záznamy vozidiel"
-      ]
-    },
-    "import": {
-      "title": "Importovať",
-      "text": "Import sa používa hlavne na obnovenie údajov z exportovaného súboru vytvoreného skôr.",
-      "steps": [
-        "Vyberte súbor.",
-        "Zadajte jeho šifrovacie heslo.",
-        "Vyberte spôsob riešenia konfliktov údajov."
-      ],
-      "conflicts": "Ak sa existujúce údaje v čase prekrývajú s importovanými údajmi, vyberte jednu z týchto možností:",
-      "options": [
-        "Ponechať existujúce údaje – existujúce údaje sa zachovajú a pridajú sa iba nekonfliktné importované údaje.",
-        "Importované dáta majú prednosť — v prípade konfliktu sa dáta z importovaného súboru zachovajú."
-      ],
-      "extra": "Po dokončení importu sú údaje dostupné v aplikácii. Import môže tiež načítať export zo staršej verzie aplikácie alebo údaje karty vodiča zo súboru .DDD. Import .DDD používa iný mechanizmus a je popísaný v samostatnom článku."
-    },
-    "cloud": {
+    "s3": {
       "title": "Cloud",
-      "text": "Ak chcete použiť cloud:",
-      "steps": [
-        "Prihláste sa pomocou účtu Google.",
-        "Zapnite synchronizáciu.",
-        "Nastavte heslo na šifrovanie údajov."
-      ],
-      "encryption": "Heslo na šifrovanie je povinné. Synchronizácia bez neho neprebehne. Údaje odoslané na vzdialený server Google sú zašifrované týmto heslom. skutočný obsah údajov je šifrovaný, vrátane:",
-      "data": [
-        "mapy",
-        "pracovný čas",
-        "miest",
-        "záznamy a ďalšie údaje aplikácie"
-      ],
-      "metadata": "Na serveri zostávajú iba technické informácie a metadáta potrebné na synchronizáciu, napríklad:",
-      "metadataItems": [
-        "čas odoslania",
-        "či bol záznam vymazaný",
-        "ID položky v lokálnej databáze",
-        "číslo karty vodiča, potrebné okrem iného na správne priradenie údajov pri importe .DDD"
-      ],
-      "password": "Udržujte šifrovacie heslo v bezpečí. Bez nej nie je možné zašifrované údaje prečítať ani obnoviť."
+      "content": "<ol><li><strong>Prihlásiť sa cez Google</strong>.</li><li>Zapnúť <strong>Synchronizáciu</strong>.</li><li>Nastaviť <strong>šifrovacie heslo</strong> (pokročilé možnosti). Bez hesla synchronizácia nefunguje.</li></ol><p>Všetky údaje sa pred odoslaním šifrujú týmto heslom: záznamy, časy, miesta, mapy aj súbory kariet .ddd (odoslané raz, rozpoznané podľa odtlačku). Na serveri zostanú len technické údaje potrebné na synchronizáciu (napr. čas odoslania, identifikátor záznamu, značka vymazania, číslo karty na priradenie údajov).</p>"
     },
-    "advanced": {
-      "title": "Pokročilé možnosti cloudu",
-      "wifiTitle": "Iba Wi-Fi",
-      "wifi": "Automatickú synchronizáciu je možné spustiť iba vtedy, keď je zariadenie pripojené k sieti Wi-Fi.",
-      "masterTitle": "Hlavné zariadenie",
-      "master": "Len jedno zariadenie by malo byť označené ako Master. V prípade konfliktu majú prioritu údaje hlavného zariadenia. Údaje z iných zariadení sa odstránia iba v rámci konfliktnej časti. Údaje, ktoré sa časovo neprekrývajú, sú všetky zachované.",
-      "warning": "Nejde o klasickú plnú synchronizáciu viacerých súčasne používaných zariadení. Odporúčaný spôsob práce sa nazýva hand-off: použite jedno zariadenie, synchronizujte ho a až potom použite ďalšie zariadenie. Ak sa súčasne synchronizujú dve zariadenia, niektoré údaje nemusia byť v jednom z nich správne. Údaje sa nestratia natrvalo. V tejto situácii možno budete musieť znova načítať údaje zo vzdialeného servera.",
-      "frequencyTitle": "Frekvencia automatickej synchronizácie",
-      "frequency": "Vyberte, ako často sa má automatická synchronizácia spúšťať:",
-      "frequencyItems": [
-        "žiadna – iba manuálna synchronizácia",
-        "každých 10 minút",
-        "každú hodinu",
-        "každých 6 hodín",
-        "každých 12 hodín",
-        "raz denne"
-      ],
-      "next": "Ďalšia synchronizácia vám umožňuje nastaviť, kedy má začať ďalší cyklus."
+    "s4": {
+      "title": "Šifrovacie heslo",
+      "content": "<ul><li>Nové heslo treba zadať dvakrát – heslo sa nedá obnoviť.</li><li>Ak cloud už má údaje šifrované iným heslom, aplikácia to zistí („V cloude je iné heslo“) – treba zadať to heslo. Nové heslo vyžaduje najprv vymazať zálohu z cloudu.</li><li>Bez pripojenia ku cloudu sa heslo nezmení.</li></ul>"
     },
-    "status": {
-      "title": "Stav a manuálna synchronizácia",
-      "text": "V sekcii Cloud nájdete:",
-      "items": [
-        "Stav zálohy — zobrazuje stav zálohy alebo synchronizácie.",
-        "Synchronizovať teraz – okamžite spustí synchronizáciu."
-      ]
+    "s5": {
+      "title": "Pokročilé možnosti",
+      "content": "<ul><li><strong>Iba Wi-Fi</strong>.</li><li><strong>Synchronizovať pri zmenách</strong> – odoslanie hneď po pridaní alebo úprave záznamu.</li><li><strong>Frekvencia synchronizácie</strong> (Premium): žiadna (len ručne), každých 10 minút, každú hodinu, každých 6 h, každých 12 h, raz denne.</li><li><strong>Hlavné zariadenie (Master)</strong> – jeho záznamy majú prednosť; záznamy z iného telefónu, ktoré sa prekrývajú s jeho časom, sa odmietnu.</li></ul>"
     },
-    "backup": {
-      "title": "Dôležité: synchronizácia je záloha",
-      "text": "Cloudový mechanizmus je predovšetkým záloha, nie automatická obojsmerná synchronizácia. Automatická synchronizácia odosiela dáta na server.",
-      "manual": "Keď otvoríte obrazovku Zálohovanie a synchronizácia, aplikácia skontroluje, či sú na serveri k dispozícii novšie údaje. Ak nájde novšie údaje, zobrazí sa tlačidlo Obnoviť. Sťahovanie nie je automatické. Chýbajúce údaje, synchronizované z iného zariadenia, sa stiahnu až po výslovnom stlačení tlačidla Obnoviť."
+    "s6": {
+      "title": "Cloud je záloha, nie práca na dvoch telefónoch naraz",
+      "content": "<p>Automatická synchronizácia údaje odosiela. Novšie údaje z cloudu sa sťahujú ručne: po otvorení obrazovky sa objaví <strong>Stiahnuť údaje</strong> (obnova údajov – Premium). Dva telefóny – striedavo: jeden, synchronizácia, potom druhý.</p>"
     },
-    "delete": {
-      "title": "Odstráňte vzdialenú zálohu",
-      "text": "Funkcia Odstrániť vzdialenú zálohu vám umožňuje úplne odstrániť všetky synchronizované údaje zo vzdialeného servera.",
-      "items": [
-        "Túto operáciu môžete vykonať maximálne raz za 24 hodín.",
-        "Odstránenie môže chvíľu trvať; počkajte, kým to neskončí."
-      ],
-      "important": "Odstránením vzdialenej zálohy sa z vášho zariadenia nič neodstráni. Lokálne údaje zostávajú nezmenené."
+    "s7": {
+      "title": "Vymazanie zálohy z cloudu",
+      "content": "<p><strong>Vymazať vzdialenú zálohu</strong> vymaže všetky údaje v cloude a <strong>vypne synchronizáciu</strong>. Údaje v telefóne zostanú; opätovné zapnutie synchronizácie ich odošle znova. Ďalšie vymazanie je možné po čase uvedenom v aplikácii.</p>"
     },
-    "journal": {
-      "title": "Ikona synchronizácie v denníku",
-      "text": "Po povolení synchronizácie sa v denníku zobrazí ikona cloudu a zobrazuje stav synchronizácie jednotlivých záznamov. Pred synchronizáciou sú záznamy označené na vymazanie zobrazené sivou farbou. Po dokončení synchronizácie zmiznú z denníka."
+    "s8": {
+      "title": "Úložisko a dáta",
+      "content": "<p>Menu ⋮ → Úložisko a dáta: veľkosť databázy, počet záznamov a koľko čaká na odoslanie. Z telefónu sa dajú vymazať údaje už synchronizované (zostanú v cloude), neodoslané údaje alebo všetko – súbory kariet v archíve zostanú. Pred vymazaním je vhodné uložiť zálohu.</p>"
+    },
+    "s9": {
+      "title": "Ikona cloudu v Denníku",
+      "content": "<p>Pri zapnutej synchronizácii majú záznamy v Denníku ikonu stavu odoslania. Vymazané záznamy sú do synchronizácie sivé, potom zmiznú.</p>"
     }
   },
-  "related": {
-    "title": "Súvisiace informácie",
-    "text": "Import súboru .DDD je uvedený v samostatnom článku."
-  },
   "navigation": {
-    "back": "<- Back to Guide"
+    "back": "← Späť na Sprievodca"
   },
   "footer": "© TachoMobile 2"
 }

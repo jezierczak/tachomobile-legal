@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Modul tahograf – lucrul zilnic - TachoMobile 2",
+    "heading": "Modul tahograf – lucrul zilnic",
+    "intro": "După asociere, aplicația se conectează singură la tahograf și salvează activitățile pe care tahograful le înregistrează pe card."
+  },
+  "sections": {
+    "s1": {
+      "title": "Conexiunea",
+      "content": "<p>La pornirea contactului, aplicația se conectează la tahograf în fundal – nu trebuie deschisă. Starea conexiunii este afișată de bara tahografului pe ecranul principal (Conectat / Conectare… / Deconectat) și de o notificare cu activitatea curentă.</p><p>După scoaterea cardului, conexiunea revine abia la introducerea cardului.</p>"
+    },
+    "s2": {
+      "title": "Bara tahografului",
+      "content": "<p>Bara de pe ecranul principal afișează: alimentarea, starea conexiunii cu numărul de înmatriculare, cardul din slot, activitatea curentă și viteza de la tahograf. Butonul din bară duce la înregistrări în funcție de situație:</p><ul><li>card în tahograf, conectat – începutul / sfârșitul lucrului și alte înregistrări,</li><li>card scos – <strong>ASISTENT ÎNREGISTRĂRI</strong> (înregistrări în așteptare ⧗),</li><li>fără conexiune – <strong>CONFIRMĂ ACȚIUNEA</strong> (înregistrarea a ceea ce s-a făcut pe tahograf).</li></ul><p>Atingerea activității curente deschide aceleași înregistrări.</p>"
+    },
+    "s3": {
+      "title": "Începerea lucrului",
+      "content": "<p>Când conducătorul este în afara serviciului și se stabilește conexiunea cu tahograful, aplicația întreabă: <strong>„Conectat la tahograf – începeți lucrul?”</strong>. Începutul lucrului se salvează cu țara; țara este sugerată de locația telefonului.</p><p>Dacă cardul fusese scos, la introducerea cardului se deschide asistentul înregistrărilor manuale pentru timpul fără card – vezi <a href=\"../tachograph-pending-entries/\">Înregistrări în așteptare ⧗</a>.</p>"
+    },
+    "s4": {
+      "title": "Activitățile",
+      "content": "<p>Condusul, lucrul, disponibilitatea și odihna vin de la tahograf. O schimbare de activitate pe tahograf (butonul tahografului sau o înregistrare de la distanță) se vede imediat în aplicație. Înregistrările tahografului sunt blocate la editare – la fel ca datele cardului.</p>"
+    },
+    "s5": {
+      "title": "Pierderea conexiunii și oprirea contactului",
+      "content": "<ul><li><strong>La staționare:</strong> la câteva secunde după pierderea conexiunii, aplicația întreabă <strong>„Deconectat de la tahograf”</strong> – odihnă, lucru, sfârșitul lucrului sau sfârșitul lucrului și scoaterea cardului.</li><li><strong>Setarea „Odihnă după oprirea contactului”</strong> (Tahograf → Setări): când conexiunea dispare la staționare odată cu încărcătorul, odihna se salvează singură. Notificarea permite schimbarea ei în lucru sau sfârșitul lucrului.</li><li><strong>În timpul condusului:</strong> bara anunță că înregistrarea va fi completată. Timpul fără conexiune este marcat ca incert (?) până când tahograful își oferă datele.</li></ul>"
+    },
+    "s6": {
+      "title": "Harta traseului (GPS)",
+      "content": "<p>Opțiunea <strong>Harta traseului</strong> desenează traseul cu GPS-ul telefonului, dar doar cât timp tahograful înregistrează condus. În afara condusului, GPS-ul este oprit. Opțiunea crește consumul de baterie și de date; oprită – GPS-ul nu funcționează deloc.</p>"
+    },
+    "s7": {
+      "title": "Sfat",
+      "content": "<p>Un telefon conectat la încărcătorul din cabină îmbunătățește recunoașterea opririi contactului și protejează bateria.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

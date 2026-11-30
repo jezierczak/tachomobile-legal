@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Modalità tachigrafo (Bluetooth) - TachoMobile 2",
+    "heading": "Modalità tachigrafo (Bluetooth)",
+    "intro": "Nella modalità tachigrafo TachoMobile si collega a un tachigrafo intelligente via Bluetooth (ITS). Attività, carta e contachilometri arrivano direttamente dal tachigrafo, senza indovinare la guida con il GPS. Provato sul VDO DTCO 4.1; altri tachigrafi con ITS possono funzionare, ma non sono stati provati."
+  },
+  "sections": {
+    "s1": {
+      "title": "In questa sezione",
+      "content": "<ul><li><a href=\"../tachograph-pairing/\">Abbinamento con il tachigrafo</a> – cosa serve, consensi sul tachigrafo, procedura di abbinamento, quando qualcosa non funziona.</li><li><a href=\"../tachograph-daily/\">Lavoro quotidiano</a> – collegamento con il quadro acceso, barra del tachigrafo, inizio lavoro, perdita del collegamento, mappa del percorso.</li><li><a href=\"../tachograph-entries/\">Registrazioni: remota e conferma</a> – inizio e fine lavoro, paese, traghetto / treno, OUT, carico.</li><li><a href=\"../tachograph-pending-entries/\">Registrazioni in attesa ⧗</a> – tempo senza carta: registrazioni preparate nell'app e inviate o confermate al successivo inserimento della carta.</li><li><a href=\"../tachograph-card-download/\">Scaricamento della carta e contrassegni delle registrazioni</a> – file .ddd tramite il tachigrafo, archivio, importazione, contrassegni ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+    },
+    "s2": {
+      "title": "Modalità tachigrafo e modalità GPS",
+      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Le modalità hanno dati separati:</p><ul><li><strong>Tachigrafo</strong> – attività dal tachigrafo via Bluetooth. Il rilevamento della guida tramite GPS è disattivato.</li><li><strong>GPS</strong> o <strong>GPS + Carta</strong> – la guida è rilevata dal telefono.</li><li><strong>Nessuna registrazione</strong> – solo consultazione dei dati della carta.</li></ul><p>Passare a un'altra modalità durante il lavoro lascia il lavoro aperto nella modalità precedente: si consiglia di terminare il lavoro prima del passaggio.</p>"
+    },
+    "s3": {
+      "title": "Versione gratuita e Premium",
+      "content": "<ul><li><strong>Gratis:</strong> abbinamento, registrazione delle attività dal tachigrafo, conferma delle registrazioni fatte sul tachigrafo, registrazioni in attesa ⧗, scaricamento della carta tramite il tachigrafo nell'archivio (.ddd), prima sincronizzazione delle registrazioni della carta per ogni veicolo.</li><li><strong>Premium:</strong> registrazioni remote – inviate dall'app al tachigrafo – e importazione di ogni scaricamento della carta nell'app.</li></ul>"
+    },
+    "s4": {
+      "title": "Importante",
+      "content": "<p>Il tachigrafo resta l'apparecchio di controllo. L'app mostra e calcola i tempi in base ai suoi dati, ma in caso di differenza prevalgono le registrazioni del tachigrafo e della carta conducente.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

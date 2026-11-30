@@ -3,109 +3,47 @@
     "htmlLang": "tr"
   },
   "page": {
-    "title": "Sürücü kartı verilerini bir .ddd dosyasından içe aktarma - TachoMobile 2",
-    "heading": "Sürücü kartı verilerini bir .ddd dosyasından içe aktarma",
-    "intro": "TachoMobile, .ddd dosyasına kaydedilen dijital sürücü kartından gerçek verileri içe aktarabilir."
+    "title": "Sürücü kartı: okuma ve içe aktarma (.ddd) - TachoMobile 2",
+    "heading": "Sürücü kartı: okuma ve içe aktarma (.ddd)",
+    "intro": "Sürücü kartı verileri uygulamaya .ddd dosyası olarak gelir: USB kart okuyucudan, takograf (Bluetooth) üzerinden veya başka bir programla oluşturulmuş dosyadan."
   },
   "sections": {
-    "limit": {
-      "title": "Kart başka bir cihaz tarafından okundu",
-      "text": "Bu aşamada TachoMobile sürücü kartını doğrudan okumaz. Öncelikle kartı, sürücü kartı okumayı destekleyen başka bir cihaz, okuyucu veya program kullanarak indirin. TachoMobile hazır .ddd dosyasını alır ve içinde saklanan verileri içe aktarır."
+    "s1": {
+      "title": "Üç yol",
+      "content": "<ul><li><strong>Kart okuyucu (USB)</strong> – ⋮ menüsü → Kartı oku (USB). OTG adaptörüyle okuyucu, kart okuyucuda, <strong>Kartı oku</strong>.</li><li><strong>Takograf üzerinden (Bluetooth)</strong> – Takograf → Kart indirme → Okumayı başlat (yaklaşık 4 dk). Bkz. <a href=\"../tachograph-card-download/\">takograf üzerinden kart indirme</a>.</li><li><strong>.ddd dosyası</strong> – ⋮ menüsü → Hesap ve Bulut → Dosyalar → İçe Aktar → <strong>Sürücü kartı dosyası (.ddd)</strong>.</li></ul><p>Ana ekranda aynı yollar kart başlığındaki <strong>Güncel verileri indir</strong> altındadır.</p>"
     },
-    "readers": {
-      "title": "Desteklenen kart okuyucular (USB-C OTG)",
-      "text": "USB-C OTG okuyucu ile kart okuma, hâlâ geliştirilmekte olan deneysel bir özelliktir. Şu anda en iyi test edilenler:",
-      "items": [
-        "Alcor Micro AU9540 (ve AU9540 olarak tanımlanan okuyucular, örn. Zoweetek)",
-        "Rocketek ve aynı çipset ailesinden diğer okuyucular",
-        "mTacho CR318C / CSCR3"
-      ],
-      "warning": "Desteklenen okuyucular bile her telefonda çalışmayabilir — USB OTG uyumluluğu cihaz modeline bağlıdır. Okuyucunuz bu listede yoksa, özellik henüz doğru çalışmayabilir — bu süre zarfında başka bir yöntemle indirilmiş bir .ddd dosyası içe aktarmanızı öneririz."
+    "s2": {
+      "title": "Desteklenen okuyucular (USB-C OTG)",
+      "content": "<p>En iyi test edilenler:</p><ul><li>Alcor Micro AU9540 (ve kendini AU9540 olarak tanıtan okuyucular, örn. Zoweetek),</li><li>Rocketek ve bu ailenin benzer okuyucuları,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>USB OTG uyumluluğu telefona da bağlıdır. Okuma başarısız olursa uygulama bir destek adresi verir – okuyucu modelini belirtmek faydalıdır.</p>"
     },
-    "import": {
-      "title": "Bir .ddd dosyası nasıl içe aktarılır",
-      "text": "Ayrı bir “DDD'yi İçe Aktar” düğmesi yoktur. Normal yerel dosya içe aktarma yolunu kullanın:",
-      "steps": [
-        "Menü → Yedekleme ve senkronizasyon → Yerel (dosya) → İçe aktar",
-        "Dosyayı seçin.",
-        "Seçilen dosya .ddd biçiminde olduğunda, TachoMobile bunu otomatik olarak sürücü kartı verisi olarak tanır ve DDD verisi olarak işler."
-      ],
-      "extra": "İçe aktarma seçtiğiniz dosyadan gerçekleştirilir."
+    "s3": {
+      "title": "Kartta indirme işareti",
+      "content": "<p>Okuyucuyla okumadan sonra uygulama sorar: <strong>Kart indirildi olarak işaretlensin mi?</strong> İşaret, tarihi ve saati resmi indirme kaydı olarak karta yazar (mevzuat gerektirir, geri alınamaz). İşaret olmadan uygulamadaki indirme tarihi değişmez. Bir sonraki indirmenin son tarihi (her 28 günde bir) sürücü sayfasında görünür.</p>"
     },
-    "safety": {
-      "title": "GPS verilerinin üzerine yazılmaz",
-      "text": "Bir .ddd dosyasının içe aktarılması, telefon tarafından kaydedilen GPS verilerinin üzerine yazılmaz veya silinmez. GPS verileri ve sürücü kartı verileri ayrı veri kaynakları olarak depolanır, böylece kart verileri daha önceki GPS verilerini kaybetmeden güvenli bir şekilde içe aktarılabilir."
+    "s4": {
+      "title": "Okuma arşivi ve içe aktarma",
+      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne kaydedilir (kaydedilecek veya dışa aktarılacak .ddd dosyası, ZIP olarak da).</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya gelir.</li><li><strong>Ücretsiz sürüm:</strong> dosya arşivde kalır; kayıtların içe aktarılması Premium gerektirir. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (Yeniden içe aktar). Aynı dosya arşive iki kez girmez.</p>"
     },
-    "identify": {
-      "title": "Otomatik sürücü kartı tanıma",
-      "text": "Her .ddd dosyası, kart numarası ve sürücünün adı ve soyadı dahil, sürücü kartını tanımlayan bilgileri içerir.",
-      "items": [
-        "Kart daha önce içe aktarılmamışsa TachoMobile, Sürücü kartlarında yeni bir giriş oluşturur.",
-        "Kart numarası ve sürücünün adı kaydedilir.",
-        "Dosya verileri bu karta atanır."
-      ],
-      "extra": "Bir sürücü kartında ilgili verileri ve teknik olayları da görüntüleyebilirsiniz."
+    "s5": {
+      "title": "Sürücüler",
+      "content": "<p>Kart okuma sürücüyü kendiliğinden ekler (kart numarası, ad). ⋮ menüsü → <strong>Sürücüler</strong> listeyi gösterir, dokunmak ise sürücü sayfasını:</p><ul><li>kart (geçerlilik, numara), son tarihler (her 28 günde bir kart indirme),</li><li>uygulamadaki veriler kaynağa göre (kart, takograf, GPS, manuel) – <strong>Göz at</strong>, <strong>Analiz</strong>,</li><li>bu kartın .ddd okumaları, kartta kayıtlı olaylar ve denetimler,</li><li>„GPS sürücüsü olarak ayarla“ – GPS kayıtları bu sürücüye aittir.</li></ul>"
     },
-    "many": {
-      "title": "Birden fazla sürücü kartından gelen veriler",
-      "text": "Bir TachoMobile kurulumu birçok sürücü kartındaki verileri depolayabilir.",
-      "items": [
-        "Başka bir kartın içe aktarılması GPS verilerinin üzerine yazılmaz.",
-        "Daha önceki bir karttaki verilerin üzerine yazmaz.",
-        "TachoMobile, eşleşen sürücü kartı için ayrı bir veri seti oluşturur veya günceller."
-      ]
+    "s6": {
+      "title": "Sonraki okumalar",
+      "content": "<p>Aynı kartın sonraki okuması verileri tamamlar ve genişletir – daha yeni veya daha eski bir dönemle. Yeni okumanın kapsadığı sürede artık içermediği kart kayıtları silinir, böylece uygulama kartın şu anda içerdiğini gösterir. Her 28 günde bir yapılan okumalar kesintisiz bir geçmiş oluşturur.</p>"
     },
-    "repeat": {
-      "title": "Aynı kartı tekrar içe aktarma",
-      "text": "Aynı kart için başka bir .ddd dosyasını içe aktardığınızda, TachoMobile mevcut verileri günceller ve genişletir. Tarih, daha yeni veya daha eski bir dönemle genişletilebilir. Verileri 28 günde bir indirebilir ve art arda dosyaları içe aktarabilirsiniz; tarih yavaş yavaş sürekli bir kart zaman çizelgesine dönüşür. Her seferinde geçmişin tamamını içe aktarmanıza gerek yoktur."
+    "s7": {
+      "title": "Kart verilerini görüntüleme",
+      "content": "<p>Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar („Görüntüleme: …“); kayıt arka planda sürer. <strong>Canlıya dön</strong> mevcut kayda geri döner. <strong>GPS + Kart</strong> modu kartı GPS ile birleştirir: kart verisi olan yerde kart, kalan sürede GPS sayılır. Kart verileri GPS verilerinin üzerine yazmaz – bunlar ayrı kaynaklardır.</p>"
     },
-    "source": {
-      "title": "Veri kaynağını seçme",
-      "intro": "Kart verileri içe aktarıldıktan sonra, hem GPS hem de kart verileri mevcut olduğunda ana başlık çubuğunun altında ek bir kaynak menüsü görünür. Tam olarak üç seçeneğe sahiptir: “Yalnızca GPS”, “GPS + kart” ve “Yalnızca kart”."
+    "s8": {
+      "title": "Analiz",
+      "content": "<p>Kart verilerini GPS ve takografla aynı motor hesaplar: sürüş, çalışma, molalar, dinlenmeler, haftalar ve ihlaller. Kartta bilinmeyen „?“ süreler olabilir – uygulama bunları ? ile dinlenme olarak gösterir; bir ayar sayılıp sayılmayacağına karar verir.</p>"
     },
-    "gps": {
-      "title": "Yalnızca GPS",
-      "text": "TachoMobile tarafından telefonun GPS'i kullanılarak kaydedilen verileri gösterir. Sürücü kartı verileri uygulamada kayıtlı kalır ancak bu görünümde kullanılmaz."
-    },
-    "combined": {
-      "title": "GPS + kart",
-      "text": "Bu birleştirilmiş görünümdür. Belirli bir süre boyunca gerçek kart verileri mevcut olduğunda uygulama, kart verilerini kullanır. Mevcut olmadığında uygulama, telefon tarafından kaydedilen GPS verilerini kullanabilir.",
-      "items": [
-        "gerçek takograf/sürücü kartı verileri",
-        "telefonun GPS'inden yaklaşık veriler"
-      ],
-      "note": "GPS verileri kart verilerine dönüştürülmez. Uygulama, uygunluk durumuna göre uygun kaynağı kullanır."
-    },
-    "card": {
-      "title": "Yalnızca kart",
-      "text": "Yalnızca sürücü kartından kaynaklanan verileri gösterir.",
-      "multiple": "Uygulamada birden fazla kart kayıtlıysa verilerini görüntülemek istediğiniz kartı seçin.",
-      "warning": "“Yalnızca kart”ın seçilmesi GPS verilerini silmez. Yalnızca görüntüleme ve analiz için kullanılan veri kaynağını değiştirir."
-    },
-    "analysis": {
-      "title": "DDD verilerinin analizi",
-      "text": "TachoMobile, içe aktarılan kart verilerini, GPS verileriyle aynı çalışma süresi ve dinlenme süresi analiz mekanizmasını kullanarak analiz eder. Diğer şeylerin yanı sıra, uygulanan kurallara göre gerekli aktivite, çalışma, sürüş, mola ve dinlenme sürelerini analiz eder. DDD verileri, sürücü kartından alınan gerçek verilerdir, analiz için daha kötü bir alternatif değildir."
-    },
-    "delete": {
-      "title": "Sürücü verilerini kaldırma",
-      "steps": "Kullanın: Sürücü kartları → bir kart seçin → Sürücü girişlerini silin.",
-      "text": "Bu işlem yalnızca seçilen sürücü kartıyla ilişkili verileri kaldırır.",
-      "items": [
-        "Telefonun GPS verilerini kaldırmaz.",
-        "Diğer sürücü kartlarındaki verileri kaldırmaz."
-      ],
-      "final": "Verileri kaldırdıktan sonra sürücü kartı girişini de kaldırabilirsiniz. TachoMobile'daki verilerin kaldırılması yalnızca uygulamada depolanan verileri etkiler; fiziksel sürücü kartındaki verileri kaldırmaz."
+    "s9": {
+      "title": "Sürücü verilerini silme",
+      "content": "<p>Sürücüler → sürücü sayfası → <strong>Kartın kayıtlarını sil</strong>. Sürücü ve kaydedilmiş .ddd okumaları kalır, kart yeniden içe aktarılabilir. Bir sürücüyü silerken .ddd okumaları da silinebilir – bunlar mevzuatın saklanmasını gerektirdiği belgelerdir, bu yüzden önce dışa aktarmak faydalıdır. Uygulamadaki verileri silmek kartta hiçbir şeyi değiştirmez.</p>"
     }
-  },
-  "related": {
-    "title": "İlgili bilgiler",
-    "text": "Çevredeki iş akışı için bu mevcut Kılavuz modüllerini kullanın:",
-    "backup": "Yedekleme ve senkronizasyon",
-    "backupUrl": "../backup-and-sync/",
-    "history": "Etkinlik geçmişi ve günlüğü",
-    "historyUrl": "../log-screen/",
-    "main": "Ana ekran",
-    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Rehber'e geri dön"

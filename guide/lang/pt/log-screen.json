@@ -1,1 +1,44 @@
-{"meta":{"htmlLang":"pt"},"page":{"title":"Tela de registro - TachoMobile 2","heading":"Tela de registro","intro":"A tela de registro exibe suas entradas de atividades e fornece ferramentas para visualizar e gerenciar o histórico de atividades."},"sections":{"entries":{"title":"Entradas de atividades","content":"\u003cp\u003eAs entradas de atividades são exibidas em ordem cronológica inversa, portanto a entrada mais recente é mostrada na parte superior. Por padrão, você pode navegar pelas entradas atuais. Volte no tempo e selecione um dia específico para navegar pelas entradas desse ponto para trás.\u003c/p\u003e\u003cp\u003eCada entrada mostra a descrição da atividade, horário de início, duração e quaisquer selos relevantes.\u003c/p\u003e"},"badges":{"title":"Emblemas","content":"\u003cp\u003eOs selos fornecem informações adicionais sobre uma atividade ou seu status. Alguns selos podem mostrar que uma atividade contribui para um período de descanso obrigatório, como um descanso semanal de 45 horas.\u003c/p\u003e\u003cp\u003eSelos especiais indicam como uma entrada foi registrada:\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eM\u003c/strong\u003e — atividade inserida manualmente.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eA\u003c/strong\u003e — atividade registrada automaticamente.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eMA\u003c/strong\u003e — atividade registrada automaticamente que foi posteriormente corrigida manualmente.\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eCard\u003c/strong\u003e — atividade originada de dados de cartão de motorista importados.\u003c/li\u003e\u003c/ul\u003e"},"synchronization":{"title":"Status de sincronização","content":"\u003cp\u003eQuando a sincronização está ativada, um ícone de nuvem é mostrado para as entradas. Indica o status de sincronização da entrada.\u003c/p\u003e"},"viewing":{"title":"Visualizando uma entrada","content":"\u003cp\u003eToque em qualquer entrada para abrir seus detalhes. A visualização de detalhes mostra mais informações sobre a atividade selecionada.\u003c/p\u003e\u003cp\u003eCada entrada também possui um menu contextual de três pontos. As ações disponíveis dependem do tipo e da posição da entrada selecionada.\u003c/p\u003e"},"actions":{"title":"Ações contextuais","addSingle":{"title":"Adicione uma única entrada","text":"Uma única atividade pode ser inserida entre a entrada selecionada e a entrada seguinte. A duração da entrada atual é reduzida em conformidade."},"edit":{"title":"Editar","text":"Uma atividade existente pode ser editada. As regras de edição detalhadas são descritas separadamente."},"delete":{"title":"Excluir","text":"Uma atividade pode ser excluída."},"multiple":{"title":"Seleção múltipla para exclusão","text":"Mantenha uma entrada pressionada para entrar no modo de seleção e selecionar várias entradas. Isso permite que várias entradas sejam excluídas de uma só vez."}},"workAndShift":{"title":"Opções adicionais em torno de entradas de trabalho e turnos","newShift":{"title":"Novo turno","text":"Novo turno é uma maneira rápida de adicionar um turno concluído após o trabalho. Em vez de reconstruir manualmente cada atividade individual, forneça as durações das atividades individuais. O sistema então gera um turno compatível automaticamente. Isto é útil quando a sequência exata das atividades não precisa ser reconstruída e a informação importante é a duração total das atividades, por exemplo, para cálculos semanais."},"sequential":{"title":"Entrada sequencial","text":"A entrada sequencial de atividades segue uma sequência contínua: \u003cstrong\u003eatividade → próxima atividade → próxima atividade\u003c/strong\u003e. A hora de início de cada nova atividade é automaticamente definida para a hora de término da atividade anterior. Isso permite criar uma sequência contínua sem inserir manualmente cada horário de início."}},"global":{"title":"Opções de adição global","content":"\u003cp\u003eAs atividades também podem ser adicionadas globalmente na tela de registro, em vez de no menu contextual de uma entrada específica. Você pode adicionar uma única atividade, um intervalo de atividades ou entradas sequenciais manuais.\u003c/p\u003e\u003cp\u003eQuando você usa uma opção de adição global, o aplicativo pergunta se a nova atividade deve ser adicionada no início ou no final do histórico de atividades existente. Procedimentos detalhados, limites de tempo e restrições para cada método de adição são descritos separadamente.\u003c/p\u003e"}},"navigation":{"back":"← Voltar ao guia"},"footer":"© TachoMobile 2"}
+{
+  "meta": {
+    "htmlLang": "pt"
+  },
+  "page": {
+    "title": "Registo - TachoMobile 2",
+    "heading": "Registo",
+    "intro": "O Registo contém todos os registos por ordem cronológica – o mais recente no topo. O ícone do calendário leva ao dia escolhido."
+  },
+  "sections": {
+    "s1": {
+      "title": "Linha de um registo",
+      "content": "<p>Cada linha mostra a data, a hora de início, a duração, a atividade ou o evento, um ícone de infração (quando aplicável) e marcas.</p>"
+    },
+    "s2": {
+      "title": "Fonte do registo",
+      "content": "<ul><li><strong>M</strong> – registo manual.</li><li><strong>A</strong> – guardado automaticamente (deteção GPS).</li><li><strong>MA</strong> – automático, corrigido à mão.</li><li>Os registos do cartão de condutor e do tacógrafo têm a sua própria marca de fonte e estão protegidos contra edição: «Este evento provém de um cartão de condutor» / «Registo do tacógrafo».</li></ul>"
+    },
+    "s3": {
+      "title": "Outras marcas",
+      "content": "<ul><li><strong>S / D / P</strong> – o registo pertence a um repouso semanal, a um repouso diário ou a uma pausa.</li><li><strong>EQ</strong> – condução em equipa; <strong>INT</strong> – transporte internacional.</li><li><strong>Condução OUT</strong> – condução fora do âmbito, contada como outro trabalho.</li><li>Marcas de estado dos registos do condutor: ⧗ pendente, ↑ enviado, ✎ copiado, ≈ estimado, ? incerto, ! rejeitado – descritas em <a href=\"../tachograph-card-download/\">Marcas dos registos</a>.</li></ul>"
+    },
+    "s4": {
+      "title": "Detalhes e menu do registo",
+      "content": "<p>Tocar numa linha abre os detalhes (atividade, tempo, local, veículo, todas as marcas com explicação). O menu ⋮ da linha: <strong>Adicionar</strong>, <strong>Editar</strong>, <strong>Eliminar</strong> – conforme o tipo de registo. Manter premida uma linha ativa a seleção de vários registos para eliminar.</p>"
+    },
+    "s5": {
+      "title": "Adicionar: o botão +",
+      "content": "<ul><li><strong>Entrada individual</strong> – uma atividade ou um evento.</li><li><strong>Assistente de sequência</strong> – uma sequência: atividade → atividade seguinte…</li><li><strong>Novo turno (Intervalo)</strong> – um turno inteiro a partir das durações das atividades.</li></ul><p>Detalhes: <a href=\"../journal-adding-entries/\">Adicionar registos</a>, <a href=\"../journal-editing-removing-entries/\">Editar e eliminar</a>.</p>"
+    },
+    "s6": {
+      "title": "Modo tacógrafo",
+      "content": "<p>No modo tacógrafo, <strong>+</strong> abre a mesma janela de registos que o ecrã principal (registo remoto, confirmação ou registos pendentes ⧗). <strong>Inserir registo</strong> após um registo próprio do condutor adiciona um registo em falta. Os registos do tacógrafo e do cartão não podem ser editados nem eliminados. Ver <a href=\"../tachograph-entries/\">Modo tacógrafo – registos</a>.</p>"
+    },
+    "s7": {
+      "title": "Avisos de continuidade",
+      "content": "<p>O Registo avisa de um turno por fechar (iniciado sem fim, cartão inserido sem retirada, etc.); <strong>CORRIGIR</strong> adiciona o registo em falta.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Voltar ao Guia"
+  },
+  "footer": "© TachoMobile 2"
+}

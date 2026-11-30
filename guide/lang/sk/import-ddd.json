@@ -3,109 +3,47 @@
     "htmlLang": "sk"
   },
   "page": {
-    "title": "Import údajov z karty vodiča zo súboru .ddd - TachoMobile 2",
-    "heading": "Import údajov z karty vodiča zo súboru .ddd",
-    "intro": "TachoMobile dokáže importovať skutočné údaje z digitálnej karty vodiča uloženej v súbore .ddd."
+    "title": "Karta vodiča: načítanie a import (.ddd) - TachoMobile 2",
+    "heading": "Karta vodiča: načítanie a import (.ddd)",
+    "intro": "Údaje karty vodiča sa do aplikácie dostanú ako súbor .ddd: z čítačky kariet USB, cez tachograf (Bluetooth) alebo zo súboru vytvoreného iným programom."
   },
   "sections": {
-    "limit": {
-      "title": "Kartu číta iné zariadenie",
-      "text": "V tejto fáze TachoMobile nečíta kartu vodiča priamo. Najprv si stiahnite kartu pomocou iného zariadenia, čítačky alebo programu, ktorý podporuje čítanie z karty vodiča. TachoMobile prijme pripravený súbor .ddd a importuje údaje v ňom uložené."
+    "s1": {
+      "title": "Tri cesty",
+      "content": "<ul><li><strong>Čítačka kariet (USB)</strong> – menu ⋮ → Načítať kartu (USB). Čítačka cez adaptér OTG, karta v čítačke, <strong>Načítať kartu</strong>.</li><li><strong>Cez tachograf (Bluetooth)</strong> – Tachograf → Stiahnutie karty → Spustiť čítanie (asi 4 min). Pozri <a href=\"../tachograph-card-download/\">stiahnutie karty cez tachograf</a>.</li><li><strong>Súbor .ddd</strong> – menu ⋮ → Účet a cloud → Súbory → Importovať → <strong>Súbor karty vodiča (.ddd)</strong>.</li></ul><p>Na hlavnej obrazovke sú rovnaké cesty pod <strong>Stiahnuť aktuálne údaje</strong> v hlavičke karty.</p>"
     },
-    "readers": {
-      "title": "Podporované čítačky kariet (USB-C OTG)",
-      "text": "Čítanie karty pomocou čítačky USB-C OTG je experimentálna funkcia, ktorá sa stále vyvíja. Najlepšie otestované sú v súčasnosti:",
-      "items": [
-        "Alcor Micro AU9540 (a čítačky, ktoré sa hlásia ako AU9540, napr. Zoweetek)",
-        "Rocketek a ďalšie čítačky rovnakej rodiny čipsetov",
-        "mTacho CR318C / CSCR3"
-      ],
-      "warning": "Aj podporované čítačky nemusia fungovať na každom telefóne — kompatibilita USB OTG závisí od konkrétneho modelu zariadenia. Ak vaša čítačka nie je na tomto zozname, funkcia ešte nemusí fungovať správne — medzitým odporúčame import súboru .ddd stiahnutého iným spôsobom."
+    "s2": {
+      "title": "Podporované čítačky (USB-C OTG)",
+      "content": "<p>Najlepšie overené:</p><ul><li>Alcor Micro AU9540 (a čítačky, ktoré sa hlásia ako AU9540, napr. Zoweetek),</li><li>Rocketek a podobné čítačky tejto rodiny,</li><li>mTacho CR318C / CSCR3,</li><li>ACS ACR39U.</li></ul><p>Kompatibilita USB OTG závisí aj od telefónu. Keď načítanie zlyhá, aplikácia uvedie adresu podpory – je dobré uviesť model čítačky.</p>"
     },
-    "import": {
-      "title": "Ako importovať súbor .ddd",
-      "text": "Neexistuje žiadne samostatné tlačidlo „Importovať DDD“. Použite normálnu cestu importu lokálneho súboru:",
-      "steps": [
-        "Menu → Zálohovanie a synchronizácia → Lokálne (súbor) → Importovať",
-        "Vyberte súbor.",
-        "Keď má vybraný súbor formát .ddd, TachoMobile ho automaticky rozpozná ako údaje na karte vodiča a spracuje ho ako údaje DDD."
-      ],
-      "extra": "Import sa vykoná zo súboru, ktorý si vyberiete."
+    "s3": {
+      "title": "Označenie stiahnutia na karte",
+      "content": "<p>Po načítaní čítačkou sa aplikácia spýta: <strong>Označiť kartu ako stiahnutú?</strong> Označenie zapíše na kartu dátum a čas ako oficiálny záznam stiahnutia (vyžadované predpismi, nedá sa vrátiť). Bez označenia sa dátum stiahnutia v aplikácii nezmení. Termín ďalšieho stiahnutia (každých 28 dní) je vidieť na karte vodiča.</p>"
     },
-    "safety": {
-      "title": "Údaje GPS sa neprepíšu",
-      "text": "Import súboru .ddd neprepíše ani neodstráni údaje GPS zaznamenané telefónom. Údaje GPS a údaje z karty vodiča sú uložené ako samostatné zdroje údajov, takže údaje z karty možno bezpečne importovať bez straty predchádzajúcich údajov GPS."
+    "s4": {
+      "title": "Archív čítaní a import",
+      "content": "<p>Každé načítanie sa uloží do <strong>Archívu čítaní kariet</strong> (súbor .ddd na uloženie alebo export, aj ako ZIP).</p><ul><li><strong>Premium:</strong> záznamy z načítania sa hneď dostanú do aplikácie.</li><li><strong>Bezplatná verzia:</strong> súbor zostane v archíve; import záznamov vyžaduje Premium. Výnimka: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Súbor z archívu sa dá importovať znova (Importovať znova). Rovnaký súbor sa do archívu nedostane dvakrát.</p>"
     },
-    "identify": {
-      "title": "Automatické rozpoznávanie karty vodiča",
-      "text": "Každý súbor .ddd obsahuje informácie identifikujúce kartu vodiča vrátane čísla karty a mena a priezviska vodiča.",
-      "items": [
-        "Ak karta ešte nebola importovaná, TachoMobile vytvorí nový záznam v Kartách vodičov.",
-        "Číslo karty a meno vodiča sa uložia.",
-        "K tejto karte sú priradené údaje súboru."
-      ],
-      "extra": "Na karte vodiča si môžete prezerať aj súvisiace údaje a technické udalosti."
+    "s5": {
+      "title": "Vodiči",
+      "content": "<p>Načítanie karty pridá vodiča samo (číslo karty, meno). Menu ⋮ → <strong>Vodiči</strong> ukáže zoznam a ťuknutie – kartu vodiča:</p><ul><li>karta (platnosť, číslo), termíny (stiahnutie karty každých 28 dní),</li><li>údaje v aplikácii podľa zdroja (karta, tachograf, GPS, ručné) – <strong>Prehliadať</strong>, <strong>Analýza</strong>,</li><li>čítania .ddd tejto karty, udalosti a kontroly uložené na karte,</li><li>„Nastaviť ako vodiča GPS“ – záznamy z GPS patria tomuto vodičovi.</li></ul>"
     },
-    "many": {
-      "title": "Údaje z viacerých kariet vodičov",
-      "text": "Jedna inštalácia TachoMobile môže ukladať dáta z mnohých kariet vodičov.",
-      "items": [
-        "Importom inej karty sa neprepíšu údaje GPS.",
-        "Neprepíše údaje zo staršej karty.",
-        "TachoMobile vytvorí alebo aktualizuje samostatný súbor údajov pre zodpovedajúcu kartu vodiča."
-      ]
+    "s6": {
+      "title": "Ďalšie načítania",
+      "content": "<p>Ďalšie načítanie tej istej karty doplní a rozšíri údaje – o novšie alebo staršie obdobie. Záznamy karty, ktoré nové načítanie v období, ktoré pokrýva, už neobsahuje, sa vymažú, takže aplikácia ukazuje to, čo karta obsahuje teraz. Načítania každých 28 dní tvoria súvislú históriu.</p>"
     },
-    "repeat": {
-      "title": "Opätovný import tej istej karty",
-      "text": "Keď importujete ďalší súbor .ddd pre rovnakú kartu, TachoMobile aktualizuje a rozšíri existujúce údaje. História môže byť rozšírená buď o novšie alebo staršie obdobie. Údaje si môžete stiahnuť každých 28 dní a importovať po sebe nasledujúce súbory; z histórie sa postupne stáva súvislá časová os karty. Nemusíte zakaždým importovať celú históriu."
+    "s7": {
+      "title": "Prehliadanie údajov karty",
+      "content": "<p>Na hlavnej obrazovke tlačidlo <strong>Karta</strong> otvorí údaje zvolenej karty („Prehliadanie: …“); záznam beží ďalej na pozadí. <strong>Späť na živo</strong> vráti k aktuálnemu záznamu. Režim <strong>GPS + Karta</strong> spája kartu s GPS: kde sú údaje karty, platí karta, vo zvyšnom čase GPS. Údaje karty neprepisujú údaje GPS – sú to oddelené zdroje.</p>"
     },
-    "source": {
-      "title": "Výber zdroja údajov",
-      "intro": "Po importovaní údajov o karte sa pod hlavným záhlavím zobrazí ďalšia zdrojová ponuka, keď sú dostupné údaje GPS aj karty. Má presne tri možnosti: „Iba GPS“, „GPS + karta“ a „Iba karta“."
+    "s8": {
+      "title": "Analýza",
+      "content": "<p>Údaje karty počíta rovnaký engine ako GPS a tachograf: jazda, práca, prestávky, odpočinky, týždne a porušenia. Na karte môžu byť neznáme obdobia „?“ – aplikácia ich ukazuje ako odpočinok s ?; nastavenie rozhoduje, či sa počíta.</p>"
     },
-    "gps": {
-      "title": "Iba GPS",
-      "text": "Zobrazuje údaje zaznamenané TachoMobile pomocou GPS telefónu. Údaje z karty vodiča zostávajú uložené v aplikácii, ale v tomto zobrazení sa nepoužívajú."
-    },
-    "combined": {
-      "title": "GPS + karta",
-      "text": "Toto je kombinovaný pohľad. Keď sú počas určitého obdobia k dispozícii skutočné údaje o karte, aplikácia použije údaje o karte. Ak nie je k dispozícii, aplikácia môže použiť údaje GPS zaznamenané telefónom.",
-      "items": [
-        "skutočné údaje z tachografu/karty vodiča",
-        "približné údaje z GPS telefónu"
-      ],
-      "note": "Údaje GPS sa nekonvertujú na údaje karty. Aplikácia jednoducho používa príslušný zdroj podľa dostupnosti."
-    },
-    "card": {
-      "title": "Iba karta",
-      "text": "Zobrazuje iba údaje pochádzajúce z karty vodiča.",
-      "multiple": "Ak je v aplikácii uložených viac kariet, vyberte kartu, ktorej údaje chcete zobraziť.",
-      "warning": "Výberom možnosti „Len karta“ sa údaje GPS neodstránia. Zmení iba zdroj údajov používaný na zobrazenie a analýzu."
-    },
-    "analysis": {
-      "title": "Analýza údajov DDD",
-      "text": "TachoMobile analyzuje importované údaje z kariet pomocou rovnakého mechanizmu analýzy pracovného času a času odpočinku ako údaje GPS. Okrem iného analyzuje požadované doby aktivity, práce, jazdy, prestávok a odpočinku podľa zavedených pravidiel. Údaje DDD sú skutočné údaje z karty vodiča, nie podradná alternatíva analýzy."
-    },
-    "delete": {
-      "title": "Odstránenie údajov vodiča",
-      "steps": "Použitie: Karty vodiča → vyberte kartu → Vymazať záznamy vodiča.",
-      "text": "Táto operácia odstráni iba údaje spojené s vybratou kartou vodiča.",
-      "items": [
-        "Neodstráni údaje GPS telefónu.",
-        "Neodstráni údaje z iných kariet vodičov."
-      ],
-      "final": "Po odstránení údajov môžete odstrániť aj samotný záznam na karte vodiča. Odstránenie údajov v TachoMobile ovplyvní iba údaje uložené v aplikácii; neodstráni údaje z fyzickej karty vodiča."
+    "s9": {
+      "title": "Mazanie údajov vodiča",
+      "content": "<p>Vodiči → karta vodiča → <strong>Vymazať záznamy karty</strong>. Vodič a uložené čítania .ddd zostanú, kartu sa dá importovať znova. Pri mazaní vodiča sa dajú vymazať aj čítania .ddd – sú to dokumenty, ktoré predpisy ukladajú uchovávať, preto je vhodné ich najprv exportovať. Vymazanie údajov v aplikácii nič na karte nemení.</p>"
     }
-  },
-  "related": {
-    "title": "Súvisiace informácie",
-    "text": "Použite tieto existujúce moduly Guide pre okolitý pracovný postup:",
-    "backup": "Zálohovanie a synchronizácia",
-    "backupUrl": "../backup-and-sync/",
-    "history": "História činnosti a denník",
-    "historyUrl": "../log-screen/",
-    "main": "Hlavná obrazovka",
-    "mainUrl": "../main-screen/"
   },
   "navigation": {
     "back": "← Späť na Sprievodca"

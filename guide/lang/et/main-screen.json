@@ -3,82 +3,62 @@
     "htmlLang": "et"
   },
   "page": {
-    "title": "TachoMobile 2 põhiekraan",
-    "heading": "TachoMobile 2 põhiekraan",
-    "intro": "Juhend rakenduse põhiekraanil saadaoleva teabe, kaartide, loendurite ja toimingute kohta."
+    "title": "Avakuva - TachoMobile 2",
+    "heading": "Avakuva",
+    "intro": "Avakuva näitab, mida salvestatakse, praegust tegevust ja olulisemaid piiranguid. Välimus sõltub režiimist: sõidumeerik või GPS."
   },
   "sections": {
-    "header": {
-      "title": "Rakenduse päis",
-      "content": "<p>Päis sisaldab TachoMobile'i logo, rakenduse versiooni, Standard- või Premium-olekut ning juurdepääsu programmi valikutele. See on püsiv juurdepääsupunkt rakenduse põhiteabele ja seadetele.</p>"
+    "s1": {
+      "title": "Päis",
+      "content": "<p>Logo, rakenduse nimi ja konto tüüp (BASIC / PREMIUM). Menüü ⋮ viib: Seaded, Rakenduse olek, Varundamine ja sünroonimine, Mälu ja andmed, Loe kaarti (USB), Sõidumeerik (Bluetooth), Sõidukid, Juhid, Rakendusest.</p>"
     },
-    "dataSource": {
-      "title": "Andmeallikas",
-      "content": "<p>See element ilmub pärast juhikaardi andmete allalaadimist. Tuvastamise oleku kohal saad valida:</p><ul><li><strong>GPS</strong> — TachoMobile'i põhivaade, mis kasutab praegust GPS-jälgimist ja rakenduse salvestatud tegevusi.</li><li><strong>MIX</strong> — kombineerib juhikaardi ja GPS-andmed. Kaardiandmeid kasutatakse seal, kus need on saadaval, ja GPS täidab puuduva teabe.</li><li><strong>CARD</strong> — kasutab ainult juhikaardi DDD-failist pärit andmeid, peamiselt kaardiandmete analüüsimiseks.</li></ul><p><strong>Tähtis:</strong> GPS, MIX ja CARD on andmeallikad, mitte sõidu tuvastamise režiimid. OFF, MANUAL, STANDBY ja AUTO on selgitatud sõidu tuvastamise moodulis.</p>"
+    "s2": {
+      "title": "Allika riba: Režiim ja Kaart",
+      "content": "<p>Päise all on riba sellega, mida kuva näitab (nt „Sõidumeerik: juht“ või „GPS: juht“), ja kaks nuppu:</p><ul><li><strong>Režiim</strong> – mis salvestab otse: <strong>Sõidumeerik (Bluetooth)</strong>, <strong>Ainult GPS</strong>, <strong>GPS + kaart</strong> või <strong>Salvestuseta (ainult kaart)</strong>. Režiimi muutmine küsib kinnitust – režiimidel on eraldi andmed ja ühes režiimis avatud töö jääb selles avatuks.</li><li><strong>Kaart</strong> – loetud juhikaardi andmete sirvimine. Riba näitab siis „Sirvimine: …“ ja „● salvestab: …“ (salvestus jätkub taustal); <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde.</li></ul><p>GPS-režiimis valitud juhita küsib riba „Kes sõidab?“.</p>"
     },
-    "detection": {
-      "title": "Tuvastamise olek",
-      "content": "<p>Tuvastamise olek kuvatakse andmeallika valija all. See näitab praegust automaatse sõidu tuvastamise olekut ja võimaldab tuvastamise režiimi muuta. Kui juhikaardi andmeid ei ole alla laaditud, GPS/MIX/CARD valijat ei kuvata.</p><p>OFF, MANUAL, STANDBY ja AUTO üksikasjad leiad moodulist <strong>Sõidu tuvastamine</strong>.</p>"
+    "s3": {
+      "title": "Sõidumeeriku režiim: sõidumeeriku riba",
+      "content": "<p>Sõidumeeriku režiimis on allika riba all sõidumeeriku riba: toide, ühenduse olek koos registreerimisnumbriga (Ühendatud / Ühendamine… / Lahutatud, nupp Ühenda), kaart pesas (nt Kaart sisestatud) ja töö olek (Tööl / Töövälisel ajal). Suur nupp muutub olukorra järgi:</p><ul><li>töövälisel ajal – <strong>ALUSTA TÖÖD</strong>, tööl – <strong>LÕPETA TÖÖ</strong>,</li><li>kaart välja võetud – <strong>KIRJETE VIISARD</strong> (ootel kirjed ⧗),</li><li>ühendus puudub – <strong>KINNITA TOIMING</strong>.</li></ul><p>Üksikasjad: <a href=\"../tachograph-daily/\">Sõidumeeriku režiim – igapäevane töö</a>.</p>"
     },
-    "work": {
-      "title": "▶️ Töö alustamine ja lõpetamine",
-      "content": "<p>Töö alustamise/lõpetamise nupp käsitleb sobivat toimingut sõltuvalt praegusest töö olekust. See juhendab kasutajat töö alustamisel ja kaardi sisestamisel või töö lõpetamisel ja kaardi eemaldamisel. Kahte eraldi toimingut ei ole vaja.</p>"
+    "s4": {
+      "title": "GPS-režiim: sõidu tuvastamine ja töö",
+      "content": "<p>GPS-režiimis näitab riba GPS-kiirust ja sõidu tuvastamise režiimi – <strong>AUTO</strong>, <strong>MANUAL</strong> või <strong>OFF</strong> (noole puudutamine muudab režiimi, oleku puudutamine selgitab, mida rakendus praegu teeb). Selle all on töönupp: olek <strong>TÖÖ</strong> / <strong>VABA</strong> ja toiming <strong>VÄLJASTA KAART</strong> (töö lõpp) / <strong>SISESTA KAART</strong> (töö algus). Režiimide üksikasjad: <a href=\"../driving-detection/\">Sõidu tuvastamine</a>.</p>"
     },
-    "currentActivity": {
+    "s5": {
+      "title": "Kaardi andmed",
+      "content": "<p>Kaardi sirvimisel (või kui andmed pärinevad kaardilt) on loendurite kohal kaardi päis:</p><ul><li><strong>Kaardi andmed kuni</strong> – viimase lugemise andmete lõpp,</li><li><strong>Viimane kaardi allalaadimine</strong> – kaardile kirjutatud allalaadimise kuupäev; 28 päeva pärast tähtaja hoiatus,</li><li><strong>Viimane kirje</strong>,</li><li><strong>Laadi alla värsked andmed</strong> – sõidumeeriku (Bluetooth), kaardilugeja (USB) kaudu või .ddd faili importimisega.</li></ul><p>Vanade andmete korral tuletab kuva meelde, et ajad arvestuvad edasi viimasest kirjest.</p>"
+    },
+    "s6": {
       "title": "Praegune tegevus",
-      "content": "<p>Praeguse tegevuse kaart näitab <strong>Sõit</strong>, <strong>Töö</strong>, <strong>Valmisolek</strong> või <strong>Puhkus</strong>. Tegevuse muutmiseks puuduta kaarti.</p><p>Väljaspool tööd on praeguse tegevuse puudutamisel teine tähendus ning see avab teabe puhkuse eesmärkide kohta. Seda funktsiooni kirjeldatakse eraldi juhendi moodulis.</p>"
+      "content": "<p>Suur kaart näitab praegust tegevust (sõit, töö, valmisolek, puhkus – GPS-režiimis salvestamise ajal REC-märgisega), millest alates see kestab ja selle aega. Kõrval olevad ikoonid näitavad muu hulgas öötööd ja piirangute rikkumisi (puudutus näitab üksikasju).</p><ul><li><strong>Tööl</strong> – tegevuse puudutamine avab kirjete akna: tegevuse muutmine ja punktkirjed (sõidumeeriku režiimis – kaugkirje või kinnitus).</li><li><strong>Töövälisel ajal</strong> – puudutus avab <a href=\"../rest-options/\">Puhkuse eesmärgid</a>.</li></ul><p>Tegevuse all on lähima piirangu riba (nt pidev sõit, öötöö, järelejäänud puhkus) koos kellaajaga, millal see saabub.</p>"
     },
-    "breaks": {
-      "title": "☕ Pausi ja puhkuse kontroll",
-      "content": "<p>Põhikaart näitab teavet, mis on kasulik puhketingimuste kontrollimiseks, sealhulgas:</p><ul><li>kas täieliku 45-minutilise pausi jaoks vajalik esimene 15-minutiline paus on arvestatud;</li><li>kas 3-tunnine puhkus, mis võimaldab 9-tunnist puhkust ilma limiiti vähendamata, on arvestatud.</li></ul><p>See kirjeldab teabe funktsiooni, mitte täielikke puhkuseeskirju.</p>"
+    "s7": {
+      "title": "Pausid ja vahetuse loendurid",
+      "content": "<ul><li><strong>15m / 3h</strong> – pausi esimene osa tehtud (15 min 45-st) ja 3 h jagatud puhkust (9 h puhkuse tingimus ilma mahaarvamiseta).</li><li><strong>Pidev sõit</strong> – tööl: sõit viimasest tehtud pausist alates.</li><li><strong>Päevane sõit</strong> – sõit viimasest igapäevasest puhkusest alates.</li><li><strong>Vahetus</strong> – praeguse vahetuse pikkus.</li><li><strong>Töö + Sõit (WTD)</strong> – valikuline, lülitatakse sisse seadetes.</li></ul><p>Loenduri puudutamine selgitab, mida see loeb. Pikk vajutus vahetab kasutatud ja järelejäänud aja vahel. Ribad näitavad piirangu kasutust.</p>"
     },
-    "drivingCounter": {
-      "title": "Sõiduaja loendur",
-      "content": "<p>Loendur näitab praeguses vahetuses kasutatud sõiduaega.</p>"
+    "s8": {
+      "title": "Nädala piirangud",
+      "content": "<p>Rida <strong>Nädala piirangud</strong> näitab, mitu sõiduaja pikendust 10 h-ni (<strong>10h: n</strong>) ja vähendatud 9 h puhkust (<strong>9h: n</strong>) on sel nädalal veel alles. Puudutus avab kahe nädala vaate: nädala ja kahe nädala sõit ning iganädalane puhkus koos tähtajaga.</p>"
     },
-    "shiftCounter": {
-      "title": "⏱️ Vahetuse kogukestus",
-      "content": "<p>Teine põhiline loendur näitab praeguse vahetuse kogukestust. Koos sõiduaja loenduriga annab see kiire ülevaate vahetuse kestusest ja sõidule kulutatud ajast.</p>"
+    "s9": {
+      "title": "Sõiduk",
+      "content": "<p>Registreerimisnumber, odomeeter ja vahetuse läbisõit. Sõidumeeriku režiimis tuleb odomeeter sõidumeerikust (ühe komakohaga), kaardilt ja GPS-ist – täiskilomeetrites. Sõiduki vahetus vahetuse ajal lisab „Eelmised sõidukid (+n)“.</p>"
     },
-    "progress": {
-      "title": "Edenemisribad",
-      "content": "<p>Edenemisribad näitavad vastavate loendurite maksimaalset saadaolevat aega. Puuduta loendurit, et näha, mida see mõõdab. Vajuta ja hoia, et vahetada möödunud/mõõdetud aja ja järelejäänud aja vahel.</p><p>Näiteks võib loendur näidata kasutatud 2 tundi või järelejäänud 8 tundi, sõltuvalt valitud kuvamisrežiimist. See moodul ei paku täielikku õiguslikku tõlgendust.</p>"
+    "s10": {
+      "title": "Reguleerimisalast väljas (OUT)",
+      "content": "<p>Kuni OUT kestab, näitab kuva seda olekuna koos aja ja arvestamise viisiga:</p><ul><li>tööl – sõit arvestatakse muu tööna,</li><li>töövälisel ajal – aega ei arvestata; katkestab puhkuse.</li></ul>"
     },
-    "wdt": {
-      "title": "⚒️ WDT",
-      "content": "<p>WDT jaotis on valikuline ja selle saab programmi valikutes sisse lülitada. WDT seaded võimaldavad ka hoiatusi enne WDT piirangute ületamist. Kui WDT on välja lülitatud, jaotist ei kuvata.</p>"
+    "s11": {
+      "title": "Vahetuse ajatelg",
+      "content": "<p>Kuva allosas on lahtilibistatav leht praeguse vahetuse tegevustega (alates VAHETUSE ALGUS). Ülespoole libistamine näitab kogu loendit, rea puudutamine – üksikasju. Juhi kirjetel on olekumärgised (⧗ ↑ ✎ ≈ ? !) – kirjeldus lehel <a href=\"../tachograph-card-download/\">Kirjete märgised</a>.</p>"
     },
-    "rests": {
-      "title": "Puhkused",
-      "content": "<p>Põhiekraan näitab juba arvestatud puhkuste arvu ja praegu nõutavat arvu. See on kiire ülevaade juhi praegusest olukorrast. Üksikasjalikke puhkusereegleid käsitletakse eraldi.</p>"
-    },
-    "workAndDriving": {
-      "title": "Töö + sõit",
-      "content": "<p>Loendur <strong>Töö + sõit</strong> näitab praeguse vahetuse kogu töö- ja sõiduaega.</p>"
-    },
-    "continuous": {
-      "title": "Pidev töö + sõit",
-      "content": "<p>See loendur näitab pidevat töö- ja sõiduaega: töö- ja sõiduperioodi, mida ei ole katkestanud 15-minutiline puhkus enne kuue tunni möödumist. See selgitab loenduri funktsiooni, kirjeldamata kõiki eeskirju.</p>"
-    },
-    "weekly": {
-      "title": "Nädalane kasutus",
-      "content": "<p>Praeguse vahetuse loendurite all on nädalase kasutuse loendur. See näitab 9 tunni puhkuse ja 10 tunni sõidu kasutust.</p><p>Puuduta kaarti, et näha kiiret ülevaadet sõiduajast kahe nädala jooksul ning nädalavahetuse/nädalase puhkuse olekut. See hõlmab praegusest vahetusest laiemat perioodi.</p>"
-    },
-    "vehicle": {
-      "title": "Praegune sõiduk",
-      "content": "<p>Ekraan näitab praegust sõidukit, selle läbisõidumõõdiku näitu ja läbitud vahemaad. Kui sõiduk vahetub töö ajal, ilmuvad lisakirjed:</p><ul><li><strong>Sõiduk A</strong> — läbisõidumõõdik ja vahemaa;</li><li><strong>Sõiduk B</strong> — läbisõidumõõdik ja vahemaa pärast vahetust.</li></ul><p>Üks vahetus võib seega hõlmata rohkem kui ühte sõidukit.</p>"
-    },
-    "timeline": {
-      "title": "Praeguse vahetuse tegevused",
-      "content": "<p>All on nimekiri praeguse vahetuse tegevustest. Puuduta või keri vaadet ülespoole, et näha täiendavaid salvestatud tegevusi. Programmi valikud võimaldavad siin kuvada ka praegust tegevust. Üksikasjalikku tegevuste muutmist käsitletakse eraldi.</p>"
-    },
-    "bottomMenu": {
+    "s12": {
       "title": "Alumine menüü",
-      "content": "<ul><li><strong>Põhimenüü</strong> — rakenduse põhiekraan.</li><li><strong>Eeskirjad</strong> — vastavuse ekraan juhi praeguse olukorra kontrollimiseks piirangute ja nõuetega.</li><li><strong>Analüüs</strong> — tööaja, vahetuste ja salvestatud tööperioodide analüüs.</li><li><strong>Logi</strong> — andmebaasi salvestatud tegevuste kronoloogiline loend; olemasolevaid tegevusi saab muuta ja uusi kirjeid lisada.</li></ul><p>Üksikasjalikud logi muutmise juhised on kirjeldatud eraldi moodulis.</p>"
+      "content": "<ul><li><strong>Peamine</strong> – see kuva.</li><li><strong>Vastavus</strong> – piirangud ja nõuded praeguses olukorras.</li><li><strong>Analüüs</strong> – vahetused, nädalad ja rikkumised ajaloos.</li><li><strong>Logi</strong> – kõik kirjed ajalises järjekorras, lisamine ja parandamine.</li></ul>"
     },
-    "distinction": {
-      "title": "⚠️ Tähtsad erinevused",
-      "content": "<p>Neid mõisteid ei tohi omavahel segi ajada:</p><h3>Andmeallikas</h3><ul><li>GPS</li><li>MIX</li><li>CARD</li></ul><h3>Tuvastamise režiim</h3><ul><li>OFF</li><li>MANUAL</li><li>STANDBY</li><li>AUTO</li></ul><h3>Praegune tegevus</h3><ul><li>Sõit</li><li>Töö</li><li>Valmisolek</li><li>Puhkus</li></ul>"
+    "s13": {
+      "title": "Kolm erinevat asja",
+      "content": "<ul><li><strong>Režiim</strong> (Sõidumeerik / GPS / GPS + kaart / Salvestuseta) – kust andmed pärinevad.</li><li><strong>Sõidu tuvastamise režiim</strong> (AUTO / MANUAL / OFF) – ainult GPS-režiimis.</li><li><strong>Tegevus</strong> (sõit / töö / valmisolek / puhkus) – mida juht praegu teeb.</li></ul>"
     }
   },
   "navigation": {
