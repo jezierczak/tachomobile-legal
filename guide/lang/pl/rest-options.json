@@ -3,14 +3,14 @@
     "htmlLang": "pl"
   },
   "page": {
-    "title": "Arkusz opcji odpoczynku – TachoMobile 2",
-    "heading": "Arkusz opcji odpoczynku",
-    "intro": "Arkusz opcji odpoczynku pojawia się, gdy jesteś <strong>poza pracą</strong>, a Twoją bieżącą lub główną aktywnością jest <strong>Odpoczynek</strong>. Umożliwia przeglądanie dostępnych celów odpoczynku i zarządzanie sposobem ich wykorzystania."
+    "title": "Arkusz celów odpoczynku – TachoMobile 2",
+    "heading": "Arkusz celów odpoczynku",
+    "intro": "Arkusz celów odpoczynku pojawia się, gdy jesteś <strong>poza pracą</strong>, a Twoją bieżącą lub główną aktywnością jest <strong>Odpoczynek</strong>. Umożliwia przeglądanie dostępnych celów odpoczynku i zarządzanie sposobem ich wykorzystania."
   },
   "sections": {
     "when": {
       "title": "Kiedy arkusz się otworzy",
-      "text": "Arkusz jest dostępny tylko wtedy, gdy jesteś poza pracą. W tej sytuacji dotknięcie bieżącej aktywności Odpoczynek nie powoduje otwarcia normalnego okna Dodaj aktywność. Zamiast tego otwiera arkusz opcji odpoczynku."
+      "text": "Arkusz jest dostępny tylko wtedy, gdy jesteś poza pracą. W tej sytuacji dotknięcie bieżącej aktywności Odpoczynek nie powoduje otwarcia normalnego okna Dodaj aktywność. Zamiast tego otwiera arkusz celów odpoczynku."
     },
     "contents": {
       "title": "Co wynika z arkusza",

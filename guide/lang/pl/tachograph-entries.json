@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Tryb tachografu – wpisy - TachoMobile 2",
+    "heading": "Tryb tachografu – wpisy",
+    "intro": "Przy połączeniu z tachografem wpis można zrobić na dwa sposoby. Wybór jest na górze okna wpisów: „Wybierz tryb wprowadzania danych”."
+  },
+  "sections": {
+    "s1": {
+      "title": "Wpis zdalny (Premium)",
+      "content": "<p>Wpis wysyłany z aplikacji do tachografu. Tachograf zapisuje go na karcie ze swoją bieżącą godziną.</p><ul><li>Tylko na postoju – podczas jazdy wpisy są niedostępne („Wpisy dostępne na postoju”).</li><li>Wymaga zgody <strong>Obsługa zdalna</strong> i kodu 8 cyfr z parowania.</li><li>Po wysłaniu wpis dostaje oznaczenie: wysłany (tachograf przyjął), odrzucony (z powodem) albo niepewny (brak odpowiedzi – do sprawdzenia na tachografie).</li></ul>"
+    },
+    "s2": {
+      "title": "Potwierdzenie wpisów",
+      "content": "<p>Wpis wykonany ręcznie na tachografie. Aplikacja tylko go zapisuje – godzinę można dopasować do tej na tachografie (z dokładnością do sekundy). Do tachografu nic nie jest wysyłane. Ten sposób jest dostępny także w wersji darmowej.</p>"
+    },
+    "s3": {
+      "title": "Dostępne wpisy",
+      "content": "<ul><li>Zmiana czynności: odpoczynek, dyspozycyjność, praca (jazdę rejestruje tachograf sam).</li><li><strong>Rozpoczęcie pracy</strong> i <strong>Zakończenie pracy</strong> – z krajem; kraj podpowiada lokalizacja telefonu, wybór z listy krajów.</li><li><strong>Prom / pociąg</strong> – początek i koniec.</li><li><strong>Poza zakresem (OUT)</strong> – początek i koniec.</li><li><strong>Załadunek i rozładunek</strong>.</li></ul>"
+    },
+    "s4": {
+      "title": "Zakończenie pracy",
+      "content": "<p>Najpierw wybór sposobu (wpis zdalny albo potwierdzenie), potem:</p><ul><li><strong>Zakończ pracę</strong> – karta zostaje w tachografie,</li><li><strong>Zakończenie pracy i wyjęcie karty</strong> – przy wpisie zdalnym tachograf zapisze kraj zakończenia i wysunie kartę; przy potwierdzeniu kartę wyjmuje się na tachografie, a aplikacja rozpozna wyjęcie i poprosi o potwierdzenie,</li><li><strong>Najpierw pobierz dane z karty</strong> – opcja: pobranie karty przed jej wysunięciem.</li></ul>"
+    },
+    "s5": {
+      "title": "Wyjęcie karty",
+      "content": "<p>Wyjęcie karty na tachografie aplikacja rozpoznaje sama: <strong>„Wykryto wyjęcie karty”</strong> z godziną z tachografu i pytaniem o kraj zakończenia pracy – ten sam, co wpisany na tachografie.</p>"
+    },
+    "s6": {
+      "title": "Bez połączenia",
+      "content": "<p>Gdy połączenia nie ma, przycisk na pasku to <strong>POTWIERDŹ CZYNNOŚĆ</strong>. Zapisuje czynność wykonaną na tachografie (także wyjęcie i włożenie karty) z godziną do dopasowania. Gdy połączenie wróci, dane tachografu poprawiają zapis.</p>"
+    },
+    "s7": {
+      "title": "Dziennik w trybie tachografu",
+      "content": "<p>W Dzienniku <strong>+</strong> otwiera to samo okno wpisów co ekran główny. <strong>Wstaw wpis</strong> po własnym wpisie kierowcy pozwala dodać pominięty wpis z tachografu albo wpis oczekujący. Zapisy tachografu i karty nie podlegają edycji ani usuwaniu.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

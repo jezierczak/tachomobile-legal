@@ -3,63 +3,34 @@
     "htmlLang": "pl"
   },
   "page": {
-    "title": "Uprawnienia i Status aplikacji",
-    "heading": "Uprawnienia i Status aplikacji"
-  },
-  "intro": {
-    "1": "TachoMobile wykorzystuje GPS telefonu oraz Google Activity Recognition do automatycznego rozpoznawania jazdy.",
-    "2": "GPS pozwala określić przemieszczanie się pojazdu, prędkość i trasę, natomiast rozpoznawanie aktywności pomaga określić, czy telefon znajduje się w pojeździe czy poza nim. Dzięki temu aplikacja może również dostosować sposób próbkowania GPS do aktualnych warunków.",
-    "3": "Aby monitoring działał prawidłowo również wtedy, gdy TachoMobile nie jest wyświetlany na ekranie, wymagane są odpowiednie uprawnienia i ustawienia telefonu."
+    "title": "Uprawnienia i Status aplikacji - TachoMobile 2",
+    "heading": "Uprawnienia i Status aplikacji",
+    "intro": "Stan zgód i ustawień telefonu: menu ⋮ → Status aplikacji. Przy każdym elemencie jest stan (OK / BRAK / OGRANICZONA / WYŁĄCZONA); NAPRAW otwiera właściwe ustawienia telefonu."
   },
   "sections": {
-    "status": {
-      "title": "Status aplikacji",
-      "text1": "Stan wszystkich wymaganych uprawnień i ustawień możesz sprawdzić w aplikacji:",
-      "text2": "W sekcji Status aplikacji znajdują się następujące elementy:",
-      "items": [
-        "Dokładna lokalizacja",
-        "Lokalizacja w tle",
-        "Rozpoznawanie aktywności",
-        "Powiadomienia",
-        "Optymalizacja baterii",
-        "Sygnał GPS"
-      ]
+    "s1": {
+      "title": "Uprawnienia",
+      "content": "<ul><li><strong>Dokładna lokalizacja</strong> – prędkość i dystans jazdy (GPS), miejsce wpisu w trybie tachografu.</li><li><strong>Lokalizacja w tle</strong> – wykrywanie jazdy, gdy aplikacja jest zamknięta. Wymagana w trybie GPS (opcja „Zezwalaj zawsze”).</li><li><strong>Rozpoznawanie aktywności</strong> – rozpoznaje ruch pojazdu przed włączeniem GPS i oszczędza baterię.</li><li><strong>Urządzenia w pobliżu (Bluetooth)</strong> – wymagane do połączenia z tachografem. W trybie GPS opcjonalne: rozpoznaje pojazd po jego audio Bluetooth, dzięki czemu postój nie kończy jazdy.</li><li><strong>Powiadomienia</strong> – limity, naruszenia, stan rejestracji i pytania tachografu.</li></ul>"
     },
-    "location": {
-      "title": "Dokładna lokalizacja",
-      "text": "TachoMobile wykorzystuje dokładną lokalizację do określania prędkości i trasy pojazdu oraz prawidłowego działania monitorowania GPS."
+    "s2": {
+      "title": "Bateria",
+      "content": "<p><strong>Optymalizacja baterii</strong> – przy ograniczeniu system może zatrzymać rejestrację w tle (GPS i tachograf). W niektórych telefonach trzeba też ustawić tryb baterii aplikacji na „Nieograniczony”. Na telefonach niektórych producentów aplikacja pokazuje dodatkowe wskazówki.</p>"
     },
-    "backgroundLocation": {
-      "title": "Lokalizacja w tle",
-      "text1": "Lokalizacja w tle pozwala aplikacji kontynuować śledzenie GPS, gdy TachoMobile działa w tle.",
-      "text2": "Brak tego uprawnienia może spowodować zatrzymanie śledzenia, gdy aplikacja nie znajduje się na głównym ekranie."
-    },
-    "activityRecognition": {
-      "title": "Rozpoznawanie aktywności",
-      "text1": "TachoMobile korzysta z Google Activity Recognition, aby określić, czy telefon znajduje się w pojeździe czy poza nim.",
-      "text2": "Informacja ta pomaga aplikacji odpowiednio dostosować częstotliwość próbkowania GPS."
-    },
-    "notifications": {
-      "title": "Powiadomienia",
-      "text": "Powiadomienia są wymagane do prawidłowego działania usługi lokalizacji działającej w tle."
-    },
-    "battery": {
-      "title": "Optymalizacja baterii",
-      "text1": "Niektóre urządzenia mogą ograniczać działanie aplikacji w tle w celu oszczędzania baterii. Może to spowodować ograniczenie lub zatrzymanie działania GPS i w konsekwencji utratę śledzenia.",
-      "text2": "Dlatego warto upewnić się, że TachoMobile nie jest ograniczany przez optymalizację baterii."
-    },
-    "gps": {
+    "s3": {
       "title": "Sygnał GPS",
-      "text": "Status sygnału GPS pozwala szybko sprawdzić, czy telefon aktualnie otrzymuje prawidłowe dane lokalizacyjne."
+      "content": "<p>Jakość sygnału: doskonały, dobry, słaby, bardzo słaby. W trybie tachografu GPS nie służy do rejestracji – stan „NIEUŻYWANY” jest wtedy prawidłowy.</p>"
     },
-    "troubleshooting": {
-      "title": "⚠️ Co zrobić, jeśli coś nie działa?",
-      "text1": "Jeżeli którekolwiek z wymaganych ustawień nie jest prawidłowo skonfigurowane, Status aplikacji pokaże odpowiedni stan.",
-      "text2": "Kliknięcie danego elementu prowadzi do odpowiednich ustawień telefonu, gdzie można sprawdzić lub zmienić wymagane ustawienie."
+    "s4": {
+      "title": "Co jest potrzebne w którym trybie",
+      "content": "<ul><li><strong>GPS:</strong> dokładna lokalizacja, lokalizacja w tle, rozpoznawanie aktywności, powiadomienia, bez optymalizacji baterii; Bluetooth opcjonalnie.</li><li><strong>Tachograf:</strong> Urządzenia w pobliżu (Bluetooth), powiadomienia, bez optymalizacji baterii; lokalizacja podczas używania aplikacji (podpowiada kraj wpisu), w tle – tylko dla mapy trasy.</li></ul>"
+    },
+    "s5": {
+      "title": "Gdy coś nie działa",
+      "content": "<p>Status aplikacji pokazuje każdy brakujący element. Stuknięcie elementu (NAPRAW) prowadzi do ustawień telefonu. Z ekranu Status aplikacji można też wysłać raport diagnostyczny.</p>"
     }
   },
   "navigation": {
-    "back": "← Powrót do strony głównej"
+    "back": "← Powrót do Przewodnika"
   },
   "footer": "© TachoMobile 2"
 }
