@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Adatvédelmi irányelvek</h1>
-<p class="muted">Utolsó frissítés: 2026. június 19.</p>
+<p class="muted">Utolsó frissítés: 2026. december 19.</p>
 
 <p>Ez az Adatvédelmi irányelv bemutatja, hogyan gyűjti, használja, tárolja, dolgozza fel és védi a TachoMobile 2 („az Alkalmazás”) a felhasználói információkat.</p>
 
@@ -63,19 +63,23 @@ Lengyelország
 <p>Kapcsolat: <a href="mailto:tachomobile.support@gmail.com">tachomobile.support@gmail.com</a></p>
 
 <h2>2. Általános információk</h2>
-<p>A TachoMobile 2 egy járművezetői asszisztens alkalmazás, amelyet arra terveztek, hogy segítse a felhasználókat a vezetési idő, a munkavégzés, a szünetek, a rendelkezésre állási időszakok és egyéb, a szállítással kapcsolatos információk nyomon követésében.</p>
-<p>Az Alkalmazás professzionális és személyes használatra készült a járművezetői tevékenység nyomon követésével és az időgazdálkodással kapcsolatban.</p>
+<p>A TachoMobile 2 egy járművezetői asszisztens alkalmazás, amely segít a felhasználóknak nyomon követni a vezetési időt, a munkatevékenységeket, a szüneteket, a rendelkezésre állási időszakokat és más, a szállítással kapcsolatos információkat.</p>
+<p>Az Alkalmazás a járművezetői tevékenység nyomon követésével és az időbeosztással kapcsolatos szakmai és személyes használatra készült.</p>
 
 <h2>3. Gyűjtött információk</h2>
 <ul>
-<li>Helyadatok, beleértve a háttérben történő helymeghatározást is, amelyeket az automatikus tevékenységérzékeléshez használunk, és amelyeket opcionálisan a felhasználói tevékenységi naplók részeként tárolunk;</li>
-<li>Mozgás- és tevékenysegfelismerési adatok;</li>
-<li>A járművezető tevékenységi naplói és a felhasználó által megadott vagy az Alkalmazáson belül generált működési adatok;</li>
-<li>Felhőalapú szinkronizálási metaadatok, amelyek a biztonsági mentési és visszaállítási funkciók biztosításához szükségesek;</li>
-<li>A Firebase Authentication szolgáltatáson keresztüli hitelesítéshez és szinkronizáláshoz használt felhasználói fiók-azonosítók;</li>
+<li>Helyadatok, beleértve a háttérben történő helyhozzáférést, amelyeket az automatikus tevékenységérzékeléshez használunk, és opcionálisan a felhasználó tevékenységi nyilvántartásának részeként tárolunk;</li>
+<li>Mozgás- és tevékenységfelismerési adatok;</li>
+<li>A járművezetői tevékenységi nyilvántartások és az Alkalmazásban megadott vagy létrehozott működési adatok;</li>
+<li>A biztonsági mentéshez és visszaállításhoz szükséges felhőszinkronizálási metaadatok;</li>
+<li>A Firebase Authentication révén a hitelesítéshez és szinkronizáláshoz használt felhasználói fiók-azonosítók;</li>
 <li>Alkalmazásdiagnosztika, összeomlási jelentések és műszaki információk;</li>
 <li>Használati analitika és műszaki információk;</li>
-<li>A Google Play Billing által biztosított vásárlási és előfizetési állapotinformációk.</li>
+<li>A Google Play Billing által biztosított vásárlási és előfizetési állapotinformációk;</li>
+<li>A menetíróból Bluetoothon keresztül olvasott adatok (a felhasználó általi párosítás után): a járművezető tevékenységei, a vezetési idő számlálói, a kilométeróra-állás, a járművezetői kártya száma, a járművezető neve, a jármű rendszáma és alvázszáma (VIN). Ezeket az adatokat a felhasználó eszközén dolgozzuk fel és tároljuk;</li>
+<li>Kártyaolvasóval beolvasott vagy a menetírón keresztül letöltött járművezetői kártyafájlok (DDD). Ezeket a fájlokat a felhasználó eszközén tároljuk;</li>
+<li>A menetíróval való kapcsolat diagnosztikai naplója (a Bluetooth-kapcsolat naplója az utolsó 3 napról), amelyet csak a felhasználó kérésére, a „Menetíró-napló küldése” lehetőséggel küldünk el. Küldés előtt az Alkalmazás eltávolítja a naplóból a személyes adatokat, köztük a járművezetői kártya számát, a nevet, a rendszámot, a VIN-t és a helyzetet. A napló csak műszaki adatokat tartalmaz, például a menetíró és a telefon típusát, a szoftververziót és a kapcsolat lefolyását;</li>
+<li>Firebase Analytics események: az Alkalmazás funkcióinak használata, a menetíróval való kapcsolatok és a kártyaolvasások lefolyása, a menetíró és a telefon típusa, az Alkalmazás verziója, a hozzávetőleges ország, valamint az eszköz hirdetési azonosítója (Android Advertising ID). A hirdetési azonosító az Android rendszerbeállításaiban visszaállítható vagy törölhető.</li>
 </ul>
 
 <h2>4. Az információk felhasználása</h2>
@@ -84,4 +88,82 @@ Lengyelország
 <li>Vezetési és pihenőidő-számítások;</li>
 <li>Járművezetői tevékenységi jelentések készítése;</li>
 <li>Tevékenységi idővonal funkció biztosítása;</li>
-<li>A felhasználói adatok szinkronizálása és visszaállítása az eszközök között, ha
+<li>A felhasználói adatok szinkronizálása és visszaállítása az eszközök között, ha a felhőszinkronizálás be van kapcsolva;</li>
+<li>Biztonsági mentési funkció biztosítása;</li>
+<li>Az alkalmazás stabilitásának és megbízhatóságának javítása;</li>
+<li>Prémium előfizetési funkciók biztosítása;</li>
+<li>Visszaélések, összeomlások, csalások és műszaki problémák megelőzése.</li>
+</ul>
+<p>Az Alkalmazás nem értékesít személyes adatokat harmadik feleknek.</p>
+
+<h2>5. Helyi és felhőalapú adattárolás</h2>
+<p>Az alkalmazásadatok többsége helyben, a felhasználó eszközén tárolódik.</p>
+<p>Ha a felhasználó önkéntesen bekapcsolja a felhőszinkronizálást és a biztonsági mentést, a kiválasztott alkalmazásadatok a Google Firebase szolgáltatásaival, köztük a Firebase Firestore-ral is biztonságosan tárolhatók.</p>
+<p>A felhőszinkronizálás nem kötelező, és a felhasználó bármikor be- vagy kikapcsolhatja.</p>
+
+<h2>6. Titkosítás</h2>
+<p>A felhőszinkronizáláshoz a felhasználó által beállított jelszó szükséges. A felhőbe küldés előtt az Alkalmazás az eszközön titkosítja az adatok teljes tartalmát: a tevékenységi bejegyzéseket, a helyeket és útvonalakat, a kártyaszámokat, a járművek és járművezetők adatait, valamint a kártyafájlokat.</p>
+<p>Jelszó nélkül ezek az adatok nem olvashatók, sem az Alkalmazás fejlesztője, sem a felhőszolgáltató által.</p>
+<p>Titkosítatlanul csak a szinkronizáláshoz szükséges műszaki adatokat tároljuk: a rekord azonosítóját, a létrehozás és módosítás idejét, a verziószámot, az eszközazonosítót, a törlési jelzőt és a bejegyzés forrásának típusát.</p>
+<p>Az exportált fájlok ugyanilyen titkosítással védhetők.</p>
+<p>A felhasználó felel a jelszava megőrzéséért. A jelszó elvesztése esetén a titkosított adatok nem állíthatók helyre.</p>
+
+<h2>7. Helyadatok</h2>
+<p>A TachoMobile 2 helyadatokat gyűjthet az automatikus vezetésérzékelés és a tevékenységekhez kapcsolódó funkciók támogatására.</p>
+
+<h2>8. Exportált jelentések</h2>
+<p>Az Alkalmazás lehetővé teszi PDF-jelentések készítését és exportálását. Ezek a jelentések helyben, a felhasználó eszközén készülnek, és a felhasználó ellenőrzése alatt maradnak.</p>
+
+<h2>9. Harmadik féltől származó szolgáltatások</h2>
+<ul>
+<li>Google Play Services;</li>
+<li>Google Play Billing;</li>
+<li>Firebase Authentication;</li>
+<li>Firebase Firestore;</li>
+<li>Firebase Analytics;</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
+</ul>
+
+<h2>10. Adatmegőrzés</h2>
+<p>A felhasználó által létrehozott adatok többsége helyben, a felhasználó eszközén marad, amíg a felhasználó nem törli azokat.</p>
+<p>A felhasználó által küldött diagnosztikai naplók nem tartalmaznak személyes adatokat, és időkorlát nélkül tároljuk őket, hogy javítsuk az Alkalmazás működését a különböző menetíró-típusokkal. A felhasználó kérésére, a bejelentés kódjának megadása után, a naplót töröljük.</p>
+
+<h2>11. Adattörlés</h2>
+<p>A felhasználók a szinkronizált felhőadatokat közvetlenül az Alkalmazásból, a felhőalapú biztonsági mentés törlése funkcióval véglegesen törölhetik.</p>
+<p>A felhasználók a külsőleg kezelt adatok törlését a fejlesztővel felvett kapcsolat útján is kérhetik.</p>
+<p>A törlési kérelmeket észszerű határidőn belül teljesítjük, és adott esetben a fiók tulajdonjogának igazolását kérhetjük.</p>
+
+<h2>12. GDPR / EU-s felhasználók</h2>
+<p>Az Európai Unióban tartózkodó felhasználókat megilletheti a személyes adataikhoz való hozzáférés, azok helyesbítése, törlése, kezelésének korlátozása, a tiltakozás és a kezelésről való tájékoztatás joga.</p>
+
+<h2>13. Engedélyek</h2>
+<ul>
+<li>Helyhozzáférés;</li>
+<li>Háttérben történő helyhozzáférés;</li>
+<li>Internet-hozzáférés;</li>
+<li>Előtérben futó szolgáltatás (foreground service);</li>
+<li>Értesítések;</li>
+<li>Tevékenységfelismerés;</li>
+<li>Bluetooth és közeli eszközök: a menetíró keresése és csatlakozás hozzá;</li>
+<li>A párosított menetíró jelenlétének érzékelése;</li>
+<li>USB: járművezetői kártyaolvasó;</li>
+<li>Indulás az eszköz újraindítása után.</li>
+</ul>
+
+<h2>14. Biztonság</h2>
+<p>Észszerű műszaki és szervezési intézkedéseket alkalmazunk a felhasználói információk védelme és a jogosulatlan hozzáférés megakadályozása érdekében.</p>
+
+<h2>15. Gyermekek adatainak védelme</h2>
+<p>Az Alkalmazás felnőtt járművezetőknek és a szállítási ágazat szakembereinek készült.</p>
+<p>Az Alkalmazás nem 13 év alatti gyermekeknek szól.</p>
+
+<h2>16. Az irányelv módosításai</h2>
+<p>Ez az Adatvédelmi irányelv időről időre frissülhet.</p>
+
+<h2>17. Kapcsolat</h2>
+<p><a href="mailto:tachomobile.support@gmail.com">tachomobile.support@gmail.com</a></p>
+</body>
+</html>

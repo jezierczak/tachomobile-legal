@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Privaatsuspoliitika</h1>
-<p class="muted">Viimati uuendatud: 19. juuni 2026</p>
+<p class="muted">Viimati uuendatud: 19. detsember 2026</p>
 
 <p>Käesolev privaatsuspoliitika selgitab, kuidas TachoMobile 2 ("Rakendus") kogub, kasutab, säilitab, töötleb ja kaitseb kasutajate teavet.</p>
 
@@ -75,7 +75,11 @@ Poola
 <li>Kasutajakonto identifikaatorid, mida kasutatakse autentimiseks ja sünkroonimiseks Firebase Authenticationi kaudu;</li>
 <li>Rakenduse diagnostika, vigade aruanded ja tehniline teave;</li>
 <li>Kasutusanalüütika ja tehniline teave;</li>
-<li>Google Play Billingu pakutav ostu- ja tellimuse olekuteave.</li>
+<li>Google Play Billingu pakutav ostu- ja tellimuse olekuteave;</li>
+<li>Sõidumeerikust Bluetoothi kaudu loetud andmed (pärast kasutajapoolset sidumist): juhi tegevused, sõiduaja loendurid, läbisõit, juhikaardi number, juhi nimi, sõiduki registreerimisnumber ja VIN. Neid andmeid töödeldakse ja säilitatakse kasutaja seadmes;</li>
+<li>Juhikaardi failid (DDD), mis on loetud kaardilugejaga või alla laaditud sõidumeeriku kaudu. Neid faile säilitatakse kasutaja seadmes;</li>
+<li>Sõidumeerikuga ühenduse diagnostikalogi (Bluetooth-ühenduse logi viimase 3 päeva kohta), mis saadetakse ainult kasutaja soovil valikuga „Saada sõidumeeriku logi“. Enne saatmist eemaldab rakendus logist isikuandmed, sealhulgas juhikaardi numbri, nime, registreerimisnumbri, VIN-i ja asukoha. Logi sisaldab ainult tehnilisi andmeid, nagu sõidumeeriku ja telefoni mudel, tarkvara versioon ja ühenduse käik;</li>
+<li>Firebase Analyticsi sündmused: rakenduse funktsioonide kasutamine, sõidumeerikuga ühenduste ja kaardilugemiste käik, sõidumeeriku ja telefoni mudel, rakenduse versioon, ligikaudne riik ning seadme reklaamitunnus (Android Advertising ID). Reklaamitunnust saab lähtestada või kustutada Androidi süsteemiseadetes.</li>
 </ul>
 
 <h2>4. Kuidas teavet kasutatakse</h2>
@@ -98,10 +102,11 @@ Poola
 <p>Pilvesünkroonimine on valikuline ning kasutaja saab seda igal ajal sisse või välja lülitada.</p>
 
 <h2>6. Krüpteerimine</h2>
-<p>Pilvevarundusi ja eksporditud faile võidakse kaitsta kasutaja määratud parooli põhise krüpteerimisega.</p>
-<p>Krüpteerimine on loodud selleks, et aidata kaitsta sünkroonitud ja eksporditud andmeid volitamata juurdepääsu eest.</p>
-<p>Kasutajad vastutavad ainuisikuliselt oma krüpteerimisparoolide haldamise ja turvalisuse eest.</p>
-<p>Kui krüpteerimisparool läheb kaotsi, võivad krüptitud varundused ja eksporditud failid muutuda jäädavalt kättesaamatuks.</p>
+<p>Pilvega sünkroonimine nõuab kasutaja määratud parooli. Enne pilve saatmist krüpteerib rakendus seadmes kogu andmete sisu: tegevuskirjed, asukohad ja marsruudid, kaardinumbrid, sõidukite ja juhtide andmed ning kaardifailid.</p>
+<p>Ilma paroolita ei saa neid andmeid lugeda, sealhulgas rakenduse arendaja ega pilveteenuse pakkuja.</p>
+<p>Krüpteerimata kujul säilitatakse ainult sünkroonimiseks vajalikud tehnilised andmed: kirje tunnus, loomise ja muutmise aeg, versiooninumber, seadme tunnus, kustutamise tähis ja kirje allika tüüp.</p>
+<p>Eksporditud faile saab kaitsta sama tüüpi krüpteerimisega.</p>
+<p>Kasutaja vastutab oma parooli hoidmise eest. Parooli kaotamisel ei saa krüpteeritud andmeid taastada.</p>
 
 <h2>7. Asukohateave</h2>
 <p>TachoMobile 2 võib koguda asukohateavet, et toetada automaatset sõidu tuvastamist ja tegevusega seotud funktsionaalsust.</p>
@@ -116,11 +121,15 @@ Poola
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Andmete säilitamine</h2>
 <p>Enamik kasutaja genereeritud andmeid jääb kohalikult kasutaja seadmesse salvestatuks, kuni kasutaja need kustutab.</p>
+<p>Kasutaja saadetud diagnostikalogid ei sisalda isikuandmeid ja neid säilitatakse tähtajatult, et parandada rakenduse tööd eri sõidumeerikumudelitega. Kasutaja soovil, pärast teate koodi esitamist, logi kustutatakse.</p>
 
 <h2>11. Andmete kustutamine</h2>
 <p>Kasutajad saavad sünkroonitud pilveandmed jäädavalt kustutada otse Rakenduse seest, kasutades pilvevarunduse kustutamise funktsiooni.</p>
@@ -137,7 +146,11 @@ Poola
 <li>Internetiühendus;</li>
 <li>Esiplaanil teenuse juurdepääs;</li>
 <li>Teavituste juurdepääs;</li>
-<li>Tegevuse tuvastamise juurdepääs.</li>
+<li>Tegevuse tuvastamise juurdepääs;</li>
+<li>Bluetooth ja lähedalasuvad seadmed: sõidumeeriku otsimine ja sellega ühendamine;</li>
+<li>Seotud sõidumeeriku kohaloleku tuvastamine;</li>
+<li>USB: juhikaardi lugeja;</li>
+<li>Käivitumine pärast seadme taaskäivitamist.</li>
 </ul>
 
 <h2>14. Turvalisus</h2>

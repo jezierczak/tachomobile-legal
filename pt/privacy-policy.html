@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Política de Privacidade</h1>
-<p class="muted">Última atualização: 19 de junho de 2026</p>
+<p class="muted">Última atualização: 19 de dezembro de 2026</p>
 
 <p>Esta Política de Privacidade explica como o TachoMobile 2 ("o Aplicativo") coleta, usa, armazena, processa e protege as informações do usuário.</p>
 
@@ -75,7 +75,11 @@ Polónia
 <li>Identificadores de conta de usuário usados para autenticação e sincronização através do Firebase Authentication;</li>
 <li>Diagnósticos do aplicativo, relatórios de falhas e informações técnicas;</li>
 <li>Análise de uso e informações técnicas;</li>
-<li>Informações de status de compra e assinatura fornecidas pelo Google Play Billing.</li>
+<li>Informações de status de compra e assinatura fornecidas pelo Google Play Billing;</li>
+<li>Dados lidos do tacógrafo por Bluetooth (após o emparelhamento pelo utilizador): atividades do condutor, contadores de tempo de condução, quilometragem, número do cartão de condutor, nome do condutor, matrícula e VIN do veículo. Estes dados são processados e armazenados no dispositivo do utilizador;</li>
+<li>Ficheiros do cartão de condutor (DDD) lidos com um leitor de cartões ou descarregados através do tacógrafo. Estes ficheiros são armazenados no dispositivo do utilizador;</li>
+<li>Registo de diagnóstico da ligação ao tacógrafo (registo da ligação Bluetooth dos últimos 3 dias), enviado apenas a pedido do utilizador através da opção «Enviar o registo do tacógrafo». Antes do envio, a App remove do registo os dados pessoais, incluindo o número do cartão de condutor, o nome, a matrícula, o VIN e a localização. O registo contém apenas dados técnicos, como o modelo do tacógrafo e do telemóvel, a versão do software e o decorrer da ligação;</li>
+<li>Eventos do Firebase Analytics: utilização das funções da App, decorrer das ligações ao tacógrafo e das leituras de cartões, modelo do tacógrafo e do telemóvel, versão da App, país aproximado e o identificador de publicidade do dispositivo (Android Advertising ID). O identificador de publicidade pode ser reposto ou eliminado nas definições do sistema Android.</li>
 </ul>
 
 <h2>4. Como as Informações São Utilizadas</h2>
@@ -98,10 +102,11 @@ Polónia
 <p>A sincronização em nuvem é opcional e pode ser habilitada ou desabilitada pelo usuário a qualquer momento.</p>
 
 <h2>6. Criptografia</h2>
-<p>Os backups em nuvem e arquivos exportados podem ser protegidos usando criptografia baseada em senha fornecida pelo usuário.</p>
-<p>A criptografia foi projetada para ajudar a proteger os dados sincronizados e exportados contra acesso não autorizado.</p>
-<p>Os usuários são os únicos responsáveis por manter e proteger suas senhas de criptografia.</p>
-<p>Se uma senha de criptografia for perdida, os backups criptografados e arquivos exportados podem tornar-se permanentemente inacessíveis.</p>
+<p>A sincronização na nuvem exige uma palavra-passe definida pelo utilizador. Antes de enviar os dados para a nuvem, a App encripta no dispositivo todo o seu conteúdo: registos de atividade, localizações e trajetos, números de cartão, dados de veículos e condutores, e ficheiros de cartões.</p>
+<p>Sem a palavra-passe estes dados não podem ser lidos, nem pelo programador da App nem pelo fornecedor de serviços na nuvem.</p>
+<p>Sem encriptação são armazenados apenas os dados técnicos necessários à sincronização: identificador do registo, hora de criação e de alteração, número da versão, identificador do dispositivo, marca de eliminação e tipo de origem da entrada.</p>
+<p>Os ficheiros exportados podem ser protegidos com o mesmo tipo de encriptação.</p>
+<p>O utilizador é responsável por guardar a sua palavra-passe. Se a perder, os dados encriptados não podem ser recuperados.</p>
 
 <h2>7. Informações de Localização</h2>
 <p>O TachoMobile 2 pode coletar informações de localização para suportar a detecção automática de condução e funcionalidades relacionadas à atividade.</p>
@@ -116,11 +121,15 @@ Polónia
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Retenção de Dados</h2>
 <p>A maioria dos dados gerados pelo usuário permanece armazenada localmente no dispositivo do usuário até ser excluída pelo usuário.</p>
+<p>Os registos de diagnóstico enviados pelo utilizador não contêm dados pessoais e são conservados sem limite de tempo para melhorar o funcionamento da App com diferentes modelos de tacógrafo. A pedido do utilizador, mediante a indicação do código do relatório, o registo será eliminado.</p>
 
 <h2>11. Exclusão de Dados</h2>
 <p>Os usuários podem excluir permanentemente os dados sincronizados em nuvem diretamente de dentro do Aplicativo, usando a funcionalidade de exclusão de backup em nuvem.</p>
@@ -137,7 +146,11 @@ Polónia
 <li>Acesso à Internet;</li>
 <li>Acesso ao serviço em primeiro plano (foreground service);</li>
 <li>Acesso a notificações;</li>
-<li>Acesso ao reconhecimento de atividade.</li>
+<li>Acesso ao reconhecimento de atividade;</li>
+<li>Bluetooth e dispositivos próximos: procura do tacógrafo e ligação a ele;</li>
+<li>Deteção da presença do tacógrafo emparelhado;</li>
+<li>USB: leitor de cartões de condutor;</li>
+<li>Arranque após o reinício do dispositivo.</li>
 </ul>
 
 <h2>14. Segurança</h2>

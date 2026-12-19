@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Privatumo politika</h1>
-<p class="muted">Paskutinį kartą atnaujinta: 2026 m. birželio 19 d.</p>
+<p class="muted">Paskutinį kartą atnaujinta: 2026 m. gruodžio 19 d.</p>
 
 <p>Šioje privatumo politikoje paaiškinama, kaip TachoMobile 2 („Programėlė“) renka, naudoja, saugo, tvarko ir saugo naudotojų informaciją.</p>
 
@@ -75,7 +75,11 @@ Lenkija
 <li>Naudotojo paskyros identifikatoriai, naudojami autentifikavimui ir sinchronizavimui per „Firebase Authentication“;</li>
 <li>Programėlės diagnostika, pranešimai apie strigtis ir techninė informacija;</li>
 <li>Naudojimo analitika ir techninė informacija;</li>
-<li>Pirkimų ir prenumeratos būsenos informacija, kurią pateikia „Google Play Billing“.</li>
+<li>Pirkimų ir prenumeratos būsenos informacija, kurią pateikia „Google Play Billing“;</li>
+<li>Duomenys, nuskaityti iš tachografo per Bluetooth (naudotojui susiejus įrenginius): vairuotojo veikla, vairavimo laiko skaitikliai, rida, vairuotojo kortelės numeris, vairuotojo vardas ir pavardė, transporto priemonės valstybinis numeris ir VIN. Šie duomenys tvarkomi ir saugomi naudotojo įrenginyje;</li>
+<li>Vairuotojo kortelės failai (DDD), nuskaityti kortelių skaitytuvu arba atsisiųsti per tachografą. Šie failai saugomi naudotojo įrenginyje;</li>
+<li>Ryšio su tachografu diagnostikos žurnalas (Bluetooth ryšio įrašas už paskutines 3 dienas), siunčiamas tik naudotojo prašymu pasirinkus parinktį „Siųsti tachografo žurnalą“. Prieš siunčiant programėlė pašalina iš žurnalo asmens duomenis, įskaitant vairuotojo kortelės numerį, vardą ir pavardę, valstybinį numerį, VIN ir buvimo vietą. Žurnale yra tik techniniai duomenys, pavyzdžiui, tachografo ir telefono modelis, programinės įrangos versija ir ryšio eiga;</li>
+<li>Firebase Analytics įvykiai: programėlės funkcijų naudojimas, ryšių su tachografu ir kortelių nuskaitymų eiga, tachografo ir telefono modelis, programėlės versija, apytikslė šalis ir įrenginio reklamos identifikatorius (Android Advertising ID). Reklamos identifikatorių galima atkurti arba ištrinti Android sistemos nustatymuose.</li>
 </ul>
 
 <h2>4. Kaip naudojama informacija</h2>
@@ -98,10 +102,11 @@ Lenkija
 <p>Debesų sinchronizavimas yra neprivalomas, ir naudotojas jį gali įjungti arba išjungti bet kuriuo metu.</p>
 
 <h2>6. Šifravimas</h2>
-<p>Atsarginės kopijos debesyje ir eksportuoti failai gali būti apsaugoti naudojant naudotojo pateiktą slaptažodžiu pagrįstą šifravimą.</p>
-<p>Šifravimas skirtas padėti apsaugoti sinchronizuotus ir eksportuotus duomenis nuo neautorizuotos prieigos.</p>
-<p>Naudotojai yra patys atsakingi už savo šifravimo slaptažodžių saugojimą ir priežiūrą.</p>
-<p>Praradus šifravimo slaptažodį, užšifruotos atsarginės kopijos ir eksportuoti failai gali tapti visam laikui nepasiekiami.</p>
+<p>Sinchronizavimui su debesimi reikalingas naudotojo nustatytas slaptažodis. Prieš siųsdama duomenis į debesį, programėlė įrenginyje užšifruoja visą jų turinį: veiklos įrašus, buvimo vietas ir maršrutus, kortelių numerius, transporto priemonių ir vairuotojų duomenis bei kortelių failus.</p>
+<p>Be slaptažodžio šių duomenų perskaityti negali niekas, įskaitant programėlės kūrėją ir debesijos paslaugų teikėją.</p>
+<p>Nešifruoti saugomi tik sinchronizavimui būtini techniniai duomenys: įrašo identifikatorius, sukūrimo ir pakeitimo laikas, versijos numeris, įrenginio identifikatorius, ištrynimo žymė ir įrašo šaltinio tipas.</p>
+<p>Eksportuoti failai gali būti apsaugoti tokio paties tipo šifravimu.</p>
+<p>Naudotojas atsako už slaptažodžio saugojimą. Jį praradus, užšifruotų duomenų atkurti neįmanoma.</p>
 
 <h2>7. Vietos informacija</h2>
 <p>TachoMobile 2 gali rinkti vietos informaciją, kad palaikytų automatinį vairavimo aptikimą ir su veikla susijusias funkcijas.</p>
@@ -116,11 +121,15 @@ Lenkija
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Duomenų saugojimo laikotarpis</h2>
 <p>Didžioji dalis naudotojo sugeneruotų duomenų lieka saugoma lokaliai naudotojo įrenginyje, kol naudotojas juos ištrina.</p>
+<p>Naudotojo išsiųsti diagnostikos žurnalai neturi asmens duomenų ir saugomi neribotą laiką, siekiant pagerinti programėlės veikimą su įvairiais tachografų modeliais. Naudotojo prašymu, nurodžius pranešimo kodą, žurnalas bus ištrintas.</p>
 
 <h2>11. Duomenų trynimas</h2>
 <p>Naudotojai gali visam laikui ištrinti sinchronizuotus debesies duomenis tiesiogiai iš Programėlės, naudodami debesies atsarginių kopijų trynimo funkciją.</p>
@@ -137,7 +146,11 @@ Lenkija
 <li>Prieiga prie interneto;</li>
 <li>Prieiga prie pirmojo plano paslaugų (foreground service);</li>
 <li>Prieiga prie pranešimų;</li>
-<li>Prieiga prie veiklos atpažinimo.</li>
+<li>Prieiga prie veiklos atpažinimo;</li>
+<li>Bluetooth ir netoliese esantys įrenginiai: tachografo paieška ir prisijungimas prie jo;</li>
+<li>Susieto tachografo buvimo aptikimas;</li>
+<li>USB: vairuotojo kortelių skaitytuvas;</li>
+<li>Paleidimas iš naujo paleidus įrenginį.</li>
 </ul>
 
 <h2>14. Saugumas</h2>

@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Polityka Prywatności</h1>
-<p class="muted">Ostatnia aktualizacja: 19 czerwca 2026 r.</p>
+<p class="muted">Ostatnia aktualizacja: 19 grudnia 2026 r.</p>
 
 <p>Niniejsza Polityka Prywatności wyjaśnia, w jaki sposób TachoMobile 2 („Aplikacja”) gromadzi, wykorzystuje, przechowuje, przetwarza i chroni informacje o użytkownikach.</p>
 
@@ -75,7 +75,11 @@ Polska
 <li>Identyfikatory kont użytkowników używane do uwierzytelniania i synchronizacji za pośrednictwem Firebase Authentication;</li>
 <li>Diagnostyka aplikacji, raporty o awariach i informacje techniczne;</li>
 <li>Statystyki użytkowania i informacje techniczne;</li>
-<li>Informacje o statusie zakupów i subskrypcji dostarczane przez Google Play Billing.</li>
+<li>Informacje o statusie zakupów i subskrypcji dostarczane przez Google Play Billing;</li>
+<li>Dane odczytywane z tachografu przez Bluetooth (po sparowaniu przez użytkownika): czynności kierowcy, liczniki czasu jazdy, przebieg, numer karty kierowcy, imię i nazwisko, numer rejestracyjny i numer VIN pojazdu. Dane te są przetwarzane i przechowywane na urządzeniu użytkownika;</li>
+<li>Pliki karty kierowcy (DDD) odczytane przez czytnik kart lub pobrane przez tachograf. Pliki te są przechowywane na urządzeniu użytkownika;</li>
+<li>Dziennik diagnostyczny połączenia z tachografem (zapis połączenia Bluetooth z ostatnich 3 dni), wysyłany wyłącznie na żądanie użytkownika, po wybraniu opcji „Wyślij log tachografu”. Przed wysłaniem aplikacja usuwa z dziennika dane osobowe, w tym numer karty kierowcy, imię i nazwisko, numer rejestracyjny, numer VIN oraz położenie. Dziennik zawiera wyłącznie dane techniczne, takie jak model tachografu i telefonu, wersję oprogramowania oraz przebieg połączenia;</li>
+<li>Zdarzenia analityczne Firebase Analytics: korzystanie z funkcji aplikacji, przebieg połączeń z tachografem i odczytów kart, model tachografu i telefonu, wersja aplikacji, przybliżony kraj oraz identyfikator reklamowy urządzenia (Android Advertising ID). Identyfikator reklamowy można zresetować lub usunąć w ustawieniach systemu Android.</li>
 </ul>
 
 <h2>4. Jak Wykorzystywane są Informacje</h2>
@@ -98,10 +102,11 @@ Polska
 <p>Synchronizacja z chmurą jest opcjonalna i może być włączona lub wyłączona przez użytkownika w dowolnym momencie.</p>
 
 <h2>6. Szyfrowanie</h2>
-<p>Kopie zapasowe w chmurze i wyeksportowane pliki mogą być chronione za pomocą szyfrowania opartego na haśle dostarczonym przez użytkownika.</p>
-<p>Szyfrowanie ma na celu pomoc w ochronie zsynchronizowanych i wyeksportowanych danych przed nieautoryzowanym dostępem.</p>
-<p>Użytkownicy ponoszą wyłączną odpowiedzialność za zachowanie i ochronę swoich haseł szyfrowania.</p>
-<p>W przypadku utraty hasła szyfrowania zaszyfrowane kopie zapasowe i wyeksportowane pliki mogą stać się trwale niedostępne.</p>
+<p>Synchronizacja z chmurą wymaga hasła ustawionego przez użytkownika. Przed wysłaniem do chmury aplikacja szyfruje na urządzeniu całą treść danych: wpisy aktywności, położenia i trasy, numery kart, dane pojazdów i kierowców oraz pliki kart.</p>
+<p>Bez hasła dane te nie mogą zostać odczytane, również przez twórcę aplikacji ani dostawcę usług chmurowych.</p>
+<p>W postaci niezaszyfrowanej przechowywane są wyłącznie dane techniczne potrzebne do synchronizacji: identyfikator rekordu, czas utworzenia i zmiany, numer wersji, identyfikator urządzenia, znacznik usunięcia oraz rodzaj źródła wpisu.</p>
+<p>Pliki eksportowane mogą być chronione tym samym rodzajem szyfrowania.</p>
+<p>Użytkownik odpowiada za zachowanie hasła. Po jego utracie zaszyfrowanych danych nie można odzyskać.</p>
 
 <h2>7. Informacje o Lokalizacji</h2>
 <p>TachoMobile 2 może gromadzić informacje o lokalizacji w celu obsługi automatycznego wykrywania jazdy i funkcji związanych z aktywnością.</p>
@@ -116,11 +121,15 @@ Polska
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Retencja Danych</h2>
 <p>Większość danych wygenerowanych przez użytkownika pozostaje przechowywana lokalnie na urządzeniu użytkownika do momentu ich usunięcia przez użytkownika.</p>
+<p>Dzienniki diagnostyczne wysłane przez użytkownika nie zawierają danych osobowych i są przechowywane bez ograniczenia czasu w celu poprawy działania aplikacji z różnymi modelami tachografów. Na żądanie użytkownika, po podaniu kodu zgłoszenia, dziennik zostanie usunięty.</p>
 
 <h2>11. Usuwanie Danych</h2>
 <p>Użytkownicy mogą trwale usunąć zsynchronizowane dane z chmury bezpośrednio z poziomu Aplikacji, korzystając z funkcji usuwania kopii zapasowej w chmurze.</p>
@@ -137,7 +146,11 @@ Polska
 <li>Dostęp do Internetu;</li>
 <li>Dostęp do usług na pierwszym planie (foreground service);</li>
 <li>Dostęp do powiadomień;</li>
-<li>Dostęp do rozpoznawania aktywności.</li>
+<li>Dostęp do rozpoznawania aktywności;</li>
+<li>Bluetooth i urządzenia w pobliżu: wyszukiwanie tachografu i połączenie z nim;</li>
+<li>Wykrywanie obecności sparowanego tachografu;</li>
+<li>USB: czytnik kart kierowcy;</li>
+<li>Uruchamianie po starcie urządzenia.</li>
 </ul>
 
 <h2>14. Bezpieczeństwo</h2>

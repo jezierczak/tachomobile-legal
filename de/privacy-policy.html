@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Datenschutzrichtlinie</h1>
-<p class="muted">Zuletzt aktualisiert: 19. Juni 2026</p>
+<p class="muted">Zuletzt aktualisiert: 19. Dezember 2026</p>
 
 <p>Diese Datenschutzrichtlinie erklärt, wie TachoMobile 2 ("die App") Benutzerinformationen sammelt, verwendet, speichert, verarbeitet und schützt.</p>
 
@@ -75,7 +75,11 @@ Polen
 <li>Benutzerkontokennungen, die für die Authentifizierung und Synchronisierung über Firebase Authentication verwendet werden;</li>
 <li>App-Diagnose, Absturzberichte und technische Informationen;</li>
 <li>Nutzungsanalysen und technische Informationen;</li>
-<li>Informationen zum Kauf- und Abonnementstatus, die von Google Play Billing bereitgestellt werden.</li>
+<li>Informationen zum Kauf- und Abonnementstatus, die von Google Play Billing bereitgestellt werden;</li>
+<li>Per Bluetooth aus dem Fahrtenschreiber gelesene Daten (nach der Kopplung durch den Nutzer): Tätigkeiten des Fahrers, Lenkzeitzähler, Kilometerstand, Fahrerkartennummer, Name des Fahrers, amtliches Kennzeichen und FIN des Fahrzeugs. Diese Daten werden auf dem Gerät des Nutzers verarbeitet und gespeichert;</li>
+<li>Fahrerkartendateien (DDD), die mit einem Kartenleser gelesen oder über den Fahrtenschreiber heruntergeladen wurden. Diese Dateien werden auf dem Gerät des Nutzers gespeichert;</li>
+<li>Diagnoseprotokoll der Verbindung mit dem Fahrtenschreiber (Aufzeichnung der Bluetooth-Verbindung der letzten 3 Tage), das nur auf Wunsch des Nutzers über die Option „Fahrtenschreiber-Protokoll senden“ gesendet wird. Vor dem Senden entfernt die App personenbezogene Daten aus dem Protokoll, darunter Fahrerkartennummer, Name, Kennzeichen, FIN und Standort. Das Protokoll enthält nur technische Daten wie das Modell des Fahrtenschreibers und des Telefons, die Softwareversion und den Verbindungsverlauf;</li>
+<li>Firebase-Analytics-Ereignisse: Nutzung der App-Funktionen, Verlauf der Verbindungen mit dem Fahrtenschreiber und der Kartenauslesungen, Modell des Fahrtenschreibers und des Telefons, App-Version, ungefähres Land sowie die Werbe-ID des Geräts (Android Advertising ID). Die Werbe-ID kann in den Android-Systemeinstellungen zurückgesetzt oder gelöscht werden.</li>
 </ul>
 
 <h2>4. Wie Informationen verwendet werden</h2>
@@ -98,10 +102,11 @@ Polen
 <p>Die Cloud-Synchronisierung ist optional und kann vom Benutzer jederzeit aktiviert oder deaktiviert werden.</p>
 
 <h2>6. Verschlüsselung</h2>
-<p>Cloud-Backups und exportierte Dateien können durch eine vom Benutzer bereitgestellte passwortbasierte Verschlüsselung geschützt werden.</p>
-<p>Die Verschlüsselung soll helfen, synchronisierte und exportierte Daten vor unbefugtem Zugriff zu schützen.</p>
-<p>Die Benutzer sind allein dafür verantwortlich, ihre Verschlüsselungspasswörter zu verwalten und zu schützen.</p>
-<p>Wenn ein Verschlüsselungspasswort verloren geht, können verschlüsselte Backups und exportierte Dateien dauerhaft unzugänglich werden.</p>
+<p>Die Cloud-Synchronisierung erfordert ein vom Nutzer festgelegtes Passwort. Vor dem Senden in die Cloud verschlüsselt die App auf dem Gerät den gesamten Inhalt der Daten: Tätigkeitseinträge, Standorte und Routen, Kartennummern, Fahrzeug- und Fahrerdaten sowie Kartendateien.</p>
+<p>Ohne das Passwort können diese Daten nicht gelesen werden, auch nicht vom Entwickler der App oder vom Cloud-Anbieter.</p>
+<p>Unverschlüsselt werden nur technische Daten gespeichert, die für die Synchronisierung nötig sind: Datensatzkennung, Erstellungs- und Änderungszeit, Versionsnummer, Gerätekennung, Löschkennzeichen und Art der Eintragsquelle.</p>
+<p>Exportierte Dateien können mit derselben Art der Verschlüsselung geschützt werden.</p>
+<p>Der Nutzer ist für die Aufbewahrung seines Passworts verantwortlich. Bei Verlust des Passworts können verschlüsselte Daten nicht wiederhergestellt werden.</p>
 
 <h2>7. Standortinformationen</h2>
 <p>TachoMobile 2 kann Standortinformationen sammeln, um die automatische Fahrterkennung und aktivitätsbezogene Funktionen zu unterstützen.</p>
@@ -116,11 +121,15 @@ Polen
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Datenspeicherung</h2>
 <p>Die meisten vom Benutzer generierten Daten bleiben lokal auf dem Gerät des Benutzers gespeichert, bis sie vom Benutzer gelöscht werden.</p>
+<p>Vom Nutzer gesendete Diagnoseprotokolle enthalten keine personenbezogenen Daten und werden ohne zeitliche Begrenzung gespeichert, um die App mit verschiedenen Fahrtenschreibermodellen zu verbessern. Auf Wunsch des Nutzers wird das Protokoll nach Angabe des Meldungscodes gelöscht.</p>
 
 <h2>11. Datenlöschung</h2>
 <p>Benutzer können synchronisierte Cloud-Daten direkt aus der App heraus über die Löschfunktion für Cloud-Backups dauerhaft löschen.</p>
@@ -137,7 +146,11 @@ Polen
 <li>Internetzugriff;</li>
 <li>Zugriff auf den Vordergrunddienst;</li>
 <li>Benachrichtigungszugriff;</li>
-<li>Zugriff auf Aktivitätserkennung.</li>
+<li>Zugriff auf Aktivitätserkennung;</li>
+<li>Bluetooth und Geräte in der Nähe: Suche nach dem Fahrtenschreiber und Verbindung mit ihm;</li>
+<li>Erkennen der Anwesenheit des gekoppelten Fahrtenschreibers;</li>
+<li>USB: Fahrerkartenleser;</li>
+<li>Start nach dem Neustart des Geräts.</li>
 </ul>
 
 <h2>14. Sicherheit</h2>

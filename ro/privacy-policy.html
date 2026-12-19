@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Politică de Confidențialitate</h1>
-<p class="muted">Ultima actualizare: 19 iunie 2026</p>
+<p class="muted">Ultima actualizare: 19 decembrie 2026</p>
 
 <p>Această Politică de Confidențialitate explică modul în care TachoMobile 2 („Aplicația”) colectează, utilizează, stochează, procesează și protejează informațiile utilizatorilor.</p>
 
@@ -75,7 +75,11 @@ Polonia
 <li>Identificatori ai contului de utilizator utilizați pentru autentificare și sincronizare prin Firebase Authentication;</li>
 <li>Diagnosticarea aplicației, rapoarte de eroare (crash reports) și informații tehnice;</li>
 <li>Analize de utilizare și informații tehnice;</li>
-<li>Informații privind starea achizițiilor și a abonamentelor furnizate de Google Play Billing.</li>
+<li>Informații privind starea achizițiilor și a abonamentelor furnizate de Google Play Billing;</li>
+<li>Date citite din tahograf prin Bluetooth (după asocierea de către utilizator): activitățile șoferului, contoarele timpului de conducere, kilometrajul, numărul cardului de șofer, numele șoferului, numărul de înmatriculare și VIN-ul vehiculului. Aceste date sunt prelucrate și stocate pe dispozitivul utilizatorului;</li>
+<li>Fișierele cardului de șofer (DDD) citite cu un cititor de carduri sau descărcate prin tahograf. Aceste fișiere sunt stocate pe dispozitivul utilizatorului;</li>
+<li>Jurnalul de diagnosticare al conexiunii cu tahograful (înregistrarea conexiunii Bluetooth din ultimele 3 zile), trimis doar la cererea utilizatorului prin opțiunea „Trimite jurnalul tahografului”. Înainte de trimitere, Aplicația elimină din jurnal datele personale, inclusiv numărul cardului de șofer, numele, numărul de înmatriculare, VIN-ul și poziția. Jurnalul conține doar date tehnice, cum ar fi modelul tahografului și al telefonului, versiunea software și desfășurarea conexiunii;</li>
+<li>Evenimente Firebase Analytics: utilizarea funcțiilor Aplicației, desfășurarea conexiunilor cu tahograful și a citirilor de carduri, modelul tahografului și al telefonului, versiunea Aplicației, țara aproximativă și identificatorul de publicitate al dispozitivului (Android Advertising ID). Identificatorul de publicitate poate fi resetat sau șters din setările sistemului Android.</li>
 </ul>
 
 <h2>4. Cum Sunt Utilizate Informațiile</h2>
@@ -98,10 +102,11 @@ Polonia
 <p>Sincronizarea în cloud este opțională și poate fi activată sau dezactivată de către utilizator în orice moment.</p>
 
 <h2>6. Criptare</h2>
-<p>Backup-urile în cloud și fișierele exportate pot fi protejate folosind criptarea pe bază de parolă furnizată de utilizator.</p>
-<p>Criptarea este concepută pentru a ajuta la protejarea datelor sincronizate și exportate împotriva accesului neautorizat.</p>
-<p>Utilizatorii sunt singurii responsabili pentru păstrarea și protejarea parolelor lor de criptare.</p>
-<p>Dacă o parolă de criptare este pierdută, backup-urile criptate și fișierele exportate pot deveni definitiv inaccesibile.</p>
+<p>Sincronizarea cu cloudul necesită o parolă setată de utilizator. Înainte de trimiterea în cloud, Aplicația criptează pe dispozitiv întregul conținut al datelor: înregistrările de activitate, pozițiile și traseele, numerele de card, datele vehiculelor și ale șoferilor și fișierele cardurilor.</p>
+<p>Fără parolă, aceste date nu pot fi citite, nici de dezvoltatorul Aplicației, nici de furnizorul serviciilor cloud.</p>
+<p>Necriptate sunt stocate doar datele tehnice necesare sincronizării: identificatorul înregistrării, ora creării și a modificării, numărul versiunii, identificatorul dispozitivului, marcajul de ștergere și tipul sursei înregistrării.</p>
+<p>Fișierele exportate pot fi protejate cu același tip de criptare.</p>
+<p>Utilizatorul este responsabil pentru păstrarea parolei. Dacă parola se pierde, datele criptate nu pot fi recuperate.</p>
 
 <h2>7. Informații despre Locație</h2>
 <p>TachoMobile 2 poate colecta informații despre locație pentru a sprijini detectarea automată a conducerii și funcționalitățile legate de activitate.</p>
@@ -116,11 +121,15 @@ Polonia
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Retenția Datelor</h2>
 <p>Majoritatea datelor generate de utilizator rămân stocate local pe dispozitivul utilizatorului până când sunt șterse de acesta.</p>
+<p>Jurnalele de diagnosticare trimise de utilizator nu conțin date personale și sunt păstrate fără limită de timp pentru îmbunătățirea funcționării Aplicației cu diferite modele de tahograf. La cererea utilizatorului, după indicarea codului raportului, jurnalul va fi șters.</p>
 
 <h2>11. Ștergerea Datelor</h2>
 <p>Utilizatorii pot șterge definitiv datele sincronizate în cloud direct din cadrul Aplicației, utilizând funcționalitatea de ștergere a backup-ului în cloud.</p>
@@ -137,7 +146,11 @@ Polonia
 <li>Acces la internet;</li>
 <li>Acces la serviciul în prim-plan (foreground service);</li>
 <li>Acces la notificări;</li>
-<li>Acces la recunoașterea activității.</li>
+<li>Acces la recunoașterea activității;</li>
+<li>Bluetooth și dispozitive din apropiere: căutarea tahografului și conectarea la acesta;</li>
+<li>Detectarea prezenței tahografului asociat;</li>
+<li>USB: cititor de carduri de șofer;</li>
+<li>Pornirea după repornirea dispozitivului.</li>
 </ul>
 
 <h2>14. Securitate</h2>

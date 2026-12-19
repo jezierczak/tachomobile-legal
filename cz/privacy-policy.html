@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Zásady ochrany osobních údajů</h1>
-<p class="muted">Poslední aktualizace: 19. června 2026</p>
+<p class="muted">Poslední aktualizace: 19. prosince 2026</p>
 
 <p>Tyto Zásady ochrany osobních údajů vysvětlují, jak TachoMobile 2 („Aplikace“) shromažďuje, používá, ukládá, zpracovává a chrání informace o uživatelích.</p>
 
@@ -75,7 +75,11 @@ Polsko
 <li>Identifikátory uživatelských účtů používané k ověření a synchronizaci prostřednictvím Firebase Authentication;</li>
 <li>Diagnostika aplikace, hlášení o pádech a technické informace;</li>
 <li>Analýza používání a technické informace;</li>
-<li>Informace o stavu nákupu a předplatného poskytované službou Google Play Billing.</li>
+<li>Informace o stavu nákupu a předplatného poskytované službou Google Play Billing;</li>
+<li>Údaje čtené z tachografu přes Bluetooth (po spárování uživatelem): činnosti řidiče, počítadla doby řízení, stav kilometrů, číslo karty řidiče, jméno a příjmení řidiče, registrační značka a VIN vozidla. Tyto údaje se zpracovávají a ukládají v zařízení uživatele;</li>
+<li>Soubory karty řidiče (DDD) načtené čtečkou karet nebo stažené přes tachograf. Tyto soubory se ukládají v zařízení uživatele;</li>
+<li>Diagnostický protokol připojení k tachografu (záznam připojení Bluetooth za poslední 3 dny), odesílaný pouze na žádost uživatele volbou „Odeslat protokol tachografu“. Před odesláním aplikace z protokolu odstraní osobní údaje, včetně čísla karty řidiče, jména, registrační značky, VIN a polohy. Protokol obsahuje pouze technické údaje, jako je model tachografu a telefonu, verze softwaru a průběh připojení;</li>
+<li>Analytické události Firebase Analytics: používání funkcí aplikace, průběh připojení k tachografu a načítání karet, model tachografu a telefonu, verze aplikace, přibližná země a reklamní identifikátor zařízení (Android Advertising ID). Reklamní identifikátor lze resetovat nebo smazat v nastavení systému Android.</li>
 </ul>
 
 <h2>4. Jak jsou informace využívány</h2>
@@ -98,10 +102,11 @@ Polsko
 <p>Synchronizace s cloudem je volitelná a uživatel ji může kdykoli povolit nebo zakázat.</p>
 
 <h2>6. Šifrování</h2>
-<p>Cloudové zálohy a exportované soubory mohou být chráněny šifrováním na základě hesla poskytnutého uživatelem.</p>
-<p>Šifrování je navrženo tak, aby pomáhalo chránit synchronizovaná a exportovaná data před neoprávněným přístupem.</p>
-<p>Uživatelé jsou výhradně odpovědní za správu a zabezpečení svých šifrovacích hesel.</p>
-<p>Pokud dojde ke ztrátě šifrovacího hesla, mohou se zašifrované zálohy a exportované soubory stát trvale nedostupnými.</p>
+<p>Synchronizace s cloudem vyžaduje heslo nastavené uživatelem. Před odesláním do cloudu aplikace v zařízení zašifruje celý obsah dat: záznamy činností, polohy a trasy, čísla karet, údaje o vozidlech a řidičích a soubory karet.</p>
+<p>Bez hesla tyto údaje nelze přečíst, a to ani vývojářem aplikace, ani poskytovatelem cloudových služeb.</p>
+<p>Nešifrovaně se ukládají pouze technické údaje potřebné pro synchronizaci: identifikátor záznamu, čas vytvoření a změny, číslo verze, identifikátor zařízení, příznak smazání a typ zdroje záznamu.</p>
+<p>Exportované soubory mohou být chráněny stejným typem šifrování.</p>
+<p>Uživatel odpovídá za uchování hesla. Po jeho ztrátě nelze zašifrovaná data obnovit.</p>
 
 <h2>7. Informace o poloze</h2>
 <p>TachoMobile 2 může shromažďovat informace o poloze za účelem podpory automatické detekce řízení a funkcí souvisejících s aktivitou.</p>
@@ -116,11 +121,15 @@ Polsko
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Uchovávání údajů</h2>
 <p>Většina dat vygenerovaných uživatelem zůstává uložena lokálně na zařízení uživatele, dokud je uživatel nesmaže.</p>
+<p>Diagnostické protokoly odeslané uživatelem neobsahují osobní údaje a uchovávají se bez časového omezení za účelem zlepšení fungování aplikace s různými modely tachografů. Na žádost uživatele, po uvedení kódu hlášení, bude protokol smazán.</p>
 
 <h2>11. Mazání údajů</h2>
 <p>Uživatelé mohou trvale smazat synchronizovaná cloudová data přímo z Aplikace pomocí funkce smazání cloudové zálohy.</p>
@@ -137,7 +146,11 @@ Polsko
 <li>Přístup k internetu;</li>
 <li>Přístup ke službě do popředí (foreground service);</li>
 <li>Přístup k oznámením;</li>
-<li>Přístup k rozpoznávání aktivity.</li>
+<li>Přístup k rozpoznávání aktivity;</li>
+<li>Bluetooth a zařízení v okolí: vyhledání tachografu a připojení k němu;</li>
+<li>Rozpoznání přítomnosti spárovaného tachografu;</li>
+<li>USB: čtečka karet řidiče;</li>
+<li>Spuštění po restartu zařízení.</li>
 </ul>
 
 <h2>14. Zabezpečení</h2>

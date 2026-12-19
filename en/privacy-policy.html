@@ -48,7 +48,7 @@ a{color:#0066cc}
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: June 19, 2026</p>
+<p class="muted">Last updated: December 19, 2026</p>
 
 <p>This Privacy Policy explains how TachoMobile 2 ("the App") collects, uses, stores, processes, and protects user information.</p>
 
@@ -75,7 +75,11 @@ Poland
 <li>User account identifiers used for authentication and synchronization through Firebase Authentication;</li>
 <li>Application diagnostics, crash reports, and technical information;</li>
 <li>Usage analytics and technical information;</li>
-<li>Purchase and subscription status information provided by Google Play Billing.</li>
+<li>Purchase and subscription status information provided by Google Play Billing;</li>
+<li>Data read from the tachograph via Bluetooth (after pairing by the user): driver activities, driving time counters, odometer, driver card number, driver's name, vehicle registration number and VIN. This data is processed and stored on the user's device;</li>
+<li>Driver card files (DDD) read with a card reader or downloaded through the tachograph. These files are stored on the user's device;</li>
+<li>Tachograph connection diagnostic log (a record of the Bluetooth connection from the last 3 days), sent only at the user's request using the “Send the tachograph log” option. Before sending, the App removes personal data from the log, including the driver card number, name, registration number, VIN and location. The log contains only technical data, such as the tachograph and phone model, software version and connection history;</li>
+<li>Firebase Analytics events: use of App features, the course of tachograph connections and card reads, tachograph and phone model, App version, approximate country, and the device advertising ID (Android Advertising ID). The advertising ID can be reset or deleted in the Android system settings.</li>
 </ul>
 
 <h2>4. How Information Is Used</h2>
@@ -98,10 +102,11 @@ Poland
 <p>Cloud synchronization is optional and may be enabled or disabled by the user at any time.</p>
 
 <h2>6. Encryption</h2>
-<p>Cloud backups and exported files may be protected using password-based encryption provided by the user.</p>
-<p>Encryption is designed to help protect synchronized and exported data against unauthorized access.</p>
-<p>Users are solely responsible for maintaining and safeguarding their encryption passwords.</p>
-<p>If an encryption password is lost, encrypted backups and exported files may become permanently inaccessible.</p>
+<p>Cloud synchronization requires a password set by the user. Before sending data to the cloud, the App encrypts on the device the entire content of the data: activity records, locations and routes, card numbers, vehicle and driver data, and card files.</p>
+<p>Without the password this data cannot be read, including by the App's developer or the cloud service provider.</p>
+<p>Only technical data needed for synchronization is stored unencrypted: record identifier, creation and modification time, version number, device identifier, deletion flag and entry source type.</p>
+<p>Exported files may be protected with the same type of encryption.</p>
+<p>Users are responsible for keeping their password. If the password is lost, encrypted data cannot be recovered.</p>
 
 <h2>7. Location Information</h2>
 <p>TachoMobile 2 may collect location information to support automatic driving detection and activity-related functionality.</p>
@@ -116,11 +121,15 @@ Poland
 <li>Firebase Authentication;</li>
 <li>Firebase Firestore;</li>
 <li>Firebase Analytics;</li>
-<li>Firebase Crashlytics.</li>
+<li>Firebase Crashlytics;</li>
+<li>Google Maps SDK;</li>
+<li>Firebase Storage;</li>
+<li>Cloud Functions for Firebase.</li>
 </ul>
 
 <h2>10. Data Retention</h2>
 <p>Most user-generated data remains stored locally on the user's device until deleted by the user.</p>
+<p>Diagnostic logs sent by the user contain no personal data and are stored without time limit to improve how the App works with different tachograph models. At the user's request, after providing the report code, the log will be deleted.</p>
 
 <h2>11. Data Deletion</h2>
 <p>Users may permanently delete synchronized cloud data directly from within the App using the cloud backup deletion functionality.</p>
@@ -137,7 +146,11 @@ Poland
 <li>Internet access;</li>
 <li>Foreground service access;</li>
 <li>Notification access;</li>
-<li>Activity recognition access.</li>
+<li>Activity recognition access;</li>
+<li>Bluetooth and nearby devices: finding and connecting to the tachograph;</li>
+<li>Detecting the presence of the paired tachograph;</li>
+<li>USB: driver card reader;</li>
+<li>Starting after the device restarts.</li>
 </ul>
 
 <h2>14. Security</h2>
