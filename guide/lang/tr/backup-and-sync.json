@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Bulut",
-      "content": "<ol><li><strong>Google ile giriş yap</strong>.</li><li><strong>Senkronizasyonu</strong> açın.</li><li><strong>Şifreleme parolasını</strong> ayarlayın (gelişmiş seçenekler). Parola olmadan senkronizasyon çalışmaz.</li></ol><p>Tüm veriler göndermeden önce bu parolayla şifrelenir: kayıtlar, süreler, yerler, haritalar ve .ddd kart dosyaları da (bir kez gönderilir, parmak iziyle tanınır). Sunucuda yalnızca senkronizasyon için gereken teknik veriler kalır (örn. gönderim zamanı, kayıt kimliği, silme işareti, verileri atamak için kart numarası).</p>"
+      "content": "<ol><li><strong>Google ile giriş yap</strong>.</li><li><strong>Senkronizasyonu</strong> açın.</li><li><strong>Şifreleme parolasını</strong> ayarlayın (gelişmiş seçenekler). Parola olmadan senkronizasyon çalışmaz.</li></ol><p>Tüm veriler göndermeden önce bu parolayla şifrelenir: kayıtlar, süreler, yerler, haritalar ve .ddd kart dosyaları da (bir kez gönderilir, parmak iziyle tanınır). Sunucuda yalnızca senkronizasyon için gereken teknik veriler kalır (örn. gönderim zamanı, kayıt kimliği, silme işareti). Kart numarası yalnızca şifrelenmiş kısımda gönderilir.</p>"
     },
     "s4": {
       "title": "Şifreleme parolası",

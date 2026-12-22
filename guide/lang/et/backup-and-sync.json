@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Pilv",
-      "content": "<ol><li><strong>Logi sisse Google'iga</strong>.</li><li>Lülita sisse <strong>Sünkroonimine</strong>.</li><li>Määra <strong>krüpteerimisparool</strong> (täpsemad valikud). Ilma paroolita sünkroonimine ei tööta.</li></ol><p>Kõik andmed krüpteeritakse enne saatmist selle parooliga: kirjed, ajad, kohad, kaardid ja ka .ddd kaardifailid (saadetakse üks kord, tuvastatakse sõrmejälje järgi). Serverisse jäävad ainult sünkroonimiseks vajalikud tehnilised andmed (nt saatmisaeg, kirje identifikaator, kustutamismärge, kaardi number andmete sidumiseks).</p>"
+      "content": "<ol><li><strong>Logi sisse Google'iga</strong>.</li><li>Lülita sisse <strong>Sünkroonimine</strong>.</li><li>Määra <strong>krüpteerimisparool</strong> (täpsemad valikud). Ilma paroolita sünkroonimine ei tööta.</li></ol><p>Kõik andmed krüpteeritakse enne saatmist selle parooliga: kirjed, ajad, kohad, kaardid ja ka .ddd kaardifailid (saadetakse üks kord, tuvastatakse sõrmejälje järgi). Serverisse jäävad ainult sünkroonimiseks vajalikud tehnilised andmed (nt saatmisaeg, kirje identifikaator, kustutamismärge). Kaardi number saadetakse ainult krüpteeritud osas.</p>"
     },
     "s4": {
       "title": "Krüpteerimisparool",

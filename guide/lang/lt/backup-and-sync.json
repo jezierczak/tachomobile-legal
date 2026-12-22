@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Debesis",
-      "content": "<ol><li><strong>Prisijungti per Google</strong>.</li><li>Įjunkite <strong>Sinchronizaciją</strong>.</li><li>Nustatykite <strong>šifravimo slaptažodį</strong> (išplėstinės parinktys). Be slaptažodžio sinchronizacija neveikia.</li></ol><p>Visi duomenys prieš siunčiant šifruojami šiuo slaptažodžiu: įrašai, laikai, vietos, žemėlapiai, taip pat .ddd kortelių failai (siunčiami vieną kartą, atpažįstami pagal kontrolinį pėdsaką). Serveryje lieka tik sinchronizacijai reikalingi techniniai duomenys (pvz., siuntimo laikas, įrašo identifikatorius, ištrynimo žyma, kortelės numeris duomenims priskirti).</p>"
+      "content": "<ol><li><strong>Prisijungti per Google</strong>.</li><li>Įjunkite <strong>Sinchronizaciją</strong>.</li><li>Nustatykite <strong>šifravimo slaptažodį</strong> (išplėstinės parinktys). Be slaptažodžio sinchronizacija neveikia.</li></ol><p>Visi duomenys prieš siunčiant šifruojami šiuo slaptažodžiu: įrašai, laikai, vietos, žemėlapiai, taip pat .ddd kortelių failai (siunčiami vieną kartą, atpažįstami pagal kontrolinį pėdsaką). Serveryje lieka tik sinchronizacijai reikalingi techniniai duomenys (pvz., siuntimo laikas, įrašo identifikatorius, ištrynimo žyma). Kortelės numeris siunčiamas tik užšifruotoje dalyje.</p>"
     },
     "s4": {
       "title": "Šifravimo slaptažodis",

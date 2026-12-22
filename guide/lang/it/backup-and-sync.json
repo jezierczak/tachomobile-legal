@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Accedi con Google</strong>.</li><li>Attiva la <strong>Sincronizzazione</strong>.</li><li>Imposta la <strong>password di cifratura</strong> (opzioni avanzate). Senza password la sincronizzazione non funziona.</li></ol><p>Tutti i dati vengono cifrati con questa password prima dell'invio: registrazioni, tempi, luoghi, mappe e anche i file delle carte .ddd (inviati una volta, riconosciuti dall'impronta). Sul server restano solo i dati tecnici necessari alla sincronizzazione (p. es. ora di invio, identificatore della registrazione, contrassegno di eliminazione, numero della carta per assegnare i dati).</p>"
+      "content": "<ol><li><strong>Accedi con Google</strong>.</li><li>Attiva la <strong>Sincronizzazione</strong>.</li><li>Imposta la <strong>password di cifratura</strong> (opzioni avanzate). Senza password la sincronizzazione non funziona.</li></ol><p>Tutti i dati vengono cifrati con questa password prima dell'invio: registrazioni, tempi, luoghi, mappe e anche i file delle carte .ddd (inviati una volta, riconosciuti dall'impronta). Sul server restano solo i dati tecnici necessari alla sincronizzazione (p. es. ora di invio, identificatore della registrazione, contrassegno di eliminazione). Il numero della carta viene inviato solo nella parte cifrata.</p>"
     },
     "s4": {
       "title": "Password di cifratura",

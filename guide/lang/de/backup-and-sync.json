@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Mit Google anmelden</strong>.</li><li><strong>Synchronisierung</strong> einschalten.</li><li>Das <strong>Verschlüsselungspasswort</strong> festlegen (erweiterte Optionen). Ohne Passwort funktioniert die Synchronisierung nicht.</li></ol><p>Alle Daten werden vor dem Senden mit diesem Passwort verschlüsselt: Einträge, Zeiten, Orte, Karten und auch die .ddd-Kartendateien (einmal gesendet, am Fingerabdruck erkannt). Auf dem Server bleiben nur technische Daten, die für die Synchronisierung nötig sind (z. B. Sendezeit, Eintragskennung, Löschmarkierung, Kartennummer zur Zuordnung der Daten).</p>"
+      "content": "<ol><li><strong>Mit Google anmelden</strong>.</li><li><strong>Synchronisierung</strong> einschalten.</li><li>Das <strong>Verschlüsselungspasswort</strong> festlegen (erweiterte Optionen). Ohne Passwort funktioniert die Synchronisierung nicht.</li></ol><p>Alle Daten werden vor dem Senden mit diesem Passwort verschlüsselt: Einträge, Zeiten, Orte, Karten und auch die .ddd-Kartendateien (einmal gesendet, am Fingerabdruck erkannt). Auf dem Server bleiben nur technische Daten, die für die Synchronisierung nötig sind (z. B. Sendezeit, Eintragskennung, Löschmarkierung). Die Kartennummer wird nur im verschlüsselten Teil gesendet.</p>"
     },
     "s4": {
       "title": "Verschlüsselungspasswort",

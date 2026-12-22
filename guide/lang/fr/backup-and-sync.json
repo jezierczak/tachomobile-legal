@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Se connecter avec Google</strong>.</li><li>Activer la <strong>Synchronisation</strong>.</li><li>Définir le <strong>mot de passe de chiffrement</strong> (options avancées). Sans mot de passe, la synchronisation ne fonctionne pas.</li></ol><p>Toutes les données sont chiffrées avec ce mot de passe avant l'envoi : saisies, temps, lieux, cartes, ainsi que les fichiers de carte .ddd (envoyés une fois, reconnus par leur empreinte). Sur le serveur ne restent que les données techniques nécessaires à la synchronisation (p. ex. heure d'envoi, identifiant de la saisie, marque de suppression, numéro de carte pour attribuer les données).</p>"
+      "content": "<ol><li><strong>Se connecter avec Google</strong>.</li><li>Activer la <strong>Synchronisation</strong>.</li><li>Définir le <strong>mot de passe de chiffrement</strong> (options avancées). Sans mot de passe, la synchronisation ne fonctionne pas.</li></ol><p>Toutes les données sont chiffrées avec ce mot de passe avant l'envoi : saisies, temps, lieux, cartes, ainsi que les fichiers de carte .ddd (envoyés une fois, reconnus par leur empreinte). Sur le serveur ne restent que les données techniques nécessaires à la synchronisation (p. ex. heure d'envoi, identifiant de la saisie, marque de suppression). Le numéro de carte n'est envoyé que dans la partie chiffrée.</p>"
     },
     "s4": {
       "title": "Mot de passe de chiffrement",

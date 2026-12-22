@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Nuvem",
-      "content": "<ol><li><strong>Iniciar sessão com Google</strong>.</li><li>Ligar a <strong>Sincronização</strong>.</li><li>Definir a <strong>palavra-passe de encriptação</strong> (opções avançadas). Sem palavra-passe, a sincronização não funciona.</li></ol><p>Todos os dados são encriptados com esta palavra-passe antes do envio: registos, tempos, locais, mapas e também os ficheiros de cartão .ddd (enviados uma vez, reconhecidos pela impressão digital). No servidor ficam apenas os dados técnicos necessários à sincronização (p. ex. hora de envio, identificador do registo, marca de eliminação, número do cartão para atribuir os dados).</p>"
+      "content": "<ol><li><strong>Iniciar sessão com Google</strong>.</li><li>Ligar a <strong>Sincronização</strong>.</li><li>Definir a <strong>palavra-passe de encriptação</strong> (opções avançadas). Sem palavra-passe, a sincronização não funciona.</li></ol><p>Todos os dados são encriptados com esta palavra-passe antes do envio: registos, tempos, locais, mapas e também os ficheiros de cartão .ddd (enviados uma vez, reconhecidos pela impressão digital). No servidor ficam apenas os dados técnicos necessários à sincronização (p. ex. hora de envio, identificador do registo, marca de eliminação). O número do cartão é enviado apenas na parte cifrada.</p>"
     },
     "s4": {
       "title": "Palavra-passe de encriptação",

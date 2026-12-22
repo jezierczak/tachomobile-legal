@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Prihlásiť sa cez Google</strong>.</li><li>Zapnúť <strong>Synchronizáciu</strong>.</li><li>Nastaviť <strong>šifrovacie heslo</strong> (pokročilé možnosti). Bez hesla synchronizácia nefunguje.</li></ol><p>Všetky údaje sa pred odoslaním šifrujú týmto heslom: záznamy, časy, miesta, mapy aj súbory kariet .ddd (odoslané raz, rozpoznané podľa odtlačku). Na serveri zostanú len technické údaje potrebné na synchronizáciu (napr. čas odoslania, identifikátor záznamu, značka vymazania, číslo karty na priradenie údajov).</p>"
+      "content": "<ol><li><strong>Prihlásiť sa cez Google</strong>.</li><li>Zapnúť <strong>Synchronizáciu</strong>.</li><li>Nastaviť <strong>šifrovacie heslo</strong> (pokročilé možnosti). Bez hesla synchronizácia nefunguje.</li></ol><p>Všetky údaje sa pred odoslaním šifrujú týmto heslom: záznamy, časy, miesta, mapy aj súbory kariet .ddd (odoslané raz, rozpoznané podľa odtlačku). Na serveri zostanú len technické údaje potrebné na synchronizáciu (napr. čas odoslania, identifikátor záznamu, značka vymazania). Číslo karty sa odosiela len v zašifrovanej časti.</p>"
     },
     "s4": {
       "title": "Šifrovacie heslo",

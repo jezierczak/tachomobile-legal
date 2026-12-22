@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Autentificare cu Google</strong>.</li><li>Pornește <strong>Sincronizarea</strong>.</li><li>Setează <strong>parola de criptare</strong> (opțiuni avansate). Fără parolă, sincronizarea nu funcționează.</li></ol><p>Toate datele sunt criptate cu această parolă înainte de trimitere: înregistrări, timpi, locuri, hărți și fișierele de card .ddd (trimise o dată, recunoscute după amprentă). Pe server rămân doar datele tehnice necesare sincronizării (de ex. ora trimiterii, identificatorul înregistrării, marcajul de ștergere, numărul cardului pentru atribuirea datelor).</p>"
+      "content": "<ol><li><strong>Autentificare cu Google</strong>.</li><li>Pornește <strong>Sincronizarea</strong>.</li><li>Setează <strong>parola de criptare</strong> (opțiuni avansate). Fără parolă, sincronizarea nu funcționează.</li></ol><p>Toate datele sunt criptate cu această parolă înainte de trimitere: înregistrări, timpi, locuri, hărți și fișierele de card .ddd (trimise o dată, recunoscute după amprentă). Pe server rămân doar datele tehnice necesare sincronizării (de ex. ora trimiterii, identificatorul înregistrării, marcajul de ștergere). Numărul cardului este trimis doar în partea criptată.</p>"
     },
     "s4": {
       "title": "Parola de criptare",

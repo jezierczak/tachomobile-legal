@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Nube",
-      "content": "<ol><li><strong>Iniciar sesión con Google</strong>.</li><li>Activar la <strong>Sincronización</strong>.</li><li>Establecer la <strong>contraseña de cifrado</strong> (opciones avanzadas). Sin contraseña, la sincronización no funciona.</li></ol><p>Todos los datos se cifran con esta contraseña antes de enviarse: registros, tiempos, lugares, mapas y también los archivos de tarjeta .ddd (enviados una vez, reconocidos por su huella). En el servidor solo quedan los datos técnicos necesarios para la sincronización (p. ej. hora de envío, identificador del registro, marca de eliminación, número de tarjeta para asignar los datos).</p>"
+      "content": "<ol><li><strong>Iniciar sesión con Google</strong>.</li><li>Activar la <strong>Sincronización</strong>.</li><li>Establecer la <strong>contraseña de cifrado</strong> (opciones avanzadas). Sin contraseña, la sincronización no funciona.</li></ol><p>Todos los datos se cifran con esta contraseña antes de enviarse: registros, tiempos, lugares, mapas y también los archivos de tarjeta .ddd (enviados una vez, reconocidos por su huella). En el servidor solo quedan los datos técnicos necesarios para la sincronización (p. ej. hora de envío, identificador del registro, marca de eliminación). El número de tarjeta se envía solo en la parte cifrada.</p>"
     },
     "s4": {
       "title": "Contraseña de cifrado",

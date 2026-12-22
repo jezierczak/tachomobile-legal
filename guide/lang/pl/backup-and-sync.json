@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Chmura",
-      "content": "<ol><li><strong>Zaloguj przez Google</strong>.</li><li>Włącz <strong>Synchronizację</strong>.</li><li>Ustaw <strong>hasło szyfrowania</strong> (opcje zaawansowane). Bez hasła synchronizacja nie działa.</li></ol><p>Wszystkie dane są szyfrowane tym hasłem przed wysłaniem: wpisy, czasy, miejsca, mapy, a także pliki kart .ddd (wysłane raz, rozpoznawane po odcisku). Na serwerze zostają tylko dane techniczne potrzebne do synchronizacji (np. czas wysłania, identyfikator wpisu, znacznik usunięcia, numer karty do przypisania danych).</p>"
+      "content": "<ol><li><strong>Zaloguj przez Google</strong>.</li><li>Włącz <strong>Synchronizację</strong>.</li><li>Ustaw <strong>hasło szyfrowania</strong> (opcje zaawansowane). Bez hasła synchronizacja nie działa.</li></ol><p>Wszystkie dane są szyfrowane tym hasłem przed wysłaniem: wpisy, czasy, miejsca, mapy, a także pliki kart .ddd (wysłane raz, rozpoznawane po odcisku). Na serwerze zostają tylko dane techniczne potrzebne do synchronizacji (np. czas wysłania, identyfikator wpisu, znacznik usunięcia). Numer karty jest wysyłany tylko w zaszyfrowanej części.</p>"
     },
     "s4": {
       "title": "Hasło szyfrowania",

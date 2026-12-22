@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Cloud",
-      "content": "<ol><li><strong>Sign in with Google</strong>.</li><li>Turn on <strong>Synchronization</strong>.</li><li>Set the <strong>encryption password</strong> (advanced options). Without the password synchronization does not work.</li></ol><p>All data is encrypted with this password before sending: entries, times, places, maps, and also the .ddd card files (sent once, recognized by their fingerprint). Only technical data needed for the synchronization stays on the server (e.g. sending time, entry identifier, deletion mark, card number to assign the data).</p>"
+      "content": "<ol><li><strong>Sign in with Google</strong>.</li><li>Turn on <strong>Synchronization</strong>.</li><li>Set the <strong>encryption password</strong> (advanced options). Without the password synchronization does not work.</li></ol><p>All data is encrypted with this password before sending: entries, times, places, maps, and also the .ddd card files (sent once, recognized by their fingerprint). Only technical data needed for the synchronization stays on the server (e.g. sending time, entry identifier, deletion mark). The card number is sent only in the encrypted part.</p>"
     },
     "s4": {
       "title": "Encryption password",

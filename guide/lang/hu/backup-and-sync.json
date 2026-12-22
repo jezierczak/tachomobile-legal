@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Felhő",
-      "content": "<ol><li><strong>Bejelentkezés Google-lal</strong>.</li><li>A <strong>Szinkronizálás</strong> bekapcsolása.</li><li>A <strong>titkosítási jelszó</strong> beállítása (speciális beállítások). Jelszó nélkül a szinkronizálás nem működik.</li></ol><p>Minden adat küldés előtt ezzel a jelszóval titkosítódik: bejegyzések, idők, helyek, térképek és a .ddd kártyafájlok is (egyszer elküldve, ujjlenyomat alapján felismerve). A szerveren csak a szinkronizáláshoz szükséges technikai adatok maradnak (pl. küldési idő, bejegyzés-azonosító, törlési jelölés, kártyaszám az adatok hozzárendeléséhez).</p>"
+      "content": "<ol><li><strong>Bejelentkezés Google-lal</strong>.</li><li>A <strong>Szinkronizálás</strong> bekapcsolása.</li><li>A <strong>titkosítási jelszó</strong> beállítása (speciális beállítások). Jelszó nélkül a szinkronizálás nem működik.</li></ol><p>Minden adat küldés előtt ezzel a jelszóval titkosítódik: bejegyzések, idők, helyek, térképek és a .ddd kártyafájlok is (egyszer elküldve, ujjlenyomat alapján felismerve). A szerveren csak a szinkronizáláshoz szükséges technikai adatok maradnak (pl. küldési idő, bejegyzés-azonosító, törlési jelölés). A kártyaszám csak a titkosított részben kerül elküldésre.</p>"
     },
     "s4": {
       "title": "Titkosítási jelszó",
