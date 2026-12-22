@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Tachygraphes compatibles - TachoMobile 2",
+    "heading": "Tachygraphes compatibles",
+    "intro": "Le mode tachygraphe fonctionne avec les tachygraphes intelligents équipés du Bluetooth (ITS). La liste est établie à partir des données de connexion anonymes des conducteurs qui utilisent l'application et de nos propres tests. L'application lit elle-même le type et la version du logiciel du tachygraphe après la première connexion ; on peut les consulter dans Tachygraphe → Tachygraphe → Informations sur le chronotachygraphe. L'assistant d'appairage affiche la version et ce qui fonctionne avec elle dès qu'elle a été lue ; une version soumise à une mise à jour obligatoire du logiciel a son propre message."
+  },
+  "sections": {
+    "s1": {
+      "title": "Liste des tachygraphes",
+      "content": "<table><thead><tr><th>Tachygraphe</th><th>Appairage et données en direct</th><th>Téléchargement de la carte par le tachygraphe</th><th>Saisies à distance</th><th>Stabilité de la connexion</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (logiciel 04.01.41)</td><td>oui</td><td>oui</td><td>oui (Premium)</td><td>bonne – testé sur notre propre tachygraphe</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (logiciel 04.01.40)</td><td>oui</td><td>oui</td><td>oui (Premium)</td><td>bonne</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (logiciel 04.01.26)</td><td>oui</td><td>souvent interrompu</td><td>non</td><td><strong>instable</strong> – cette version doit obligatoirement être mise à jour en 4.1b ; la mise à jour est faite par un atelier tachygraphe</td></tr><tr><td><strong>Stoneridge SE5000</strong>, logiciel 2525 et 2626</td><td>oui – l'appairage réussit</td><td>oui, tant que la connexion fonctionne</td><td><strong>actuellement indisponibles</strong> – le tachygraphe ne les accepte pas</td><td><strong>instable</strong> – voir ci-dessous</td></tr><tr><td><strong>Stoneridge SE5000</strong>, logiciel 2424</td><td>oui</td><td>pas vérifié en détail</td><td>actuellement indisponibles</td><td><strong>instable</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, logiciel 1214 et 1619</td><td>oui</td><td>pas vérifié en détail</td><td>actuellement indisponibles</td><td><strong>instable</strong> – versions transitoires ; à partir du 1er septembre 2026, elles doivent obligatoirement être mises à jour vers la version 2424 ou plus récente (au plus tard lors du prochain contrôle périodique), par un atelier Stoneridge</td></tr><tr><td>Autres tachygraphes avec Bluetooth</td><td>non testé</td><td>non testé</td><td>non testé</td><td>pas de données</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – important avant de commencer à utiliser l'application",
+      "content": "<ul><li>Le module Bluetooth des tachygraphes Stoneridge peut se bloquer. C'est un défaut du logiciel du tachygraphe, pas de l'application ni du téléphone. Le tachygraphe cesse alors de répondre, alors que son écran affiche toujours le symbole de connexion.</li><li>L'application détecte le blocage : à l'arrêt après 60 secondes, en roulant après 30 secondes. Elle affiche alors le message <strong>« Panne de connexion avec le chronotachygraphe »</strong> et propose l'enregistrement par GPS jusqu'au retour de la connexion. Si le réglage <strong>Activer le mode GPS en cas de panne de liaison avec le chronotachygraphe</strong> est activé dans Tachygraphe → Paramètres, le GPS démarre tout seul, sans demander.</li><li>Après un blocage, la connexion ne revient généralement qu'après une coupure du contact assez longue ; une courte coupure peut ne pas suffire.</li><li>L'application interroge les tachygraphes Stoneridge moins souvent que les autres, ce qui retarde le blocage sans le supprimer.</li><li>Pour les versions 1214 et 1619, l'application affiche un message sur la mise à jour obligatoire du logiciel – après l'appairage et dans les informations du tachygraphe. Ces versions n'ont pas été testées avec l'application, mais très probablement elles ne fonctionnent pas correctement.</li><li>Les tachygraphes Stoneridge n'acceptent actuellement pas les saisies à distance. Les saisies manuelles et spéciales (début et fin du travail, ferry, OUT) se font sur le tachygraphe et sont seulement confirmées dans l'application.</li><li>Le téléchargement de la carte par le tachygraphe fonctionne (vérifié avec les versions 2525 et 2626), tant que la connexion ne se bloque pas pendant ce temps. Si le téléchargement est interrompu, il suffit de le relancer après le retour de la connexion.</li><li>Après la reconnexion, l'application complète la période sans connexion avec les données du tachygraphe. Des données sûres pour toute la période sont fournies par le téléchargement de la carte.</li><li>Chaque journal envoyé aide à identifier le problème : Tachygraphe → <strong>Envoyer le journal du tachygraphe</strong>. On peut ajouter au journal un message et une adresse e-mail pour la réponse.</li></ul>"
+    },
+    "s3": {
+      "title": "Si le tachygraphe ne figure pas dans la liste",
+      "content": "<p>Un tachygraphe intelligent avec Bluetooth qui ne figure pas dans la liste peut fonctionner, mais il n'a pas été vérifié. L'application l'affiche dans les informations du tachygraphe comme <strong>non testé</strong>. Merci d'envoyer le journal du tachygraphe – chaque nouveau type est ajouté à la liste.</p><p>Les tachygraphes d'ancienne génération sans Bluetooth ne se connectent pas à l'application. On peut alors utiliser le mode GPS et la lecture de la carte conducteur avec un lecteur USB externe compatible avec la norme OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

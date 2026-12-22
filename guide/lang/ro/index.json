@@ -68,6 +68,11 @@
       "description": "Conectare la tahograf prin Bluetooth: asociere, lucrul zilnic, înregistrări de la distanță și confirmări, înregistrări în așteptare, descărcarea cardului.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Tahografe compatibile",
+      "description": "Ce tahografe funcționează cu aplicația și ce funcționează cu fiecare; informații importante pentru șoferii cu tahograf Stoneridge.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "Modul GPS",
       "description": "Înregistrarea activităților cu GPS-ul telefonului: detectarea condusului, începutul și sfârșitul lucrului, schimbarea activității.",

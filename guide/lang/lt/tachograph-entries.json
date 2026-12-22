@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Be ryšio",
-      "content": "<p>Kai ryšio nėra, juostos mygtukas yra <strong>PATVIRTINTI VEIKSMĄ</strong>. Jis įrašo tachografe atliktą veiklą (taip pat kortelės išėmimą ir įdėjimą) su derinamu laiku.</p><p>Grįžus ryšiui, tachografo duomenys gali pataisyti tik paskutinį įrašą. Tachografas per Bluetooth nepateikia kelių įrašų atgal – jei ryšio pertrauka buvo ilgesnė, trūkstamus įrašus reikia nuskaityti iš kortelės: atsisiųsti kortelės duomenis ir jais atnaujinti programėlės įrašus (kortelės įrašų įkėlimas – Premium). Žr. <a href=\"../tachograph-card-download/\">Tachografo režimas – kortelės atsisiuntimas ir įrašų žymos</a>.</p>"
+      "content": "<p>Kai ryšio nėra, juostos mygtukas yra <strong>PATVIRTINTI VEIKSMĄ</strong>. Jis išsaugo tachografe atliktą veiklą (taip pat kortelės išėmimą ir įdėjimą) su laiku, kurį reikia pakoreguoti.</p><p>Atsistačius ryšiui programėlė palygina savo įrašus su tachografo duomenimis ir juos pataiso – pavyzdžiui, dabartinės veiklos pradžios laiką. Tačiau tachografas per Bluetooth nepateikia viso ankstesnių įrašų sąrašo – jei pertrauka buvo ilgesnė ir per ją pasikeitė kelios veiklos, patikimus duomenis suteikia tik kortelės atsisiuntimas ir jais atnaujintas įrašas programėlėje (įrašų įkėlimas iš kortelės – Premium). Žr. <a href=\"../tachograph-card-download/\">Tachografo režimas – kortelės atsisiuntimas ir įrašų žymos</a>.</p>"
     },
     "s7": {
       "title": "Žurnalas tachografo režimu",
       "content": "<p>Žurnale <strong>+</strong> atidaro tą patį įrašų langą kaip pagrindinis ekranas. <strong>Įterpti įrašą</strong> po paties vairuotojo įrašo leidžia pridėti praleistą tachografo įrašą arba laukiantį įrašą. Tachografo ir kortelės įrašų negalima redaguoti ar ištrinti.</p>"
+    },
+    "s8": {
+      "title": "Stoneridge tachografai",
+      "content": "<p>Stoneridge tachografai nepriima nuotolinių įrašų. Visi įrašai atliekami tachografe, o programėlėje tik patvirtinami. Žr. <a href=\"../tachograph-compatibility/\">Suderinami tachografai</a>.</p>"
     }
   },
   "navigation": {

@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Bez pripojenia",
-      "content": "<p>Keď spojenie nie je, tlačidlo na lište je <strong>POTVRDIŤ AKCIU</strong>. Zaznamená činnosť vykonanú na tachografe (aj vybratie a vloženie karty) s časom na doladenie.</p><p>Keď sa spojenie obnoví, údaje tachografu môžu opraviť len posledný záznam. Tachograf cez Bluetooth neposkytuje niekoľko záznamov spätne – ak bol výpadok spojenia dlhší, chýbajúce záznamy treba načítať z karty: stiahnuť údaje z karty a aktualizovať nimi záznam v aplikácii (načítanie záznamov z karty – Premium). Pozri <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</p>"
+      "content": "<p>Bez pripojenia je tlačidlo na lište <strong>POTVRDIŤ AKCIU</strong>. Uloží činnosť vykonanú na tachografe (aj vytiahnutie a vloženie karty) s časom na úpravu.</p><p>Po obnovení pripojenia aplikácia porovná svoje záznamy s údajmi tachografu a opraví ich – napríklad čas začiatku aktuálnej činnosti. Tachograf však cez Bluetooth neposkytuje úplný zoznam záznamov spätne – ak bolo prerušenie dlhšie a počas neho sa zmenilo niekoľko činností, spoľahlivé údaje dá až stiahnutie karty a aktualizácia záznamu v aplikácii podľa nich (načítanie záznamov z karty – Premium). Pozri <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</p>"
     },
     "s7": {
       "title": "Denník v režime tachografu",
       "content": "<p>V Denníku <strong>+</strong> otvorí rovnaké okno záznamov ako hlavná obrazovka. <strong>Vložiť záznam</strong> za vlastným záznamom vodiča umožní doplniť vynechaný záznam z tachografu alebo čakajúci záznam. Záznamy tachografu a karty sa nedajú upravovať ani mazať.</p>"
+    },
+    "s8": {
+      "title": "Tachografy Stoneridge",
+      "content": "<p>Tachografy Stoneridge neprijímajú vzdialené záznamy. Všetky záznamy sa robia na tachografe a v aplikácii sa iba potvrdzujú. Pozri <a href=\"../tachograph-compatibility/\">Kompatibilné tachografy</a>.</p>"
     }
   },
   "navigation": {

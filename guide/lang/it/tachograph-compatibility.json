@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Tachigrafi compatibili - TachoMobile 2",
+    "heading": "Tachigrafi compatibili",
+    "intro": "La modalità tachigrafo funziona con i tachigrafi intelligenti dotati di Bluetooth (ITS). L'elenco si basa sui dati anonimi di connessione dei conducenti che usano l'app e su test propri. Il tipo e la versione del software del tachigrafo vengono letti dall'app da sola dopo la prima connessione; si possono controllare in Tachigrafo → Tachigrafo → Informazioni sul tachigrafo. La procedura di accoppiamento mostra la versione e ciò che funziona con essa appena l'ha letta; una versione soggetta ad aggiornamento obbligatorio del software ha un messaggio a parte."
+  },
+  "sections": {
+    "s1": {
+      "title": "Elenco dei tachigrafi",
+      "content": "<table><thead><tr><th>Tachigrafo</th><th>Accoppiamento e dati in tempo reale</th><th>Scaricamento della carta tramite il tachigrafo</th><th>Inserimenti remoti</th><th>Stabilità della connessione</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>sì</td><td>sì</td><td>sì (Premium)</td><td>buona – verificato sul nostro tachigrafo</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>sì</td><td>sì</td><td>sì (Premium)</td><td>buona</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>sì</td><td>spesso interrotto</td><td>no</td><td><strong>instabile</strong> – questa versione deve essere aggiornata obbligatoriamente alla 4.1b; l'aggiornamento è eseguito da un'officina tachigrafi</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 e 2626</td><td>sì – l'accoppiamento riesce</td><td>sì, finché la connessione funziona</td><td><strong>al momento non disponibili</strong> – il tachigrafo non li accetta</td><td><strong>instabile</strong> – vedi sotto</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>sì</td><td>non verificato a fondo</td><td>al momento non disponibili</td><td><strong>instabile</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 e 1619</td><td>sì</td><td>non verificato a fondo</td><td>al momento non disponibili</td><td><strong>instabile</strong> – versioni transitorie; dal 1° settembre 2026 devono essere aggiornate obbligatoriamente alla versione 2424 o successiva (al più tardi alla prossima revisione periodica), da un'officina Stoneridge</td></tr><tr><td>Altri tachigrafi con Bluetooth</td><td>non testato</td><td>non testato</td><td>non testato</td><td>nessun dato</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – importante prima di iniziare a usare l'app",
+      "content": "<ul><li>Il modulo Bluetooth dei tachigrafi Stoneridge può bloccarsi. È un difetto del software del tachigrafo, non dell'app né del telefono. Il tachigrafo smette allora di rispondere, anche se il suo display mostra ancora il simbolo di connessione.</li><li>L'app riconosce il blocco: da fermo dopo 60 secondi, in marcia dopo 30 secondi. Mostra allora il messaggio <strong>«Guasto della connessione con il tachigrafo»</strong> e propone la registrazione tramite GPS fino al ritorno della connessione. Se in Tachigrafo → Impostazioni è attiva l'impostazione <strong>Attivare la modalità GPS in caso di guasto del collegamento con il tachigrafo</strong>, il GPS si attiva da solo, senza chiedere.</li><li>Dopo un blocco, la connessione di solito ritorna solo dopo aver spento il quadro per un tempo più lungo; uno spegnimento breve può non bastare.</li><li>L'app interroga i tachigrafi Stoneridge meno spesso degli altri: ciò ritarda il blocco, ma non lo elimina.</li><li>Con le versioni 1214 e 1619 l'app mostra un messaggio sull'aggiornamento obbligatorio del software – dopo l'accoppiamento e nelle informazioni sul tachigrafo. Queste versioni non sono state testate con l'app, ma molto probabilmente non funzionano correttamente.</li><li>Al momento i tachigrafi Stoneridge non accettano inserimenti remoti. Gli inserimenti manuali e speciali (inizio e fine del lavoro, traghetto, OUT) si fanno sul tachigrafo e nell'app vengono solo confermati.</li><li>Lo scaricamento della carta tramite il tachigrafo funziona (verificato con le versioni 2525 e 2626), purché nel frattempo la connessione non si blocchi. Se lo scaricamento si interrompe, basta ripeterlo quando la connessione è tornata.</li><li>Dopo la riconnessione, l'app completa il periodo senza connessione con i dati del tachigrafo. Dati sicuri per tutto il periodo li fornisce lo scaricamento della carta.</li><li>Ogni log inviato aiuta a individuare il problema: Tachigrafo → <strong>Invia il registro del tachigrafo</strong>. Al log si possono aggiungere un messaggio e un indirizzo e-mail per la risposta.</li></ul>"
+    },
+    "s3": {
+      "title": "Se il tachigrafo non è nell'elenco",
+      "content": "<p>Un tachigrafo intelligente con Bluetooth che non è nell'elenco può funzionare, ma non è stato verificato. L'app lo mostra nelle informazioni sul tachigrafo come <strong>non testato</strong>. Vi preghiamo di inviare il log del tachigrafo – ogni nuovo tipo viene aggiunto all'elenco.</p><p>I tachigrafi di vecchia generazione senza Bluetooth non si collegano all'app. In tal caso si possono usare la modalità GPS e la lettura della carta del conducente con un lettore USB esterno compatibile con lo standard OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

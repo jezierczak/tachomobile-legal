@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "Suderinami tachografai - TachoMobile 2",
+    "heading": "Suderinami tachografai",
+    "intro": "Tachografo režimas veikia su išmaniaisiais tachografais, turinčiais Bluetooth (ITS). Sąrašas sudarytas pagal anoniminius programėle besinaudojančių vairuotojų prisijungimo duomenis ir mūsų pačių bandymus. Tachografo tipą ir programinės įrangos versiją programėlė perskaito pati po pirmojo prisijungimo; juos galima pamatyti: Tachografas → Tachografas → Tachografo informacija. Susiejimo vedlys parodo versiją ir tai, kas su ja veikia, iškart ją perskaitęs; versijai, kuriai privalomas programinės įrangos atnaujinimas, rodomas atskiras pranešimas."
+  },
+  "sections": {
+    "s1": {
+      "title": "Tachografų sąrašas",
+      "content": "<table><thead><tr><th>Tachografas</th><th>Susiejimas ir tiesioginiai duomenys</th><th>Kortelės atsisiuntimas per tachografą</th><th>Nuotoliniai įrašai</th><th>Ryšio stabilumas</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (programinė įranga 04.01.41)</td><td>taip</td><td>taip</td><td>taip (Premium)</td><td>geras – patikrinta su savo tachografu</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (programinė įranga 04.01.40)</td><td>taip</td><td>taip</td><td>taip (Premium)</td><td>geras</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (programinė įranga 04.01.26)</td><td>taip</td><td>dažnai nutrūksta</td><td>ne</td><td><strong>nestabilus</strong> – šiai versijai privalomas atnaujinimas iki 4.1b; jį atlieka tachografų servisas</td></tr><tr><td><strong>Stoneridge SE5000</strong>, programinė įranga 2525 ir 2626</td><td>taip – susiejimas pavyksta</td><td>taip, kol veikia ryšys</td><td><strong>šiuo metu negalimi</strong> – tachografas jų nepriima</td><td><strong>nestabilus</strong> – žr. žemiau</td></tr><tr><td><strong>Stoneridge SE5000</strong>, programinė įranga 2424</td><td>taip</td><td>išsamiai nepatikrinta</td><td>šiuo metu negalimi</td><td><strong>nestabilus</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, programinė įranga 1214 ir 1619</td><td>taip</td><td>išsamiai nepatikrinta</td><td>šiuo metu negalimi</td><td><strong>nestabilus</strong> – pereinamosios versijos; nuo 2026 m. rugsėjo 1 d. joms privalomas atnaujinimas iki 2424 ar naujesnės versijos (vėliausiai per artimiausią periodinę patikrą), kurį atlieka Stoneridge servisas</td></tr><tr><td>Kiti tachografai su Bluetooth</td><td>neišbandyta</td><td>neišbandyta</td><td>neišbandyta</td><td>nėra duomenų</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – svarbu prieš pradedant naudotis programėle",
+      "content": "<ul><li>Stoneridge tachografų Bluetooth modulis gali užstrigti. Tai tachografo programinės įrangos klaida, o ne programėlės ar telefono. Tachografas tada nustoja atsakinėti, nors jo ekrane vis dar matomas ryšio simbolis.</li><li>Programėlė atpažįsta užstrigimą: stovint po 60 sekundžių, važiuojant po 30 sekundžių. Tada ji parodo pranešimą <strong>„Ryšio su tachografu gedimas“</strong> ir pasiūlo registruoti per GPS, kol ryšys atsistatys. Jei meniu Tachografas → Nustatymai įjungtas nustatymas <strong>Įjungti GPS režimą, kai nutrūksta ryšys su tachografu</strong>, GPS įsijungia pats, neklausiant.</li><li>Po užstrigimo ryšys paprastai atsistato tik ilgesniam laikui išjungus degimą; trumpo išjungimo gali nepakakti.</li><li>Programėlė Stoneridge tachografų užklausia rečiau nei kitų – tai atitolina užstrigimą, bet jo nepanaikina.</li><li>Esant 1214 ir 1619 versijoms, programėlė parodo pranešimą apie privalomą programinės įrangos atnaujinimą – po susiejimo ir tachografo informacijoje. Šios versijos su programėle nebuvo išbandytos, tačiau labiausiai tikėtina, kad jos veikia netinkamai.</li><li>Stoneridge tachografai šiuo metu nepriima nuotolinių įrašų. Rankiniai ir specialieji įrašai (darbo pradžia ir pabaiga, keltas, OUT) atliekami tachografe, o programėlėje tik patvirtinami.</li><li>Kortelės atsisiuntimas per tachografą veikia (patikrinta su 2525 ir 2626 versijomis), jei tuo metu ryšys neužstringa. Jei atsisiuntimas nutrūksta, pakanka jį pakartoti atsistačius ryšiui.</li><li>Laiką be ryšio programėlė vėl prisijungusi papildo tachografo duomenimis. Patikimus duomenis už visą tą laiką suteikia kortelės atsisiuntimas.</li><li>Kiekvienas išsiųstas žurnalas padeda nustatyti problemą: Tachografas → <strong>Siųsti tachografo žurnalą</strong>. Prie žurnalo galima pridėti žinutę ir el. pašto adresą atsakymui.</li></ul>"
+    },
+    "s3": {
+      "title": "Kai tachografo nėra sąraše",
+      "content": "<p>Išmanusis tachografas su Bluetooth, kurio nėra sąraše, gali veikti, bet jis nepatikrintas. Programėlė tachografo informacijoje jį rodo kaip <strong>neišbandytas</strong>. Prašome atsiųsti tachografo žurnalą – kiekvieną naują tipą įtraukiame į sąrašą.</p><p>Senesnės kartos tachografai be Bluetooth su programėle neprisijungia. Tada galima naudotis GPS režimu ir vairuotojo kortelės nuskaitymu išoriniu USB skaitytuvu, suderinamu su OTG standartu.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

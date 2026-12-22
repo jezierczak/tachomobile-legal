@@ -5,24 +5,24 @@
   "page": {
     "title": "Tachograph mode (Bluetooth) - TachoMobile 2",
     "heading": "Tachograph mode (Bluetooth)",
-    "intro": "In tachograph mode TachoMobile connects to a smart tachograph over Bluetooth (ITS). Activities, the card and the odometer come straight from the tachograph – no guessing the driving from GPS. Tested on the VDO DTCO 4.1; other tachographs with ITS may work but have not been tested."
+    "intro": "In tachograph mode TachoMobile connects to a smart tachograph via Bluetooth (ITS). Activities, the card and the odometer come straight from the tachograph – no guessing of driving by GPS. The best-tested model is the VDO DTCO 4.1b; the list of compatible tachographs is on the Compatible tachographs page."
   },
   "sections": {
     "s1": {
-      "title": "In this section",
-      "content": "<ul><li><a href=\"../tachograph-pairing/\">Pairing with the tachograph</a> – what is needed, consents on the tachograph, the pairing wizard, when something does not work.</li><li><a href=\"../tachograph-daily/\">Daily work</a> – connection when the ignition is on, the tachograph bar, starting work, losing the connection, the route map.</li><li><a href=\"../tachograph-entries/\">Entries: remote and confirmation</a> – start and end of work, country, ferry / train, OUT, loading.</li><li><a href=\"../tachograph-pending-entries/\">Pending entries ⧗</a> – time without the card: entries prepared in the app and sent or confirmed at the next card insertion.</li><li><a href=\"../tachograph-card-download/\">Card download and entry marks</a> – .ddd file through the tachograph, archive, import, marks ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+      "title": "Contents of this section",
+      "content": "<ul><li><a href=\"../tachograph-compatibility/\">Compatible tachographs</a> – what works with a given tachograph; important information for drivers with a Stoneridge tachograph.</li><li><a href=\"../tachograph-pairing/\">Pairing with the tachograph</a> – what is needed, consents on the tachograph, the pairing wizard, wake-up, when something does not work.</li><li><a href=\"../tachograph-daily/\">Everyday use</a> – connection after the ignition is turned on, the tachograph bar, start of work, connection loss, GPS during a connection failure, settings.</li><li><a href=\"../tachograph-entries/\">Entries: remote and confirmation</a> – start and end of work, country, ferry / train, OUT, loading.</li><li><a href=\"../tachograph-pending-entries/\">Pending entries ⧗</a> – time without the card: entries prepared in the app and sent or confirmed at the next card insertion.</li><li><a href=\"../tachograph-card-download/\">Card download and entry marks</a> – the .ddd file through the tachograph, archive, import, marks ⧗ ↑ ✎ ≈ ? !.</li></ul>"
     },
     "s2": {
-      "title": "Tachograph mode and GPS mode",
-      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. The modes keep separate data:</p><ul><li><strong>Tachograph</strong> – activities from the tachograph over Bluetooth. GPS driving detection is off.</li><li><strong>GPS</strong> or <strong>GPS + Card</strong> – the phone detects the driving.</li><li><strong>No recording</strong> – card data browsing only.</li></ul><p>If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</p>"
+      "title": "Tachograph mode, GPS mode and one timeline",
+      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button:</p><ul><li><strong>Tachograph (Bluetooth)</strong> – the tachograph records the activities and the app reads them via Bluetooth. GPS driving detection is off, except for GPS during a connection failure.</li><li><strong>Phone GPS</strong> – the phone detects driving.</li><li><strong>No recording (card only)</strong> – browsing the data read from the card.</li></ul><p>Whatever the mode, the driver has one timeline. Entries recorded by GPS are assigned to the active driver's card and appear on that card's timeline together with the tachograph's entries and the card's entries. GPS entries fill in the time for which there is no data from the tachograph or the card – for example driving a vehicle without a Bluetooth tachograph, or the time of a connection failure. When there is tachograph or card data for the same time, it takes priority.</p><p>If the app holds GPS entries that are not assigned to any card, it asks which driver to assign them to (“GPS entries without a card”). This can also be done later: menu → Drivers → <strong>Assign</strong>.</p>"
     },
     "s3": {
       "title": "Basic and Premium",
-      "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, card download through the tachograph to the archive (.ddd), the first sync of the card entries for each vehicle.</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and import of every card download into the app.</li></ul>"
+      "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, GPS during a connection failure, card download through the tachograph into the archive (.ddd), the first synchronisation of card entries for each vehicle.</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and importing every card read into the app.</li></ul>"
     },
     "s4": {
       "title": "Important",
-      "content": "<p>The tachograph remains the recording equipment. The app shows and calculates the times from its data, but in case of a difference the records of the tachograph and the driver card prevail.</p>"
+      "content": "<p>The tachograph remains the recording device. The app shows and calculates times from its data, but in case of a discrepancy the records of the tachograph and the driver card prevail.</p><p>Stoneridge tachographs work with the app, but their Bluetooth connection is unstable and they do not accept remote entries. Details: <a href=\"../tachograph-compatibility/\">Compatible tachographs</a>.</p>"
     }
   },
   "navigation": {

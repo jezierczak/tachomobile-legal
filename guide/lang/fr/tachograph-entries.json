@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Sans connexion",
-      "content": "<p>Sans connexion, le bouton de la barre est <strong>CONFIRMER L'ACTION</strong>. Il enregistre une activité faite sur le tachygraphe (y compris le retrait et l'insertion de la carte) avec une heure à ajuster.</p><p>Quand la connexion revient, les données du tachygraphe ne peuvent corriger que la dernière saisie. Le tachygraphe ne fournit pas en Bluetooth plusieurs saisies en arrière – si la coupure a été plus longue, les saisies manquantes doivent être lues sur la carte : télécharger les données de la carte et mettre à jour avec elles l'enregistrement de l'application (chargement des saisies de la carte – Premium). Voir <a href=\"../tachograph-card-download/\">Mode tachygraphe – téléchargement de la carte et marques des saisies</a>.</p>"
+      "content": "<p>Sans connexion, le bouton de la barre est <strong>CONFIRMER L'ACTION</strong>. Il enregistre une activité effectuée sur le tachygraphe (y compris le retrait et l'insertion de la carte) avec une heure à ajuster.</p><p>Au retour de la connexion, l'application compare ses saisies avec les données du tachygraphe et les corrige – par exemple l'heure de début de l'activité en cours. Le tachygraphe ne fournit cependant pas par Bluetooth la liste complète des saisies passées – si l'interruption a été plus longue et que plusieurs activités ont changé pendant ce temps, seules les données du téléchargement de la carte, utilisées pour mettre à jour l'enregistrement dans l'application, sont sûres (chargement des saisies depuis la carte – Premium). Voir <a href=\"../tachograph-card-download/\">Mode tachygraphe – téléchargement de la carte et marques des saisies</a>.</p>"
     },
     "s7": {
       "title": "Journal en mode tachygraphe",
       "content": "<p>Dans le Journal, <strong>+</strong> ouvre la même fenêtre des saisies que l'écran principal. <strong>Insérer une saisie</strong> après une saisie propre du conducteur permet d'ajouter une saisie du tachygraphe oubliée ou une saisie en attente. Les enregistrements du tachygraphe et de la carte ne peuvent être ni modifiés ni supprimés.</p>"
+    },
+    "s8": {
+      "title": "Tachygraphes Stoneridge",
+      "content": "<p>Les tachygraphes Stoneridge n'acceptent pas les saisies à distance. Toutes les saisies se font sur le tachygraphe et sont seulement confirmées dans l'application. Voir <a href=\"../tachograph-compatibility/\">Tachygraphes compatibles</a>.</p>"
     }
   },
   "navigation": {

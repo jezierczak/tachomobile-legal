@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "Kompatible Fahrtenschreiber - TachoMobile 2",
+    "heading": "Kompatible Fahrtenschreiber",
+    "intro": "Der Fahrtenschreiber-Modus funktioniert mit intelligenten Fahrtenschreibern mit Bluetooth (ITS). Die Liste beruht auf anonymen Verbindungsdaten der Fahrer, die die App nutzen, und auf eigenen Tests. Typ und Softwareversion des Fahrtenschreibers liest die App nach der ersten Verbindung selbst aus; sie sind unter Fahrtenschreiber → Fahrtenschreiber → Informationen zum Fahrtenschreiber zu sehen. Der Kopplungsassistent zeigt die Version und was mit ihr funktioniert, sobald sie gelesen ist; eine Version mit verpflichtendem Software-Update erhält eine eigene Meldung."
+  },
+  "sections": {
+    "s1": {
+      "title": "Liste der Fahrtenschreiber",
+      "content": "<table><thead><tr><th>Fahrtenschreiber</th><th>Kopplung und Live-Daten</th><th>Kartendownload über den Fahrtenschreiber</th><th>Ferneinträge</th><th>Verbindungsstabilität</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (Software 04.01.41)</td><td>ja</td><td>ja</td><td>ja (Premium)</td><td>gut – am eigenen Fahrtenschreiber geprüft</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (Software 04.01.40)</td><td>ja</td><td>ja</td><td>ja (Premium)</td><td>gut</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (Software 04.01.26)</td><td>ja</td><td>oft unterbrochen</td><td>nein</td><td><strong>instabil</strong> – für diese Version ist ein Update auf 4.1b verpflichtend; es wird von einer Fahrtenschreiber-Werkstatt durchgeführt</td></tr><tr><td><strong>Stoneridge SE5000</strong>, Software 2525 und 2626</td><td>ja – die Kopplung gelingt</td><td>ja, solange die Verbindung besteht</td><td><strong>derzeit nicht verfügbar</strong> – der Fahrtenschreiber nimmt sie nicht an</td><td><strong>instabil</strong> – siehe unten</td></tr><tr><td><strong>Stoneridge SE5000</strong>, Software 2424</td><td>ja</td><td>nicht genau geprüft</td><td>derzeit nicht verfügbar</td><td><strong>instabil</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, Software 1214 und 1619</td><td>ja</td><td>nicht genau geprüft</td><td>derzeit nicht verfügbar</td><td><strong>instabil</strong> – Übergangsversionen; ab 1. September 2026 ist ein Update auf Version 2424 oder neuer verpflichtend (spätestens bei der nächsten regelmäßigen Prüfung), durchgeführt von einer Stoneridge-Werkstatt</td></tr><tr><td>Andere Fahrtenschreiber mit Bluetooth</td><td>nicht getestet</td><td>nicht getestet</td><td>nicht getestet</td><td>keine Daten</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – wichtig vor der Arbeit mit der App",
+      "content": "<ul><li>Das Bluetooth-Modul von Stoneridge-Fahrtenschreibern kann hängen bleiben. Das ist ein Fehler der Software des Fahrtenschreibers, nicht der App oder des Telefons. Der Fahrtenschreiber antwortet dann nicht mehr, obwohl sein Display weiterhin das Verbindungssymbol zeigt.</li><li>Die App erkennt das Hängen: im Stand nach 60 Sekunden, während der Fahrt nach 30 Sekunden. Sie zeigt dann die Meldung <strong>„Verbindungsfehler zum Fahrtenschreiber“</strong> und bietet die Aufzeichnung per GPS an, bis die Verbindung zurück ist. Ist unter Fahrtenschreiber → Einstellungen die Einstellung <strong>GPS-Modus bei Verbindungsausfall zum Tachographen einschalten</strong> eingeschaltet, startet GPS von selbst, ohne Rückfrage.</li><li>Nach dem Hängen kommt die Verbindung meist erst zurück, wenn die Zündung längere Zeit ausgeschaltet war; ein kurzes Ausschalten reicht oft nicht.</li><li>Die App fragt Stoneridge-Fahrtenschreiber seltener ab als andere. Das verzögert das Hängen, verhindert es aber nicht.</li><li>Bei den Versionen 1214 und 1619 zeigt die App eine Meldung zum verpflichtenden Software-Update – nach der Kopplung und in den Fahrtenschreiber-Informationen. Diese Versionen wurden mit der App nicht getestet, funktionieren aber höchstwahrscheinlich nicht richtig.</li><li>Stoneridge-Fahrtenschreiber nehmen derzeit keine Ferneinträge an. Manuelle Einträge und Sondereinträge (Beginn und Ende der Arbeit, Fähre, OUT) werden am Fahrtenschreiber vorgenommen und in der App nur bestätigt.</li><li>Der Kartendownload über den Fahrtenschreiber funktioniert (geprüft mit den Versionen 2525 und 2626), solange die Verbindung währenddessen nicht hängen bleibt. Bricht der Download ab, genügt es, ihn zu wiederholen, sobald die Verbindung zurück ist.</li><li>Die Zeit ohne Verbindung ergänzt die App nach dem erneuten Verbinden mit den Daten des Fahrtenschreibers. Sichere Daten für den ganzen Zeitraum liefert der Kartendownload.</li><li>Jedes gesendete Protokoll hilft, das Problem zu erkennen: Fahrtenschreiber → <strong>Fahrtenschreiber-Protokoll senden</strong>. Dem Protokoll können eine Nachricht und eine E-Mail-Adresse für die Antwort beigefügt werden.</li></ul>"
+    },
+    "s3": {
+      "title": "Wenn der Fahrtenschreiber nicht auf der Liste steht",
+      "content": "<p>Ein intelligenter Fahrtenschreiber mit Bluetooth, der nicht auf der Liste steht, kann funktionieren, wurde aber nicht geprüft. Die App zeigt ihn in den Fahrtenschreiber-Informationen als <strong>nicht getestet</strong>. Bitte senden Sie das Fahrtenschreiber-Protokoll – jeder neue Typ wird in die Liste aufgenommen.</p><p>Fahrtenschreiber älterer Generation ohne Bluetooth verbinden sich nicht mit der App. Dann können der GPS-Modus und das Auslesen der Fahrerkarte mit einem externen USB-Kartenleser nach dem OTG-Standard genutzt werden.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

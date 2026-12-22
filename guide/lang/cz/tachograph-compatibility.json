@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "Kompatibilní tachografy - TachoMobile 2",
+    "heading": "Kompatibilní tachografy",
+    "intro": "Režim tachografu funguje s inteligentními tachografy vybavenými Bluetooth (ITS). Seznam vychází z anonymních údajů o připojení řidičů, kteří aplikaci používají, a z vlastních testů. Typ a verzi softwaru tachografu aplikace přečte sama po prvním připojení; lze je zobrazit v nabídce Tachograf → Tachograf → Informace o tachografu. Průvodce párováním ukáže verzi a to, co s ní funguje, hned po jejím přečtení; verze s povinnou aktualizací softwaru má samostatné upozornění."
+  },
+  "sections": {
+    "s1": {
+      "title": "Seznam tachografů",
+      "content": "<table><thead><tr><th>Tachograf</th><th>Párování a živá data</th><th>Stažení karty přes tachograf</th><th>Vzdálené záznamy</th><th>Stabilita připojení</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>ano</td><td>ano</td><td>ano (Premium)</td><td>dobrá – ověřeno na vlastním tachografu</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>ano</td><td>ano</td><td>ano (Premium)</td><td>dobrá</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>ano</td><td>často přerušeno</td><td>ne</td><td><strong>nestabilní</strong> – tato verze podléhá povinné aktualizaci na 4.1b; aktualizaci provádí servis tachografů</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 a 2626</td><td>ano – párování se podaří</td><td>ano, pokud připojení funguje</td><td><strong>v současnosti nedostupné</strong> – tachograf je nepřijímá</td><td><strong>nestabilní</strong> – viz níže</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>ano</td><td>podrobně neověřeno</td><td>v současnosti nedostupné</td><td><strong>nestabilní</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 a 1619</td><td>ano</td><td>podrobně neověřeno</td><td>v současnosti nedostupné</td><td><strong>nestabilní</strong> – přechodné verze; od 1. září 2026 podléhají povinné aktualizaci na verzi 2424 nebo novější (nejpozději při nejbližší pravidelné prohlídce), kterou provádí servis Stoneridge</td></tr><tr><td>Jiné tachografy s Bluetooth</td><td>netestováno</td><td>netestováno</td><td>netestováno</td><td>bez údajů</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – důležité před začátkem práce s aplikací",
+      "content": "<ul><li>Modul Bluetooth tachografů Stoneridge se může zaseknout. Je to chyba softwaru tachografu, ne aplikace ani telefonu. Tachograf pak přestane odpovídat, i když na jeho displeji je stále vidět symbol připojení.</li><li>Aplikace zaseknutí rozpozná: při stání po 60 sekundách, za jízdy po 30 sekundách. Zobrazí pak zprávu <strong>„Porucha spojení s tachografem“</strong> a nabídne záznam přes GPS, dokud se připojení neobnoví. Je-li v nabídce Tachograf → Nastavení zapnuto nastavení <strong>Zapnout režim GPS při poruše spojení s tachografem</strong>, GPS se zapne samo, bez dotazu.</li><li>Po zaseknutí se připojení obvykle obnoví až po delším vypnutí zapalování; krátké vypnutí nemusí stačit.</li><li>Aplikace se tachografů Stoneridge dotazuje méně často než ostatních, což zaseknutí oddálí, ale neodstraní.</li><li>U verzí 1214 a 1619 aplikace zobrazí upozornění na povinnou aktualizaci softwaru – po spárování a v informacích o tachografu. Tyto verze nebyly s aplikací testovány, ale nejspíš nefungují správně.</li><li>Tachografy Stoneridge v současnosti nepřijímají vzdálené záznamy. Ruční a zvláštní záznamy (začátek a konec práce, trajekt, OUT) se provádějí na tachografu a v aplikaci se jen potvrzují.</li><li>Stažení karty přes tachograf funguje (ověřeno u verzí 2525 a 2626), pokud se mezitím připojení nezasekne. Pokud se stahování přeruší, stačí ho po obnovení připojení zopakovat.</li><li>Čas bez připojení aplikace po opětovném připojení doplní údaji z tachografu. Spolehlivá data za celé toto období dá stažení karty.</li><li>Každý odeslaný protokol pomáhá problém rozpoznat: Tachograf → <strong>Odeslat protokol tachografu</strong>. K protokolu lze připsat zprávu a e-mailovou adresu pro odpověď.</li></ul>"
+    },
+    "s3": {
+      "title": "Když tachograf na seznamu není",
+      "content": "<p>Inteligentní tachograf s Bluetooth, který na seznamu není, může fungovat, ale nebyl ověřen. Aplikace ho v informacích o tachografu zobrazí jako <strong>netestováno</strong>. Prosíme o zaslání protokolu tachografu – každý nový typ do seznamu doplníme.</p><p>Tachografy starší generace bez Bluetooth se s aplikací nespojí. Lze pak používat režim GPS a čtení karty řidiče pomocí externí USB čtečky kompatibilní se standardem OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
+}

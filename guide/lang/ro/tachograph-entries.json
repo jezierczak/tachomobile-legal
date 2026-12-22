@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Fără conexiune",
-      "content": "<p>Fără conexiune, butonul de pe bară este <strong>CONFIRMĂ ACȚIUNEA</strong>. Înregistrează o activitate făcută pe tahograf (inclusiv scoaterea și introducerea cardului) cu o oră de potrivit.</p><p>Când conexiunea revine, datele tahografului pot corecta doar ultima înregistrare. Tahograful nu oferă prin Bluetooth mai multe înregistrări în urmă – dacă întreruperea a fost mai lungă, înregistrările lipsă trebuie citite de pe card: descărcați datele cardului și actualizați cu ele înregistrarea din aplicație (încărcarea înregistrărilor de pe card – Premium). Vezi <a href=\"../tachograph-card-download/\">Modul tahograf – descărcarea cardului și marcajele înregistrărilor</a>.</p>"
+      "content": "<p>Fără conexiune, butonul din bară este <strong>CONFIRMĂ ACȚIUNEA</strong>. Salvează o activitate făcută pe tahograf (inclusiv scoaterea și introducerea cardului) cu o oră de ajustat.</p><p>După revenirea conexiunii, aplicația compară înregistrările sale cu datele tahografului și le corectează – de exemplu ora de început a activității curente. Tahograful nu oferă însă prin Bluetooth lista completă a înregistrărilor anterioare – dacă întreruperea a fost mai lungă și între timp s-au schimbat mai multe activități, date sigure oferă abia descărcarea cardului și actualizarea cu ele a înregistrării din aplicație (încărcarea înregistrărilor de pe card – Premium). Vezi <a href=\"../tachograph-card-download/\">Modul tahograf – descărcarea cardului și marcajele înregistrărilor</a>.</p>"
     },
     "s7": {
       "title": "Jurnalul în modul tahograf",
       "content": "<p>În Jurnal, <strong>+</strong> deschide aceeași fereastră de înregistrări ca ecranul principal. <strong>Inserează înregistrare</strong> după o înregistrare proprie a conducătorului permite adăugarea unei înregistrări omise de la tahograf sau a unei înregistrări în așteptare. Înregistrările tahografului și ale cardului nu pot fi editate sau șterse.</p>"
+    },
+    "s8": {
+      "title": "Tahografe Stoneridge",
+      "content": "<p>Tahografele Stoneridge nu acceptă înregistrări de la distanță. Toate înregistrările se fac pe tahograf și în aplicație doar se confirmă. Vezi <a href=\"../tachograph-compatibility/\">Tahografe compatibile</a>.</p>"
     }
   },
   "navigation": {

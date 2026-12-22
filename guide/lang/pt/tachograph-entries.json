@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Sem ligação",
-      "content": "<p>Sem ligação, o botão na barra é <strong>CONFIRMAR AÇÃO</strong>. Regista uma atividade feita no tacógrafo (também a retirada e inserção do cartão) com uma hora a ajustar.</p><p>Quando a ligação volta, os dados do tacógrafo só podem corrigir o último registo. O tacógrafo não fornece por Bluetooth vários registos para trás – se a falha de ligação foi mais longa, os registos em falta têm de ser lidos do cartão: descarregar os dados do cartão e atualizar com eles o registo da aplicação (carregamento dos registos do cartão – Premium). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</p>"
+      "content": "<p>Sem ligação, o botão na barra é <strong>CONFIRMAR AÇÃO</strong>. Guarda uma atividade feita no tacógrafo (também a retirada e a inserção do cartão) com uma hora a ajustar.</p><p>Quando a ligação volta, a aplicação compara os seus registos com os dados do tacógrafo e corrige-os – por exemplo, a hora de início da atividade atual. No entanto, o tacógrafo não fornece por Bluetooth a lista completa dos registos anteriores – se a interrupção foi mais longa e nesse tempo mudaram várias atividades, dados seguros só vêm da descarga do cartão e da atualização com eles do registo na aplicação (carregamento dos registos a partir do cartão – Premium). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</p>"
     },
     "s7": {
       "title": "Registo em modo tacógrafo",
       "content": "<p>No ecrã Registo, <strong>+</strong> abre a mesma janela de registos que o ecrã principal. <strong>Inserir registo</strong> após um registo próprio do condutor permite adicionar um registo do tacógrafo em falta ou um registo pendente. Os registos do tacógrafo e do cartão não podem ser editados nem eliminados.</p>"
+    },
+    "s8": {
+      "title": "Tacógrafos Stoneridge",
+      "content": "<p>Os tacógrafos Stoneridge não aceitam registos remotos. Todos os registos fazem-se no tacógrafo e na aplicação apenas se confirmam. Ver <a href=\"../tachograph-compatibility/\">Tacógrafos compatíveis</a>.</p>"
     }
   },
   "navigation": {

@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Tacógrafos compatibles - TachoMobile 2",
+    "heading": "Tacógrafos compatibles",
+    "intro": "El modo tacógrafo funciona con tacógrafos inteligentes con Bluetooth (ITS). La lista se basa en datos anónimos de conexión de los conductores que usan la aplicación y en pruebas propias. La aplicación lee por sí misma el tipo y la versión del software del tacógrafo tras la primera conexión; se pueden consultar en Tacógrafo → Tacógrafo → Información del tacógrafo. El asistente de vinculación muestra la versión y lo que funciona con ella en cuanto la ha leído; una versión sujeta a una actualización obligatoria del software tiene su propio mensaje."
+  },
+  "sections": {
+    "s1": {
+      "title": "Lista de tacógrafos",
+      "content": "<table><thead><tr><th>Tacógrafo</th><th>Vinculación y datos en directo</th><th>Descarga de la tarjeta a través del tacógrafo</th><th>Entradas remotas</th><th>Estabilidad de la conexión</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>sí</td><td>sí</td><td>sí (Premium)</td><td>buena – probado en nuestro propio tacógrafo</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>sí</td><td>sí</td><td>sí (Premium)</td><td>buena</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>sí</td><td>a menudo interrumpida</td><td>no</td><td><strong>inestable</strong> – esta versión debe actualizarse obligatoriamente a 4.1b; la actualización la realiza un taller de tacógrafos</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 y 2626</td><td>sí – la vinculación funciona</td><td>sí, mientras la conexión funcione</td><td><strong>no disponibles por ahora</strong> – el tacógrafo no las acepta</td><td><strong>inestable</strong> – ver abajo</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>sí</td><td>no comprobado a fondo</td><td>no disponibles por ahora</td><td><strong>inestable</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 y 1619</td><td>sí</td><td>no comprobado a fondo</td><td>no disponibles por ahora</td><td><strong>inestable</strong> – versiones de transición; desde el 1 de septiembre de 2026 deben actualizarse obligatoriamente a la versión 2424 o posterior (a más tardar en la siguiente revisión periódica); la actualización la realiza un taller Stoneridge</td></tr><tr><td>Otros tacógrafos con Bluetooth</td><td>no probado</td><td>no probado</td><td>no probado</td><td>sin datos</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – importante antes de empezar a usar la aplicación",
+      "content": "<ul><li>El módulo Bluetooth de los tacógrafos Stoneridge puede colgarse. Es un fallo del software del tacógrafo, no de la aplicación ni del teléfono. El tacógrafo deja entonces de responder, aunque su pantalla sigue mostrando el símbolo de conexión.</li><li>La aplicación detecta el cuelgue: parado, tras 60 segundos; en marcha, tras 30 segundos. Muestra entonces el mensaje <strong>«Fallo de conexión con el tacógrafo»</strong> y propone registrar por GPS hasta que vuelva la conexión. Si en Tacógrafo → Ajustes está activado el ajuste <strong>Activar el modo GPS si falla la conexión con el tacógrafo</strong>, el GPS se activa solo, sin preguntar.</li><li>Tras un cuelgue, la conexión suele volver solo después de apagar el contacto durante más tiempo; un apagado breve puede no bastar.</li><li>La aplicación consulta los tacógrafos Stoneridge con menos frecuencia que otros, lo que retrasa el cuelgue pero no lo elimina.</li><li>Con las versiones 1214 y 1619, la aplicación muestra un mensaje sobre la actualización obligatoria del software – tras la vinculación y en la información del tacógrafo. Estas versiones no se han probado con la aplicación, pero lo más probable es que no funcionen correctamente.</li><li>Por ahora, los tacógrafos Stoneridge no aceptan entradas remotas. Las entradas manuales y especiales (inicio y fin del trabajo, ferry, OUT) se hacen en el tacógrafo y en la aplicación solo se confirman.</li><li>La descarga de la tarjeta a través del tacógrafo funciona (comprobado con las versiones 2525 y 2626), siempre que la conexión no se cuelgue mientras tanto. Si la descarga se interrumpe, basta con repetirla cuando vuelva la conexión.</li><li>Tras la reconexión, la aplicación completa el tiempo sin conexión con los datos del tacógrafo. Los datos seguros de todo ese tiempo los da la descarga de la tarjeta.</li><li>Cada registro enviado ayuda a identificar el problema: Tacógrafo → <strong>Enviar el registro del tacógrafo</strong>. Al registro se puede añadir un mensaje y una dirección de correo para la respuesta.</li></ul>"
+    },
+    "s3": {
+      "title": "Si el tacógrafo no está en la lista",
+      "content": "<p>Un tacógrafo inteligente con Bluetooth que no está en la lista puede funcionar, pero no se ha comprobado. La aplicación lo muestra en la información del tacógrafo como <strong>no probado</strong>. Le rogamos que envíe el registro del tacógrafo – cada tipo nuevo se añade a la lista.</p><p>Los tacógrafos de generación anterior sin Bluetooth no se conectan con la aplicación. En ese caso se puede usar el modo GPS y la lectura de la tarjeta del conductor con un lector USB externo compatible con el estándar OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

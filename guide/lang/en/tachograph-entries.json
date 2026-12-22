@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Without a connection",
-      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an activity made on the tachograph (card withdrawal and insertion too) with a time to match.</p><p>When the connection comes back, the tachograph data can correct only the last entry. The tachograph does not provide several entries back over Bluetooth – if the connection gap was longer, the missing entries have to be read from the card: download the card data and update the app record with it (loading the card entries – Premium). See <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</p>"
+      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an activity performed on the tachograph (also card withdrawal and insertion) with a time to adjust.</p><p>When the connection is back, the app compares its entries with the tachograph's data and corrects them – for example the start time of the current activity. However, the tachograph does not provide the full list of past entries via Bluetooth – if the break in the connection was longer and several activities changed during it, reliable data only comes from downloading the card and updating the app's record with it (loading entries from the card – Premium). See <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</p>"
     },
     "s7": {
       "title": "Log in tachograph mode",
       "content": "<p>In the Log, <strong>+</strong> opens the same entry window as the main screen. <strong>Insert entry</strong> after the driver's own entry lets you add a skipped tachograph entry or a pending entry. Tachograph and card records cannot be edited or deleted.</p>"
+    },
+    "s8": {
+      "title": "Stoneridge tachographs",
+      "content": "<p>Stoneridge tachographs do not accept remote entries. All entries are made on the tachograph and only confirmed in the app. See <a href=\"../tachograph-compatibility/\">Compatible tachographs</a>.</p>"
     }
   },
   "navigation": {

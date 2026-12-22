@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Ohne Verbindung",
-      "content": "<p>Ohne Verbindung heißt die Schaltfläche in der Leiste <strong>AKTION BESTÄTIGEN</strong>. Sie zeichnet eine am Fahrtenschreiber vorgenommene Tätigkeit auf (auch Entnahme und Stecken der Karte), mit anpassbarer Uhrzeit.</p><p>Kehrt die Verbindung zurück, können die Daten des Fahrtenschreibers nur den letzten Eintrag korrigieren. Der Fahrtenschreiber stellt über Bluetooth keine mehreren Einträge rückwirkend bereit – war die Verbindungslücke länger, müssen die fehlenden Einträge von der Karte gelesen werden: die Kartendaten herunterladen und damit die Aufzeichnung in der App aktualisieren (Laden der Karteneinträge – Premium). Siehe <a href=\"../tachograph-card-download/\">Fahrtenschreiber-Modus – Kartendownload und Eintragsmarkierungen</a>.</p>"
+      "content": "<p>Ohne Verbindung heißt die Schaltfläche auf der Leiste <strong>AKTION BESTÄTIGEN</strong>. Sie speichert eine am Fahrtenschreiber ausgeführte Tätigkeit (auch Ziehen und Stecken der Karte) mit einer anzupassenden Uhrzeit.</p><p>Ist die Verbindung zurück, vergleicht die App ihre Einträge mit den Daten des Fahrtenschreibers und korrigiert sie – zum Beispiel die Startzeit der aktuellen Tätigkeit. Der Fahrtenschreiber stellt per Bluetooth jedoch keine vollständige Liste früherer Einträge bereit – war die Unterbrechung länger und wechselten in dieser Zeit mehrere Tätigkeiten, liefert erst der Kartendownload sichere Daten, mit denen die Aufzeichnung in der App aktualisiert wird (Laden der Einträge von der Karte – Premium). Siehe <a href=\"../tachograph-card-download/\">Fahrtenschreiber-Modus – Kartendownload und Kennzeichnung der Einträge</a>.</p>"
     },
     "s7": {
       "title": "Protokoll im Fahrtenschreiber-Modus",
       "content": "<p>Im Protokoll öffnet <strong>+</strong> dasselbe Eintragsfenster wie der Hauptbildschirm. <strong>Eintrag einfügen</strong> nach einem eigenen Eintrag des Fahrers erlaubt, einen ausgelassenen Eintrag vom Fahrtenschreiber oder einen wartenden Eintrag hinzuzufügen. Aufzeichnungen von Fahrtenschreiber und Karte lassen sich weder bearbeiten noch löschen.</p>"
+    },
+    "s8": {
+      "title": "Stoneridge-Fahrtenschreiber",
+      "content": "<p>Stoneridge-Fahrtenschreiber nehmen keine Ferneinträge an. Alle Einträge werden am Fahrtenschreiber vorgenommen und in der App nur bestätigt. Siehe <a href=\"../tachograph-compatibility/\">Kompatible Fahrtenschreiber</a>.</p>"
     }
   },
   "navigation": {

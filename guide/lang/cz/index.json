@@ -68,6 +68,11 @@
       "description": "Připojení k tachografu přes Bluetooth: párování, každodenní práce, vzdálené záznamy a potvrzení, čekající záznamy, stažení karty.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Kompatibilní tachografy",
+      "description": "Které tachografy s aplikací fungují a co s každým z nich funguje; důležité informace pro řidiče s tachografem Stoneridge.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "Režim GPS",
       "description": "Záznam činností z GPS telefonu: rozpoznávání jízdy, začátek a konec práce, změna činnosti.",

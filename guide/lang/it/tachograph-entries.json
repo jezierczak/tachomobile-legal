@@ -29,12 +29,16 @@
       "content": "<p>L'app riconosce da sola l'estrazione della carta sul tachigrafo: <strong>«Estrazione della carta rilevata»</strong> con l'ora del tachigrafo e la domanda sul paese di fine lavoro – lo stesso inserito sul tachigrafo.</p>"
     },
     "s6": {
-      "title": "Senza collegamento",
-      "content": "<p>Senza collegamento, il pulsante sulla barra è <strong>CONFERMA AZIONE</strong>. Registra un'attività fatta sul tachigrafo (anche estrazione e inserimento della carta) con un orario da allineare.</p><p>Quando il collegamento torna, i dati del tachigrafo possono correggere solo l'ultima registrazione. Il tachigrafo non fornisce via Bluetooth più registrazioni a ritroso – se l'interruzione è stata più lunga, le registrazioni mancanti vanno lette dalla carta: scaricare i dati della carta e aggiornare con essi la registrazione nell'app (caricamento delle registrazioni della carta – Premium). Vedi <a href=\"../tachograph-card-download/\">Modalità tachigrafo – scaricamento della carta e contrassegni delle registrazioni</a>.</p>"
+      "title": "Senza connessione",
+      "content": "<p>Senza connessione il pulsante sulla barra è <strong>CONFERMA AZIONE</strong>. Salva un'attività eseguita sul tachigrafo (anche estrazione e inserimento della carta) con un orario da regolare.</p><p>Al ritorno della connessione l'app confronta i propri inserimenti con i dati del tachigrafo e li corregge – per esempio l'ora di inizio dell'attività in corso. Il tachigrafo però non fornisce tramite Bluetooth l'elenco completo degli inserimenti passati – se l'interruzione è stata più lunga e nel frattempo sono cambiate più attività, dati sicuri si ottengono solo scaricando la carta e aggiornando con essi la registrazione nell'app (caricamento degli inserimenti dalla carta – Premium). Vedi <a href=\"../tachograph-card-download/\">Modalità tachigrafo – scaricamento della carta e segni degli inserimenti</a>.</p>"
     },
     "s7": {
       "title": "Registro in modalità tachigrafo",
       "content": "<p>Nel Registro <strong>+</strong> apre la stessa finestra delle registrazioni della schermata principale. <strong>Inserisci registrazione</strong> dopo una registrazione propria del conducente permette di aggiungere una registrazione del tachigrafo omessa o una registrazione in attesa. Le registrazioni del tachigrafo e della carta non si possono modificare né eliminare.</p>"
+    },
+    "s8": {
+      "title": "Tachigrafi Stoneridge",
+      "content": "<p>I tachigrafi Stoneridge non accettano inserimenti remoti. Tutti gli inserimenti si fanno sul tachigrafo e nell'app vengono solo confermati. Vedi <a href=\"../tachograph-compatibility/\">Tachigrafi compatibili</a>.</p>"
     }
   },
   "navigation": {

@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Kapcsolat nélkül",
-      "content": "<p>Kapcsolat nélkül a sávon lévő gomb a <strong>MŰVELET MEGERŐSÍTÉSE</strong>. A menetírón végzett tevékenységet rögzíti (a kártya kivételét és behelyezését is) igazítható időponttal.</p><p>Amikor a kapcsolat visszatér, a menetíró adatai csak az utolsó bejegyzést tudják javítani. A menetíró Bluetooth-on nem ad ki több bejegyzést visszamenőleg – ha a kapcsolat hosszabb ideig szünetelt, a hiányzó bejegyzéseket a kártyáról kell beolvasni: le kell tölteni a kártya adatait, és frissíteni velük az alkalmazás rögzítését (a kártyabejegyzések betöltése – Premium). Lásd <a href=\"../tachograph-card-download/\">Menetíró mód – kártyaletöltés és a bejegyzések jelölései</a>.</p>"
+      "content": "<p>Kapcsolat nélkül a sávon lévő gomb: <strong>MŰVELET MEGERŐSÍTÉSE</strong>. Ez a tachográfon végzett tevékenységet rögzíti (a kártya kivételét és behelyezését is) beállítandó időponttal.</p><p>A kapcsolat helyreállása után az alkalmazás összeveti bejegyzéseit a tachográf adataival, és kijavítja őket – például az aktuális tevékenység kezdési idejét. A tachográf azonban Bluetooth-on nem adja ki a korábbi bejegyzések teljes listáját – ha a megszakítás hosszabb volt, és közben több tevékenység is változott, biztos adatot csak a kártya letöltése és az alkalmazásbeli rögzítés ennek alapján történő frissítése ad (bejegyzések betöltése a kártyáról – Premium). Lásd <a href=\"../tachograph-card-download/\">Tachográf mód – kártyaletöltés és a bejegyzések jelölései</a>.</p>"
     },
     "s7": {
       "title": "Napló menetíró módban",
       "content": "<p>A Naplóban a <strong>+</strong> ugyanazt a bejegyzésablakot nyitja meg, mint a főképernyő. A járművezető saját bejegyzése utáni <strong>Bejegyzés beszúrása</strong> lehetővé teszi egy kimaradt menetíró-bejegyzés vagy egy várakozó bejegyzés hozzáadását. A menetíró és a kártya bejegyzései nem szerkeszthetők és nem törölhetők.</p>"
+    },
+    "s8": {
+      "title": "Stoneridge tachográfok",
+      "content": "<p>A Stoneridge tachográfok nem fogadnak távoli bejegyzéseket. Minden bejegyzést a tachográfon kell elvégezni, az alkalmazásban csak megerősíteni. Lásd <a href=\"../tachograph-compatibility/\">Kompatibilis tachográfok</a>.</p>"
     }
   },
   "navigation": {

@@ -68,6 +68,11 @@
       "description": "Ühendus sõidumeerikuga Bluetoothi kaudu: sidumine, igapäevane töö, kaugkirjed ja kinnitused, ootel kirjed, kaardi allalaadimine.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Ühilduvad tahhograafid",
+      "description": "Millised tahhograafid töötavad rakendusega ja mis töötab igaühega neist; oluline teave Stoneridge'i tahhograafiga juhtidele.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "GPS-režiim",
       "description": "Tegevuste registreerimine telefoni GPS-i järgi: sõidu tuvastamine, töö algus ja lõpp, tegevuse muutmine.",

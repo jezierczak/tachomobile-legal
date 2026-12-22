@@ -5,24 +5,24 @@
   "page": {
     "title": "Sõidumeeriku režiim (Bluetooth) - TachoMobile 2",
     "heading": "Sõidumeeriku režiim (Bluetooth)",
-    "intro": "Sõidumeeriku režiimis ühendub TachoMobile nutika sõidumeerikuga Bluetoothi (ITS) kaudu. Tegevused, kaart ja odomeeter tulevad otse sõidumeerikust – sõitu ei pea GPS-i järgi ära arvama. Testitud VDO DTCO 4.1-ga; teised ITS-iga sõidumeerikud võivad töötada, kuid neid pole testitud."
+    "intro": "Tahhograafi režiimis ühendub TachoMobile nutitahhograafiga Bluetoothi (ITS) kaudu. Tegevused, kaart ja odomeeter tulevad otse tahhograafist – ilma sõitu GPS-iga oletamata. Kõige paremini on kontrollitud VDO DTCO 4.1b; ühilduvate tahhograafide loetelu on lehel Ühilduvad tahhograafid."
   },
   "sections": {
     "s1": {
-      "title": "Selles jaotises",
-      "content": "<ul><li><a href=\"../tachograph-pairing/\">Sidumine sõidumeerikuga</a> – mida on vaja, nõusolekud sõidumeerikus, sidumisviisard, kui midagi ei tööta.</li><li><a href=\"../tachograph-daily/\">Igapäevane töö</a> – ühendus süüte sisselülitamisel, sõidumeeriku riba, töö alustamine, ühenduse kadu, marsruudi kaart.</li><li><a href=\"../tachograph-entries/\">Kirjed: kaugkirje ja kinnitus</a> – töö algus ja lõpp, riik, praam / rong, OUT, laadimine.</li><li><a href=\"../tachograph-pending-entries/\">Ootel kirjed ⧗</a> – kaardita aeg: rakenduses ettevalmistatud kirjed, mis saadetakse või kinnitatakse järgmisel kaardi sisestamisel.</li><li><a href=\"../tachograph-card-download/\">Kaardi allalaadimine ja kirjete märgised</a> – .ddd fail sõidumeeriku kaudu, arhiiv, import, märgised ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+      "title": "Jaotise sisu",
+      "content": "<ul><li><a href=\"../tachograph-compatibility/\">Ühilduvad tahhograafid</a> – mis töötab iga tahhograafiga; oluline teave Stoneridge'i tahhograafiga juhtidele.</li><li><a href=\"../tachograph-pairing/\">Sidumine tahhograafiga</a> – mida on vaja, nõusolekud tahhograafis, sidumisviisard, äratamine, kui midagi ei tööta.</li><li><a href=\"../tachograph-daily/\">Igapäevane kasutamine</a> – ühendus pärast süüte sisselülitamist, tahhograafi riba, töö algus, ühenduse kadumine, GPS ühenduse rikke ajal, seaded.</li><li><a href=\"../tachograph-entries/\">Kanded: kaugkanded ja kinnitamine</a> – töö algus ja lõpp, riik, praam / rong, OUT, laadimine.</li><li><a href=\"../tachograph-pending-entries/\">Ootel kanded ⧗</a> – kaardita aeg: rakenduses ette valmistatud kanded, mis saadetakse või kinnitatakse kaardi järgmisel sisestamisel.</li><li><a href=\"../tachograph-card-download/\">Kaardi allalaadimine ja kannete tähised</a> – .ddd-fail tahhograafi kaudu, arhiiv, import, tähised ⧗ ↑ ✎ ≈ ? !.</li></ul>"
     },
     "s2": {
-      "title": "Sõidumeeriku režiim ja GPS-režiim",
-      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Režiimidel on eraldi andmed:</p><ul><li><strong>Sõidumeerik</strong> – tegevused sõidumeerikust Bluetoothi kaudu. Sõidu tuvastamine GPS-iga on välja lülitatud.</li><li><strong>GPS</strong> või <strong>GPS + kaart</strong> – sõitu tuvastab telefon.</li><li><strong>Salvestuseta</strong> – ainult kaardi andmete sirvimine.</li></ul><p>Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</p>"
+      "title": "Tahhograafi režiim, GPS-režiim ja üks ajatelg",
+      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>:</p><ul><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevusi registreerib tahhograaf ja rakendus loeb need Bluetoothi kaudu. Sõidu tuvastamine GPS-iga on välja lülitatud, välja arvatud GPS ühenduse rikke ajal.</li><li><strong>Telefoni GPS</strong> – sõitu tuvastab telefon.</li><li><strong>Salvestuseta (ainult kaart)</strong> – kaardilt loetud andmete sirvimine.</li></ul><p>Režiimist olenemata on juhil üks ajatelg. GPS-iga salvestatud kanded seotakse aktiivse juhi kaardiga ja need ilmuvad selle kaardi ajateljele koos tahhograafi ja kaardi kannetega. GPS-kanded täidavad aja, mille kohta pole andmeid ei tahhograafist ega kaardilt – näiteks sõidu ilma Bluetooth-tahhograafita sõidukiga või ühenduse rikke aja. Kui sama aja kohta on tahhograafi või kaardi andmed, on need eelisjärjekorras.</p><p>Kui rakenduses on GPS-kandeid, mis pole ühegi kaardiga seotud, küsib rakendus, millise juhiga need siduda („GPS-kirjed ilma kaardita“). Seda saab teha ka hiljem: menüü → Juhid → <strong>Määra</strong>.</p>"
     },
     "s3": {
       "title": "Basic ja Premium",
-      "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste salvestamine sõidumeerikust, sõidumeerikus tehtud kirjete kinnitamine, ootel kirjed ⧗, kaardi allalaadimine sõidumeeriku kaudu arhiivi (.ddd), kaardi kirjete esimene sünkroonimine iga sõiduki jaoks.</li><li><strong>Premium:</strong> kaugkirjed – saadetakse rakendusest sõidumeerikule – ja iga kaardi allalaadimise import rakendusse.</li></ul>"
+      "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste registreerimine tahhograafist, tahhograafis tehtud kannete kinnitamine, ootel kanded ⧗, GPS ühenduse rikke ajal, kaardi allalaadimine tahhograafi kaudu arhiivi (.ddd), kaardikannete esimene sünkroonimine iga sõiduki jaoks.</li><li><strong>Premium:</strong> kaugkanded – saadetakse rakendusest tahhograafi – ja iga kaardilugemise import rakendusse.</li></ul>"
     },
     "s4": {
-      "title": "Tähtis",
-      "content": "<p>Salvestusseadmeks jääb sõidumeerik. Rakendus näitab ja arvutab ajad tema andmete põhjal, kuid erinevuse korral kehtivad sõidumeeriku ja juhikaardi kirjed.</p>"
+      "title": "Oluline",
+      "content": "<p>Registreerimisseade on endiselt tahhograaf. Rakendus näitab ja arvutab aegu tema andmete põhjal, kuid lahknevuse korral kehtivad tahhograafi ja juhikaardi andmed.</p><p>Stoneridge'i tahhograafid töötavad rakendusega, kuid nende Bluetooth-ühendus on ebastabiilne ja nad ei võta kaugkandeid vastu. Üksikasjad: <a href=\"../tachograph-compatibility/\">Ühilduvad tahhograafid</a>.</p>"
     }
   },
   "navigation": {

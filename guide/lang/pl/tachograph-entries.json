@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Bez połączenia",
-      "content": "<p>Gdy połączenia nie ma, przycisk na pasku to <strong>POTWIERDŹ CZYNNOŚĆ</strong>. Zapisuje czynność wykonaną na tachografie (także wyjęcie i włożenie karty) z godziną do dopasowania.</p><p>Gdy połączenie wróci, dane tachografu mogą poprawić tylko ostatni wpis. Tachograf nie udostępnia przez Bluetooth kilku wpisów wstecz – jeśli przerwa w połączeniu była dłuższa, brakujące wpisy trzeba odczytać z karty: pobrać dane z karty i zaktualizować nimi zapis w aplikacji (wczytanie wpisów z karty – Premium). Zobacz <a href=\"../tachograph-card-download/\">Tryb tachografu – pobieranie karty i oznaczenia wpisów</a>.</p>"
+      "content": "<p>Gdy połączenia nie ma, przycisk na pasku to <strong>POTWIERDŹ CZYNNOŚĆ</strong>. Zapisuje czynność wykonaną na tachografie (także wyjęcie i włożenie karty) z godziną do dopasowania.</p><p>Gdy połączenie wróci, aplikacja porównuje swoje wpisy z danymi tachografu i poprawia je – na przykład godzinę rozpoczęcia bieżącej czynności. Tachograf nie udostępnia jednak przez Bluetooth pełnej listy wpisów wstecz – jeśli przerwa w połączeniu była dłuższa, a w tym czasie zmieniało się kilka czynności, pewne dane daje dopiero pobranie karty i aktualizacja nimi zapisu w aplikacji (wczytanie wpisów z karty – Premium). Zobacz <a href=\"../tachograph-card-download/\">Tryb tachografu – pobieranie karty i oznaczenia wpisów</a>.</p>"
     },
     "s7": {
       "title": "Dziennik w trybie tachografu",
       "content": "<p>W Dzienniku <strong>+</strong> otwiera to samo okno wpisów co ekran główny. <strong>Wstaw wpis</strong> po własnym wpisie kierowcy pozwala dodać pominięty wpis z tachografu albo wpis oczekujący. Zapisy tachografu i karty nie podlegają edycji ani usuwaniu.</p>"
+    },
+    "s8": {
+      "title": "Tachografy Stoneridge",
+      "content": "<p>Tachografy Stoneridge nie przyjmują wpisów zdalnych. Wszystkie wpisy wykonuje się na tachografie, a w aplikacji tylko się je potwierdza. Zobacz <a href=\"../tachograph-compatibility/\">Zgodne tachografy</a>.</p>"
     }
   },
   "navigation": {

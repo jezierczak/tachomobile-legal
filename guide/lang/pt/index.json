@@ -68,6 +68,11 @@
       "description": "Ligação ao tacógrafo por Bluetooth: emparelhamento, trabalho diário, registos remotos e confirmações, registos pendentes, descarga do cartão.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Tacógrafos compatíveis",
+      "description": "Que tacógrafos funcionam com a aplicação e o que funciona com cada um; informações importantes para condutores com um tacógrafo Stoneridge.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "Modo GPS",
       "description": "Registo de atividades com o GPS do telemóvel: deteção de condução, início e fim do trabalho, mudança de atividade.",

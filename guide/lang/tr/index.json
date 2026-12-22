@@ -68,6 +68,11 @@
       "description": "Takografa Bluetooth ile bağlantı: eşleştirme, günlük çalışma, uzaktan kayıtlar ve onaylar, bekleyen kayıtlar, kart indirme.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Uyumlu takograflar",
+      "description": "Hangi takografların uygulamayla çalıştığı ve her biriyle neyin çalıştığı; Stoneridge takograflı sürücüler için önemli bilgiler.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "GPS modu",
       "description": "Faaliyetlerin telefon GPS'iyle kaydı: sürüş algılama, işin başlangıcı ve bitişi, faaliyet değişikliği.",

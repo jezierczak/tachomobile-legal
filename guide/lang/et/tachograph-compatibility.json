@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Ühilduvad tahhograafid - TachoMobile 2",
+    "heading": "Ühilduvad tahhograafid",
+    "intro": "Tahhograafi režiim töötab Bluetoothiga (ITS) varustatud nutitahhograafidega. Loetelu põhineb rakendust kasutavate juhtide anonüümsetel ühendusandmetel ja meie enda testidel. Tahhograafi tüübi ja tarkvaraversiooni loeb rakendus pärast esimest ühendust ise; neid saab vaadata: Sõidumeerik → Sõidumeerik → Sõidumeeriku teave. Sidumisviisard näitab versiooni ja seda, mis sellega töötab, kohe pärast selle lugemist; kohustusliku tarkvarauuenduse alla kuuluval versioonil on eraldi teade."
+  },
+  "sections": {
+    "s1": {
+      "title": "Tahhograafide loetelu",
+      "content": "<table><thead><tr><th>Tahhograaf</th><th>Sidumine ja reaalajaandmed</th><th>Kaardi allalaadimine tahhograafi kaudu</th><th>Kaugkanded</th><th>Ühenduse stabiilsus</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (tarkvara 04.01.41)</td><td>jah</td><td>jah</td><td>jah (Premium)</td><td>hea – kontrollitud oma tahhograafiga</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (tarkvara 04.01.40)</td><td>jah</td><td>jah</td><td>jah (Premium)</td><td>hea</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (tarkvara 04.01.26)</td><td>jah</td><td>katkeb sageli</td><td>ei</td><td><strong>ebastabiilne</strong> – sellele versioonile on kohustuslik uuendus versioonile 4.1b; uuenduse teeb tahhograafitöökoda</td></tr><tr><td><strong>Stoneridge SE5000</strong>, tarkvara 2525 ja 2626</td><td>jah – sidumine õnnestub</td><td>jah, kui ühendus töötab</td><td><strong>praegu pole saadaval</strong> – tahhograaf ei võta neid vastu</td><td><strong>ebastabiilne</strong> – vt allpool</td></tr><tr><td><strong>Stoneridge SE5000</strong>, tarkvara 2424</td><td>jah</td><td>põhjalikult kontrollimata</td><td>praegu pole saadaval</td><td><strong>ebastabiilne</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, tarkvara 1214 ja 1619</td><td>jah</td><td>põhjalikult kontrollimata</td><td>praegu pole saadaval</td><td><strong>ebastabiilne</strong> – üleminekuversioonid; alates 1. septembrist 2026 on neile kohustuslik uuendus versioonile 2424 või uuemale (hiljemalt järgmisel korralisel ülevaatusel), mille teeb Stoneridge'i töökoda</td></tr><tr><td>Muud Bluetoothiga tahhograafid</td><td>testimata</td><td>testimata</td><td>testimata</td><td>andmed puuduvad</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – oluline enne rakendusega töö alustamist",
+      "content": "<ul><li>Stoneridge'i tahhograafide Bluetooth-moodul võib hanguda. See on tahhograafi tarkvara viga, mitte rakenduse ega telefoni oma. Tahhograaf lõpetab siis vastamise, kuigi tema ekraanil on endiselt näha ühenduse sümbol.</li><li>Rakendus tuvastab hangumise: seisu ajal 60 sekundi, sõidu ajal 30 sekundi pärast. Siis näitab see teadet <strong>„Sõidumeerikuga ühenduse rike“</strong> ja pakub registreerimist GPS-iga, kuni ühendus taastub. Kui menüüs Sõidumeerik → Seaded on sisse lülitatud seade <strong>Lülita GPS-režiim sisse, kui ühendus sõidumeerikuga katkeb</strong>, lülitub GPS ise sisse, küsimata.</li><li>Pärast hangumist taastub ühendus tavaliselt alles siis, kui süüde on pikemaks ajaks välja lülitatud; lühikesest väljalülitamisest ei pruugi piisata.</li><li>Rakendus pärib Stoneridge'i tahhograafidelt andmeid harvem kui teistelt, mis lükkab hangumise edasi, kuid ei kõrvalda seda.</li><li>Versioonide 1214 ja 1619 puhul näitab rakendus teadet kohustusliku tarkvarauuenduse kohta – pärast sidumist ja tahhograafi teabes. Neid versioone ei ole rakendusega testitud, kuid tõenäoliselt ei tööta need korralikult.</li><li>Stoneridge'i tahhograafid ei võta praegu kaugkandeid vastu. Käsitsi ja erikanded (töö algus ja lõpp, praam, OUT) tehakse tahhograafis ja rakenduses ainult kinnitatakse.</li><li>Kaardi allalaadimine tahhograafi kaudu töötab (kontrollitud versioonidega 2525 ja 2626), kui ühendus vahepeal ei hangu. Kui allalaadimine katkeb, piisab selle kordamisest pärast ühenduse taastumist.</li><li>Ühenduseta aja täiendab rakendus pärast uut ühendust tahhograafi andmetega. Kindlad andmed kogu selle aja kohta annab kaardi allalaadimine.</li><li>Iga saadetud logi aitab probleemi tuvastada: Sõidumeerik → <strong>Saada sõidumeeriku logi</strong>. Logile saab lisada sõnumi ja e-posti aadressi vastuse jaoks.</li></ul>"
+    },
+    "s3": {
+      "title": "Kui tahhograafi pole loetelus",
+      "content": "<p>Bluetoothiga nutitahhograaf, mida loetelus pole, võib töötada, kuid seda ei ole kontrollitud. Rakendus näitab seda tahhograafi teabes kui <strong>testimata</strong>. Palume saata tahhograafi logi – iga uue tüübi lisame loetelusse.</p><p>Vanema põlvkonna Bluetoothita tahhograafid rakendusega ei ühendu. Siis saab kasutada GPS-režiimi ja juhikaardi lugemist OTG-standardiga ühilduva välise USB-lugeja abil.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

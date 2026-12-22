@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Tahografe compatibile - TachoMobile 2",
+    "heading": "Tahografe compatibile",
+    "intro": "Modul tahograf funcționează cu tahografe inteligente dotate cu Bluetooth (ITS). Lista se bazează pe datele anonime de conectare ale șoferilor care folosesc aplicația și pe teste proprii. Tipul și versiunea software a tahografului sunt citite de aplicație singură după prima conectare; pot fi verificate în Tahograf → Tahograf → Informații despre tahograf. Asistentul de asociere arată versiunea și ce funcționează cu ea imediat ce a citit-o; o versiune supusă actualizării obligatorii a software-ului are un mesaj separat."
+  },
+  "sections": {
+    "s1": {
+      "title": "Lista tahografelor",
+      "content": "<table><thead><tr><th>Tahograf</th><th>Asociere și date în timp real</th><th>Descărcarea cardului prin tahograf</th><th>Înregistrări de la distanță</th><th>Stabilitatea conexiunii</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>da</td><td>da</td><td>da (Premium)</td><td>bună – verificat pe propriul tahograf</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>da</td><td>da</td><td>da (Premium)</td><td>bună</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>da</td><td>des întreruptă</td><td>nu</td><td><strong>instabilă</strong> – această versiune trebuie actualizată obligatoriu la 4.1b; actualizarea o face un atelier de tahografe</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 și 2626</td><td>da – asocierea reușește</td><td>da, cât timp conexiunea funcționează</td><td><strong>momentan indisponibile</strong> – tahograful nu le acceptă</td><td><strong>instabilă</strong> – vezi mai jos</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>da</td><td>neverificat în detaliu</td><td>momentan indisponibile</td><td><strong>instabilă</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 și 1619</td><td>da</td><td>neverificat în detaliu</td><td>momentan indisponibile</td><td><strong>instabilă</strong> – versiuni de tranziție; de la 1 septembrie 2026 trebuie actualizate obligatoriu la versiunea 2424 sau mai nouă (cel târziu la următoarea verificare periodică), de un atelier Stoneridge</td></tr><tr><td>Alte tahografe cu Bluetooth</td><td>netestat</td><td>netestat</td><td>netestat</td><td>fără date</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – important înainte de a începe lucrul cu aplicația",
+      "content": "<ul><li>Modulul Bluetooth al tahografelor Stoneridge se poate bloca. Este o eroare a software-ului tahografului, nu a aplicației sau a telefonului. Tahograful nu mai răspunde atunci, deși pe afișajul lui se vede în continuare simbolul conexiunii.</li><li>Aplicația recunoaște blocarea: în staționare după 60 de secunde, în mers după 30 de secunde. Afișează atunci mesajul <strong>„Defecțiune a conexiunii cu tahograful”</strong> și propune înregistrarea prin GPS până la revenirea conexiunii. Dacă în Tahograf → Setări este activată setarea <strong>Porniți modul GPS la defectarea conexiunii cu tahograful</strong>, GPS-ul pornește singur, fără întrebare.</li><li>După o blocare, conexiunea revine de obicei abia după oprirea contactului pentru mai mult timp; o oprire scurtă poate să nu fie suficientă.</li><li>Aplicația interoghează tahografele Stoneridge mai rar decât pe altele, ceea ce întârzie blocarea, dar nu o elimină.</li><li>La versiunile 1214 și 1619, aplicația afișează un mesaj despre actualizarea obligatorie a software-ului – după asociere și în informațiile despre tahograf. Aceste versiuni nu au fost testate cu aplicația, dar cel mai probabil nu funcționează corect.</li><li>Tahografele Stoneridge nu acceptă momentan înregistrări de la distanță. Înregistrările manuale și speciale (începutul și sfârșitul lucrului, feribot, OUT) se fac pe tahograf și în aplicație doar se confirmă.</li><li>Descărcarea cardului prin tahograf funcționează (verificat cu versiunile 2525 și 2626), dacă între timp conexiunea nu se blochează. Dacă descărcarea se întrerupe, este suficient să fie repetată după revenirea conexiunii.</li><li>După reconectare, aplicația completează timpul fără conexiune cu datele tahografului. Date sigure pentru toată perioada oferă descărcarea cardului.</li><li>Fiecare jurnal trimis ajută la identificarea problemei: Tahograf → <strong>Trimite jurnalul tahografului</strong>. La jurnal se pot adăuga un mesaj și o adresă de e-mail pentru răspuns.</li></ul>"
+    },
+    "s3": {
+      "title": "Când tahograful nu este pe listă",
+      "content": "<p>Un tahograf inteligent cu Bluetooth care nu este pe listă poate funcționa, dar nu a fost verificat. Aplicația îl arată în informațiile despre tahograf ca <strong>netestat</strong>. Vă rugăm să trimiteți jurnalul tahografului – fiecare tip nou este adăugat pe listă.</p><p>Tahografele de generație mai veche fără Bluetooth nu se conectează la aplicație. Se pot folosi atunci modul GPS și citirea cardului șoferului cu un cititor USB extern compatibil cu standardul OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

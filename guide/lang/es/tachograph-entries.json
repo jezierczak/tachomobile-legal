@@ -30,11 +30,15 @@
     },
     "s6": {
       "title": "Sin conexión",
-      "content": "<p>Sin conexión, el botón de la barra es <strong>CONFIRMAR ACCIÓN</strong>. Registra una actividad hecha en el tacógrafo (también la extracción e inserción de la tarjeta) con una hora que se puede ajustar.</p><p>Cuando vuelve la conexión, los datos del tacógrafo solo pueden corregir el último registro. El tacógrafo no ofrece por Bluetooth varios registros hacia atrás: si la interrupción fue más larga, los registros que faltan hay que leerlos de la tarjeta, descargando sus datos y actualizando con ellos el registro de la aplicación (carga de los registros de la tarjeta – Premium). Véase <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga de la tarjeta y marcas de los registros</a>.</p>"
+      "content": "<p>Sin conexión, el botón de la barra es <strong>CONFIRMAR ACCIÓN</strong>. Guarda una actividad realizada en el tacógrafo (también la retirada y la inserción de la tarjeta) con una hora que ajustar.</p><p>Cuando vuelve la conexión, la aplicación compara sus entradas con los datos del tacógrafo y las corrige – por ejemplo, la hora de inicio de la actividad actual. Sin embargo, el tacógrafo no da por Bluetooth la lista completa de entradas anteriores – si la interrupción fue más larga y en ese tiempo cambiaron varias actividades, los datos seguros solo los da la descarga de la tarjeta y la actualización con ella del registro de la aplicación (carga de entradas desde la tarjeta – Premium). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga de la tarjeta y marcas de las entradas</a>.</p>"
     },
     "s7": {
       "title": "Registro en modo tacógrafo",
       "content": "<p>En la pantalla Registro, <strong>+</strong> abre la misma ventana de registros que la pantalla principal. <strong>Insertar registro</strong> tras un registro propio del conductor permite añadir un registro del tacógrafo omitido o un registro pendiente. Los registros del tacógrafo y de la tarjeta no se pueden editar ni eliminar.</p>"
+    },
+    "s8": {
+      "title": "Tacógrafos Stoneridge",
+      "content": "<p>Los tacógrafos Stoneridge no aceptan entradas remotas. Todas las entradas se hacen en el tacógrafo y en la aplicación solo se confirman. Ver <a href=\"../tachograph-compatibility/\">Tacógrafos compatibles</a>.</p>"
     }
   },
   "navigation": {

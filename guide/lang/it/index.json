@@ -68,6 +68,11 @@
       "description": "Collegamento al tachigrafo via Bluetooth: abbinamento, lavoro quotidiano, registrazioni remote e conferme, registrazioni in attesa, scaricamento della carta.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Tachigrafi compatibili",
+      "description": "Quali tachigrafi funzionano con l'app e cosa funziona con ciascuno; informazioni importanti per i conducenti con un tachigrafo Stoneridge.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "Modalità GPS",
       "description": "Registrazione delle attività con il GPS del telefono: rilevamento della guida, inizio e fine lavoro, cambio di attività.",

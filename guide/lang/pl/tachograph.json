@@ -5,24 +5,24 @@
   "page": {
     "title": "Tryb tachografu (Bluetooth) - TachoMobile 2",
     "heading": "Tryb tachografu (Bluetooth)",
-    "intro": "W trybie tachografu TachoMobile łączy się z tachografem inteligentnym przez Bluetooth (ITS). Czynności, karta i licznik pochodzą wprost z tachografu – bez zgadywania jazdy przez GPS. Sprawdzone na VDO DTCO 4.1; inne tachografy z ITS mogą działać, ale nie zostały przetestowane."
+    "intro": "W trybie tachografu TachoMobile łączy się z tachografem inteligentnym przez Bluetooth (ITS). Czynności, karta i licznik pochodzą wprost z tachografu – bez zgadywania jazdy przez GPS. Najlepiej sprawdzony jest VDO DTCO 4.1b; listę zgodnych tachografów zawiera strona Zgodne tachografy."
   },
   "sections": {
     "s1": {
       "title": "Spis działu",
-      "content": "<ul><li><a href=\"../tachograph-pairing/\">Parowanie z tachografem</a> – co jest potrzebne, zgody na tachografie, kreator parowania, gdy coś nie działa.</li><li><a href=\"../tachograph-daily/\">Praca na co dzień</a> – połączenie po włączeniu zapłonu, pasek tachografu, rozpoczęcie pracy, utrata połączenia, mapa trasy.</li><li><a href=\"../tachograph-entries/\">Wpisy: zdalny i potwierdzenie</a> – rozpoczęcie i zakończenie pracy, kraj, prom / pociąg, OUT, załadunek.</li><li><a href=\"../tachograph-pending-entries/\">Wpisy oczekujące ⧗</a> – czas bez karty: wpisy przygotowane w aplikacji i wysłane albo potwierdzone przy kolejnym włożeniu karty.</li><li><a href=\"../tachograph-card-download/\">Pobieranie karty i oznaczenia wpisów</a> – plik .ddd przez tachograf, archiwum, import, znaczniki ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+      "content": "<ul><li><a href=\"../tachograph-compatibility/\">Zgodne tachografy</a> – co działa z danym tachografem; ważne informacje dla kierowców z tachografem Stoneridge.</li><li><a href=\"../tachograph-pairing/\">Parowanie z tachografem</a> – co jest potrzebne, zgody na tachografie, kreator parowania, wybudzanie, gdy coś nie działa.</li><li><a href=\"../tachograph-daily/\">Praca na co dzień</a> – połączenie po włączeniu zapłonu, pasek tachografu, rozpoczęcie pracy, utrata połączenia, GPS przy awarii, ustawienia.</li><li><a href=\"../tachograph-entries/\">Wpisy: zdalny i potwierdzenie</a> – rozpoczęcie i zakończenie pracy, kraj, prom / pociąg, OUT, załadunek.</li><li><a href=\"../tachograph-pending-entries/\">Wpisy oczekujące ⧗</a> – czas bez karty: wpisy przygotowane w aplikacji i wysłane albo potwierdzone przy kolejnym włożeniu karty.</li><li><a href=\"../tachograph-card-download/\">Pobieranie karty i oznaczenia wpisów</a> – plik .ddd przez tachograf, archiwum, import, znaczniki ⧗ ↑ ✎ ≈ ? !.</li></ul>"
     },
     "s2": {
-      "title": "Tryb tachografu a tryb GPS",
-      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Tryby mają osobne dane:</p><ul><li><strong>Tachograf</strong> – czynności z tachografu przez Bluetooth. Wykrywanie jazdy przez GPS jest wyłączone.</li><li><strong>GPS</strong> albo <strong>GPS + karta</strong> – jazdę wykrywa telefon.</li><li><strong>Bez rejestracji</strong> – tylko przeglądanie danych karty.</li></ul><p>Jeśli w chwili przełączenia trwa praca, po przełączeniu nadal pozostaje otwarta, natomiast rejestracja w poprzednim trybie zostaje przerwana.</p>"
+      "title": "Tryb tachografu, tryb GPS i jedna oś czasu",
+      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>:</p><ul><li><strong>Tachograf (Bluetooth)</strong> – czynności rejestruje tachograf, a aplikacja odczytuje je przez Bluetooth. Wykrywanie jazdy przez GPS jest wyłączone, z wyjątkiem GPS przy awarii połączenia.</li><li><strong>GPS telefonu</strong> – jazdę wykrywa telefon.</li><li><strong>Bez rejestracji (tylko karta)</strong> – przeglądanie danych odczytanych z karty.</li></ul><p>Niezależnie od trybu kierowca ma jedną oś czasu. Wpisy zapisane przez GPS są przypisywane do karty aktywnego kierowcy i pojawiają się na osi czasu tej karty razem z wpisami tachografu i wpisami z karty. Wpisy GPS uzupełniają czas, za który nie ma danych z tachografu ani z karty – na przykład jazdę pojazdem bez tachografu z Bluetooth albo czas awarii połączenia z tachografem. Gdy za ten sam czas są dane tachografu lub karty, pierwszeństwo mają one.</p><p>Jeśli w aplikacji są wpisy GPS, które nie są przypisane do żadnej karty, aplikacja pyta, do którego kierowcy je przypisać (<strong>„Wpisy GPS bez karty”</strong>). Można to zrobić także później: menu → Kierowcy → <strong>Przypisz</strong>.</p>"
     },
     "s3": {
       "title": "Basic i Premium",
-      "content": "<ul><li><strong>Bez opłat:</strong> parowanie, rejestracja czynności z tachografu, potwierdzanie wpisów dokonanych na tachografie, wpisy oczekujące ⧗, pobieranie karty przez tachograf do archiwum (.ddd), pierwsza synchronizacja wpisów karty dla każdego pojazdu.</li><li><strong>Premium:</strong> wpisy zdalne – wysyłane z aplikacji do tachografu – oraz import każdego odczytu karty do aplikacji.</li></ul>"
+      "content": "<ul><li><strong>Bez opłat:</strong> parowanie, rejestracja czynności z tachografu, potwierdzanie wpisów dokonanych na tachografie, wpisy oczekujące ⧗, GPS przy awarii połączenia, pobieranie karty przez tachograf do archiwum (.ddd), pierwsza synchronizacja wpisów karty dla każdego pojazdu.</li><li><strong>Premium:</strong> wpisy zdalne – wysyłane z aplikacji do tachografu – oraz import każdego odczytu karty do aplikacji.</li></ul>"
     },
     "s4": {
       "title": "Ważne",
-      "content": "<p>Tachograf pozostaje urządzeniem rejestrującym. Aplikacja pokazuje i liczy czasy na podstawie jego danych, ale w razie rozbieżności rozstrzygają zapisy tachografu i karty kierowcy.</p>"
+      "content": "<p>Tachograf pozostaje urządzeniem rejestrującym. Aplikacja pokazuje i liczy czasy na podstawie jego danych, ale w razie rozbieżności rozstrzygają zapisy tachografu i karty kierowcy.</p><p>Tachografy Stoneridge działają z aplikacją, ale ich połączenie Bluetooth jest niestabilne i nie przyjmują wpisów zdalnych. Szczegóły: <a href=\"../tachograph-compatibility/\">Zgodne tachografy</a>.</p>"
     }
   },
   "navigation": {

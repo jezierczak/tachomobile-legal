@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "Kompatibilis tachográfok - TachoMobile 2",
+    "heading": "Kompatibilis tachográfok",
+    "intro": "A tachográf mód Bluetooth-szal (ITS) felszerelt intelligens tachográfokkal működik. A lista az alkalmazást használó járművezetők névtelen kapcsolódási adatain és saját teszteken alapul. A tachográf típusát és szoftververzióját az alkalmazás az első kapcsolódás után maga olvassa ki; ezek itt ellenőrizhetők: Menetíró → Menetíró → Menetíró adatai. A párosítási varázsló a verziót és azt, ami vele működik, azonnal megmutatja, amint kiolvasta; a kötelező szoftverfrissítés alá eső verzió külön üzenetet kap."
+  },
+  "sections": {
+    "s1": {
+      "title": "A tachográfok listája",
+      "content": "<table><thead><tr><th>Tachográf</th><th>Párosítás és élő adatok</th><th>Kártyaletöltés a tachográfon keresztül</th><th>Távoli bejegyzések</th><th>A kapcsolat stabilitása</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (szoftver 04.01.41)</td><td>igen</td><td>igen</td><td>igen (Premium)</td><td>jó – saját tachográfon ellenőrizve</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (szoftver 04.01.40)</td><td>igen</td><td>igen</td><td>igen (Premium)</td><td>jó</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (szoftver 04.01.26)</td><td>igen</td><td>gyakran megszakad</td><td>nem</td><td><strong>instabil</strong> – ennél a verziónál kötelező a 4.1b-re frissítés, amelyet tachográfszerviz végez</td></tr><tr><td><strong>Stoneridge SE5000</strong>, 2525 és 2626 szoftver</td><td>igen – a párosítás sikerül</td><td>igen, amíg a kapcsolat működik</td><td><strong>jelenleg nem érhetők el</strong> – a tachográf nem fogadja őket</td><td><strong>instabil</strong> – lásd lent</td></tr><tr><td><strong>Stoneridge SE5000</strong>, 2424 szoftver</td><td>igen</td><td>nincs részletesen ellenőrizve</td><td>jelenleg nem érhetők el</td><td><strong>instabil</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, 1214 és 1619 szoftver</td><td>igen</td><td>nincs részletesen ellenőrizve</td><td>jelenleg nem érhetők el</td><td><strong>instabil</strong> – átmeneti verziók; 2026. szeptember 1-jétől kötelező a 2424-es vagy újabb verzióra frissítésük (legkésőbb a következő időszakos ellenőrzéskor), amelyet Stoneridge-szerviz végez</td></tr><tr><td>Egyéb Bluetooth-os tachográfok</td><td>nincs tesztelve</td><td>nincs tesztelve</td><td>nincs tesztelve</td><td>nincs adat</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – fontos, mielőtt az alkalmazással dolgozni kezd",
+      "content": "<ul><li>A Stoneridge tachográfok Bluetooth-modulja lefagyhat. Ez a tachográf szoftverének hibája, nem az alkalmazásé vagy a telefoné. A tachográf ilyenkor nem válaszol, bár a kijelzőjén továbbra is látszik a kapcsolat jele.</li><li>Az alkalmazás felismeri a lefagyást: álló helyzetben 60 másodperc, menet közben 30 másodperc után. Ekkor megjeleníti a <strong>„Hiba a menetíróval való kapcsolatban”</strong> üzenetet, és felajánlja a GPS-es rögzítést a kapcsolat helyreállásáig. Ha a Menetíró → Beállítások menüben be van kapcsolva a <strong>GPS mód bekapcsolása a menetíróval való kapcsolat hibájakor</strong> beállítás, a GPS kérdés nélkül magától elindul.</li><li>Lefagyás után a kapcsolat általában csak a gyújtás hosszabb kikapcsolása után áll helyre; a rövid kikapcsolás nem mindig elég.</li><li>Az alkalmazás a Stoneridge tachográfokat ritkábban kérdezi le, mint a többit, ez késlelteti a lefagyást, de nem szünteti meg.</li><li>Az 1214-es és 1619-es verziónál az alkalmazás üzenetet jelenít meg a kötelező szoftverfrissítésről – a párosítás után és a tachográf adatainál. Ezeket a verziókat nem tesztelték az alkalmazással, de nagy valószínűséggel nem működnek megfelelően.</li><li>A Stoneridge tachográfok jelenleg nem fogadnak távoli bejegyzéseket. A kézi és különleges bejegyzéseket (munka kezdete és vége, komp, OUT) a tachográfon kell elvégezni, az alkalmazásban csak megerősíteni.</li><li>A kártya letöltése a tachográfon keresztül működik (a 2525-ös és 2626-os verzióval ellenőrizve), ha közben a kapcsolat nem fagy le. Ha a letöltés megszakad, elég a kapcsolat helyreállása után megismételni.</li><li>A kapcsolat nélküli időt az alkalmazás az újracsatlakozás után a tachográf adataival egészíti ki. Biztos adatot az egész időszakra a kártya letöltése ad.</li><li>Minden elküldött napló segít a probléma felismerésében: Menetíró → <strong>Menetíró-napló küldése</strong>. A naplóhoz üzenet és e-mail-cím is csatolható a válaszhoz.</li></ul>"
+    },
+    "s3": {
+      "title": "Ha a tachográf nincs a listán",
+      "content": "<p>A listán nem szereplő, Bluetooth-os intelligens tachográf működhet, de nincs ellenőrizve. Az alkalmazás a tachográf adatainál <strong>nem tesztelt</strong> jelzéssel mutatja. Kérjük, küldje el a tachográf naplóját – minden új típust felveszünk a listára.</p><p>A Bluetooth nélküli, régebbi generációs tachográfok nem kapcsolódnak az alkalmazáshoz. Ilyenkor a GPS mód, valamint a járművezetői kártya kiolvasása használható egy OTG-szabványnak megfelelő külső USB-olvasóval.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

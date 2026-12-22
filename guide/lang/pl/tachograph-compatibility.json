@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Zgodne tachografy - TachoMobile 2",
+    "heading": "Zgodne tachografy",
+    "intro": "Tryb tachografu działa z tachografami inteligentnymi wyposażonymi w Bluetooth (ITS). Lista powstaje na podstawie anonimowych danych o połączeniach kierowców, którzy korzystają z aplikacji, oraz na podstawie własnych testów. Typ i wersję oprogramowania tachografu aplikacja odczytuje sama po pierwszym połączeniu; można je sprawdzić w menu Tachograf → Moje tachografy → Informacje o tachografie. Kreator parowania pokazuje wersję i to, co z nią działa, od razu po jej odczytaniu; wersja objęta obowiązkową aktualizacją oprogramowania ma osobny komunikat."
+  },
+  "sections": {
+    "s1": {
+      "title": "Lista tachografów",
+      "content": "<table><thead><tr><th>Tachograf</th><th>Parowanie i dane na żywo</th><th>Pobieranie karty przez tachograf</th><th>Wpisy zdalne</th><th>Stabilność połączenia</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (oprogramowanie 04.01.41)</td><td>tak</td><td>tak</td><td>tak (Premium)</td><td>dobra – sprawdzone na własnym tachografie</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (oprogramowanie 04.01.40)</td><td>tak</td><td>tak</td><td>tak (Premium)</td><td>dobra</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (oprogramowanie 04.01.26)</td><td>tak</td><td>często przerywane</td><td>nie</td><td><strong>niestabilna</strong> – wersja podlega obowiązkowej aktualizacji do 4.1b; aktualizację wykonuje serwis tachografów</td></tr><tr><td><strong>Stoneridge SE5000</strong>, oprogramowanie 2525 i 2626</td><td>tak – parowanie się udaje</td><td>tak, gdy połączenie działa</td><td><strong>obecnie niedostępne</strong> – tachograf ich nie przyjmuje</td><td><strong>niestabilna</strong> – zobacz niżej</td></tr><tr><td><strong>Stoneridge SE5000</strong>, oprogramowanie 2424</td><td>tak</td><td>niesprawdzone dokładnie</td><td>obecnie niedostępne</td><td><strong>niestabilna</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, oprogramowanie 1214 i 1619</td><td>tak</td><td>niesprawdzone dokładnie</td><td>obecnie niedostępne</td><td><strong>niestabilna</strong> – wersje przejściowe, od 1 września 2026 podlegają obowiązkowej aktualizacji do wersji 2424 lub nowszej (najpóźniej przy najbliższym przeglądzie okresowym); aktualizację wykonuje serwis Stoneridge</td></tr><tr><td>Inne tachografy z Bluetooth</td><td>nie testowano</td><td>nie testowano</td><td>nie testowano</td><td>brak danych</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – ważne przed rozpoczęciem pracy z aplikacją",
+      "content": "<ul><li>Moduł Bluetooth tachografów Stoneridge potrafi się zawiesić. Jest to błąd oprogramowania tachografu, a nie aplikacji ani telefonu. Tachograf przestaje wtedy odpowiadać, choć na jego wyświetlaczu nadal widać symbol połączenia.</li><li>Aplikacja rozpoznaje zawieszenie: na postoju po 60 sekundach, w czasie jazdy po 30 sekundach. Pokazuje wtedy komunikat <strong>„Awaria połączenia z tachografem”</strong> i proponuje rejestrację przez GPS do czasu odzyskania połączenia. Gdy w menu Tachograf → Ustawienia włączone jest ustawienie <strong>„Włącz tryb GPS przy awarii połączenia z tachografem”</strong>, GPS włącza się sam, bez pytania.</li><li>Po zawieszeniu połączenie zwykle wraca dopiero po wyłączeniu zapłonu na dłuższy czas; krótkie wyłączenie może nie wystarczyć.</li><li>Aplikacja odpytuje tachografy Stoneridge rzadziej niż inne, co opóźnia zawieszenie, ale go nie usuwa.</li><li>Przy wersjach 1214 i 1619 aplikacja pokazuje komunikat o obowiązkowej aktualizacji oprogramowania – po parowaniu i w informacjach o tachografie. Działanie tych wersji z aplikacją nie zostało sprawdzone, ale najprawdopodobniej nie jest poprawne.</li><li>Tachografy Stoneridge obecnie nie przyjmują wpisów zdalnych. Wpisy manualne i wpisy specjalne (rozpoczęcie i zakończenie pracy, prom, OUT) wykonuje się na tachografie, a w aplikacji tylko się je potwierdza.</li><li>Pobieranie karty przez tachograf działa (sprawdzone przy wersjach 2525 i 2626), o ile w tym czasie połączenie się nie zawiesi. Jeśli pobieranie się przerwie, wystarczy powtórzyć je po odzyskaniu połączenia.</li><li>Wpisy z czasu bez połączenia aplikacja uzupełnia danymi tachografu po ponownym połączeniu. Pewne dane za cały ten czas daje pobranie karty.</li><li>Każdy wysłany log pomaga rozpoznać problem: Tachograf → <strong>Wyślij log tachografu</strong>. Do logu można dopisać wiadomość i adres e-mail do odpowiedzi.</li></ul>"
+    },
+    "s3": {
+      "title": "Gdy tachografu nie ma na liście",
+      "content": "<p>Tachograf inteligentny z Bluetooth, którego nie ma na liście, może działać, ale nie został sprawdzony. Aplikacja pokaże go w informacjach o tachografie jako <strong>nie testowany</strong>. Prosimy o wysłanie logu tachografu – każdy nowy typ dopisujemy do listy.</p><p>Tachografy starszej generacji bez Bluetooth nie łączą się z aplikacją. Można wtedy korzystać z trybu GPS oraz z odczytu karty kierowcy za pomocą zewnętrznego czytnika USB zgodnego ze standardem OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

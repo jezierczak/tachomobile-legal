@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "pt"
+  },
+  "page": {
+    "title": "Tacógrafos compatíveis - TachoMobile 2",
+    "heading": "Tacógrafos compatíveis",
+    "intro": "O modo tacógrafo funciona com tacógrafos inteligentes com Bluetooth (ITS). A lista baseia-se em dados anónimos de ligação dos condutores que usam a aplicação e em testes próprios. A aplicação lê sozinha o tipo e a versão do software do tacógrafo após a primeira ligação; podem ser consultados em Tacógrafo → Tacógrafo → Informações do tacógrafo. O assistente de emparelhamento mostra a versão e o que funciona com ela assim que a lê; uma versão sujeita a atualização obrigatória do software tem uma mensagem própria."
+  },
+  "sections": {
+    "s1": {
+      "title": "Lista de tacógrafos",
+      "content": "<table><thead><tr><th>Tacógrafo</th><th>Emparelhamento e dados em tempo real</th><th>Descarga do cartão através do tacógrafo</th><th>Registos remotos</th><th>Estabilidade da ligação</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>sim</td><td>sim</td><td>sim (Premium)</td><td>boa – testado no nosso próprio tacógrafo</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>sim</td><td>sim</td><td>sim (Premium)</td><td>boa</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>sim</td><td>muitas vezes interrompida</td><td>não</td><td><strong>instável</strong> – esta versão tem atualização obrigatória para 4.1b, feita por uma oficina de tacógrafos</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 e 2626</td><td>sim – o emparelhamento funciona</td><td>sim, enquanto a ligação funcionar</td><td><strong>atualmente indisponíveis</strong> – o tacógrafo não os aceita</td><td><strong>instável</strong> – ver abaixo</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>sim</td><td>não verificado em detalhe</td><td>atualmente indisponíveis</td><td><strong>instável</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 e 1619</td><td>sim</td><td>não verificado em detalhe</td><td>atualmente indisponíveis</td><td><strong>instável</strong> – versões de transição; a partir de 1 de setembro de 2026 têm atualização obrigatória para a versão 2424 ou posterior (o mais tardar na próxima inspeção periódica), feita por uma oficina Stoneridge</td></tr><tr><td>Outros tacógrafos com Bluetooth</td><td>não testado</td><td>não testado</td><td>não testado</td><td>sem dados</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – importante antes de começar a usar a aplicação",
+      "content": "<ul><li>O módulo Bluetooth dos tacógrafos Stoneridge pode bloquear. É uma falha do software do tacógrafo, não da aplicação nem do telefone. O tacógrafo deixa então de responder, embora o seu ecrã continue a mostrar o símbolo de ligação.</li><li>A aplicação deteta o bloqueio: parado, após 60 segundos; em andamento, após 30 segundos. Mostra então a mensagem <strong>«Falha na ligação ao tacógrafo»</strong> e propõe o registo por GPS até a ligação voltar. Se em Tacógrafo → Definições estiver ligada a definição <strong>Ligar o modo GPS em caso de falha da ligação ao tacógrafo</strong>, o GPS liga-se sozinho, sem perguntar.</li><li>Após um bloqueio, a ligação normalmente só volta depois de desligar a ignição durante mais tempo; um desligar curto pode não bastar.</li><li>A aplicação consulta os tacógrafos Stoneridge com menos frequência do que os outros, o que atrasa o bloqueio, mas não o elimina.</li><li>Nas versões 1214 e 1619 a aplicação mostra uma mensagem sobre a atualização obrigatória do software – após o emparelhamento e nas informações do tacógrafo. Estas versões não foram testadas com a aplicação, mas muito provavelmente não funcionam corretamente.</li><li>Atualmente os tacógrafos Stoneridge não aceitam registos remotos. Os registos manuais e especiais (início e fim do trabalho, ferry, OUT) fazem-se no tacógrafo e na aplicação apenas se confirmam.</li><li>A descarga do cartão através do tacógrafo funciona (verificado nas versões 2525 e 2626), desde que a ligação não bloqueie entretanto. Se a descarga for interrompida, basta repeti-la quando a ligação voltar.</li><li>Depois de voltar a ligar, a aplicação completa o tempo sem ligação com os dados do tacógrafo. Dados seguros para todo esse tempo vêm da descarga do cartão.</li><li>Cada registo enviado ajuda a identificar o problema: Tacógrafo → <strong>Enviar o registo do tacógrafo</strong>. Ao registo pode juntar-se uma mensagem e um endereço de e-mail para a resposta.</li></ul>"
+    },
+    "s3": {
+      "title": "Quando o tacógrafo não está na lista",
+      "content": "<p>Um tacógrafo inteligente com Bluetooth que não está na lista pode funcionar, mas não foi verificado. A aplicação mostra-o nas informações do tacógrafo como <strong>não testado</strong>. Pedimos que envie o registo do tacógrafo – cada novo tipo é acrescentado à lista.</p><p>Os tacógrafos de geração mais antiga sem Bluetooth não se ligam à aplicação. Nesse caso pode usar-se o modo GPS e a leitura do cartão do condutor com um leitor USB externo compatível com a norma OTG.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Voltar ao Guia"
+  },
+  "footer": "© TachoMobile 2"
+}

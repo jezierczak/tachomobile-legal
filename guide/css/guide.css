@@ -12,3 +12,6 @@ p,li{color:var(--muted)}
 .back{display:inline-block;margin-top:30px;padding:12px 24px;background:var(--accent);color:#fff;text-decoration:none;border-radius:10px}
 ul,ol{padding-left:22px}
 small{color:#95a0b5}
+table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;margin:10px 0}
+th,td{border:1px solid #2a2d3d;padding:8px 10px;text-align:left;vertical-align:top;color:var(--muted)}
+th{color:var(--text);background:#1b1d2a}

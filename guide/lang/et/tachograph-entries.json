@@ -29,12 +29,16 @@
       "content": "<p>Kaardi väljavõtmise sõidumeerikust tuvastab rakendus ise: <strong>„Kaardi väljavõtmine tuvastatud“</strong> koos sõidumeeriku kellaajaga ja küsimusega töö lõpu riigi kohta – sama, mis sõidumeerikusse sisestati.</p>"
     },
     "s6": {
-      "title": "Ühenduseta",
-      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab sõidumeerikus tehtud tegevuse (ka kaardi väljavõtmise ja sisestamise) sobitatava ajaga.</p><p>Kui ühendus taastub, saavad sõidumeeriku andmed parandada ainult viimast kannet. Sõidumeerik ei anna Bluetoothi kaudu mitut kannet tagasiulatuvalt – kui ühenduse katkestus oli pikem, tuleb puuduvad kanded lugeda kaardilt: laadida kaardi andmed alla ja uuendada nendega rakenduse salvestust (kaardi kannete laadimine – Premium). Vt <a href=\"../tachograph-card-download/\">Sõidumeeriku režiim – kaardi allalaadimine ja kirjete märgised</a>.</p>"
+      "title": "Ilma ühenduseta",
+      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab tahhograafis tehtud tegevuse (ka kaardi väljavõtmise ja sisestamise) kellaajaga, mida tuleb kohandada.</p><p>Kui ühendus taastub, võrdleb rakendus oma kandeid tahhograafi andmetega ja parandab neid – näiteks praeguse tegevuse algusaega. Tahhograaf ei anna aga Bluetoothi kaudu varasemate kannete täielikku loetelu – kui katkestus oli pikem ja selle ajal muutus mitu tegevust, annab kindlad andmed alles kaardi allalaadimine ja nendega rakenduse andmete uuendamine (kannete laadimine kaardilt – Premium). Vt <a href=\"../tachograph-card-download/\">Tahhograafi režiim – kaardi allalaadimine ja kannete tähised</a>.</p>"
     },
     "s7": {
       "title": "Logi sõidumeeriku režiimis",
       "content": "<p>Logis avab <strong>+</strong> sama kirjete akna kui avakuva. <strong>Lisa kirje</strong> juhi enda kirje järel võimaldab lisada vahele jäänud sõidumeeriku kirje või ootel kirje. Sõidumeeriku ja kaardi kirjeid ei saa muuta ega kustutada.</p>"
+    },
+    "s8": {
+      "title": "Stoneridge'i tahhograafid",
+      "content": "<p>Stoneridge'i tahhograafid ei võta kaugkandeid vastu. Kõik kanded tehakse tahhograafis ja rakenduses ainult kinnitatakse. Vt <a href=\"../tachograph-compatibility/\">Ühilduvad tahhograafid</a>.</p>"
     }
   },
   "navigation": {

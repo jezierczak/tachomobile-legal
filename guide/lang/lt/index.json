@@ -68,6 +68,11 @@
       "description": "Ryšys su tachografu per Bluetooth: susiejimas, kasdienis darbas, nuotoliniai įrašai ir patvirtinimai, laukiantys įrašai, kortelės atsisiuntimas.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Suderinami tachografai",
+      "description": "Kurie tachografai veikia su programėle ir kas veikia su kiekvienu iš jų; svarbi informacija vairuotojams su Stoneridge tachografu.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "GPS režimas",
       "description": "Veiklos registravimas pagal telefono GPS: važiavimo aptikimas, darbo pradžia ir pabaiga, veiklos keitimas.",

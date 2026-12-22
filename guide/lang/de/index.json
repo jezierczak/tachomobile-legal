@@ -68,6 +68,11 @@
       "description": "Verbindung mit dem Fahrtenschreiber über Bluetooth: Kopplung, tägliche Arbeit, Ferneinträge und Bestätigungen, wartende Einträge, Kartendownload.",
       "url": "tachograph/"
     },
+    "tachographCompatibility": {
+      "title": "Kompatible Fahrtenschreiber",
+      "description": "Welche Fahrtenschreiber mit der App funktionieren und was mit jedem von ihnen funktioniert; wichtige Hinweise für Fahrer mit einem Stoneridge-Fahrtenschreiber.",
+      "url": "tachograph-compatibility/"
+    },
     "gpsMode": {
       "title": "GPS-Modus",
       "description": "Aufzeichnung der Tätigkeiten per GPS des Telefons: Fahrterkennung, Arbeitsbeginn und -ende, Tätigkeitswechsel.",

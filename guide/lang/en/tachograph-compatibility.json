@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Compatible tachographs - TachoMobile 2",
+    "heading": "Compatible tachographs",
+    "intro": "Tachograph mode works with smart tachographs equipped with Bluetooth (ITS). The list is based on anonymous connection data from drivers who use the app and on our own tests. The app reads the tachograph's type and software version by itself after the first connection; they can be checked in Tachograph → Tachograph → Tachograph information. The pairing wizard shows the version and what works with it as soon as it has been read; a version subject to a mandatory software update gets a separate message."
+  },
+  "sections": {
+    "s1": {
+      "title": "List of tachographs",
+      "content": "<table><thead><tr><th>Tachograph</th><th>Pairing and live data</th><th>Card download through the tachograph</th><th>Remote entries</th><th>Connection stability</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (software 04.01.41)</td><td>yes</td><td>yes</td><td>yes (Premium)</td><td>good – tested on our own tachograph</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (software 04.01.40)</td><td>yes</td><td>yes</td><td>yes (Premium)</td><td>good</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (software 04.01.26)</td><td>yes</td><td>often interrupted</td><td>no</td><td><strong>unstable</strong> – this version is subject to a mandatory update to 4.1b, carried out by a tachograph workshop</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2525 and 2626</td><td>yes – pairing works</td><td>yes, while the connection works</td><td><strong>currently not available</strong> – the tachograph does not accept them</td><td><strong>unstable</strong> – see below</td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 2424</td><td>yes</td><td>not checked in detail</td><td>currently not available</td><td><strong>unstable</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, software 1214 and 1619</td><td>yes</td><td>not checked in detail</td><td>currently not available</td><td><strong>unstable</strong> – transitional versions; from 1 September 2026 they are subject to a mandatory update to version 2424 or later (at the latest at the next periodic inspection), carried out by a Stoneridge workshop</td></tr><tr><td>Other tachographs with Bluetooth</td><td>not tested</td><td>not tested</td><td>not tested</td><td>no data</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – important before you start using the app",
+      "content": "<ul><li>The Bluetooth module of Stoneridge tachographs can hang. This is a fault in the tachograph's software, not in the app or the phone. The tachograph then stops answering, although its display still shows the connection symbol.</li><li>The app detects the hang: after 60 seconds at a standstill and after 30 seconds while driving. It then shows the message <strong>“Tachograph connection failure”</strong> and offers recording by GPS until the connection is back. When the setting <strong>Turn on the GPS mode when the tachograph link fails</strong> is turned on in Tachograph → Settings, GPS starts by itself, without asking.</li><li>After a hang the connection usually comes back only after the ignition has been off for a longer time; a short switch-off may not be enough.</li><li>The app polls Stoneridge tachographs less often than others, which delays the hang but does not remove it.</li><li>For versions 1214 and 1619 the app shows a message about the mandatory software update – after pairing and in the tachograph information. These versions have not been tested with the app, but most likely they do not work correctly.</li><li>Stoneridge tachographs currently do not accept remote entries. Manual entries and special entries (start and end of work, ferry, OUT) are made on the tachograph and only confirmed in the app.</li><li>Downloading the card through the tachograph works (tested with versions 2525 and 2626), as long as the connection does not hang in the meantime. If the download is interrupted, simply repeat it once the connection is back.</li><li>After reconnecting, the app fills in the time without a connection with the tachograph's data. Reliable data for the whole period comes from a card download.</li><li>Every log sent helps to identify the problem: Tachograph → <strong>Send the tachograph log</strong>. A message and an e-mail address for the reply can be added to the log.</li></ul>"
+    },
+    "s3": {
+      "title": "When the tachograph is not on the list",
+      "content": "<p>A smart tachograph with Bluetooth that is not on the list may work, but it has not been tested. The app shows it in the tachograph information as <strong>not tested</strong>. Please send the tachograph log – every new type is added to the list.</p><p>Older-generation tachographs without Bluetooth do not connect to the app. In that case GPS mode can be used, together with reading the driver card with an external USB reader compatible with the OTG standard.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

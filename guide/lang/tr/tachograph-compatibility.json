@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Uyumlu takograflar - TachoMobile 2",
+    "heading": "Uyumlu takograflar",
+    "intro": "Takograf modu, Bluetooth (ITS) donanımlı akıllı takograflarla çalışır. Liste, uygulamayı kullanan sürücülerin anonim bağlantı verilerine ve kendi testlerimize dayanır. Takografın türünü ve yazılım sürümünü uygulama ilk bağlantıdan sonra kendisi okur; bunlar şuradan görülebilir: Takograf → Takograf → Takograf bilgileri. Eşleme sihirbazı, sürümü okur okumaz sürümü ve onunla neyin çalıştığını gösterir; zorunlu yazılım güncellemesine tabi bir sürüm için ayrı bir mesaj gösterilir."
+  },
+  "sections": {
+    "s1": {
+      "title": "Takograf listesi",
+      "content": "<table><thead><tr><th>Takograf</th><th>Eşleme ve canlı veriler</th><th>Takograf üzerinden kart indirme</th><th>Uzaktan kayıtlar</th><th>Bağlantı kararlılığı</th></tr></thead><tbody><tr><td><strong>VDO DTCO 4.1b</strong> (yazılım 04.01.41)</td><td>evet</td><td>evet</td><td>evet (Premium)</td><td>iyi – kendi takografımızda test edildi</td></tr><tr><td><strong>VDO DTCO 4.1a</strong> (yazılım 04.01.40)</td><td>evet</td><td>evet</td><td>evet (Premium)</td><td>iyi</td></tr><tr><td><strong>VDO DTCO 4.1</strong> (yazılım 04.01.26)</td><td>evet</td><td>sık sık kesiliyor</td><td>hayır</td><td><strong>kararsız</strong> – bu sürümün 4.1b'ye güncellenmesi zorunludur; güncellemeyi bir takograf servisi yapar</td></tr><tr><td><strong>Stoneridge SE5000</strong>, yazılım 2525 ve 2626</td><td>evet – eşleme başarılı</td><td>evet, bağlantı çalıştığı sürece</td><td><strong>şu anda kullanılamıyor</strong> – takograf bunları kabul etmiyor</td><td><strong>kararsız</strong> – aşağıya bakın</td></tr><tr><td><strong>Stoneridge SE5000</strong>, yazılım 2424</td><td>evet</td><td>ayrıntılı kontrol edilmedi</td><td>şu anda kullanılamıyor</td><td><strong>kararsız</strong></td></tr><tr><td><strong>Stoneridge SE5000</strong>, yazılım 1214 ve 1619</td><td>evet</td><td>ayrıntılı kontrol edilmedi</td><td>şu anda kullanılamıyor</td><td><strong>kararsız</strong> – geçiş sürümleri; 1 Eylül 2026'dan itibaren 2424 veya daha yeni sürüme güncellenmeleri zorunludur (en geç bir sonraki periyodik muayenede); güncellemeyi bir Stoneridge servisi yapar</td></tr><tr><td>Bluetooth'lu diğer takograflar</td><td>test edilmedi</td><td>test edilmedi</td><td>test edilmedi</td><td>veri yok</td></tr></tbody></table>"
+    },
+    "s2": {
+      "title": "Stoneridge – uygulamayla çalışmaya başlamadan önce önemli",
+      "content": "<ul><li>Stoneridge takografların Bluetooth modülü donabilir. Bu, uygulamanın veya telefonun değil, takograf yazılımının bir hatasıdır. Takograf bu durumda yanıt vermeyi bırakır, ancak ekranında bağlantı simgesi görünmeye devam eder.</li><li>Uygulama donmayı fark eder: dururken 60 saniye, sürüş sırasında 30 saniye sonra. Ardından <strong>“Takograf bağlantı arızası”</strong> mesajını gösterir ve bağlantı geri gelene kadar GPS ile kayıt önerir. Takograf → Ayarlar içinde <strong>Takograf bağlantısı arızalanınca GPS modunu aç</strong> ayarı açıksa GPS sormadan kendiliğinden açılır.</li><li>Donmadan sonra bağlantı genellikle ancak kontak daha uzun süre kapatıldıktan sonra geri gelir; kısa bir kapatma yetmeyebilir.</li><li>Uygulama Stoneridge takografları diğerlerinden daha seyrek sorgular; bu, donmayı geciktirir ama ortadan kaldırmaz.</li><li>1214 ve 1619 sürümlerinde uygulama zorunlu yazılım güncellemesi hakkında bir mesaj gösterir – eşlemeden sonra ve takograf bilgilerinde. Bu sürümler uygulamayla test edilmedi, ancak büyük olasılıkla düzgün çalışmıyor.</li><li>Stoneridge takograflar şu anda uzaktan kayıt kabul etmiyor. Manuel ve özel kayıtlar (işin başlangıcı ve bitişi, feribot, OUT) takografta yapılır, uygulamada yalnızca onaylanır.</li><li>Takograf üzerinden kart indirme çalışır (2525 ve 2626 sürümlerinde kontrol edildi), yeter ki bu sırada bağlantı donmasın. İndirme kesilirse bağlantı geri geldikten sonra tekrarlamak yeterlidir.</li><li>Bağlantısız geçen süreyi uygulama yeniden bağlandıktan sonra takograf verileriyle tamamlar. Bu sürenin tamamı için kesin verileri kart indirme sağlar.</li><li>Gönderilen her günlük sorunun belirlenmesine yardımcı olur: Takograf → <strong>Takograf günlüğünü gönder</strong>. Günlüğe bir mesaj ve yanıt için bir e-posta adresi eklenebilir.</li></ul>"
+    },
+    "s3": {
+      "title": "Takograf listede yoksa",
+      "content": "<p>Listede olmayan Bluetooth'lu bir akıllı takograf çalışabilir, ancak kontrol edilmemiştir. Uygulama onu takograf bilgilerinde <strong>test edilmedi</strong> olarak gösterir. Lütfen takograf günlüğünü gönderin – her yeni türü listeye ekliyoruz.</p><p>Bluetooth'u olmayan eski nesil takograflar uygulamaya bağlanmaz. Bu durumda GPS modu ve OTG standardıyla uyumlu harici bir USB okuyucu ile sürücü kartının okunması kullanılabilir.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

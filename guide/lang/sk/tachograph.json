@@ -5,24 +5,24 @@
   "page": {
     "title": "Režim tachografu (Bluetooth) - TachoMobile 2",
     "heading": "Režim tachografu (Bluetooth)",
-    "intro": "V režime tachografu sa TachoMobile pripája k inteligentnému tachografu cez Bluetooth (ITS). Činnosti, karta a stav tachometra prichádzajú priamo z tachografu – bez odhadovania jazdy podľa GPS. Overené na VDO DTCO 4.1; iné tachografy s ITS môžu fungovať, ale neboli testované."
+    "intro": "V režime tachografu sa TachoMobile spojí s inteligentným tachografom cez Bluetooth (ITS). Činnosti, karta aj stav tachometra pochádzajú priamo z tachografu – bez odhadovania jazdy cez GPS. Najlepšie overený je VDO DTCO 4.1b; zoznam kompatibilných tachografov je na stránke Kompatibilné tachografy."
   },
   "sections": {
     "s1": {
       "title": "Obsah časti",
-      "content": "<ul><li><a href=\"../tachograph-pairing/\">Párovanie s tachografom</a> – čo je potrebné, súhlasy na tachografe, sprievodca párovaním, keď niečo nefunguje.</li><li><a href=\"../tachograph-daily/\">Každodenná práca</a> – pripojenie po zapnutí zapaľovania, lišta tachografu, začatie práce, strata pripojenia, mapa trasy.</li><li><a href=\"../tachograph-entries/\">Záznamy: vzdialený a potvrdenie</a> – začiatok a koniec práce, krajina, trajekt / vlak, OUT, nakladanie.</li><li><a href=\"../tachograph-pending-entries/\">Čakajúce záznamy ⧗</a> – čas bez karty: záznamy pripravené v aplikácii a odoslané alebo potvrdené pri ďalšom vložení karty.</li><li><a href=\"../tachograph-card-download/\">Stiahnutie karty a označenia záznamov</a> – súbor .ddd cez tachograf, archív, import, značky ⧗ ↑ ✎ ≈ ? !.</li></ul>"
+      "content": "<ul><li><a href=\"../tachograph-compatibility/\">Kompatibilné tachografy</a> – čo s daným tachografom funguje; dôležité informácie pre vodičov s tachografom Stoneridge.</li><li><a href=\"../tachograph-pairing/\">Párovanie s tachografom</a> – čo je potrebné, súhlasy na tachografe, sprievodca párovaním, prebúdzanie, keď niečo nefunguje.</li><li><a href=\"../tachograph-daily/\">Každodenná práca</a> – pripojenie po zapnutí zapaľovania, lišta tachografu, začiatok práce, strata pripojenia, GPS pri poruche pripojenia, nastavenia.</li><li><a href=\"../tachograph-entries/\">Záznamy: vzdialené a potvrdenie</a> – začiatok a koniec práce, krajina, trajekt / vlak, OUT, nakládka.</li><li><a href=\"../tachograph-pending-entries/\">Čakajúce záznamy ⧗</a> – čas bez karty: záznamy pripravené v aplikácii a odoslané alebo potvrdené pri ďalšom vložení karty.</li><li><a href=\"../tachograph-card-download/\">Stiahnutie karty a označenia záznamov</a> – súbor .ddd cez tachograf, archív, import, značky ⧗ ↑ ✎ ≈ ? !.</li></ul>"
     },
     "s2": {
-      "title": "Režim tachografu a režim GPS",
-      "content": "<p>Režim sa volí na hlavnej obrazovke tlačidlom <strong>Režim</strong>. Režimy majú oddelené údaje:</p><ul><li><strong>Tachograf</strong> – činnosti z tachografu cez Bluetooth. Detekcia jazdy cez GPS je vypnutá.</li><li><strong>GPS</strong> alebo <strong>GPS + Karta</strong> – jazdu rozpoznáva telefón.</li><li><strong>Bez záznamu</strong> – len prehliadanie údajov karty.</li></ul><p>Ak v okamihu prepnutia prebieha práca, zostane po prepnutí otvorená, ale záznam v predchádzajúcom režime sa preruší.</p>"
+      "title": "Režim tachografu, režim GPS a jedna časová os",
+      "content": "<p>Režim sa vyberá na hlavnej obrazovke tlačidlom <strong>Režim</strong>:</p><ul><li><strong>Tachograf (Bluetooth)</strong> – činnosti zaznamenáva tachograf a aplikácia ich číta cez Bluetooth. Rozpoznávanie jazdy cez GPS je vypnuté, okrem GPS pri poruche pripojenia.</li><li><strong>GPS telefónu</strong> – jazdu rozpoznáva telefón.</li><li><strong>Bez záznamu (len karta)</strong> – prezeranie údajov načítaných z karty.</li></ul><p>Bez ohľadu na režim má vodič jednu časovú os. Záznamy urobené cez GPS sa priraďujú ku karte aktívneho vodiča a objavujú sa na časovej osi tejto karty spolu so záznamami tachografu a karty. Záznamy GPS dopĺňajú čas, za ktorý nie sú údaje z tachografu ani z karty – napríklad jazdu vozidlom bez tachografu s Bluetooth alebo čas poruchy pripojenia. Ak sú za ten istý čas údaje tachografu alebo karty, majú prednosť.</p><p>Ak sú v aplikácii záznamy GPS nepriradené k žiadnej karte, aplikácia sa spýta, ku ktorému vodičovi ich priradiť („Záznamy GPS bez karty“). Dá sa to urobiť aj neskôr: ponuka → Vodiči → <strong>Priradiť</strong>.</p>"
     },
     "s3": {
       "title": "Basic a Premium",
-      "content": "<ul><li><strong>Zadarmo:</strong> párovanie, záznam činností z tachografu, potvrdzovanie záznamov urobených na tachografe, čakajúce záznamy ⧗, stiahnutie karty cez tachograf do archívu (.ddd), prvá synchronizácia záznamov karty pre každé vozidlo.</li><li><strong>Premium:</strong> vzdialené záznamy – odosielané z aplikácie do tachografu – a import každého stiahnutia karty do aplikácie.</li></ul>"
+      "content": "<ul><li><strong>Zadarmo:</strong> párovanie, záznam činností z tachografu, potvrdzovanie záznamov urobených na tachografe, čakajúce záznamy ⧗, GPS pri poruche pripojenia, stiahnutie karty cez tachograf do archívu (.ddd), prvá synchronizácia záznamov karty pre každé vozidlo.</li><li><strong>Premium:</strong> vzdialené záznamy – odosielané z aplikácie do tachografu – a import každého čítania karty do aplikácie.</li></ul>"
     },
     "s4": {
       "title": "Dôležité",
-      "content": "<p>Záznamovým zariadením zostáva tachograf. Aplikácia zobrazuje a počíta časy z jeho údajov, ale v prípade rozdielu rozhodujú záznamy tachografu a karty vodiča.</p>"
+      "content": "<p>Tachograf zostáva záznamovým zariadením. Aplikácia zobrazuje a počíta časy z jeho údajov, ale v prípade rozporu rozhodujú záznamy tachografu a karty vodiča.</p><p>Tachografy Stoneridge s aplikáciou fungujú, ale ich pripojenie Bluetooth je nestabilné a neprijímajú vzdialené záznamy. Podrobnosti: <a href=\"../tachograph-compatibility/\">Kompatibilné tachografy</a>.</p>"
     }
   },
   "navigation": {
