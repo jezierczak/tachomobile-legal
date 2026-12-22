@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Condutores",
-      "content": "<p>O condutor é adicionado automaticamente durante a leitura do cartão (número do cartão, nome); se já existir, os seus dados são atualizados. Menu ⋮ → <strong>Condutores</strong> mostra a lista e, ao tocar, a ficha do condutor:</p><ul><li>cartão (validade, número), prazos (descarga do cartão a cada 28 dias),</li><li>dados na app por fonte (cartão, tacógrafo, GPS, manual) – <strong>Ver</strong>, <strong>Análise</strong>,</li><li>as leituras .ddd deste cartão, eventos e controlos guardados no cartão,</li><li>«Definir como condutor GPS» – os registos GPS pertencem a este condutor.</li></ul>"
+      "content": "<p>O condutor é adicionado automaticamente na leitura do cartão (número do cartão, nome); se já existir, os seus dados são atualizados. Menu ⋮ → <strong>Condutores</strong> mostra a lista e, ao premir – a ficha do condutor:</p><ul><li>cartão (validade, número), prazos (descarga do cartão a cada 28 dias),</li><li>dados na aplicação por fonte (cartão, tacógrafo, GPS, manual) – consulta, análise,</li><li>as leituras .ddd deste cartão, eventos e controlos gravados no cartão,</li><li><strong>Definir como motorista ativo</strong> – os novos registos GPS são feitos para este condutor.</li></ul><p>Se a aplicação tiver registos do modo GPS sem condutor atribuído, a leitura do cartão pergunta se pertencem a este cartão («Cartão de condutor»); depois da confirmação (<strong>Sim, atribuir</strong>) juntam-se aos dados deste cartão. Os registos sem cartão também podem ser atribuídos mais tarde: menu ⋮ → Condutores → <strong>Atribuir</strong>.</p>"
     },
     "s6": {
       "title": "Leituras seguintes",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Consulta dos dados do cartão",
-      "content": "<p>A consulta precisa de registos importados do cartão (Premium). No ecrã principal, o botão <strong>Cartão</strong> abre os dados do cartão escolhido («A ver: …»); o registo continua em segundo plano. <strong>Voltar ao direto</strong> volta ao registo atual. O modo <strong>GPS + Cartão</strong> junta o cartão ao GPS: onde há dados do cartão conta o cartão, no resto do tempo o GPS. Os dados do cartão não substituem os dados GPS – são fontes separadas.</p>"
+      "content": "<p>A consulta requer registos importados do cartão (Premium). No ecrã principal o botão <strong>Cartão</strong> abre os dados do cartão escolhido («A ver: …»); o registo continua em segundo plano. <strong>Voltar ao direto</strong> volta ao registo em curso.</p><p>O condutor tem uma só linha temporal: os registos do cartão, do tacógrafo e do GPS atribuídos a este cartão estão nela juntos. Onde há dados do cartão conta o cartão; no resto do tempo – os registos do tacógrafo ou do GPS. Os registos GPS não são apagados, ficam só ocultos sob os dados do cartão.</p>"
     },
     "s8": {
       "title": "Análise",

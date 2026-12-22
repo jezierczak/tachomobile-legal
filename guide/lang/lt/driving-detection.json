@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Nepainiokite",
-      "content": "<ul><li><strong>Registravimo režimas</strong> (Tachografas / GPS / GPS + Kortelė / Be registravimo) – mygtukas Režimas.</li><li><strong>Aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Aptikimo tikslumas</strong> (Didelis / Subalansuotas / Akumuliatoriaus taupymas) – GPS naudojimo būdas.</li><li><strong>Aptikimo būsena</strong> (transporto priemonėje, už jos ribų…) – ką programėlė žino šiuo metu.</li></ul>"
+      "content": "<ul><li><strong>Registravimo režimas</strong> (Tachografas / GPS / Be registravimo) – mygtukas Režimas.</li><li><strong>Aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Aptikimo tikslumas</strong> (Didelis / Subalansuotas / Akumuliatoriaus taupymas) – GPS naudojimo būdas.</li><li><strong>Aptikimo būsena</strong> (transporto priemonėje, už jos ribų…) – ką programėlė žino šiuo metu.</li></ul>"
     }
   },
   "navigation": {

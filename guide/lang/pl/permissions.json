@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Uprawnienia",
-      "content": "<ul><li><strong>Dokładna lokalizacja</strong> – prędkość i dystans jazdy (GPS), miejsce wpisu w trybie tachografu.</li><li><strong>Lokalizacja w tle</strong> – wykrywanie jazdy, gdy aplikacja jest zamknięta. Wymagana w trybie GPS (opcja „Zezwalaj zawsze”).</li><li><strong>Rozpoznawanie aktywności</strong> – rozpoznaje ruch pojazdu przed włączeniem GPS i oszczędza baterię.</li><li><strong>Urządzenia w pobliżu (Bluetooth)</strong> – wymagane do połączenia z tachografem. W trybie GPS opcjonalne: rozpoznaje pojazd po jego audio Bluetooth, dzięki czemu postój nie kończy jazdy.</li><li><strong>Powiadomienia</strong> – limity, naruszenia, stan rejestracji i pytania tachografu.</li></ul>"
+      "content": "<ul><li><strong>Dokładna lokalizacja</strong> – prędkość i dystans jazdy (GPS), miejsce wpisu w trybie tachografu.</li><li><strong>Lokalizacja w tle</strong> – wykrywanie jazdy, gdy aplikacja jest zamknięta (opcja „Zezwalaj zawsze”). Wymagana w trybie GPS; w trybie tachografu zalecana – do rejestracji z GPS przy awarii połączenia i do mapy trasy.</li><li><strong>Rozpoznawanie aktywności</strong> – rozpoznaje ruch pojazdu przed włączeniem GPS i oszczędza baterię. W trybie tachografu wykrywa ruszenie i postój między odczytami tachografu – ważne przy tachografach Stoneridge, odczytywanych rzadziej.</li><li><strong>Urządzenia w pobliżu (Bluetooth)</strong> – wymagane do połączenia z tachografem. W trybie GPS opcjonalne: rozpoznaje pojazd po jego audio Bluetooth, dzięki czemu postój nie kończy jazdy.</li><li><strong>Powiadomienia</strong> – limity, naruszenia, stan rejestracji i pytania tachografu.</li><li><strong>Wybudzanie przy tachografie</strong> (tryb tachografu, Android 13 i nowszy) – telefon łączy się sam, gdy sparowany tachograf jest w pobliżu, także przy zamkniętej aplikacji. Włącza się w ostatnim kroku parowania albo tutaj.</li></ul>"
     },
     "s2": {
       "title": "Bateria",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Sygnał GPS",
-      "content": "<p>Jakość sygnału: doskonały, dobry, słaby, bardzo słaby. W trybie tachografu GPS nie służy do rejestracji – stan „NIEUŻYWANY” jest wtedy prawidłowy.</p>"
+      "content": "<p>Jakość sygnału: doskonały, dobry, słaby, bardzo słaby. W trybie tachografu GPS nie służy do rejestracji (poza trybem GPS przy awarii połączenia) – stan „NIEUŻYWANY” jest wtedy prawidłowy.</p>"
     },
     "s4": {
       "title": "Co jest potrzebne w którym trybie",
-      "content": "<ul><li><strong>GPS:</strong> dokładna lokalizacja, lokalizacja w tle, rozpoznawanie aktywności, powiadomienia, bez optymalizacji baterii; Bluetooth opcjonalnie.</li><li><strong>Tachograf:</strong> Urządzenia w pobliżu (Bluetooth), powiadomienia, bez optymalizacji baterii; lokalizacja podczas używania aplikacji (podpowiada kraj wpisu), w tle – tylko dla mapy trasy.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> dokładna lokalizacja, lokalizacja w tle, rozpoznawanie aktywności, powiadomienia, bez optymalizacji baterii; Bluetooth opcjonalnie.</li><li><strong>Tachograf:</strong> wymagane Urządzenia w pobliżu (Bluetooth) i powiadomienia, bez optymalizacji baterii; zalecane lokalizacja przez cały czas („Zezwalaj zawsze”) i rozpoznawanie aktywności – bez nich rejestracja działa, ale bez GPS przy awarii połączenia i z wolniejszym wykrywaniem ruszenia i postoju; Wybudzanie przy tachografie.</li></ul>"
     },
     "s5": {
       "title": "Gdy coś nie działa",

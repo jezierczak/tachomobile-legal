@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS during a connection failure",
-      "content": "<p>When the connection with the tachograph fails, the app offers: <strong>“Use GPS until the connection is back”</strong>. GPS then detects driving and stops just as in GPS mode, and the entries go to the driver card's timeline. When the connection is back, the tachograph takes over the recording again, and its data takes priority over the GPS entries.</p><p>The offer also appears after pressing <strong>Connect</strong> when the tachograph could not be found – but only when the card is in the tachograph. GPS during a connection failure also works in the Basic version.</p>"
+      "content": "<p>When the connection with the tachograph fails, the app offers: <strong>“Use GPS until the connection is back”</strong>. GPS then detects driving and stops as in the GPS mode, and the entries go on the driver card's timeline. Meanwhile the main screen shows the <strong>GPS mode</strong> card: activities recorded by GPS are only in the app, not on the driver card – a card download will verify them. After 5 minutes stationary the app asks whether to switch the GPS mode off (<strong>Turn GPS off</strong> / <strong>Keep</strong>). When the connection returns, the tachograph takes over recording again and its data takes precedence over the GPS entries.</p><p>The offer also appears after pressing <strong>Connect</strong> when the tachograph could not be found – but only when the card is in the tachograph. GPS during a connection failure also works in the Basic version.</p>"
     },
     "s5c": {
       "title": "Tachograph mode settings",

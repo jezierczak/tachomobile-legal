@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS in caso di guasto della connessione",
-      "content": "<p>In caso di guasto della connessione con il tachigrafo, l'app propone: <strong>«Usa il GPS finché la connessione non torna»</strong>. Il GPS rileva allora guida e soste come nella modalità GPS, e gli inserimenti vanno sulla linea del tempo della carta del conducente. Al ritorno della connessione la registrazione torna al tachigrafo, i cui dati hanno la precedenza sugli inserimenti GPS.</p><p>La proposta compare anche dopo aver premuto <strong>Connetti</strong> quando il tachigrafo non è stato trovato – ma solo se la carta è nel tachigrafo. Il GPS in caso di guasto della connessione funziona anche nella versione Basic.</p>"
+      "content": "<p>In caso di guasto del collegamento con il tachigrafo l'app propone: <strong>«Usa il GPS finché la connessione non torna»</strong>. Il GPS rileva allora guida e soste come in modalità GPS, e le registrazioni vanno sulla linea temporale della carta conducente. Nel frattempo la schermata principale mostra la scheda <strong>Modalità GPS</strong>: le attività registrate dal GPS sono solo nell'app, non sulla carta conducente – uno scaricamento della carta le verificherà. Dopo 5 minuti di sosta l'app chiede se disattivare la modalità GPS (<strong>Spegni GPS</strong> / <strong>Mantieni</strong>). Al ritorno del collegamento la registrazione torna al tachigrafo, e i suoi dati hanno la precedenza sulle registrazioni GPS.</p><p>La proposta compare anche dopo aver premuto <strong>Connetti</strong> se il tachigrafo non è stato trovato – ma solo se la carta è nel tachigrafo. Il GPS in caso di guasto funziona anche nella versione Basic.</p>"
     },
     "s5c": {
       "title": "Impostazioni della modalità tachigrafo",

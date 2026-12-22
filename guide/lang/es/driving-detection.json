@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "No confundir",
-      "content": "<ul><li><strong>Modo de registro</strong> (Tacógrafo / GPS / GPS + Tarjeta / Sin registro) – botón Modo.</li><li><strong>Modo de detección</strong> (AUTO / MANUAL / OFF) – solo en modo GPS.</li><li><strong>Precisión de detección</strong> (Alta / Equilibrado / Ahorro de batería) – forma de usar el GPS.</li><li><strong>Estado de la detección</strong> (en vehículo, fuera del vehículo…) – lo que la aplicación sabe en este momento.</li></ul>"
+      "content": "<ul><li><strong>Modo de registro</strong> (Tacógrafo / GPS / Sin registro) – botón Modo.</li><li><strong>Modo de detección</strong> (AUTO / MANUAL / OFF) – solo en modo GPS.</li><li><strong>Precisión de detección</strong> (Alta / Equilibrado / Ahorro de batería) – forma de usar el GPS.</li><li><strong>Estado de la detección</strong> (en vehículo, fuera del vehículo…) – lo que la aplicación sabe en este momento.</li></ul>"
     }
   },
   "navigation": {

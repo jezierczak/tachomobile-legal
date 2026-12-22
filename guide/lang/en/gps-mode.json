@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS mode and tachograph mode",
-      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. Each mode has its own data:</p><ul><li><strong>Only GPS</strong> or <strong>GPS + Card</strong> – driving is detected by the phone.</li><li><strong>Tachograph (Bluetooth)</strong> – activities from the tachograph over Bluetooth; GPS driving detection is off.</li><li><strong>No recording (card only)</strong> – only viewing card data.</li></ul><p>If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</p>"
+      "content": "<p>The mode is chosen on the main screen with the <strong>Mode</strong> button. The tachograph and GPS exclude each other – only one of them records at a time:</p><ul><li><strong>Phone GPS</strong> – the phone detects driving.</li><li><strong>Tachograph (Bluetooth)</strong> – activities from the tachograph over Bluetooth; driving detection by GPS is off, except the GPS mode during a connection failure.</li><li><strong>No recording (card only)</strong> – only browsing the card data.</li></ul><p>The driver has one timeline: GPS entries are assigned to the driver's card and stand on its timeline together with the entries from the tachograph and from the card. If there is tachograph or card data for the same time, it takes precedence. Changing the mode needs confirmation; if work is in progress, the dialog recommends ending work before switching.</p>"
     },
     "s3": {
       "title": "Basic and Premium",

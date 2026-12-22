@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Vodiči",
-      "content": "<p>Vodič sa pridá automaticky pri načítaní karty (číslo karty, meno); ak už existuje, jeho údaje sa aktualizujú. Menu ⋮ → <strong>Vodiči</strong> ukáže zoznam a ťuknutie – kartu vodiča:</p><ul><li>karta (platnosť, číslo), termíny (stiahnutie karty každých 28 dní),</li><li>údaje v aplikácii podľa zdroja (karta, tachograf, GPS, ručné) – <strong>Prehliadať</strong>, <strong>Analýza</strong>,</li><li>čítania .ddd tejto karty, udalosti a kontroly uložené na karte,</li><li>„Nastaviť ako vodiča GPS“ – záznamy z GPS patria tomuto vodičovi.</li></ul>"
+      "content": "<p>Vodič sa pridá automaticky pri čítaní karty (číslo karty, meno a priezvisko); ak už existuje, jeho údaje sa aktualizujú. Menu ⋮ → <strong>Vodiči</strong> ukazuje zoznam a stlačenie – kartu vodiča:</p><ul><li>karta (platnosť, číslo), termíny (stiahnutie karty každých 28 dní),</li><li>údaje v aplikácii podľa zdroja (karta, tachograf, GPS, ručné) – prezeranie, analýza,</li><li>čítania .ddd tejto karty, udalosti a kontroly zapísané na karte,</li><li><strong>Nastaviť ako aktívneho vodiča</strong> – nové záznamy z GPS sa ukladajú pre tohto vodiča.</li></ul><p>Ak sú v aplikácii záznamy z režimu GPS bez priradeného vodiča, čítanie karty sa opýta, či patria k tejto karte („Karta vodiča“); po potvrdení (<strong>Áno, priradiť</strong>) sa pripoja k údajom tejto karty. Záznamy bez karty možno priradiť aj neskôr: menu ⋮ → Vodiči → <strong>Priradiť</strong>.</p>"
     },
     "s6": {
       "title": "Ďalšie načítania",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Prehliadanie údajov karty",
-      "content": "<p>Prehliadanie vyžaduje záznamy importované z karty (Premium). Na hlavnej obrazovke tlačidlo <strong>Karta</strong> otvorí údaje zvolenej karty („Prehliadanie: …“); záznam beží ďalej na pozadí. <strong>Späť na živo</strong> vráti k aktuálnemu záznamu. Režim <strong>GPS + Karta</strong> spája kartu s GPS: kde sú údaje karty, platí karta, vo zvyšnom čase GPS. Údaje karty neprepisujú údaje GPS – sú to oddelené zdroje.</p>"
+      "content": "<p>Prezeranie vyžaduje záznamy importované z karty (Premium). Na hlavnej obrazovke tlačidlo <strong>Karta</strong> otvorí údaje zvolenej karty („Prehliadanie: …“); záznam pokračuje na pozadí. <strong>Späť na živo</strong> sa vráti k priebežnému záznamu.</p><p>Vodič má jednu časovú os: záznamy z karty, z tachografu a z GPS priradené k tejto karte sú na nej spolu. Tam, kde sú údaje karty, platí karta; vo zvyšnom čase – záznamy z tachografu alebo z GPS. Záznamy z GPS sa pritom nemažú, len sú skryté pod údajmi karty.</p>"
     },
     "s8": {
       "title": "Analýza",

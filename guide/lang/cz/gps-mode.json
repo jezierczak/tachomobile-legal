@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Režim GPS a režim tachografu",
-      "content": "<p>Režim se volí na hlavní obrazovce tlačítkem <strong>Režim</strong>. Každý režim má vlastní data:</p><ul><li><strong>Pouze GPS</strong> nebo <strong>GPS + karta</strong> – jízdu rozpoznává telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti z tachografu přes Bluetooth; rozpoznávání jízdy přes GPS je vypnuté.</li><li><strong>Bez záznamu (jen karta)</strong> – jen prohlížení dat karty.</li></ul><p>Pokud v okamžiku přepnutí probíhá práce, zůstane po přepnutí otevřená, ale záznam v předchozím režimu se přeruší.</p>"
+      "content": "<p>Režim se volí na hlavní obrazovce tlačítkem <strong>Režim</strong>. Tachograf a GPS se vylučují – zaznamenává vždy jen jeden z nich:</p><ul><li><strong>GPS telefonu</strong> – jízdu rozpoznává telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – činnosti z tachografu přes Bluetooth; rozpoznávání jízdy přes GPS je vypnuté, kromě režimu GPS při výpadku spojení.</li><li><strong>Bez záznamu (jen karta)</strong> – jen prohlížení dat karty.</li></ul><p>Řidič má jednu časovou osu: záznamy z GPS se přiřazují ke kartě řidiče a jsou na její časové ose spolu se záznamy z tachografu a z karty. Pokud jsou za stejnou dobu data z tachografu nebo z karty, mají přednost. Změna režimu vyžaduje potvrzení; pokud probíhá práce, okno doporučí ukončit ji před přepnutím.</p>"
     },
     "s3": {
       "title": "Basic a Premium",

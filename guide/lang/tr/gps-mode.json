@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS modu ve takograf modu",
-      "content": "<p>Mod, ana ekranda <strong>Mod</strong> düğmesiyle seçilir. Her modun kendi verileri vardır:</p><ul><li><strong>Sadece GPS</strong> veya <strong>GPS + Kart</strong> – sürüşü telefon algılar.</li><li><strong>Takograf (Bluetooth)</strong> – Bluetooth ile takograftan gelen faaliyetler; GPS ile sürüş algılama kapalıdır.</li><li><strong>Kayıt yok (yalnızca kart)</strong> – yalnızca kart verilerini görüntüleme.</li></ul><p>Geçiş anında iş devam ediyorsa, geçişten sonra açık kalır; ancak önceki moddaki kayıt durur.</p>"
+      "content": "<p>Mod ana ekranda <strong>Mod</strong> düğmesiyle seçilir. Takograf ve GPS birbirini dışlar – her zaman yalnızca biri kaydeder:</p><ul><li><strong>Telefon GPS'i</strong> – sürüşü telefon tanır.</li><li><strong>Takograf (Bluetooth)</strong> – Bluetooth üzerinden takograftan faaliyetler; GPS ile sürüş tanıma kapalıdır, bağlantı koptuğunda GPS modu hariç.</li><li><strong>Kayıt yok (yalnızca kart)</strong> – yalnızca kart verilerini görüntüleme.</li></ul><p>Sürücünün tek bir zaman çizelgesi vardır: GPS kayıtları sürücünün kartına atanır ve takograf ile kart kayıtlarıyla birlikte onun zaman çizelgesindedir. Aynı süre için takograf veya kart verisi varsa, o önceliklidir. Mod değişikliği onay gerektirir; çalışma sürüyorsa pencere geçişten önce bitirilmesini önerir.</p>"
     },
     "s3": {
       "title": "Basic ve Premium",

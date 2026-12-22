@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Ne pas confondre",
-      "content": "<ul><li><strong>Mode d'enregistrement</strong> (Tachygraphe / GPS / GPS + Carte / Sans enregistrement) – le bouton Mode.</li><li><strong>Mode de détection</strong> (AUTO / MANUAL / OFF) – uniquement en mode GPS.</li><li><strong>Précision de détection</strong> (Haute / Équilibré / Économiseur de batterie) – manière d'utiliser le GPS.</li><li><strong>État de la détection</strong> (dans le véhicule, hors du véhicule…) – ce que l'application sait en ce moment.</li></ul>"
+      "content": "<ul><li><strong>Mode d'enregistrement</strong> (Tachygraphe / GPS / Sans enregistrement) – le bouton Mode.</li><li><strong>Mode de détection</strong> (AUTO / MANUAL / OFF) – uniquement en mode GPS.</li><li><strong>Précision de détection</strong> (Haute / Équilibré / Économiseur de batterie) – manière d'utiliser le GPS.</li><li><strong>État de la détection</strong> (dans le véhicule, hors du véhicule…) – ce que l'application sait en ce moment.</li></ul>"
     }
   },
   "navigation": {

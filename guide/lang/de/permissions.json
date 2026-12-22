@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Berechtigungen",
-      "content": "<ul><li><strong>Genauer Standort</strong> – Geschwindigkeit und Strecke der Fahrt (GPS), Ort eines Eintrags im Fahrtenschreiber-Modus.</li><li><strong>Hintergrundstandort</strong> – Fahrterkennung bei geschlossener App. Im GPS-Modus erforderlich (Option „Immer zulassen“).</li><li><strong>Aktivitätserkennung</strong> – erkennt die Bewegung des Fahrzeugs vor dem Einschalten des GPS und spart Akku.</li><li><strong>Geräte in der Nähe (Bluetooth)</strong> – für die Verbindung mit dem Fahrtenschreiber erforderlich. Im GPS-Modus optional: erkennt das Fahrzeug an seinem Bluetooth-Audio, sodass ein Halt die Fahrt nicht beendet.</li><li><strong>Benachrichtigungen</strong> – Limits, Verstöße, Aufzeichnungsstatus und Fragen des Fahrtenschreibers.</li></ul>"
+      "content": "<ul><li><strong>Genauer Standort</strong> – Geschwindigkeit und Strecke der Fahrt (GPS), Ort eines Eintrags im Fahrtenschreiber-Modus.</li><li><strong>Standort im Hintergrund</strong> – Fahrterkennung bei geschlossener App (Option „Immer zulassen“). Im GPS-Modus erforderlich; im Fahrtenschreiber-Modus empfohlen – für die GPS-Aufzeichnung bei Verbindungsausfall und für die Routenkarte.</li><li><strong>Aktivitätserkennung</strong> – erkennt die Fahrzeugbewegung vor dem Einschalten von GPS und spart Akku. Im Fahrtenschreiber-Modus erkennt sie Anfahren und Halt zwischen den Abfragen des Fahrtenschreibers – wichtig bei Stoneridge-Fahrtenschreibern, die seltener abgefragt werden.</li><li><strong>Geräte in der Nähe (Bluetooth)</strong> – für die Verbindung mit dem Fahrtenschreiber erforderlich. Im GPS-Modus optional: erkennt das Fahrzeug an seinem Bluetooth-Audio, sodass ein Halt die Fahrt nicht beendet.</li><li><strong>Benachrichtigungen</strong> – Grenzwerte, Verstöße, Aufzeichnungsstatus und Fragen zum Fahrtenschreiber.</li><li><strong>Aufwecken beim Tachographen</strong> (Fahrtenschreiber-Modus, Android 13 und neuer) – das Telefon verbindet sich selbst, wenn der gekoppelte Fahrtenschreiber in der Nähe ist, auch bei geschlossener App. Wird im letzten Schritt des Koppelns oder hier eingeschaltet.</li></ul>"
     },
     "s2": {
       "title": "Akku",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS-Signal",
-      "content": "<p>Signalqualität: ausgezeichnet, gut, schwach, sehr schwach. Im Fahrtenschreiber-Modus dient GPS nicht der Aufzeichnung – der Status „NICHT GENUTZT“ ist dann richtig.</p>"
+      "content": "<p>Signalqualität: ausgezeichnet, gut, schwach, sehr schwach. Im Fahrtenschreiber-Modus dient GPS nicht der Aufzeichnung (außer dem GPS-Modus bei Verbindungsausfall) – der Status „NICHT GENUTZT“ ist dann korrekt.</p>"
     },
     "s4": {
       "title": "Was in welchem Modus nötig ist",
-      "content": "<ul><li><strong>GPS:</strong> genauer Standort, Hintergrundstandort, Aktivitätserkennung, Benachrichtigungen, keine Akku-Optimierung; Bluetooth optional.</li><li><strong>Fahrtenschreiber:</strong> Geräte in der Nähe (Bluetooth), Benachrichtigungen, keine Akku-Optimierung; Standort bei Nutzung der App (schlägt das Land des Eintrags vor), im Hintergrund – nur für die Routenkarte.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> genauer Standort, Standort im Hintergrund, Aktivitätserkennung, Benachrichtigungen, keine Akku-Optimierung; Bluetooth optional.</li><li><strong>Fahrtenschreiber:</strong> erforderlich Geräte in der Nähe (Bluetooth) und Benachrichtigungen, keine Akku-Optimierung; empfohlen Standort immer („Immer zulassen“) und Aktivitätserkennung – ohne sie funktioniert die Aufzeichnung, aber ohne GPS bei Verbindungsausfall und mit langsamerer Erkennung von Anfahren und Halt; Aufwecken beim Tachographen.</li></ul>"
     },
     "s5": {
       "title": "Wenn etwas nicht funktioniert",

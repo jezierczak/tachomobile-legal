@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS-Modus und Fahrtenschreiber-Modus",
-      "content": "<p>Der Modus wird auf dem Hauptbildschirm mit der Schaltfläche <strong>Modus</strong> gewählt. Jeder Modus hat eigene Daten:</p><ul><li><strong>Nur GPS</strong> oder <strong>GPS + Karte</strong> – die Fahrt erkennt das Telefon.</li><li><strong>Fahrtenschreiber (Bluetooth)</strong> – Tätigkeiten vom Fahrtenschreiber per Bluetooth; die GPS-Fahrterkennung ist aus.</li><li><strong>Keine Aufzeichnung (nur Karte)</strong> – nur Ansehen der Kartendaten.</li></ul><p>Läuft beim Wechsel gerade die Arbeit, bleibt sie nach dem Wechsel offen, die Aufzeichnung im vorherigen Modus wird jedoch beendet.</p>"
+      "content": "<p>Der Modus wird auf dem Hauptbildschirm mit der Schaltfläche <strong>Modus</strong> gewählt. Fahrtenschreiber und GPS schließen sich aus – es zeichnet immer nur eines davon auf:</p><ul><li><strong>GPS des Telefons</strong> – das Telefon erkennt die Fahrt.</li><li><strong>Fahrtenschreiber (Bluetooth)</strong> – Tätigkeiten vom Fahrtenschreiber über Bluetooth; die Fahrterkennung per GPS ist aus, außer dem GPS-Modus bei Verbindungsausfall.</li><li><strong>Keine Aufzeichnung (nur Karte)</strong> – nur Ansicht der Kartendaten.</li></ul><p>Der Fahrer hat eine Zeitachse: GPS-Einträge werden der Karte des Fahrers zugeordnet und stehen auf ihrer Zeitachse zusammen mit den Einträgen vom Fahrtenschreiber und von der Karte. Gibt es für dieselbe Zeit Daten vom Fahrtenschreiber oder von der Karte, haben diese Vorrang. Ein Moduswechsel muss bestätigt werden; läuft eine Arbeit, empfiehlt das Fenster, sie vor dem Wechsel zu beenden.</p>"
     },
     "s3": {
       "title": "Basic und Premium",

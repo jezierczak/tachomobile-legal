@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Tryb GPS a tryb tachografu",
-      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Każdy tryb ma osobne dane:</p><ul><li><strong>Tylko GPS</strong> albo <strong>GPS + Karta</strong> – jazdę wykrywa telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – czynności z tachografu przez Bluetooth; wykrywanie jazdy przez GPS jest wyłączone.</li><li><strong>Bez rejestracji (tylko karta)</strong> – tylko przeglądanie danych karty.</li></ul><p>Jeśli w chwili przełączenia trwa praca, po przełączeniu nadal pozostaje otwarta, natomiast rejestracja w poprzednim trybie zostaje przerwana.</p>"
+      "content": "<p>Tryb wybiera się na ekranie głównym przyciskiem <strong>Tryb</strong>. Tachograf i GPS wykluczają się – rejestruje zawsze tylko jedno z nich:</p><ul><li><strong>GPS telefonu</strong> – jazdę wykrywa telefon.</li><li><strong>Tachograf (Bluetooth)</strong> – czynności z tachografu przez Bluetooth; wykrywanie jazdy przez GPS jest wyłączone, poza trybem GPS przy awarii połączenia.</li><li><strong>Bez rejestracji (tylko karta)</strong> – tylko przeglądanie danych karty.</li></ul><p>Oś czasu kierowcy jest jedna: wpisy z GPS są przypisywane do karty kierowcy i stoją na jej osi czasu razem z wpisami z tachografu i z karty. Jeśli za ten sam czas są dane z tachografu albo z karty, mają one pierwszeństwo. Zmiana trybu wymaga potwierdzenia; jeśli trwa praca, okno zaleca zakończenie pracy przed przejściem.</p>"
     },
     "s3": {
       "title": "Basic i Premium",

@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Fejléc",
-      "content": "<p>Logó, az alkalmazás neve és a fiók típusa (BASIC / PREMIUM). A ⋮ menü ide vezet: Beállítások, Alkalmazás állapota, Fiók és Felhő, Tárhely és adatok, Kártya olvasása (USB), Menetíró (Bluetooth), Járművek, Sofőrök, Névjegy.</p>"
+      "content": "<p>Logó, az alkalmazás neve és a fiók típusa (BASIC / TRIAL / PREMIUM). A ⋮ menü elemei: Beállítások, Alkalmazás állapota, Fiók és Felhő, Tárhely és adatok, Kártya olvasása (USB), Menetíró (Bluetooth), Járművek, Sofőrök, Névjegy.</p>"
     },
     "s2": {
       "title": "Forrássáv: Mód és Kártya",
-      "content": "<p>A fejléc alatt egy sáv mutatja, mit lát a képernyőn (pl. „Menetíró: járművezető” vagy „GPS: járművezető”), két gombbal:</p><ul><li><strong>Mód</strong> – mi rögzít élőben: <strong>Menetíró (Bluetooth)</strong>, <strong>Csak GPS</strong>, <strong>GPS + Kártya</strong> vagy <strong>Nincs rögzítés (csak kártya)</strong>. A mód váltását meg kell erősíteni, és minden módnak saját adatai vannak. Ha a váltás pillanatában munka folyik, a váltás után nyitva marad, az előző mód rögzítése viszont leáll.</li><li><strong>Kártya</strong> – egy betöltött járművezetői kártya adatainak megtekintése. A kártya megtekintése nem szakítja meg a választott mód rögzítését – az a háttérben folytatódik, a <strong>Vissza az élőhöz</strong> pedig visszavisz az élő rögzítéshez.</li></ul><p>GPS módban kiválasztott járművezető nélkül a sáv megkérdezi: „Ki vezet?”.</p>"
+      "content": "<p>A fejléc alatt egy sáv mutatja, mit jelenít meg a képernyő (pl. „Menetíró: járművezető” vagy „GPS: járművezető”), két gombbal:</p><ul><li><strong>Mód</strong> – mi rögzít élőben: <strong>Menetíró (Bluetooth)</strong>, <strong>Telefon GPS</strong> vagy <strong>Nincs rögzítés (csak kártya)</strong>. A menetíró és a GPS kizárja egymást – mindig csak az egyik rögzít. A módváltást meg kell erősíteni, és az ablak megmondja, mi kapcsol le. Ha váltáskor munka van folyamatban, az ablak a munka befejezését ajánlja a váltás előtt. GPS-módban a menüben van a <strong>Járművezető váltása</strong> pont is.</li><li><strong>Kártya</strong> – egy beolvasott járművezetői kártya adatainak megtekintése. A megtekintés nem szakítja meg a rögzítést a választott módban: a sáv ekkor ezt mutatja: „Böngészés: …” és „● rögzítés: …”, a <strong>Vissza az élőhöz</strong> pedig visszatér a folyamatban lévő rögzítéshez.</li></ul><p>A GPS-bejegyzések annak a járművezetőnek a kártyája idővonalára kerülnek, akihez hozzá vannak rendelve, a kártya és a menetíró adataival együtt – a járművezetőnek egy idővonala van, módtól függetlenül. GPS-módban kiválasztott járművezető nélkül a sáv ezt kérdezi: „Ki vezet?”.</p>"
     },
     "s3": {
       "title": "Menetíró mód: a menetíró-sáv",
-      "content": "<p>Menetíró módban a forrássáv alatt a menetíró-sáv látható: tápellátás, a kapcsolat állapota a rendszámmal (Csatlakozva / Csatlakozás… / Leválasztva, Csatlakozás gomb), kártya a nyílásban (pl. Kártya behelyezve) és a munka állapota (Munkában / Szolgálaton kívül). A nagy gomb a helyzettől függően változik:</p><ul><li>szolgálaton kívül – <strong>MUNKA KEZDÉSE</strong>, munkában – <strong>MUNKA BEFEJEZÉSE</strong>,</li><li>kártya kivéve – <strong>BEJEGYZÉS-VARÁZSLÓ</strong> (várakozó bejegyzések ⧗),</li><li>nincs kapcsolat – <strong>MŰVELET MEGERŐSÍTÉSE</strong>.</li></ul><p>Részletek: <a href=\"../tachograph-daily/\">Menetíró mód – napi munka</a>.</p>"
+      "content": "<p>Menetíró-módban a forrássáv alatt a menetíró-sáv látható: tápellátás, a kapcsolat állapota a rendszámmal (Csatlakozva / Csatlakozás… / Leválasztva, <strong>Csatlakozás</strong> gomb), a kártya a nyílásban (pl. Kártya behelyezve) és a munka állapota (Munkában / Szolgálaton kívül). A nagy gomb a helyzettől függően változik:</p><ul><li>munkán kívül – <strong>MUNKA KEZDÉSE</strong>, munkában – <strong>MUNKA BEFEJEZÉSE</strong>,</li><li>kártya kivéve – <strong>BEJEGYZÉS-VARÁZSLÓ</strong> (függő bejegyzések ⧗),</li><li>nincs kapcsolat – <strong>MŰVELET MEGERŐSÍTÉSE</strong>.</li></ul><p>Ha kapcsolathiba alatt a GPS rögzít, a képernyő a <strong>GPS mód</strong> kártyát mutatja: a GPS a tevékenységeket csak az alkalmazásban rögzíti, nem a járművezetői kártyán, és egy kártyaletöltés ellenőrzi őket. 5 perc állás után az alkalmazás megkérdezi, kikapcsolja-e a GPS-módot (<strong>GPS kikapcsolása</strong> / <strong>Marad</strong>).</p><p>Részletek: <a href=\"../tachograph-daily/\">Menetíró mód – napi munka</a>.</p>"
     },
     "s4": {
       "title": "GPS mód: vezetésfelismerés és munka",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Három különböző dolog",
-      "content": "<ul><li><strong>Mód</strong> (Menetíró / GPS / GPS + Kártya / Nincs rögzítés) – honnan származnak az adatok.</li><li><strong>Vezetésfelismerés módja</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Tevékenység</strong> (vezetés / munka / készenlét / pihenő) – mit csinál most a járművezető.</li></ul>"
+      "content": "<ul><li><strong>Mód</strong> (Menetíró / GPS / Nincs rögzítés) – honnan származnak az adatok.</li><li><strong>Vezetésfelismerés módja</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Tevékenység</strong> (vezetés / munka / készenlét / pihenő) – mit csinál most a járművezető.</li></ul>"
     }
   },
   "navigation": {

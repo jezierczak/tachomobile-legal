@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Ne keverje össze",
-      "content": "<ul><li><strong>Rögzítési mód</strong> (Menetíró / GPS / GPS + Kártya / Nincs rögzítés) – a Mód gomb.</li><li><strong>Felismerési mód</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Felismerési pontosság</strong> (Nagy / Kiegyensúlyozott / Akkumulátorkímélő) – a GPS használatának módja.</li><li><strong>Felismerési állapot</strong> (járműben, járművön kívül…) – amit az alkalmazás éppen tud.</li></ul>"
+      "content": "<ul><li><strong>Rögzítési mód</strong> (Menetíró / GPS / Nincs rögzítés) – a Mód gomb.</li><li><strong>Felismerési mód</strong> (AUTO / MANUAL / OFF) – csak GPS módban.</li><li><strong>Felismerési pontosság</strong> (Nagy / Kiegyensúlyozott / Akkumulátorkímélő) – a GPS használatának módja.</li><li><strong>Felismerési állapot</strong> (járműben, járművön kívül…) – amit az alkalmazás éppen tud.</li></ul>"
     }
   },
   "navigation": {

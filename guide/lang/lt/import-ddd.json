@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Vairuotojai",
-      "content": "<p>Vairuotojas pridedamas automatiškai nuskaitant kortelę (kortelės numeris, vardas ir pavardė); jei jis jau yra, jo duomenys atnaujinami. Meniu ⋮ → <strong>Vairuotojai</strong> rodo sąrašą, o palietus – vairuotojo kortelę:</p><ul><li>kortelė (galiojimas, numeris), terminai (kortelės atsisiuntimas kas 28 dienas),</li><li>duomenys programėlėje pagal šaltinius (kortelė, tachografas, GPS, rankiniai) – <strong>Naršyti</strong>, <strong>Analizė</strong>,</li><li>šios kortelės .ddd nuskaitymai, kortelėje įrašyti įvykiai ir patikrinimai,</li><li>„Nustatyti GPS vairuotoju“ – GPS įrašai priklauso šiam vairuotojui.</li></ul>"
+      "content": "<p>Vairuotojas pridedamas automatiškai nuskaitant kortelę (kortelės numeris, vardas ir pavardė); jei jau yra, jo duomenys atnaujinami. Meniu ⋮ → <strong>Vairuotojai</strong> rodo sąrašą, o paspaudus – vairuotojo kortelę:</p><ul><li>kortelė (galiojimas, numeris), terminai (kortelės atsisiuntimas kas 28 dienas),</li><li>duomenys programėlėje pagal šaltinį (kortelė, tachografas, GPS, rankiniai) – peržiūra, analizė,</li><li>šios kortelės .ddd nuskaitymai, kortelėje įrašyti įvykiai ir patikrinimai,</li><li><strong>Nustatyti aktyviu vairuotoju</strong> – nauji GPS įrašai registruojami šiam vairuotojui.</li></ul><p>Jei programėlėje yra GPS režimo įrašų be priskirto vairuotojo, kortelės nuskaitymas klausia, ar jie priklauso šiai kortelei („Vairuotojo kortelė“); patvirtinus (<strong>Taip, priskirti</strong>) jie prijungiami prie šios kortelės duomenų. Įrašus be kortelės galima priskirti ir vėliau: meniu ⋮ → Vairuotojai → <strong>Priskirti</strong>.</p>"
     },
     "s6": {
       "title": "Kiti nuskaitymai",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Kortelės duomenų peržiūra",
-      "content": "<p>Peržiūrai reikia iš kortelės importuotų įrašų (Premium). Pagrindiniame ekrane mygtukas <strong>Kortelė</strong> atidaro pasirinktos kortelės duomenis („Peržiūra: …“); registravimas tęsiasi fone. <strong>Grįžti į tiesioginį</strong> grąžina į dabartinį registravimą. Režimas <strong>GPS + Kortelė</strong> sujungia kortelę su GPS: kur yra kortelės duomenys, galioja kortelė, likusiu laiku – GPS. Kortelės duomenys neperrašo GPS duomenų – tai atskiri šaltiniai.</p>"
+      "content": "<p>Peržiūrai reikia iš kortelės importuotų įrašų (Premium). Pagrindiniame ekrane mygtukas <strong>Kortelė</strong> atidaro pasirinktos kortelės duomenis („Peržiūra: …“); registravimas tęsiasi fone. <strong>Grįžti į tiesioginį</strong> grąžina į vykstantį registravimą.</p><p>Vairuotojas turi vieną laiko juostą: šiai kortelei priskirti kortelės, tachografo ir GPS įrašai joje yra kartu. Ten, kur yra kortelės duomenų, galioja kortelė; likusiu laiku – tachografo arba GPS įrašai. GPS įrašai neištrinami, tik paslepiami po kortelės duomenimis.</p>"
     },
     "s8": {
       "title": "Analizė",

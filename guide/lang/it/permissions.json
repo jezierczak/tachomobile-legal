@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Permessi",
-      "content": "<ul><li><strong>Posizione precisa</strong> – velocità e distanza di guida (GPS), luogo di una registrazione in modalità tachigrafo.</li><li><strong>Posizione in background</strong> – rilevamento della guida con l'app chiusa. Necessaria in modalità GPS (opzione «Consenti sempre»).</li><li><strong>Riconoscimento attività</strong> – riconosce il movimento del veicolo prima di accendere il GPS e risparmia batteria.</li><li><strong>Dispositivi nelle vicinanze (Bluetooth)</strong> – necessario per il collegamento con il tachigrafo. In modalità GPS facoltativo: riconosce il veicolo dal suo audio Bluetooth, così una sosta non termina la guida.</li><li><strong>Notifiche</strong> – limiti, violazioni, stato della registrazione e domande del tachigrafo.</li></ul>"
+      "content": "<ul><li><strong>Posizione precisa</strong> – velocità e distanza di guida (GPS), luogo di una registrazione in modalità tachigrafo.</li><li><strong>Posizione in background</strong> – rilevamento della guida con l'app chiusa (opzione «Consenti sempre»). Necessaria in modalità GPS; consigliata in modalità tachigrafo – per la registrazione GPS in caso di guasto del collegamento e per la mappa del percorso.</li><li><strong>Riconoscimento attività</strong> – riconosce il movimento del veicolo prima di accendere il GPS e risparmia batteria. In modalità tachigrafo rileva partenza e sosta tra le letture del tachigrafo – importante per i tachigrafi Stoneridge, letti meno spesso.</li><li><strong>Dispositivi nelle vicinanze (Bluetooth)</strong> – necessaria per il collegamento con il tachigrafo. Facoltativa in modalità GPS: riconosce il veicolo dal suo audio Bluetooth, così una sosta non termina la guida.</li><li><strong>Notifiche</strong> – limiti, infrazioni, stato della registrazione e domande del tachigrafo.</li><li><strong>Risveglio con il tachigrafo</strong> (modalità tachigrafo, Android 13 e successivi) – il telefono si collega da solo quando il tachigrafo abbinato è vicino, anche con l'app chiusa. Si attiva nell'ultimo passo dell'abbinamento o qui.</li></ul>"
     },
     "s2": {
       "title": "Batteria",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Segnale GPS",
-      "content": "<p>Qualità del segnale: eccellente, buono, debole, molto debole. In modalità tachigrafo il GPS non serve alla registrazione: lo stato «NON USATO» è allora corretto.</p>"
+      "content": "<p>Qualità del segnale: eccellente, buono, debole, molto debole. In modalità tachigrafo il GPS non serve alla registrazione (tranne la modalità GPS in caso di guasto del collegamento) – lo stato «NON USATO» è allora corretto.</p>"
     },
     "s4": {
       "title": "Cosa serve in ogni modalità",
-      "content": "<ul><li><strong>GPS:</strong> posizione precisa, posizione in background, riconoscimento attività, notifiche, nessuna ottimizzazione batteria; Bluetooth facoltativo.</li><li><strong>Tachigrafo:</strong> Dispositivi nelle vicinanze (Bluetooth), notifiche, nessuna ottimizzazione batteria; posizione durante l'uso dell'app (suggerisce il paese della registrazione), in background – solo per la mappa del percorso.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> posizione precisa, posizione in background, riconoscimento attività, notifiche, nessuna ottimizzazione della batteria; Bluetooth facoltativo.</li><li><strong>Tachigrafo:</strong> necessari Dispositivi nelle vicinanze (Bluetooth) e notifiche, nessuna ottimizzazione della batteria; consigliati la posizione sempre («Consenti sempre») e il riconoscimento attività – senza di essi la registrazione funziona, ma senza GPS in caso di guasto del collegamento e con un rilevamento più lento di partenza e sosta; Risveglio con il tachigrafo.</li></ul>"
     },
     "s5": {
       "title": "Quando qualcosa non funziona",

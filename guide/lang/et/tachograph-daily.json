@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS ühenduse rikke ajal",
-      "content": "<p>Tahhograafiga ühenduse rikke korral pakub rakendus: <strong>„Kasuta GPS-i, kuni ühendus taastub“</strong>. GPS tuvastab siis sõidu ja peatused nagu GPS-režiimis ning kanded lähevad juhikaardi ajateljele. Kui ühendus taastub, võtab registreerimise uuesti üle tahhograaf ja tema andmed on GPS-kannete ees eelisjärjekorras.</p><p>Pakkumine ilmub ka pärast nupu <strong>Ühenda</strong> vajutamist, kui tahhograafi ei õnnestunud leida – kuid ainult siis, kui kaart on tahhograafis. GPS ühenduse rikke ajal töötab ka Basic-versioonis.</p>"
+      "content": "<p>Kui ühendus sõidumeerikuga katkeb, pakub rakendus: <strong>„Kasuta GPS-i, kuni ühendus taastub“</strong>. GPS tuvastab siis sõidu ja peatused nagu GPS-režiimis ning kirjed lähevad juhikaardi ajateljele. Vahepeal näitab avakuva kaarti <strong>GPS-režiim</strong>: GPS-iga registreeritud tegevused on ainult rakenduses, mitte juhikaardil – kaardi allalaadimine kontrollib neid. Pärast 5 minutit seismist küsib rakendus, kas GPS-režiim välja lülitada (<strong>Lülita GPS välja</strong> / <strong>Jäta</strong>). Kui ühendus taastub, võtab registreerimise uuesti üle sõidumeerik ja selle andmed on GPS-kirjete ees eelisjärjekorras.</p><p>Pakkumine ilmub ka pärast nupu <strong>Ühenda</strong> vajutamist, kui sõidumeerikut ei leitud – kuid ainult siis, kui kaart on sõidumeerikus. GPS ühenduse katkemisel töötab ka Basic-versioonis.</p>"
     },
     "s5c": {
       "title": "Tahhograafi režiimi seaded",

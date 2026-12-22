@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Antetul",
-      "content": "<p>Logo, numele aplicației și tipul de cont (BASIC / PREMIUM). Meniul ⋮ duce la: Setări, Stare Aplicație, Cont și Cloud, Stocare și date, Citește cardul (USB), Tahograf (Bluetooth), Vehicule, Șoferi, Despre.</p>"
+      "content": "<p>Logo, numele aplicației și tipul de cont (BASIC / TRIAL / PREMIUM). Meniul ⋮ duce la: Setări, Stare Aplicație, Cont și Cloud, Stocare și date, Citește cardul (USB), Tahograf (Bluetooth), Vehicule, Șoferi, Despre.</p>"
     },
     "s2": {
       "title": "Bara sursei: Mod și Card",
-      "content": "<p>Sub antet este o bară cu ce arată ecranul (de ex. „Tahograf: conducător” sau „GPS: conducător”) și două butoane:</p><ul><li><strong>Mod</strong> – ce înregistrează în direct: <strong>Tahograf (Bluetooth)</strong>, <strong>Doar GPS</strong>, <strong>GPS + Card</strong> sau <strong>Fără înregistrare (doar card)</strong>. Schimbarea modului necesită confirmare, iar fiecare mod are propriile date. Dacă în momentul comutării munca este în curs, ea rămâne deschisă după comutare, dar înregistrarea în modul anterior se oprește.</li><li><strong>Card</strong> – vizualizarea datelor unui card de conducător încărcat. Vizualizarea cardului nu întrerupe înregistrarea în modul ales – continuă în fundal, iar <strong>Înapoi la live</strong> revine la înregistrarea în direct.</li></ul><p>În modul GPS fără conducător ales, bara întreabă „Cine conduce?”.</p>"
+      "content": "<p>Sub antet este o bară cu ceea ce arată ecranul (de ex. „Tahograf: șofer” sau „GPS: șofer”) și două butoane:</p><ul><li><strong>Mod</strong> – ce înregistrează în direct: <strong>Tahograf (Bluetooth)</strong>, <strong>GPS-ul telefonului</strong> sau <strong>Fără înregistrare (doar card)</strong>. Tahograful și GPS-ul se exclud – înregistrează mereu doar unul dintre ele. Schimbarea modului necesită confirmare, iar fereastra spune ce va fi deconectat. Dacă în momentul comutării lucrul este în desfășurare, fereastra recomandă încheierea lucrului înainte de comutare. În modul GPS meniul are și <strong>Schimbă conducătorul</strong>.</li><li><strong>Card</strong> – vizualizarea datelor unui card de șofer citit. Vizualizarea nu întrerupe înregistrarea în modul ales: bara arată atunci „Vizualizare: …” și „● înregistrare: …”, iar <strong>Înapoi la live</strong> revine la înregistrarea curentă.</li></ul><p>Înregistrările GPS ajung pe axa de timp a cardului șoferului căruia îi sunt atribuite, împreună cu datele de pe card și de la tahograf – șoferul are o singură axă de timp, indiferent de mod. În modul GPS fără șofer ales, bara întreabă „Cine conduce?”.</p>"
     },
     "s3": {
       "title": "Modul tahograf: bara tahografului",
-      "content": "<p>În modul tahograf, sub bara sursei este bara tahografului: alimentarea, starea conexiunii cu numărul de înmatriculare (Conectat / Conectare… / Deconectat, butonul Conectează), cardul din slot (de ex. Card introdus) și starea lucrului (La lucru / În afara serviciului). Butonul mare se schimbă în funcție de situație:</p><ul><li>în afara serviciului – <strong>ÎNCEPE LUCRUL</strong>, la lucru – <strong>ÎNCHEIE LUCRUL</strong>,</li><li>card scos – <strong>ASISTENT ÎNREGISTRĂRI</strong> (înregistrări în așteptare ⧗),</li><li>fără conexiune – <strong>CONFIRMĂ ACȚIUNEA</strong>.</li></ul><p>Detalii: <a href=\"../tachograph-daily/\">Modul tahograf – lucrul zilnic</a>.</p>"
+      "content": "<p>În modul tahograf, sub bara sursei este bara tahografului: alimentarea, starea conexiunii cu numărul de înmatriculare (Conectat / Conectare… / Deconectat, butonul <strong>Conectează</strong>), cardul din slot (de ex. Card introdus) și starea lucrului (La lucru / În afara serviciului). Butonul mare se schimbă după situație:</p><ul><li>în afara lucrului – <strong>ÎNCEPE LUCRUL</strong>, la lucru – <strong>ÎNCHEIE LUCRUL</strong>,</li><li>card scos – <strong>ASISTENT ÎNREGISTRĂRI</strong> (înregistrări în așteptare ⧗),</li><li>fără conexiune – <strong>CONFIRMĂ ACȚIUNEA</strong>.</li></ul><p>Când la căderea conexiunii înregistrează GPS-ul, ecranul arată cardul <strong>Mod GPS</strong>: GPS-ul înregistrează activitățile doar în aplicație, nu pe cardul de șofer, iar o descărcare a cardului le va verifica. După 5 minute de staționare aplicația întreabă dacă oprește modul GPS (<strong>Oprește GPS</strong> / <strong>Păstrează</strong>).</p><p>Detalii: <a href=\"../tachograph-daily/\">Modul tahograf – lucrul zilnic</a>.</p>"
     },
     "s4": {
       "title": "Modul GPS: detectarea condusului și lucrul",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Trei lucruri diferite",
-      "content": "<ul><li><strong>Mod</strong> (Tahograf / GPS / GPS + Card / Fără înregistrare) – de unde provin datele.</li><li><strong>Modul de detectare a condusului</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Activitate</strong> (condus / lucru / disponibilitate / odihnă) – ce face conducătorul acum.</li></ul>"
+      "content": "<ul><li><strong>Mod</strong> (Tahograf / GPS / Fără înregistrare) – de unde provin datele.</li><li><strong>Modul de detectare a condusului</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Activitate</strong> (condus / lucru / disponibilitate / odihnă) – ce face conducătorul acum.</li></ul>"
     }
   },
   "navigation": {

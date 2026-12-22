@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS la defectarea conexiunii",
-      "content": "<p>La defectarea conexiunii cu tahograful, aplicația propune: <strong>„Folosește GPS până la refacerea conexiunii”</strong>. GPS-ul detectează atunci condusul și opririle ca în modul GPS, iar înregistrările ajung pe axa timpului a cardului șoferului. După revenirea conexiunii, înregistrarea este preluată din nou de tahograf, iar datele lui au prioritate față de înregistrările GPS.</p><p>Propunerea apare și după apăsarea <strong>Conectează</strong>, când tahograful nu a putut fi găsit – dar numai dacă cardul este în tahograf. GPS-ul la defectarea conexiunii funcționează și în versiunea Basic.</p>"
+      "content": "<p>La căderea conexiunii cu tahograful aplicația propune: <strong>„Folosește GPS până la refacerea conexiunii”</strong>. GPS-ul detectează atunci conducerea și opririle ca în modul GPS, iar înregistrările ajung pe axa de timp a cardului de șofer. Între timp ecranul principal arată cardul <strong>Mod GPS</strong>: activitățile înregistrate prin GPS sunt doar în aplicație, nu pe cardul de șofer – o descărcare a cardului le va verifica. După 5 minute de staționare aplicația întreabă dacă oprește modul GPS (<strong>Oprește GPS</strong> / <strong>Păstrează</strong>). La revenirea conexiunii, înregistrarea este preluată din nou de tahograf, iar datele lui au prioritate față de înregistrările GPS.</p><p>Propunerea apare și după apăsarea <strong>Conectează</strong> când tahograful nu a putut fi găsit – dar numai dacă cardul este în tahograf. GPS-ul la căderea conexiunii funcționează și în versiunea Basic.</p>"
     },
     "s5c": {
       "title": "Setările modului tahograf",

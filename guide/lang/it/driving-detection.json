@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Da non confondere",
-      "content": "<ul><li><strong>Modalità di registrazione</strong> (Tachigrafo / GPS / GPS + Carta / Nessuna registrazione) – pulsante Modalità.</li><li><strong>Modalità di rilevamento</strong> (AUTO / MANUAL / OFF) – solo in modalità GPS.</li><li><strong>Precisione di rilevamento</strong> (Alta / Bilanciato / Risparmio batteria) – modo di usare il GPS.</li><li><strong>Stato del rilevamento</strong> (in veicolo, fuori dal veicolo…) – ciò che l'app sa in questo momento.</li></ul>"
+      "content": "<ul><li><strong>Modalità di registrazione</strong> (Tachigrafo / GPS / Nessuna registrazione) – pulsante Modalità.</li><li><strong>Modalità di rilevamento</strong> (AUTO / MANUAL / OFF) – solo in modalità GPS.</li><li><strong>Precisione di rilevamento</strong> (Alta / Bilanciato / Risparmio batteria) – modo di usare il GPS.</li><li><strong>Stato del rilevamento</strong> (in veicolo, fuori dal veicolo…) – ciò che l'app sa in questo momento.</li></ul>"
     }
   },
   "navigation": {

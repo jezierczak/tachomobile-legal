@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Leidimai",
-      "content": "<ul><li><strong>Tiksli vietovė</strong> – vairavimo greitis ir atstumas (GPS), įrašo vieta tachografo režimu.</li><li><strong>Vietovė fone</strong> – vairavimo aptikimas, kai programėlė uždaryta. Būtina GPS režimu (parinktis „Leisti visada“).</li><li><strong>Veiklos atpažinimas</strong> – atpažįsta transporto priemonės judėjimą prieš įjungiant GPS ir taupo akumuliatorių.</li><li><strong>Netoliese esantys įrenginiai (Bluetooth)</strong> – būtina ryšiui su tachografu. GPS režimu neprivaloma: atpažįsta transporto priemonę pagal jos Bluetooth garsą, todėl sustojimas nenutraukia vairavimo.</li><li><strong>Pranešimai</strong> – limitai, pažeidimai, registravimo būsena ir tachografo klausimai.</li></ul>"
+      "content": "<ul><li><strong>Tiksli vietovė</strong> – vairavimo greitis ir atstumas (GPS), įrašo vieta tachografo režime.</li><li><strong>Vieta fone</strong> – vairavimo atpažinimas, kai programėlė uždaryta (parinktis „Leisti visada“). Būtina GPS režime; tachografo režime rekomenduojama – registravimui GPS nutrūkus ryšiui ir maršruto žemėlapiui.</li><li><strong>Veiklos atpažinimas</strong> – atpažįsta transporto priemonės judėjimą prieš įjungiant GPS ir taupo bateriją. Tachografo režime atpažįsta pajudėjimą ir sustojimą tarp tachografo nuskaitymų – svarbu Stoneridge tachografams, nuskaitomiems rečiau.</li><li><strong>Netoliese esantys įrenginiai (Bluetooth)</strong> – būtina ryšiui su tachografu. GPS režime neprivaloma: atpažįsta transporto priemonę pagal jos Bluetooth garso įrenginį, kad sustojimas nenutrauktų vairavimo.</li><li><strong>Pranešimai</strong> – limitai, pažeidimai, registravimo būsena ir tachografo klausimai.</li><li><strong>Pažadinimas prie tachografo</strong> (tachografo režimas, Android 13 ir naujesnė) – telefonas pats prisijungia, kai susietas tachografas yra netoliese, net kai programėlė uždaryta. Įjungiama paskutiniame susiejimo žingsnyje arba čia.</li></ul>"
     },
     "s2": {
       "title": "Akumuliatorius",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS signalas",
-      "content": "<p>Signalo kokybė: puiki, gera, silpna, labai silpna. Tachografo režimu GPS registravimui nenaudojamas – būsena „NENAUDOJAMA“ tada yra teisinga.</p>"
+      "content": "<p>Signalo kokybė: puikus, geras, silpnas, labai silpnas. Tachografo režime GPS registravimui nenaudojamas (išskyrus GPS režimą nutrūkus ryšiui) – būsena „NENAUDOJAMA“ tada teisinga.</p>"
     },
     "s4": {
       "title": "Ko reikia kuriuo režimu",
-      "content": "<ul><li><strong>GPS:</strong> tiksli vietovė, vietovė fone, veiklos atpažinimas, pranešimai, be akumuliatoriaus optimizavimo; Bluetooth neprivaloma.</li><li><strong>Tachografas:</strong> Netoliese esantys įrenginiai (Bluetooth), pranešimai, be akumuliatoriaus optimizavimo; vietovė naudojant programėlę (pasiūlo įrašo šalį), fone – tik maršruto žemėlapiui.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> tiksli vieta, vieta fone, veiklos atpažinimas, pranešimai, be baterijos optimizavimo; Bluetooth neprivalomas.</li><li><strong>Tachografas:</strong> būtini Netoliese esantys įrenginiai (Bluetooth) ir pranešimai, be baterijos optimizavimo; rekomenduojami vieta visada („Leisti visada“) ir veiklos atpažinimas – be jų registravimas veikia, bet be GPS nutrūkus ryšiui ir lėčiau atpažįstant pajudėjimą ir sustojimą; Pažadinimas prie tachografo.</li></ul>"
     },
     "s5": {
       "title": "Kai kas nors neveikia",

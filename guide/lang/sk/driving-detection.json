@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Nezamieňať",
-      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / GPS + Karta / Bez záznamu) – tlačidlo Režim.</li><li><strong>Režim detekcie</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Presnosť detekcie</strong> (Vysoká / Vyvážený / Šetrič batérie) – spôsob používania GPS.</li><li><strong>Stav detekcie</strong> (vo vozidle, mimo vozidla…) – čo aplikácia práve vie.</li></ul>"
+      "content": "<ul><li><strong>Režim záznamu</strong> (Tachograf / GPS / Bez záznamu) – tlačidlo Režim.</li><li><strong>Režim detekcie</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Presnosť detekcie</strong> (Vysoká / Vyvážený / Šetrič batérie) – spôsob používania GPS.</li><li><strong>Stav detekcie</strong> (vo vozidle, mimo vozidla…) – čo aplikácia práve vie.</li></ul>"
     }
   },
   "navigation": {

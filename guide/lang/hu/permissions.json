@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Engedélyek",
-      "content": "<ul><li><strong>Pontos helymeghatározás</strong> – a vezetés sebessége és távolsága (GPS), a bejegyzés helye menetíró módban.</li><li><strong>Helymeghatározás a háttérben</strong> – vezetésfelismerés bezárt alkalmazás mellett. GPS módban kötelező („Engedélyezés mindig” opció).</li><li><strong>Tevékenységfelismerés</strong> – a GPS bekapcsolása előtt felismeri a jármű mozgását, és kíméli az akkumulátort.</li><li><strong>Közeli eszközök (Bluetooth)</strong> – a menetíróval való kapcsolathoz szükséges. GPS módban opcionális: a járművet a Bluetooth-audiója alapján ismeri fel, így a megállás nem fejezi be a vezetést.</li><li><strong>Értesítések</strong> – korlátok, szabálysértések, a rögzítés állapota és a menetíró kérdései.</li></ul>"
+      "content": "<ul><li><strong>Pontos helymeghatározás</strong> – a vezetés sebessége és távolsága (GPS), a bejegyzés helye menetíró-módban.</li><li><strong>Helymeghatározás a háttérben</strong> – vezetésfelismerés bezárt alkalmazás mellett („Engedélyezés mindig” beállítás). GPS-módban kötelező; menetíró-módban ajánlott – a kapcsolathiba alatti GPS-rögzítéshez és az útvonaltérképhez.</li><li><strong>Tevékenységfelismerés</strong> – a GPS bekapcsolása előtt felismeri a jármű mozgását, és kíméli az akkumulátort. Menetíró-módban felismeri az elindulást és a megállást a menetíró lekérdezései között – fontos a ritkábban lekérdezett Stoneridge menetíróknál.</li><li><strong>Közeli eszközök (Bluetooth)</strong> – a menetíróval való kapcsolathoz kötelező. GPS-módban opcionális: a jármű Bluetooth-audiója alapján ismeri fel a járművet, így egy megállás nem zárja le a vezetést.</li><li><strong>Értesítések</strong> – határértékek, szabálysértések, rögzítési állapot és a menetíró kérdései.</li><li><strong>Ébresztés a menetírónál</strong> (menetíró-mód, Android 13 és újabb) – a telefon magától csatlakozik, ha a párosított menetíró a közelben van, bezárt alkalmazás mellett is. A párosítás utolsó lépésében vagy itt kapcsolható be.</li></ul>"
     },
     "s2": {
       "title": "Akkumulátor",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS-jel",
-      "content": "<p>A jel minősége: kiváló, jó, gyenge, nagyon gyenge. Menetíró módban a GPS nem a rögzítést szolgálja – a „NINCS HASZNÁLVA” állapot ilyenkor helyes.</p>"
+      "content": "<p>A jel minősége: kiváló, jó, gyenge, nagyon gyenge. Menetíró-módban a GPS nem szolgál rögzítésre (kivéve a kapcsolathiba alatti GPS-módot) – ekkor a „NINCS HASZNÁLVA” állapot helyes.</p>"
     },
     "s4": {
       "title": "Mi kell melyik módban",
-      "content": "<ul><li><strong>GPS:</strong> pontos helymeghatározás, háttérbeli helymeghatározás, tevékenységfelismerés, értesítések, akkumulátor-optimalizálás nélkül; a Bluetooth opcionális.</li><li><strong>Menetíró:</strong> Közeli eszközök (Bluetooth), értesítések, akkumulátor-optimalizálás nélkül; helymeghatározás az alkalmazás használata közben (a bejegyzés országát javasolja), a háttérben – csak az útvonaltérképhez.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> pontos helymeghatározás, helymeghatározás a háttérben, tevékenységfelismerés, értesítések, akkumulátor-optimalizálás nélkül; Bluetooth opcionálisan.</li><li><strong>Menetíró:</strong> kötelező Közeli eszközök (Bluetooth) és értesítések, akkumulátor-optimalizálás nélkül; ajánlott a folyamatos helymeghatározás („Engedélyezés mindig”) és a tevékenységfelismerés – ezek nélkül a rögzítés működik, de kapcsolathiba esetén GPS nélkül, és az elindulás és a megállás felismerése lassabb; Ébresztés a menetírónál.</li></ul>"
     },
     "s5": {
       "title": "Ha valami nem működik",

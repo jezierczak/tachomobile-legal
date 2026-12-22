@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "İzinler",
-      "content": "<ul><li><strong>Hassas Konum</strong> – sürüşün hızı ve mesafesi (GPS), takograf modunda kaydın yeri.</li><li><strong>Arka Plan Konumu</strong> – uygulama kapalıyken sürüş algılama. GPS modunda gereklidir („Her zaman izin ver“ seçeneği).</li><li><strong>Aktivite Tanıma</strong> – GPS açılmadan önce aracın hareketini tanır ve pil tasarrufu sağlar.</li><li><strong>Yakındaki cihazlar (Bluetooth)</strong> – takografla bağlantı için gereklidir. GPS modunda isteğe bağlı: aracı Bluetooth sesinden tanır, böylece duruş sürüşü bitirmez.</li><li><strong>Bildirimler</strong> – limitler, ihlaller, kayıt durumu ve takograf soruları.</li></ul>"
+      "content": "<ul><li><strong>Hassas Konum</strong> – sürüşün hızı ve mesafesi (GPS), takograf modunda kaydın konumu.</li><li><strong>Arka planda konum</strong> – uygulama kapalıyken sürüş tanıma (“Her zaman izin ver” seçeneği). GPS modunda gerekli; takograf modunda önerilir – bağlantı koptuğunda GPS ile kayıt ve rota haritası için.</li><li><strong>Aktivite Tanıma</strong> – GPS açılmadan önce aracın hareketini tanır ve pil tasarrufu sağlar. Takograf modunda takograf okumaları arasında kalkışı ve durmayı tanır – daha seyrek okunan Stoneridge takograflarında önemlidir.</li><li><strong>Yakındaki cihazlar (Bluetooth)</strong> – takografla bağlantı için gerekli. GPS modunda isteğe bağlı: aracı Bluetooth ses sisteminden tanır, böylece bir duraklama sürüşü bitirmez.</li><li><strong>Bildirimler</strong> – limitler, ihlaller, kayıt durumu ve takograf soruları.</li><li><strong>Takografta uyandırma</strong> (takograf modu, Android 13 ve üstü) – eşleştirilmiş takograf yakındayken telefon, uygulama kapalı olsa bile kendisi bağlanır. Eşleştirmenin son adımında veya burada açılır.</li></ul>"
     },
     "s2": {
       "title": "Pil",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS sinyali",
-      "content": "<p>Sinyal kalitesi: mükemmel, iyi, zayıf, çok zayıf. Takograf modunda GPS kayıt için kullanılmaz – „KULLANILMIYOR“ durumu o zaman doğrudur.</p>"
+      "content": "<p>Sinyal kalitesi: mükemmel, iyi, zayıf, çok zayıf. Takograf modunda GPS kayıt için kullanılmaz (bağlantı koptuğunda GPS modu hariç) – “KULLANILMIYOR” durumu o zaman doğrudur.</p>"
     },
     "s4": {
       "title": "Hangi modda ne gerekir",
-      "content": "<ul><li><strong>GPS:</strong> hassas konum, arka plan konumu, aktivite tanıma, bildirimler, pil optimizasyonu olmadan; Bluetooth isteğe bağlı.</li><li><strong>Takograf:</strong> Yakındaki cihazlar (Bluetooth), bildirimler, pil optimizasyonu olmadan; uygulama kullanılırken konum (kaydın ülkesini önerir), arka planda – yalnızca rota haritası için.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> hassas konum, arka planda konum, etkinlik tanıma, bildirimler, pil optimizasyonu olmadan; Bluetooth isteğe bağlı.</li><li><strong>Takograf:</strong> gerekli Yakındaki cihazlar (Bluetooth) ve bildirimler, pil optimizasyonu olmadan; önerilen her zaman konum (“Her zaman izin ver”) ve etkinlik tanıma – bunlar olmadan kayıt çalışır, ancak bağlantı koptuğunda GPS olmadan ve kalkış ile durma daha yavaş tanınır; Takografta uyandırma.</li></ul>"
     },
     "s5": {
       "title": "Bir şey çalışmadığında",

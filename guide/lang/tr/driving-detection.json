@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Karıştırmayın",
-      "content": "<ul><li><strong>Kayıt modu</strong> (Takograf / GPS / GPS + Kart / Kayıt yok) – Mod düğmesi.</li><li><strong>Algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Algılama doğruluğu</strong> (Yüksek / Dengeli / Pil Tasarrufu) – GPS'in kullanılma şekli.</li><li><strong>Algılama durumu</strong> (araç içinde, araç dışında…) – uygulamanın o an bildiği.</li></ul>"
+      "content": "<ul><li><strong>Kayıt modu</strong> (Takograf / GPS / Kayıt yok) – Mod düğmesi.</li><li><strong>Algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Algılama doğruluğu</strong> (Yüksek / Dengeli / Pil Tasarrufu) – GPS'in kullanılma şekli.</li><li><strong>Algılama durumu</strong> (araç içinde, araç dışında…) – uygulamanın o an bildiği.</li></ul>"
     }
   },
   "navigation": {

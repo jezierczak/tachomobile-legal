@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS mód és menetíró mód",
-      "content": "<p>A mód a főképernyőn a <strong>Mód</strong> gombbal választható. Minden módnak saját adatai vannak:</p><ul><li><strong>Csak GPS</strong> vagy <strong>GPS + Kártya</strong> – a vezetést a telefon ismeri fel.</li><li><strong>Menetíró (Bluetooth)</strong> – tevékenységek a menetíróból Bluetooth-on; a GPS-es vezetésfelismerés ki van kapcsolva.</li><li><strong>Nincs rögzítés (csak kártya)</strong> – csak a kártyaadatok megtekintése.</li></ul><p>Ha a váltás pillanatában munka folyik, a váltás után nyitva marad, az előző mód rögzítése viszont leáll.</p>"
+      "content": "<p>A mód a főképernyőn a <strong>Mód</strong> gombbal választható. A menetíró és a GPS kizárja egymást – mindig csak az egyik rögzít:</p><ul><li><strong>Telefon GPS</strong> – a vezetést a telefon ismeri fel.</li><li><strong>Menetíró (Bluetooth)</strong> – tevékenységek a menetíróból Bluetooth-on; a GPS-es vezetésfelismerés ki van kapcsolva, kivéve a kapcsolathiba alatti GPS-módot.</li><li><strong>Nincs rögzítés (csak kártya)</strong> – csak a kártyaadatok megtekintése.</li></ul><p>A járművezetőnek egy idővonala van: a GPS-bejegyzések a járművezető kártyájához tartoznak, és annak idővonalán vannak a menetíró és a kártya bejegyzéseivel együtt. Ha ugyanarra az időre van menetíró- vagy kártyaadat, az élvez elsőbbséget. A módváltást meg kell erősíteni; ha munka van folyamatban, az ablak a munka befejezését ajánlja a váltás előtt.</p>"
     },
     "s3": {
       "title": "Basic és Premium",

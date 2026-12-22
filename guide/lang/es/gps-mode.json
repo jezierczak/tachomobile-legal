@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Modo GPS y modo tacógrafo",
-      "content": "<p>El modo se elige en la pantalla principal con el botón <strong>Modo</strong>. Cada modo tiene sus propios datos:</p><ul><li><strong>Solo GPS</strong> o <strong>GPS + Tarjeta</strong>: la conducción la detecta el teléfono.</li><li><strong>Tacógrafo (Bluetooth)</strong>: actividades del tacógrafo por Bluetooth; la detección de conducción por GPS está desactivada.</li><li><strong>Sin registro (solo tarjeta)</strong>: solo consulta de los datos de la tarjeta.</li></ul><p>Si en el momento del cambio hay trabajo en curso, sigue abierto tras el cambio, pero el registro en el modo anterior se detiene.</p>"
+      "content": "<p>El modo se elige en la pantalla principal con el botón <strong>Modo</strong>. El tacógrafo y el GPS se excluyen – solo uno registra a la vez:</p><ul><li><strong>GPS del teléfono</strong> – el teléfono detecta la conducción.</li><li><strong>Tacógrafo (Bluetooth)</strong> – actividades del tacógrafo por Bluetooth; la detección de conducción por GPS está desactivada, salvo el modo GPS en caso de fallo de conexión.</li><li><strong>Sin registro (solo tarjeta)</strong> – solo consulta de los datos de la tarjeta.</li></ul><p>El conductor tiene una sola línea de tiempo: los registros GPS se asignan a la tarjeta del conductor y están en su línea de tiempo junto con los registros del tacógrafo y de la tarjeta. Si hay datos del tacógrafo o de la tarjeta para el mismo período, tienen prioridad. Cambiar de modo requiere confirmación; si hay trabajo en curso, la ventana recomienda terminarlo antes de cambiar.</p>"
     },
     "s3": {
       "title": "Basic y Premium",

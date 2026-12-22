@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Permisiuni",
-      "content": "<ul><li><strong>Locație Precisă</strong> – viteza și distanța condusului (GPS), locul unei înregistrări în modul tahograf.</li><li><strong>Locație în Fundal</strong> – detectarea condusului cu aplicația închisă. Necesară în modul GPS (opțiunea „Permite tot timpul”).</li><li><strong>Recunoaștere Activitate</strong> – recunoaște mișcarea vehiculului înainte de pornirea GPS-ului și economisește bateria.</li><li><strong>Dispozitive din apropiere (Bluetooth)</strong> – necesare pentru conexiunea cu tahograful. În modul GPS opționale: recunosc vehiculul după audio Bluetooth, astfel o oprire nu încheie condusul.</li><li><strong>Notificări</strong> – limite, încălcări, starea înregistrării și întrebările tahografului.</li></ul>"
+      "content": "<ul><li><strong>Locație Precisă</strong> – viteza și distanța conducerii (GPS), locul unei înregistrări în modul tahograf.</li><li><strong>Locație în fundal</strong> – detectarea conducerii cu aplicația închisă (opțiunea „Permite tot timpul”). Necesară în modul GPS; recomandată în modul tahograf – pentru înregistrarea prin GPS la căderea conexiunii și pentru harta traseului.</li><li><strong>Recunoaștere Activitate</strong> – recunoaște mișcarea vehiculului înainte de pornirea GPS-ului și economisește bateria. În modul tahograf detectează plecarea și oprirea între citirile tahografului – important la tahografele Stoneridge, citite mai rar.</li><li><strong>Dispozitive din apropiere (Bluetooth)</strong> – necesară pentru conexiunea cu tahograful. Opțională în modul GPS: recunoaște vehiculul după audio-ul său Bluetooth, astfel încât o oprire să nu încheie conducerea.</li><li><strong>Notificări</strong> – limite, încălcări, starea înregistrării și întrebările tahografului.</li><li><strong>Trezire la tahograf</strong> (modul tahograf, Android 13 și mai nou) – telefonul se conectează singur când tahograful asociat este în apropiere, chiar cu aplicația închisă. Se activează la ultimul pas al asocierii sau aici.</li></ul>"
     },
     "s2": {
       "title": "Bateria",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Semnalul GPS",
-      "content": "<p>Calitatea semnalului: excelent, bun, slab, foarte slab. În modul tahograf, GPS-ul nu servește la înregistrare – starea „NEFOLOSIT” este atunci corectă.</p>"
+      "content": "<p>Calitatea semnalului: excelent, bun, slab, foarte slab. În modul tahograf GPS-ul nu servește la înregistrare (cu excepția modului GPS la căderea conexiunii) – starea „NEFOLOSIT” este atunci corectă.</p>"
     },
     "s4": {
       "title": "Ce este necesar în fiecare mod",
-      "content": "<ul><li><strong>GPS:</strong> locație precisă, locație în fundal, recunoaștere activitate, notificări, fără optimizarea bateriei; Bluetooth opțional.</li><li><strong>Tahograf:</strong> Dispozitive din apropiere (Bluetooth), notificări, fără optimizarea bateriei; locația în timpul folosirii aplicației (sugerează țara înregistrării), în fundal – doar pentru harta traseului.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> locație precisă, locație în fundal, recunoașterea activității, notificări, fără optimizarea bateriei; Bluetooth opțional.</li><li><strong>Tahograf:</strong> necesare Dispozitive din apropiere (Bluetooth) și notificări, fără optimizarea bateriei; recomandate locația tot timpul („Permite tot timpul”) și recunoașterea activității – fără ele înregistrarea funcționează, dar fără GPS la căderea conexiunii și cu detectarea mai lentă a plecării și opririi; Trezire la tahograf.</li></ul>"
     },
     "s5": {
       "title": "Când ceva nu funcționează",

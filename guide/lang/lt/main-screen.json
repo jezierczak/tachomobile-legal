@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Antraštė",
-      "content": "<p>Logotipas, programėlės pavadinimas ir paskyros tipas (BASIC / PREMIUM). Meniu ⋮ veda į: Nustatymai, Programėlės būsena, Paskyra ir debesis, Saugykla ir duomenys, Skaityti kortelę (USB), Tachografas (Bluetooth), Transporto priemonės, Vairuotojai, Apie.</p>"
+      "content": "<p>Logotipas, programėlės pavadinimas ir paskyros tipas (BASIC / TRIAL / PREMIUM). Meniu ⋮ veda į: Nustatymai, Programėlės būsena, Paskyra ir debesis, Saugykla ir duomenys, Skaityti kortelę (USB), Tachografas (Bluetooth), Transporto priemonės, Vairuotojai, Apie.</p>"
     },
     "s2": {
       "title": "Šaltinio juosta: Režimas ir Kortelė",
-      "content": "<p>Po antrašte yra juosta su tuo, ką rodo ekranas (pvz., „Tachografas: vairuotojas“ arba „GPS: vairuotojas“), ir du mygtukai:</p><ul><li><strong>Režimas</strong> – kas registruoja tiesiogiai: <strong>Tachografas (Bluetooth)</strong>, <strong>Tik GPS</strong>, <strong>GPS + Kortelė</strong> arba <strong>Be registravimo (tik kortelė)</strong>. Režimo keitimą reikia patvirtinti, o kiekvienas režimas turi savo duomenis. Jei perjungimo metu vyksta darbas, po perjungimo jis lieka atidarytas, tačiau registravimas ankstesniu režimu nutraukiamas.</li><li><strong>Kortelė</strong> – įkeltos vairuotojo kortelės duomenų peržiūra. Kortelės peržiūra nenutraukia registravimo pasirinktu režimu – jis tęsiasi fone, o <strong>Grįžti į tiesioginį</strong> grąžina į tiesioginį registravimą.</li></ul><p>GPS režimu, kai vairuotojas nepasirinktas, juosta klausia „Kas vairuoja?“.</p>"
+      "content": "<p>Po antrašte yra juosta, rodanti, ką rodo ekranas (pvz., „Tachografas: vairuotojas“ arba „GPS: vairuotojas“), ir du mygtukai:</p><ul><li><strong>Režimas</strong> – kas registruoja realiuoju laiku: <strong>Tachografas (Bluetooth)</strong>, <strong>Telefono GPS</strong> arba <strong>Be registravimo (tik kortelė)</strong>. Tachografas ir GPS vienas kitą atmeta – visada registruoja tik vienas iš jų. Režimo keitimą reikia patvirtinti, o langas nurodo, kas bus atjungta. Jei perjungimo metu vyksta darbas, langas rekomenduoja baigti darbą prieš perjungiant. GPS režime meniu taip pat yra <strong>Keisti vairuotoją</strong>.</li><li><strong>Kortelė</strong> – nuskaitytos vairuotojo kortelės duomenų peržiūra. Peržiūra nenutraukia registravimo pasirinktame režime: juosta tada rodo „Peržiūra: …“ ir „● registruoja: …“, o <strong>Grįžti į tiesioginį</strong> grąžina į vykstantį registravimą.</li></ul><p>GPS įrašai patenka į kortelės vairuotojo, kuriam jie priskirti, laiko juostą kartu su kortelės ir tachografo duomenimis – vairuotojas turi vieną laiko juostą, nepriklausomai nuo režimo. GPS režime nepasirinkus vairuotojo juosta klausia „Kas vairuoja?“.</p>"
     },
     "s3": {
       "title": "Tachografo režimas: tachografo juosta",
-      "content": "<p>Tachografo režimu po šaltinio juosta yra tachografo juosta: maitinimas, ryšio būsena su valstybiniu numeriu (Prisijungta / Jungiamasi… / Atjungta, mygtukas Prisijungti), kortelė lizde (pvz., Kortelė įdėta) ir darbo būsena (Darbe / Ne darbo metu). Didelis mygtukas keičiasi pagal situaciją:</p><ul><li>ne darbo metu – <strong>PRADĖTI DARBĄ</strong>, darbe – <strong>BAIGTI DARBĄ</strong>,</li><li>kortelė ištraukta – <strong>ĮRAŠŲ VEDLYS</strong> (laukiantys įrašai ⧗),</li><li>ryšio nėra – <strong>PATVIRTINTI VEIKSMĄ</strong>.</li></ul><p>Išsamiau: <a href=\"../tachograph-daily/\">Tachografo režimas – kasdienis darbas</a>.</p>"
+      "content": "<p>Tachografo režime po šaltinio juosta yra tachografo juosta: maitinimas, ryšio būsena su valstybiniu numeriu (Prisijungta / Jungiamasi… / Atjungta, mygtukas <strong>Prisijungti</strong>), kortelė lizde (pvz., Kortelė įdėta) ir darbo būsena (Darbe / Ne darbo metu). Didysis mygtukas keičiasi pagal situaciją:</p><ul><li>ne darbo metu – <strong>PRADĖTI DARBĄ</strong>, darbe – <strong>BAIGTI DARBĄ</strong>,</li><li>kortelė išimta – <strong>ĮRAŠŲ VEDLYS</strong> (laukiantys įrašai ⧗),</li><li>nėra ryšio – <strong>PATVIRTINTI VEIKSMĄ</strong>.</li></ul><p>Kai nutrūkus ryšiui registruoja GPS, ekranas rodo kortelę <strong>GPS režimas</strong>: GPS veiklas registruoja tik programėlėje, ne vairuotojo kortelėje, o kortelės atsisiuntimas jas patikrins. Po 5 minučių stovėjimo programėlė klausia, ar išjungti GPS režimą (<strong>Išjungti GPS</strong> / <strong>Palikti</strong>).</p><p>Išsamiau: <a href=\"../tachograph-daily/\">Tachografo režimas – kasdienis darbas</a>.</p>"
     },
     "s4": {
       "title": "GPS režimas: vairavimo aptikimas ir darbas",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Trys skirtingi dalykai",
-      "content": "<ul><li><strong>Režimas</strong> (Tachografas / GPS / GPS + Kortelė / Be registravimo) – iš kur gaunami duomenys.</li><li><strong>Vairavimo aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Veikla</strong> (vairavimas / darbas / pasiruošimas / poilsis) – ką vairuotojas daro dabar.</li></ul>"
+      "content": "<ul><li><strong>Režimas</strong> (Tachografas / GPS / Be registravimo) – iš kur gaunami duomenys.</li><li><strong>Vairavimo aptikimo režimas</strong> (AUTO / MANUAL / OFF) – tik GPS režimu.</li><li><strong>Veikla</strong> (vairavimas / darbas / pasiruošimas / poilsis) – ką vairuotojas daro dabar.</li></ul>"
     }
   },
   "navigation": {

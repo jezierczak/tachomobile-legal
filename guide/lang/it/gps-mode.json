@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Modalità GPS e modalità tachigrafo",
-      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Ogni modalità ha i propri dati:</p><ul><li><strong>Solo GPS</strong> o <strong>GPS + Carta</strong> – la guida è rilevata dal telefono.</li><li><strong>Tachigrafo (Bluetooth)</strong> – attività dal tachigrafo via Bluetooth; il rilevamento della guida tramite GPS è spento.</li><li><strong>Nessuna registrazione (solo carta)</strong> – solo consultazione dei dati della carta.</li></ul><p>Se al momento del cambio è in corso il lavoro, dopo il cambio resta aperto, mentre la registrazione nella modalità precedente si interrompe.</p>"
+      "content": "<p>La modalità si sceglie nella schermata principale con il pulsante <strong>Modalità</strong>. Tachigrafo e GPS si escludono – registra sempre solo uno dei due:</p><ul><li><strong>GPS del telefono</strong> – il telefono rileva la guida.</li><li><strong>Tachigrafo (Bluetooth)</strong> – attività dal tachigrafo via Bluetooth; il rilevamento della guida con il GPS è disattivato, tranne la modalità GPS in caso di guasto del collegamento.</li><li><strong>Nessuna registrazione (solo carta)</strong> – solo consultazione dei dati della carta.</li></ul><p>Il conducente ha una sola linea temporale: le registrazioni GPS vengono assegnate alla carta del conducente e stanno sulla sua linea temporale insieme alle registrazioni del tachigrafo e della carta. Se per lo stesso periodo ci sono dati del tachigrafo o della carta, hanno la precedenza. Il cambio di modalità richiede conferma; se è in corso il lavoro, la finestra consiglia di terminarlo prima di cambiare.</p>"
     },
     "s3": {
       "title": "Basic e Premium",

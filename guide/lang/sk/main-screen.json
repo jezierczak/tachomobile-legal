@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Hlavička",
-      "content": "<p>Logo, názov aplikácie a typ účtu (BASIC / PREMIUM). Menu ⋮ vedie do: Nastavenia, Stav aplikácie, Účet a cloud, Úložisko a dáta, Načítať kartu (USB), Tachograf (Bluetooth), Vozidlá, Vodiči, O aplikácii.</p>"
+      "content": "<p>Logo, názov aplikácie a typ účtu (BASIC / TRIAL / PREMIUM). Menu ⋮ vedie do: Nastavenia, Stav aplikácie, Účet a cloud, Úložisko a dáta, Načítať kartu (USB), Tachograf (Bluetooth), Vozidlá, Vodiči, O aplikácii.</p>"
     },
     "s2": {
       "title": "Lišta zdroja: Režim a Karta",
-      "content": "<p>Pod hlavičkou je lišta s tým, čo obrazovka ukazuje (napr. „Tachograf: vodič“ alebo „GPS: vodič“), a dve tlačidlá:</p><ul><li><strong>Režim</strong> – čo zaznamenáva naživo: <strong>Tachograf (Bluetooth)</strong>, <strong>Iba GPS</strong>, <strong>GPS + Karta</strong> alebo <strong>Bez záznamu (len karta)</strong>. Zmena režimu vyžaduje potvrdenie a každý režim má vlastné údaje. Ak v okamihu prepnutia prebieha práca, zostane po prepnutí otvorená, ale záznam v predchádzajúcom režime sa preruší.</li><li><strong>Karta</strong> – prehliadanie údajov načítanej karty vodiča. Prehliadanie karty nepreruší záznam vo zvolenom režime – záznam beží ďalej na pozadí a <strong>Späť na živo</strong> sa vráti k prebiehajúcemu záznamu.</li></ul><p>V režime GPS bez zvoleného vodiča sa lišta pýta „Kto šoféruje?“.</p>"
+      "content": "<p>Pod záhlavím je lišta s tým, čo obrazovka ukazuje (napr. „Tachograf: vodič“ alebo „GPS: vodič“), a dve tlačidlá:</p><ul><li><strong>Režim</strong> – čo zaznamenáva naživo: <strong>Tachograf (Bluetooth)</strong>, <strong>GPS telefónu</strong> alebo <strong>Bez záznamu (len karta)</strong>. Tachograf a GPS sa vylučujú – zaznamenáva vždy len jeden z nich. Zmena režimu vyžaduje potvrdenie a okno povie, čo sa odpojí. Ak v okamihu prepnutia prebieha práca, okno odporučí ukončiť prácu pred prepnutím. V režime GPS má menu aj <strong>Zmeniť vodiča</strong>.</li><li><strong>Karta</strong> – prezeranie údajov načítanej karty vodiča. Prezeranie karty neprerušuje záznam vo zvolenom režime: lišta potom ukazuje „Prehliadanie: …“ a „● záznam: …“ a <strong>Späť na živo</strong> sa vráti k priebežnému záznamu.</li></ul><p>Záznamy z GPS sa dostávajú na časovú os karty vodiča, ku ktorému sú priradené, spolu s údajmi z karty a z tachografu – vodič má jednu časovú os bez ohľadu na režim. V režime GPS bez zvoleného vodiča sa lišta pýta „Kto šoféruje?“.</p>"
     },
     "s3": {
       "title": "Režim tachografu: lišta tachografu",
-      "content": "<p>V režime tachografu je pod lištou zdroja lišta tachografu: napájanie, stav pripojenia s evidenčným číslom (Pripojené / Pripájanie… / Odpojené, tlačidlo Pripojiť), karta v slote (napr. Karta vložená) a stav práce (V práci / Mimo služby). Veľké tlačidlo sa mení podľa situácie:</p><ul><li>mimo služby – <strong>ZAČAŤ PRÁCU</strong>, v práci – <strong>UKONČIŤ PRÁCU</strong>,</li><li>karta vybratá – <strong>SPRIEVODCA ZÁZNAMAMI</strong> (čakajúce záznamy ⧗),</li><li>bez pripojenia – <strong>POTVRDIŤ AKCIU</strong>.</li></ul><p>Podrobnosti: <a href=\"../tachograph-daily/\">Režim tachografu – každodenná práca</a>.</p>"
+      "content": "<p>V režime tachografu je pod lištou zdroja lišta tachografu: napájanie, stav spojenia s evidenčným číslom (Pripojené / Pripájanie… / Odpojené, tlačidlo <strong>Pripojiť</strong>), karta v slote (napr. Karta vložená) a stav práce (V práci / Mimo služby). Veľké tlačidlo sa mení podľa situácie:</p><ul><li>mimo práce – <strong>ZAČAŤ PRÁCU</strong>, v práci – <strong>UKONČIŤ PRÁCU</strong>,</li><li>karta vybratá – <strong>SPRIEVODCA ZÁZNAMAMI</strong> (čakajúce záznamy ⧗),</li><li>bez spojenia – <strong>POTVRDIŤ AKCIU</strong>.</li></ul><p>Keď pri výpadku spojenia zaznamenáva GPS, obrazovka ukazuje kartu <strong>Režim GPS</strong>: GPS zaznamenáva činnosti len v aplikácii, nie na karte vodiča, a stiahnutie karty ich overí. Po 5 minútach státia sa aplikácia opýta, či vypnúť režim GPS (<strong>Vypnúť GPS</strong> / <strong>Ponechať</strong>).</p><p>Podrobnosti: <a href=\"../tachograph-daily/\">Režim tachografu – každodenná práca</a>.</p>"
     },
     "s4": {
       "title": "Režim GPS: detekcia jazdy a práca",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Tri rôzne veci",
-      "content": "<ul><li><strong>Režim</strong> (Tachograf / GPS / GPS + Karta / Bez záznamu) – odkiaľ pochádzajú údaje.</li><li><strong>Režim detekcie jazdy</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Činnosť</strong> (jazda / práca / pohotovosť / odpočinok) – čo vodič práve robí.</li></ul>"
+      "content": "<ul><li><strong>Režim</strong> (Tachograf / GPS / Bez záznamu) – odkiaľ pochádzajú údaje.</li><li><strong>Režim detekcie jazdy</strong> (AUTO / MANUAL / OFF) – len v režime GPS.</li><li><strong>Činnosť</strong> (jazda / práca / pohotovosť / odpočinok) – čo vodič práve robí.</li></ul>"
     }
   },
   "navigation": {

@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Oprávnění",
-      "content": "<ul><li><strong>Přesná poloha</strong> – rychlost a vzdálenost jízdy (GPS), místo záznamu v režimu tachografu.</li><li><strong>Poloha na pozadí</strong> – detekce jízdy, když je aplikace zavřená. Vyžadována v režimu GPS (volba „Povolit vždy“).</li><li><strong>Rozpoznávání aktivity</strong> – rozpozná pohyb vozidla před zapnutím GPS a šetří baterii.</li><li><strong>Zařízení v okolí (Bluetooth)</strong> – nutné pro připojení k tachografu. V režimu GPS volitelné: rozpozná vozidlo podle jeho Bluetooth audia, takže zastávka neukončí jízdu.</li><li><strong>Oznámení</strong> – limity, porušení, stav záznamu a dotazy tachografu.</li></ul>"
+      "content": "<ul><li><strong>Přesná poloha</strong> – rychlost a vzdálenost jízdy (GPS), místo záznamu v režimu tachografu.</li><li><strong>Poloha na pozadí</strong> – rozpoznávání jízdy při zavřené aplikaci (volba „Povolit vždy“). Povinná v režimu GPS; v režimu tachografu doporučená – pro záznam přes GPS při výpadku spojení a pro mapu trasy.</li><li><strong>Rozpoznávání aktivity</strong> – rozpozná pohyb vozidla před zapnutím GPS a šetří baterii. V režimu tachografu rozpoznává rozjezd a zastavení mezi čteními tachografu – důležité u tachografů Stoneridge, čtených méně často.</li><li><strong>Zařízení v okolí (Bluetooth)</strong> – povinná pro spojení s tachografem. V režimu GPS volitelná: rozpozná vozidlo podle jeho audia Bluetooth, takže zastávka neukončí jízdu.</li><li><strong>Oznámení</strong> – limity, porušení, stav záznamu a dotazy tachografu.</li><li><strong>Probouzení u tachografu</strong> (režim tachografu, Android 13 a novější) – telefon se spojí sám, když je spárovaný tachograf poblíž, i při zavřené aplikaci. Zapíná se v posledním kroku párování nebo zde.</li></ul>"
     },
     "s2": {
       "title": "Baterie",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Signál GPS",
-      "content": "<p>Kvalita signálu: výborný, dobrý, slabý, velmi slabý. V režimu tachografu GPS neslouží k záznamu – stav „NEPOUŽÍVÁ SE“ je pak správný.</p>"
+      "content": "<p>Kvalita signálu: výborný, dobrý, slabý, velmi slabý. V režimu tachografu GPS neslouží k záznamu (kromě režimu GPS při výpadku spojení) – stav „NEPOUŽÍVÁ SE“ je pak správný.</p>"
     },
     "s4": {
       "title": "Co je potřeba v kterém režimu",
-      "content": "<ul><li><strong>GPS:</strong> přesná poloha, poloha na pozadí, rozpoznávání aktivity, oznámení, bez optimalizace baterie; Bluetooth volitelně.</li><li><strong>Tachograf:</strong> Zařízení v okolí (Bluetooth), oznámení, bez optimalizace baterie; poloha při používání aplikace (navrhne zemi záznamu), na pozadí – jen pro mapu trasy.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> přesná poloha, poloha na pozadí, rozpoznávání aktivity, oznámení, bez optimalizace baterie; Bluetooth volitelně.</li><li><strong>Tachograf:</strong> povinné Zařízení v okolí (Bluetooth) a oznámení, bez optimalizace baterie; doporučené poloha vždy („Povolit vždy“) a rozpoznávání aktivity – bez nich záznam funguje, ale bez GPS při výpadku spojení a s pomalejším rozpoznáním rozjezdu a zastavení; Probouzení u tachografu.</li></ul>"
     },
     "s5": {
       "title": "Když něco nefunguje",

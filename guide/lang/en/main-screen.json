@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Header",
-      "content": "<p>Logo, app name and the account type (BASIC / PREMIUM). The ⋮ menu leads to: Settings, App Status, Backup & Sync, Storage and Data, Read card (USB), Tachograph (Bluetooth), Vehicles, Drivers, About.</p>"
+      "content": "<p>Logo, app name and account type (BASIC / TRIAL / PREMIUM). The ⋮ menu leads to: Settings, App Status, Backup & Sync, Storage and Data, Read card (USB), Tachograph (Bluetooth), Vehicles, Drivers, About.</p>"
     },
     "s2": {
       "title": "Source bar: Mode and Card",
-      "content": "<p>Below the header is a bar with what the screen shows (e.g. “Tachograph: driver” or “GPS: driver”) and two buttons:</p><ul><li><strong>Mode</strong> – what records live: <strong>Tachograph (Bluetooth)</strong>, <strong>Only GPS</strong>, <strong>GPS + Card</strong> or <strong>No recording (card only)</strong>. Changing the mode needs a confirmation, and each mode has its own data. If work is in progress at the moment of the switch, it stays open after the switch, while the recording in the previous mode stops.</li><li><strong>Card</strong> – viewing the data of a loaded driver card. Viewing the card does not stop the recording in the chosen mode – the recording goes on in the background, and <strong>Back to live</strong> returns to the live recording.</li></ul><p>In GPS mode with no driver chosen, the bar asks “Who drives?”.</p>"
+      "content": "<p>Under the header there is a bar showing what the screen shows (e.g. “Tachograph: driver” or “GPS: driver”) and two buttons:</p><ul><li><strong>Mode</strong> – what records live: <strong>Tachograph (Bluetooth)</strong>, <strong>Phone GPS</strong> or <strong>No recording (card only)</strong>. The tachograph and GPS exclude each other – only one of them records at a time. Changing the mode needs confirmation, and the dialog says what will be disconnected. If work is in progress at the moment of switching, the dialog recommends ending work before switching. In the GPS mode the menu also has <strong>Change driver</strong>.</li><li><strong>Card</strong> – browsing the data of a read driver card. Browsing a card does not stop recording in the chosen mode: the bar then shows “Browsing: …” and “● recording: …”, and <strong>Back to live</strong> returns to the current recording.</li></ul><p>GPS entries go on the timeline of the driver's card they are assigned to, together with the data from the card and from the tachograph – the driver has one timeline, whatever the mode. In the GPS mode without a chosen driver the bar asks “Who drives?”.</p>"
     },
     "s3": {
       "title": "Tachograph mode: the tachograph bar",
-      "content": "<p>In tachograph mode, below the source bar is the tachograph bar: power, the connection state with the vehicle registration (Connected / Connecting… / Disconnected, Connect button), the card in the slot (e.g. Card inserted) and the work state (At work / Off work). The big button changes with the situation:</p><ul><li>off work – <strong>START WORK</strong>, at work – <strong>END WORK</strong>,</li><li>card removed – <strong>ENTRY WIZARD</strong> (pending entries ⧗),</li><li>no connection – <strong>CONFIRM ACTION</strong>.</li></ul><p>Details: <a href=\"../tachograph-daily/\">Tachograph mode – daily work</a>.</p>"
+      "content": "<p>In the tachograph mode there is a tachograph bar under the source bar: power, connection status with the vehicle registration (Connected / Connecting… / Disconnected, <strong>Connect</strong> button), the card in the slot (e.g. Card inserted) and the work status (At work / Off work). The big button changes with the situation:</p><ul><li>off work – <strong>START WORK</strong>, at work – <strong>END WORK</strong>,</li><li>card withdrawn – <strong>ENTRY WIZARD</strong> (pending entries ⧗),</li><li>no connection – <strong>CONFIRM ACTION</strong>.</li></ul><p>When GPS records during a connection failure, the screen shows the <strong>GPS mode</strong> card: GPS records the activities only in the app, not on the driver card, and a card download will verify them. After 5 minutes stationary the app asks whether to switch the GPS mode off (<strong>Turn GPS off</strong> / <strong>Keep</strong>).</p><p>Details: <a href=\"../tachograph-daily/\">Tachograph mode – daily work</a>.</p>"
     },
     "s4": {
       "title": "GPS mode: driving detection and work",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Three different things",
-      "content": "<ul><li><strong>Mode</strong> (Tachograph / GPS / GPS + Card / No recording) – where the data comes from.</li><li><strong>Driving detection mode</strong> (AUTO / MANUAL / OFF) – only in GPS mode.</li><li><strong>Activity</strong> (driving / work / availability / rest) – what the driver is doing now.</li></ul>"
+      "content": "<ul><li><strong>Mode</strong> (Tachograph / GPS / No recording) – where the data comes from.</li><li><strong>Driving detection mode</strong> (AUTO / MANUAL / OFF) – only in GPS mode.</li><li><strong>Activity</strong> (driving / work / availability / rest) – what the driver is doing now.</li></ul>"
     }
   },
   "navigation": {

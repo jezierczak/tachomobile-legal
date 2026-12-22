@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Nie mylić",
-      "content": "<ul><li><strong>Tryb rejestracji</strong> (Tachograf / GPS / GPS + Karta / Bez rejestracji) – przycisk Tryb.</li><li><strong>Tryb wykrywania</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Dokładność wykrywania</strong> (Wysoka / Zrównoważony / Oszczędzanie baterii) – sposób używania GPS.</li><li><strong>Stan detekcji</strong> (w pojeździe, poza pojazdem…) – co aplikacja wie w tej chwili.</li></ul>"
+      "content": "<ul><li><strong>Tryb rejestracji</strong> (Tachograf / GPS / Bez rejestracji) – przycisk Tryb.</li><li><strong>Tryb wykrywania</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Dokładność wykrywania</strong> (Wysoka / Zrównoważony / Oszczędzanie baterii) – sposób używania GPS.</li><li><strong>Stan detekcji</strong> (w pojeździe, poza pojazdem…) – co aplikacja wie w tej chwili.</li></ul>"
     }
   },
   "navigation": {

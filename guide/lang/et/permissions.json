@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Load",
-      "content": "<ul><li><strong>Täpne asukoht</strong> – sõidu kiirus ja vahemaa (GPS), kirje koht sõidumeeriku režiimis.</li><li><strong>Asukoht taustal</strong> – sõidu tuvastamine suletud rakendusega. Nõutav GPS-režiimis (valik „Luba alati“).</li><li><strong>Tegevuse tuvastamine</strong> – tuvastab sõiduki liikumise enne GPS-i sisselülitamist ja säästab akut.</li><li><strong>Läheduses olevad seadmed (Bluetooth)</strong> – vajalik ühenduseks sõidumeerikuga. GPS-režiimis valikuline: tunneb sõiduki ära selle Bluetooth-heli järgi, nii et peatus ei lõpeta sõitu.</li><li><strong>Teavitused</strong> – piirangud, rikkumised, salvestuse olek ja sõidumeeriku küsimused.</li></ul>"
+      "content": "<ul><li><strong>Täpne asukoht</strong> – sõidu kiirus ja vahemaa (GPS), kirje asukoht sõidumeerikurežiimis.</li><li><strong>Asukoht taustal</strong> – sõidu tuvastamine suletud rakenduse korral (valik „Luba alati“). GPS-režiimis nõutav; sõidumeerikurežiimis soovitatav – GPS-registreerimiseks ühenduse katkemisel ja marsruudi kaardiks.</li><li><strong>Tegevuse tuvastamine</strong> – tuvastab sõiduki liikumise enne GPS-i sisselülitamist ja säästab akut. Sõidumeerikurežiimis tuvastab liikumahakkamise ja peatumise sõidumeeriku lugemiste vahel – oluline harvemini loetavate Stoneridge'i sõidumeerikute puhul.</li><li><strong>Läheduses olevad seadmed (Bluetooth)</strong> – nõutav ühenduseks sõidumeerikuga. GPS-režiimis valikuline: tuvastab sõiduki selle Bluetooth-heli järgi, nii et peatus ei lõpeta sõitu.</li><li><strong>Teavitused</strong> – piirangud, rikkumised, registreerimise olek ja sõidumeeriku küsimused.</li><li><strong>Äratus sõidumeeriku juures</strong> (sõidumeerikurežiim, Android 13 ja uuem) – telefon ühendub ise, kui seotud sõidumeerik on lähedal, ka suletud rakenduse korral. Lülitatakse sisse sidumise viimases sammus või siin.</li></ul>"
     },
     "s2": {
       "title": "Aku",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS-signaal",
-      "content": "<p>Signaali kvaliteet: suurepärane, hea, nõrk, väga nõrk. Sõidumeeriku režiimis GPS-i salvestamiseks ei kasutata – olek „EI KASUTATA“ on siis õige.</p>"
+      "content": "<p>Signaali kvaliteet: suurepärane, hea, nõrk, väga nõrk. Sõidumeerikurežiimis GPS-i registreerimiseks ei kasutata (välja arvatud GPS-režiim ühenduse katkemisel) – olek „EI KASUTATA“ on siis õige.</p>"
     },
     "s4": {
       "title": "Mida millises režiimis vaja on",
-      "content": "<ul><li><strong>GPS:</strong> täpne asukoht, asukoht taustal, tegevuse tuvastamine, teavitused, ilma aku optimeerimiseta; Bluetooth valikuline.</li><li><strong>Sõidumeerik:</strong> Läheduses olevad seadmed (Bluetooth), teavitused, ilma aku optimeerimiseta; asukoht rakenduse kasutamise ajal (soovitab kirje riigi), taustal – ainult marsruudi kaardi jaoks.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> täpne asukoht, asukoht taustal, tegevuse tuvastamine, teavitused, ilma aku optimeerimiseta; Bluetooth valikuline.</li><li><strong>Sõidumeerik:</strong> nõutavad Läheduses olevad seadmed (Bluetooth) ja teavitused, ilma aku optimeerimiseta; soovitatavad asukoht alati („Luba alati“) ja tegevuse tuvastamine – ilma nendeta registreerimine töötab, kuid ühenduse katkemisel ilma GPS-ita ning liikumahakkamise ja peatumise tuvastamine on aeglasem; Äratus sõidumeeriku juures.</li></ul>"
     },
     "s5": {
       "title": "Kui midagi ei tööta",

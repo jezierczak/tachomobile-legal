@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Päis",
-      "content": "<p>Logo, rakenduse nimi ja konto tüüp (BASIC / PREMIUM). Menüü ⋮ viib: Seaded, Rakenduse olek, Varundamine ja sünroonimine, Mälu ja andmed, Loe kaarti (USB), Sõidumeerik (Bluetooth), Sõidukid, Juhid, Rakendusest.</p>"
+      "content": "<p>Logo, rakenduse nimi ja konto tüüp (BASIC / TRIAL / PREMIUM). Menüü ⋮ viib: Seaded, Rakenduse olek, Varundamine ja sünroonimine, Mälu ja andmed, Loe kaarti (USB), Sõidumeerik (Bluetooth), Sõidukid, Juhid, Rakendusest.</p>"
     },
     "s2": {
       "title": "Allika riba: Režiim ja Kaart",
-      "content": "<p>Päise all on riba sellega, mida kuva näitab (nt „Sõidumeerik: juht“ või „GPS: juht“), ja kaks nuppu:</p><ul><li><strong>Režiim</strong> – mis registreerib reaalajas: <strong>Sõidumeerik (Bluetooth)</strong>, <strong>Ainult GPS</strong>, <strong>GPS + kaart</strong> või <strong>Salvestuseta (ainult kaart)</strong>. Režiimi muutmine vajab kinnitust ja igal režiimil on oma andmed. Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</li><li><strong>Kaart</strong> – laaditud juhikaardi andmete vaatamine. Kaardi vaatamine ei katkesta valitud režiimi registreerimist – see jätkub taustal ja <strong>Tagasi otse</strong> viib tagasi reaalajas registreerimise juurde.</li></ul><p>GPS-režiimis valitud juhita küsib riba „Kes sõidab?“.</p>"
+      "content": "<p>Päise all on riba, mis näitab, mida kuva näitab (nt „Sõidumeerik: juht“ või „GPS: juht“), ja kaks nuppu:</p><ul><li><strong>Režiim</strong> – mis registreerib jooksvalt: <strong>Sõidumeerik (Bluetooth)</strong>, <strong>Telefoni GPS</strong> või <strong>Salvestuseta (ainult kaart)</strong>. Sõidumeerik ja GPS välistavad teineteist – registreerib alati ainult üks neist. Režiimi muutmine vajab kinnitust ja aken ütleb, mis lahti ühendatakse. Kui ümberlülitamise ajal käib töö, soovitab aken töö enne ümberlülitamist lõpetada. GPS-režiimis on menüüs ka <strong>Vaheta juhti</strong>.</li><li><strong>Kaart</strong> – loetud juhikaardi andmete vaatamine. Kaardi vaatamine ei katkesta registreerimist valitud režiimis: riba näitab siis „Sirvimine: …“ ja „● salvestus: …“ ning <strong>Tagasi otse</strong> naaseb jooksva registreerimise juurde.</li></ul><p>GPS-kirjed lähevad selle juhi kaardi ajateljele, kellele need on määratud, koos kaardi ja sõidumeeriku andmetega – juhil on üks ajatelg režiimist sõltumata. GPS-režiimis ilma valitud juhita küsib riba „Kes sõidab?“.</p>"
     },
     "s3": {
       "title": "Sõidumeeriku režiim: sõidumeeriku riba",
-      "content": "<p>Sõidumeeriku režiimis on allika riba all sõidumeeriku riba: toide, ühenduse olek koos registreerimisnumbriga (Ühendatud / Ühendamine… / Lahutatud, nupp Ühenda), kaart pesas (nt Kaart sisestatud) ja töö olek (Tööl / Töövälisel ajal). Suur nupp muutub olukorra järgi:</p><ul><li>töövälisel ajal – <strong>ALUSTA TÖÖD</strong>, tööl – <strong>LÕPETA TÖÖ</strong>,</li><li>kaart välja võetud – <strong>KIRJETE VIISARD</strong> (ootel kirjed ⧗),</li><li>ühendus puudub – <strong>KINNITA TOIMING</strong>.</li></ul><p>Üksikasjad: <a href=\"../tachograph-daily/\">Sõidumeeriku režiim – igapäevane töö</a>.</p>"
+      "content": "<p>Sõidumeerikurežiimis on allikariba all sõidumeerikuriba: toide, ühenduse olek koos registreerimismärgiga (Ühendatud / Ühendamine… / Lahutatud, nupp <strong>Ühenda</strong>), kaart pesas (nt Kaart sisestatud) ja töö olek (Tööl / Töövälisel ajal). Suur nupp muutub olukorra järgi:</p><ul><li>väljaspool tööd – <strong>ALUSTA TÖÖD</strong>, tööl – <strong>LÕPETA TÖÖ</strong>,</li><li>kaart eemaldatud – <strong>KIRJETE VIISARD</strong> (ootel kirjed ⧗),</li><li>ühenduseta – <strong>KINNITA TOIMING</strong>.</li></ul><p>Kui ühenduse katkemisel registreerib GPS, näitab kuva kaarti <strong>GPS-režiim</strong>: GPS registreerib tegevused ainult rakenduses, mitte juhikaardil, ja kaardi allalaadimine kontrollib neid. Pärast 5 minutit seismist küsib rakendus, kas GPS-režiim välja lülitada (<strong>Lülita GPS välja</strong> / <strong>Jäta</strong>).</p><p>Üksikasjad: <a href=\"../tachograph-daily/\">Sõidumeeriku režiim – igapäevane töö</a>.</p>"
     },
     "s4": {
       "title": "GPS-režiim: sõidu tuvastamine ja töö",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Kolm erinevat asja",
-      "content": "<ul><li><strong>Režiim</strong> (Sõidumeerik / GPS / GPS + kaart / Salvestuseta) – kust andmed pärinevad.</li><li><strong>Sõidu tuvastamise režiim</strong> (AUTO / MANUAL / OFF) – ainult GPS-režiimis.</li><li><strong>Tegevus</strong> (sõit / töö / valmisolek / puhkus) – mida juht praegu teeb.</li></ul>"
+      "content": "<ul><li><strong>Režiim</strong> (Sõidumeerik / GPS / Salvestuseta) – kust andmed pärinevad.</li><li><strong>Sõidu tuvastamise režiim</strong> (AUTO / MANUAL / OFF) – ainult GPS-režiimis.</li><li><strong>Tegevus</strong> (sõit / töö / valmisolek / puhkus) – mida juht praegu teeb.</li></ul>"
     }
   },
   "navigation": {

@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS przy awarii połączenia",
-      "content": "<p>Przy awarii połączenia z tachografem aplikacja proponuje: <strong>„Korzystaj z GPS do czasu odzyskania połączenia”</strong>. GPS wykrywa wtedy jazdę i postoje tak jak w trybie GPS, a wpisy trafiają na oś czasu karty kierowcy. Po powrocie połączenia zapis przejmuje z powrotem tachograf, a jego dane mają pierwszeństwo przed wpisami GPS.</p><p>Propozycja pojawia się także po naciśnięciu <strong>Połącz</strong>, gdy tachografu nie udało się znaleźć – ale tylko wtedy, gdy karta jest w tachografie. GPS przy awarii działa również w wersji Basic.</p>"
+      "content": "<p>Przy awarii połączenia z tachografem aplikacja proponuje: <strong>„Korzystaj z GPS do czasu odzyskania połączenia”</strong>. GPS wykrywa wtedy jazdę i postoje tak jak w trybie GPS, a wpisy trafiają na oś czasu karty kierowcy. Ekran główny pokazuje w tym czasie kartę <strong>Tryb GPS</strong>: czynności zapisane przez GPS są tylko w aplikacji, nie na karcie kierowcy – pobranie karty je zweryfikuje. Po 5 minutach postoju aplikacja pyta, czy wyłączyć tryb GPS (<strong>Wyłącz GPS</strong> / <strong>Zostaw</strong>). Po powrocie połączenia zapis przejmuje z powrotem tachograf, a jego dane mają pierwszeństwo przed wpisami GPS.</p><p>Propozycja pojawia się także po naciśnięciu <strong>Połącz</strong>, gdy tachografu nie udało się znaleźć – ale tylko wtedy, gdy karta jest w tachografie. GPS przy awarii działa również w wersji Basic.</p>"
     },
     "s5c": {
       "title": "Ustawienia trybu tachografu",

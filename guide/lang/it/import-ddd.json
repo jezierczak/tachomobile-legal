@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Conducenti",
-      "content": "<p>Il conducente viene aggiunto automaticamente durante la lettura della carta (numero della carta, nome); se esiste già, i suoi dati vengono aggiornati. Menu ⋮ → <strong>Conducenti</strong> mostra l'elenco e, toccando, la scheda del conducente:</p><ul><li>carta (validità, numero), scadenze (scaricamento della carta ogni 28 giorni),</li><li>dati nell'app suddivisi per fonte (carta, tachigrafo, GPS, manuale) – <strong>Sfoglia</strong>, <strong>Analisi</strong>,</li><li>le letture .ddd di questa carta, eventi e controlli salvati sulla carta,</li><li>«Imposta come conducente GPS» – le registrazioni GPS appartengono a questo conducente.</li></ul>"
+      "content": "<p>Il conducente viene aggiunto automaticamente alla lettura della carta (numero di carta, nome); se esiste già, i suoi dati vengono aggiornati. Menu ⋮ → <strong>Conducenti</strong> mostra l'elenco e, premendo – la scheda del conducente:</p><ul><li>carta (validità, numero), scadenze (scaricamento della carta ogni 28 giorni),</li><li>dati nell'app per fonte (carta, tachigrafo, GPS, manuale) – consultazione, analisi,</li><li>le letture .ddd di questa carta, eventi e controlli registrati sulla carta,</li><li><strong>Imposta come conducente attivo</strong> – le nuove registrazioni GPS vengono fatte per questo conducente.</li></ul><p>Se nell'app ci sono registrazioni della modalità GPS senza conducente assegnato, la lettura della carta chiede se appartengono a questa carta («Carta del conducente»); dopo la conferma (<strong>Sì, assegna</strong>) si uniscono ai dati di questa carta. Le registrazioni senza carta si possono assegnare anche più tardi: menu ⋮ → Conducenti → <strong>Assegna</strong>.</p>"
     },
     "s6": {
       "title": "Letture successive",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Consultazione dei dati della carta",
-      "content": "<p>La consultazione richiede registrazioni importate dalla carta (Premium). Nella schermata principale il pulsante <strong>Carta</strong> apre i dati della carta scelta («Consultazione: …»); la registrazione continua in background. <strong>Torna al live</strong> torna alla registrazione in corso. La modalità <strong>GPS + Carta</strong> unisce carta e GPS: dove ci sono dati della carta conta la carta, nel resto del tempo il GPS. I dati della carta non sovrascrivono quelli del GPS: sono fonti separate.</p>"
+      "content": "<p>La consultazione richiede registrazioni importate dalla carta (Premium). Nella schermata principale il pulsante <strong>Carta</strong> apre i dati della carta scelta («Consultazione: …»); la registrazione continua in background. <strong>Torna al live</strong> torna alla registrazione in corso.</p><p>Il conducente ha una sola linea temporale: le registrazioni della carta, del tachigrafo e del GPS assegnate a questa carta vi stanno insieme. Dove ci sono dati della carta conta la carta; nel resto del tempo – le registrazioni del tachigrafo o del GPS. Le registrazioni GPS non vengono eliminate, solo nascoste sotto i dati della carta.</p>"
     },
     "s8": {
       "title": "Analisi",

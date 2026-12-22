@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS pri poruche pripojenia",
-      "content": "<p>Pri poruche pripojenia k tachografu aplikácia ponúkne: <strong>„Používať GPS do obnovenia spojenia“</strong>. GPS potom rozpoznáva jazdu a zastávky rovnako ako v režime GPS a záznamy sa ukladajú na časovú os karty vodiča. Po obnovení pripojenia záznam opäť prevezme tachograf a jeho údaje majú prednosť pred záznamami GPS.</p><p>Ponuka sa objaví aj po stlačení <strong>Pripojiť</strong>, keď sa tachograf nepodarilo nájsť – ale len vtedy, keď je karta v tachografe. GPS pri poruche pripojenia funguje aj vo verzii Basic.</p>"
+      "content": "<p>Pri výpadku spojenia s tachografom aplikácia ponúkne: <strong>„Používať GPS do obnovenia spojenia“</strong>. GPS potom rozpoznáva jazdu a zastávky ako v režime GPS a záznamy sa dostávajú na časovú os karty vodiča. Hlavná obrazovka medzitým ukazuje kartu <strong>Režim GPS</strong>: činnosti zaznamenané cez GPS sú len v aplikácii, nie na karte vodiča – stiahnutie karty ich overí. Po 5 minútach státia sa aplikácia opýta, či vypnúť režim GPS (<strong>Vypnúť GPS</strong> / <strong>Ponechať</strong>). Po obnovení spojenia prevezme záznam opäť tachograf a jeho údaje majú prednosť pred záznamami z GPS.</p><p>Ponuka sa objaví aj po stlačení <strong>Pripojiť</strong>, keď sa tachograf nepodarilo nájsť – ale len vtedy, keď je karta v tachografe. GPS pri výpadku spojenia funguje aj vo verzii Basic.</p>"
     },
     "s5c": {
       "title": "Nastavenia režimu tachografu",

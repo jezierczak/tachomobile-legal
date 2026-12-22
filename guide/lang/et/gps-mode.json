@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS-režiim ja sõidumeeriku režiim",
-      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Igal režiimil on oma andmed:</p><ul><li><strong>Ainult GPS</strong> või <strong>GPS + kaart</strong> – sõidu tuvastab telefon.</li><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevused sõidumeerikust Bluetoothi kaudu; GPS-iga sõidu tuvastamine on välja lülitatud.</li><li><strong>Salvestuseta (ainult kaart)</strong> – ainult kaardi andmete vaatamine.</li></ul><p>Kui ümberlülitamise hetkel käib töö, jääb see pärast ümberlülitamist avatuks, kuid eelmise režiimi registreerimine katkeb.</p>"
+      "content": "<p>Režiim valitakse avakuval nupuga <strong>Režiim</strong>. Sõidumeerik ja GPS välistavad teineteist – registreerib alati ainult üks neist:</p><ul><li><strong>Telefoni GPS</strong> – sõidu tuvastab telefon.</li><li><strong>Sõidumeerik (Bluetooth)</strong> – tegevused sõidumeerikust Bluetoothi kaudu; GPS-iga sõidu tuvastamine on välja lülitatud, välja arvatud GPS-režiim ühenduse katkemisel.</li><li><strong>Salvestuseta (ainult kaart)</strong> – ainult kaardi andmete vaatamine.</li></ul><p>Juhil on üks ajatelg: GPS-kirjed määratakse juhi kaardile ja on selle ajateljel koos sõidumeeriku- ja kaardikirjetega. Kui sama aja kohta on sõidumeeriku või kaardi andmed, on need eelisjärjekorras. Režiimi muutmine vajab kinnitust; kui töö käib, soovitab aken selle enne ümberlülitamist lõpetada.</p>"
     },
     "s3": {
       "title": "Basic ja Premium",

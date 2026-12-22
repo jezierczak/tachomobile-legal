@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Fahrer",
-      "content": "<p>Der Fahrer wird beim Auslesen der Karte automatisch angelegt (Kartennummer, Name); ist er schon vorhanden, werden seine Daten aktualisiert. Menü ⋮ → <strong>Fahrer</strong> zeigt die Liste, Tippen – die Fahrerseite:</p><ul><li>Karte (Gültigkeit, Nummer), Termine (Kartendownload alle 28 Tage),</li><li>Daten in der App nach Quelle (Karte, Fahrtenschreiber, GPS, manuell) – <strong>Ansehen</strong>, <strong>Analyse</strong>,</li><li>die .ddd-Auslesungen dieser Karte, auf der Karte gespeicherte Ereignisse und Kontrollen,</li><li>„Als GPS-Fahrer festlegen“ – GPS-Einträge gehören diesem Fahrer.</li></ul>"
+      "content": "<p>Der Fahrer wird beim Auslesen der Karte automatisch hinzugefügt (Kartennummer, Name); existiert er bereits, werden seine Daten aktualisiert. Menü ⋮ → <strong>Fahrer</strong> zeigt die Liste, ein Druck darauf – die Fahrerkarte:</p><ul><li>Karte (Gültigkeit, Nummer), Fristen (Kartendownload alle 28 Tage),</li><li>Daten in der App nach Quelle (Karte, Fahrtenschreiber, GPS, manuell) – Ansicht, Auswertung,</li><li>die .ddd-Auslesungen dieser Karte, auf der Karte gespeicherte Ereignisse und Kontrollen,</li><li><strong>Als aktiven Fahrer festlegen</strong> – neue GPS-Einträge werden für diesen Fahrer erfasst.</li></ul><p>Gibt es in der App Einträge aus dem GPS-Modus ohne zugeordneten Fahrer, fragt das Auslesen der Karte, ob sie zu dieser Karte gehören („Fahrerkarte“); nach der Bestätigung (<strong>Ja, zuordnen</strong>) kommen sie zu den Daten dieser Karte. Einträge ohne Karte lassen sich auch später zuordnen: Menü ⋮ → Fahrer → <strong>Zuordnen</strong>.</p>"
     },
     "s6": {
       "title": "Weitere Auslesungen",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Kartendaten ansehen",
-      "content": "<p>Zum Ansehen sind aus der Karte importierte Einträge nötig (Premium). Auf dem Hauptbildschirm öffnet die Schaltfläche <strong>Karte</strong> die Daten der gewählten Karte („Ansicht: …“); die Aufzeichnung läuft im Hintergrund weiter. <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück. Der Modus <strong>GPS + Karte</strong> verbindet Karte und GPS: wo Kartendaten vorhanden sind, zählt die Karte, in der übrigen Zeit GPS. Kartendaten überschreiben GPS-Daten nicht – es sind getrennte Quellen.</p>"
+      "content": "<p>Die Ansicht erfordert von der Karte importierte Einträge (Premium). Auf dem Hauptbildschirm öffnet die Schaltfläche <strong>Karte</strong> die Daten der gewählten Karte („Ansicht: …“); die Aufzeichnung läuft im Hintergrund weiter. <strong>Zurück zu Live</strong> kehrt zur laufenden Aufzeichnung zurück.</p><p>Der Fahrer hat eine Zeitachse: Die Einträge von der Karte, vom Fahrtenschreiber und von GPS, die dieser Karte zugeordnet sind, stehen darauf zusammen. Wo es Kartendaten gibt, zählt die Karte; in der übrigen Zeit – die Einträge vom Fahrtenschreiber oder von GPS. GPS-Einträge werden dabei nicht gelöscht, nur unter den Kartendaten ausgeblendet.</p>"
     },
     "s8": {
       "title": "Analyse",

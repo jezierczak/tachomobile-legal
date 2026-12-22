@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "GPS režimas ir tachografo režimas",
-      "content": "<p>Režimas pasirenkamas pagrindiniame ekrane mygtuku <strong>Režimas</strong>. Kiekvienas režimas turi savo duomenis:</p><ul><li><strong>Tik GPS</strong> arba <strong>GPS + Kortelė</strong> – vairavimą aptinka telefonas.</li><li><strong>Tachografas (Bluetooth)</strong> – veikla iš tachografo per Bluetooth; vairavimo aptikimas per GPS išjungtas.</li><li><strong>Be registravimo (tik kortelė)</strong> – tik kortelės duomenų peržiūra.</li></ul><p>Jei perjungimo metu vyksta darbas, po perjungimo jis lieka atidarytas, tačiau registravimas ankstesniu režimu nutraukiamas.</p>"
+      "content": "<p>Režimas pasirenkamas pagrindiniame ekrane mygtuku <strong>Režimas</strong>. Tachografas ir GPS vienas kitą atmeta – visada registruoja tik vienas iš jų:</p><ul><li><strong>Telefono GPS</strong> – vairavimą atpažįsta telefonas.</li><li><strong>Tachografas (Bluetooth)</strong> – veiklos iš tachografo per Bluetooth; vairavimo atpažinimas GPS išjungtas, išskyrus GPS režimą nutrūkus ryšiui.</li><li><strong>Be registravimo (tik kortelė)</strong> – tik kortelės duomenų peržiūra.</li></ul><p>Vairuotojas turi vieną laiko juostą: GPS įrašai priskiriami vairuotojo kortelei ir yra jos laiko juostoje kartu su tachografo ir kortelės įrašais. Jei už tą patį laiką yra tachografo ar kortelės duomenų, jie turi pirmenybę. Režimo keitimą reikia patvirtinti; jei vyksta darbas, langas rekomenduoja jį baigti prieš perjungiant.</p>"
     },
     "s3": {
       "title": "Basic ir Premium",

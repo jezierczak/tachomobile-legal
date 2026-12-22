@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Başlık",
-      "content": "<p>Logo, uygulama adı ve hesap türü (BASIC / PREMIUM). ⋮ menüsü şunlara götürür: Ayarlar, Uygulama Durumu, Hesap ve Bulut, Depolama ve Veri, Kartı oku (USB), Takograf (Bluetooth), Araçlar, Sürücüler, Hakkında.</p>"
+      "content": "<p>Logo, uygulama adı ve hesap türü (BASIC / TRIAL / PREMIUM). ⋮ menüsü şunlara götürür: Ayarlar, Uygulama Durumu, Hesap ve Bulut, Depolama ve Veri, Kartı oku (USB), Takograf (Bluetooth), Araçlar, Sürücüler, Hakkında.</p>"
     },
     "s2": {
       "title": "Kaynak çubuğu: Mod ve Kart",
-      "content": "<p>Başlığın altında ekranın ne gösterdiğini belirten bir çubuk (örn. „Takograf: sürücü“ veya „GPS: sürücü“) ve iki düğme vardır:</p><ul><li><strong>Mod</strong> – canlı olarak neyin kaydettiği: <strong>Takograf (Bluetooth)</strong>, <strong>Sadece GPS</strong>, <strong>GPS + Kart</strong> veya <strong>Kayıt yok (yalnızca kart)</strong>. Mod değişikliği onay gerektirir ve her modun kendi verileri vardır. Geçiş anında iş devam ediyorsa, geçişten sonra açık kalır; ancak önceki moddaki kayıt durur.</li><li><strong>Kart</strong> – yüklenen bir sürücü kartının verilerini görüntüleme. Kartı görüntülemek seçilen moddaki kaydı durdurmaz – kayıt arka planda devam eder ve <strong>Canlıya dön</strong> canlı kayda geri döner.</li></ul><p>GPS modunda seçili sürücü yoksa çubuk „Kim sürüyor?“ diye sorar.</p>"
+      "content": "<p>Başlığın altında ekranın neyi gösterdiğini belirten bir çubuk (ör. “Takograf: sürücü” veya “GPS: sürücü”) ve iki düğme vardır:</p><ul><li><strong>Mod</strong> – canlı olarak neyin kaydettiği: <strong>Takograf (Bluetooth)</strong>, <strong>Telefon GPS'i</strong> veya <strong>Kayıt yok (yalnızca kart)</strong>. Takograf ve GPS birbirini dışlar – her zaman yalnızca biri kaydeder. Mod değişikliği onay gerektirir ve pencere neyin bağlantısının kesileceğini söyler. Geçiş anında çalışma sürüyorsa, pencere geçişten önce çalışmanın bitirilmesini önerir. GPS modunda menüde <strong>Sürücüyü değiştir</strong> da vardır.</li><li><strong>Kart</strong> – okunmuş bir sürücü kartının verilerini görüntüleme. Görüntüleme seçili moddaki kaydı kesmez: çubuk o zaman “Görüntüleme: …” ve “● kayıt: …” gösterir, <strong>Canlıya dön</strong> ise süren kayda döner.</li></ul><p>GPS kayıtları, atandıkları sürücünün kartının zaman çizelgesine kart ve takograf verileriyle birlikte gider – sürücünün moddan bağımsız olarak tek bir zaman çizelgesi vardır. GPS modunda seçili sürücü yoksa çubuk “Kim sürüyor?” diye sorar.</p>"
     },
     "s3": {
       "title": "Takograf modu: takograf çubuğu",
-      "content": "<p>Takograf modunda kaynak çubuğunun altında takograf çubuğu vardır: güç, plakayla bağlantı durumu (Bağlı / Bağlanılıyor… / Bağlantı kesildi, Bağlan düğmesi), yuvadaki kart (örn. Kart takılı) ve çalışma durumu (İş başında / İş dışında). Büyük düğme duruma göre değişir:</p><ul><li>iş dışında – <strong>İŞE BAŞLA</strong>, iş başında – <strong>İŞİ BİTİR</strong>,</li><li>kart çıkarılmış – <strong>KAYIT SİHİRBAZI</strong> (bekleyen kayıtlar ⧗),</li><li>bağlantı yok – <strong>İŞLEMİ ONAYLA</strong>.</li></ul><p>Ayrıntılar: <a href=\"../tachograph-daily/\">Takograf modu – günlük çalışma</a>.</p>"
+      "content": "<p>Takograf modunda kaynak çubuğunun altında takograf çubuğu vardır: güç, plakayla birlikte bağlantı durumu (Bağlı / Bağlanılıyor… / Bağlantı kesildi, <strong>Bağlan</strong> düğmesi), yuvadaki kart (ör. Kart takılı) ve çalışma durumu (İş başında / İş dışında). Büyük düğme duruma göre değişir:</p><ul><li>çalışma dışında – <strong>İŞE BAŞLA</strong>, çalışırken – <strong>İŞİ BİTİR</strong>,</li><li>kart çıkarılmış – <strong>KAYIT SİHİRBAZI</strong> (bekleyen kayıtlar ⧗),</li><li>bağlantı yok – <strong>İŞLEMİ ONAYLA</strong>.</li></ul><p>Bağlantı koptuğunda GPS kaydediyorsa, ekran <strong>GPS modu</strong> kartını gösterir: GPS faaliyetleri sürücü kartına değil yalnızca uygulamaya kaydeder ve kart indirme bunları doğrular. 5 dakika durduktan sonra uygulama GPS modunun kapatılıp kapatılmayacağını sorar (<strong>GPS'i kapat</strong> / <strong>Kalsın</strong>).</p><p>Ayrıntılar: <a href=\"../tachograph-daily/\">Takograf modu – günlük çalışma</a>.</p>"
     },
     "s4": {
       "title": "GPS modu: sürüş algılama ve çalışma",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Üç farklı şey",
-      "content": "<ul><li><strong>Mod</strong> (Takograf / GPS / GPS + Kart / Kayıt yok) – verilerin nereden geldiği.</li><li><strong>Sürüş algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Faaliyet</strong> (sürüş / çalışma / hazır bulunma / dinlenme) – sürücünün şu anda ne yaptığı.</li></ul>"
+      "content": "<ul><li><strong>Mod</strong> (Takograf / GPS / Kayıt yok) – verilerin nereden geldiği.</li><li><strong>Sürüş algılama modu</strong> (AUTO / MANUAL / OFF) – yalnızca GPS modunda.</li><li><strong>Faaliyet</strong> (sürüş / çalışma / hazır bulunma / dinlenme) – sürücünün şu anda ne yaptığı.</li></ul>"
     }
   },
   "navigation": {

@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS em caso de falha da ligação",
-      "content": "<p>Numa falha da ligação com o tacógrafo, a aplicação propõe: <strong>«Usar GPS até a ligação voltar»</strong>. O GPS deteta então a condução e as paragens como no modo GPS, e os registos vão para a linha do tempo do cartão do condutor. Quando a ligação volta, o tacógrafo retoma o registo, e os seus dados têm prioridade sobre os registos GPS.</p><p>A proposta aparece também ao premir <strong>Ligar</strong> quando não foi possível encontrar o tacógrafo – mas só se o cartão estiver no tacógrafo. O GPS em caso de falha da ligação funciona também na versão Basic.</p>"
+      "content": "<p>Quando a ligação ao tacógrafo falha, a aplicação propõe: <strong>«Usar GPS até a ligação voltar»</strong>. O GPS deteta então a condução e as paragens como no modo GPS, e os registos vão para a linha temporal do cartão de condutor. Entretanto, o ecrã principal mostra o cartão <strong>Modo GPS</strong>: as atividades registadas por GPS estão só na aplicação, não no cartão de condutor – uma descarga do cartão vai verificá-las. Após 5 minutos parado, a aplicação pergunta se deve desligar o modo GPS (<strong>Desligar GPS</strong> / <strong>Manter</strong>). Quando a ligação volta, o tacógrafo retoma o registo e os seus dados têm prioridade sobre os registos GPS.</p><p>A proposta aparece também depois de premir <strong>Ligar</strong> quando o tacógrafo não foi encontrado – mas só quando o cartão está no tacógrafo. O GPS em caso de falha funciona também na versão Basic.</p>"
     },
     "s5c": {
       "title": "Definições do modo tacógrafo",

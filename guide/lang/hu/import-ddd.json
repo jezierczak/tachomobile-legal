@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Sofőrök",
-      "content": "<p>A járművezető a kártya olvasásakor automatikusan hozzáadódik (kártyaszám, név); ha már létezik, az adatai frissülnek. A ⋮ menü → <strong>Sofőrök</strong> a listát mutatja, egy érintés pedig a járművezető lapját:</p><ul><li>kártya (érvényesség, szám), határidők (kártyaletöltés 28 naponta),</li><li>adatok az alkalmazásban forrásonként (kártya, menetíró, GPS, kézi) – <strong>Böngészés</strong>, <strong>Elemzés</strong>,</li><li>e kártya .ddd olvasásai, a kártyán rögzített események és ellenőrzések,</li><li>„Beállítás GPS-járművezetőként” – a GPS-bejegyzések ehhez a járművezetőhöz tartoznak.</li></ul>"
+      "content": "<p>A járművezető a kártya beolvasásakor automatikusan hozzáadódik (kártyaszám, név); ha már létezik, adatai frissülnek. A ⋮ menü → <strong>Sofőrök</strong> mutatja a listát, egy elem megnyomása pedig a járművezető lapját:</p><ul><li>kártya (érvényesség, szám), határidők (kártyaletöltés 28 naponta),</li><li>adatok az alkalmazásban forrás szerint (kártya, menetíró, GPS, kézi) – megtekintés, elemzés,</li><li>a kártya .ddd-olvasásai, a kártyán rögzített események és ellenőrzések,</li><li><strong>Beállítás aktív sofőrként</strong> – az új GPS-bejegyzések ennek a járművezetőnek rögzülnek.</li></ul><p>Ha az alkalmazásban hozzárendelt járművezető nélküli GPS-módbeli bejegyzések vannak, a kártyaolvasás megkérdezi, ehhez a kártyához tartoznak-e („Járművezetői kártya”); megerősítés után (<strong>Igen, hozzárendel</strong>) ennek a kártyának az adataihoz kerülnek. A kártya nélküli bejegyzések később is hozzárendelhetők: ⋮ menü → Sofőrök → <strong>Hozzárendel</strong>.</p>"
     },
     "s6": {
       "title": "További olvasások",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Kártyaadatok böngészése",
-      "content": "<p>A böngészéshez a kártyáról importált bejegyzések kellenek (Premium). A főképernyőn a <strong>Kártya</strong> gomb megnyitja a kiválasztott kártya adatait („Böngészés: …”); a rögzítés a háttérben folytatódik. A <strong>Vissza az élőhöz</strong> visszatér az aktuális rögzítéshez. A <strong>GPS + Kártya</strong> mód összekapcsolja a kártyát a GPS-szel: ahol vannak kártyaadatok, a kártya számít, a többi időben a GPS. A kártyaadatok nem írják felül a GPS-adatokat – ezek külön források.</p>"
+      "content": "<p>A megtekintéshez a kártyáról importált bejegyzések kellenek (Premium). A főképernyőn a <strong>Kártya</strong> gomb megnyitja a választott kártya adatait („Böngészés: …”); a rögzítés a háttérben folytatódik. A <strong>Vissza az élőhöz</strong> visszatér a folyamatban lévő rögzítéshez.</p><p>A járművezetőnek egy idővonala van: az ehhez a kártyához rendelt kártya-, menetíró- és GPS-bejegyzések együtt vannak rajta. Ahol van kártyaadat, a kártya számít; a többi időben – a menetíró vagy a GPS bejegyzései. A GPS-bejegyzések közben nem törlődnek, csak el vannak rejtve a kártyaadatok alatt.</p>"
     },
     "s8": {
       "title": "Elemzés",

@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS ryšio gedimo metu",
-      "content": "<p>Sutrikus ryšiui su tachografu, programėlė siūlo: <strong>„Naudoti GPS, kol ryšys atsistatys“</strong>. Tada GPS atpažįsta vairavimą ir sustojimus kaip GPS režimu, o įrašai patenka į vairuotojo kortelės laiko ašį. Atsistačius ryšiui registravimą vėl perima tachografas, o jo duomenims teikiama pirmenybė prieš GPS įrašus.</p><p>Pasiūlymas pasirodo ir paspaudus <strong>Prisijungti</strong>, kai tachografo rasti nepavyko – bet tik tada, kai kortelė yra tachografe. GPS ryšio gedimo metu veikia ir Basic versijoje.</p>"
+      "content": "<p>Nutrūkus ryšiui su tachografu, programėlė pasiūlo: <strong>„Naudoti GPS, kol ryšys atsistatys“</strong>. GPS tada atpažįsta vairavimą ir sustojimus kaip GPS režime, o įrašai patenka į vairuotojo kortelės laiko juostą. Tuo metu pagrindinis ekranas rodo kortelę <strong>GPS režimas</strong>: GPS užregistruotos veiklos yra tik programėlėje, ne vairuotojo kortelėje – kortelės atsisiuntimas jas patikrins. Po 5 minučių stovėjimo programėlė klausia, ar išjungti GPS režimą (<strong>Išjungti GPS</strong> / <strong>Palikti</strong>). Ryšiui atsikūrus, registravimą vėl perima tachografas, o jo duomenys turi pirmenybę prieš GPS įrašus.</p><p>Pasiūlymas pasirodo ir paspaudus <strong>Prisijungti</strong>, kai tachografo rasti nepavyko – bet tik tada, kai kortelė yra tachografe. GPS nutrūkus ryšiui veikia ir Basic versijoje.</p>"
     },
     "s5c": {
       "title": "Tachografo režimo nustatymai",

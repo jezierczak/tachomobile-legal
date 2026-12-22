@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Modul GPS și modul tahograf",
-      "content": "<p>Modul se alege pe ecranul principal cu butonul <strong>Mod</strong>. Fiecare mod are propriile date:</p><ul><li><strong>Doar GPS</strong> sau <strong>GPS + Card</strong> – condusul este detectat de telefon.</li><li><strong>Tahograf (Bluetooth)</strong> – activități din tahograf prin Bluetooth; detectarea condusului prin GPS este oprită.</li><li><strong>Fără înregistrare (doar card)</strong> – doar vizualizarea datelor cardului.</li></ul><p>Dacă în momentul comutării munca este în curs, ea rămâne deschisă după comutare, dar înregistrarea în modul anterior se oprește.</p>"
+      "content": "<p>Modul se alege pe ecranul principal cu butonul <strong>Mod</strong>. Tahograful și GPS-ul se exclud – înregistrează mereu doar unul dintre ele:</p><ul><li><strong>GPS-ul telefonului</strong> – telefonul detectează conducerea.</li><li><strong>Tahograf (Bluetooth)</strong> – activități de la tahograf prin Bluetooth; detectarea conducerii prin GPS este oprită, cu excepția modului GPS la căderea conexiunii.</li><li><strong>Fără înregistrare (doar card)</strong> – doar vizualizarea datelor cardului.</li></ul><p>Șoferul are o singură axă de timp: înregistrările GPS sunt atribuite cardului șoferului și stau pe axa lui de timp împreună cu înregistrările tahografului și de pe card. Dacă pentru aceeași perioadă există date de la tahograf sau de pe card, ele au prioritate. Schimbarea modului necesită confirmare; dacă lucrul este în desfășurare, fereastra recomandă încheierea lui înainte de comutare.</p>"
     },
     "s3": {
       "title": "Basic și Premium",

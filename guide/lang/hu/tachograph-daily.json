@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS kapcsolati hiba esetén",
-      "content": "<p>A tachográffal való kapcsolat hibájakor az alkalmazás felajánlja: <strong>„GPS használata a kapcsolat helyreállásáig”</strong>. A GPS ekkor a GPS módhoz hasonlóan ismeri fel a vezetést és a megállásokat, a bejegyzések pedig a járművezetői kártya idővonalára kerülnek. A kapcsolat helyreállása után a rögzítést ismét a tachográf veszi át, és az adatai elsőbbséget élveznek a GPS-bejegyzésekkel szemben.</p><p>Az ajánlat akkor is megjelenik, ha a <strong>Csatlakozás</strong> megnyomása után a tachográf nem található – de csak akkor, ha a kártya a tachográfban van. A GPS kapcsolati hiba esetén a Basic verzióban is működik.</p>"
+      "content": "<p>Ha a menetíróval megszakad a kapcsolat, az alkalmazás felajánlja: <strong>„GPS használata a kapcsolat helyreállásáig”</strong>. A GPS ekkor a GPS-módhoz hasonlóan felismeri a vezetést és a megállásokat, a bejegyzések pedig a járművezetői kártya idővonalára kerülnek. Közben a főképernyő a <strong>GPS mód</strong> kártyát mutatja: a GPS-szel rögzített tevékenységek csak az alkalmazásban vannak, nem a járművezetői kártyán – egy kártyaletöltés ellenőrzi őket. 5 perc állás után az alkalmazás megkérdezi, kikapcsolja-e a GPS-módot (<strong>GPS kikapcsolása</strong> / <strong>Marad</strong>). Amikor a kapcsolat helyreáll, a rögzítést újra a menetíró veszi át, és adatai elsőbbséget élveznek a GPS-bejegyzésekkel szemben.</p><p>Az ajánlat a <strong>Csatlakozás</strong> megnyomása után is megjelenik, ha a menetírót nem sikerült megtalálni – de csak akkor, ha a kártya a menetíróban van. A kapcsolathiba alatti GPS a Basic verzióban is működik.</p>"
     },
     "s5c": {
       "title": "A tachográf mód beállításai",

@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Nagłówek",
-      "content": "<p>Logo, nazwa aplikacji i rodzaj konta (BASIC / PREMIUM). Menu ⋮ prowadzi do: Ustawienia, Status aplikacji, Kopia i synchronizacja, Pamięć i dane, Odczyt karty (USB), Tachograf (Bluetooth), Pojazdy, Kierowcy, O programie.</p>"
+      "content": "<p>Logo, nazwa aplikacji i rodzaj konta (BASIC / TRIAL / PREMIUM). Menu ⋮ prowadzi do: Ustawienia, Status aplikacji, Kopia i synchronizacja, Pamięć i dane, Odczyt karty (USB), Tachograf (Bluetooth), Pojazdy, Kierowcy, O programie.</p>"
     },
     "s2": {
       "title": "Pasek źródła: Tryb i Karta",
-      "content": "<p>Pod nagłówkiem jest pasek z tym, co pokazuje ekran (np. „Tachograf: kierowca” albo „GPS: kierowca”) i dwoma przyciskami:</p><ul><li><strong>Tryb</strong> – co rejestruje na żywo: <strong>Tachograf (Bluetooth)</strong>, <strong>Tylko GPS</strong>, <strong>GPS + Karta</strong> albo <strong>Bez rejestracji (tylko karta)</strong>. Zmiana trybu wymaga potwierdzenia, a każdy tryb ma osobne dane. Jeśli w chwili przełączenia trwa praca, po przełączeniu nadal pozostaje otwarta, natomiast rejestracja w poprzednim trybie zostaje przerwana.</li><li><strong>Karta</strong> – przeglądanie danych wczytanej karty kierowcy. Przeglądanie karty nie przerywa rejestracji w wybranym trybie: pasek pokazuje wtedy „Przeglądasz: …” i „● rejestruje: …”, a <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji.</li></ul><p>W trybie GPS bez wybranego kierowcy pasek pyta „Kto jeździ?”.</p>"
+      "content": "<p>Pod nagłówkiem jest pasek z tym, co pokazuje ekran (np. „Tachograf: kierowca” albo „GPS: kierowca”) i dwoma przyciskami:</p><ul><li><strong>Tryb</strong> – co rejestruje na żywo: <strong>Tachograf (Bluetooth)</strong>, <strong>GPS telefonu</strong> albo <strong>Bez rejestracji (tylko karta)</strong>. Tachograf i GPS wykluczają się – rejestruje zawsze tylko jedno z nich. Zmiana trybu wymaga potwierdzenia, a okno mówi, co zostanie rozłączone. Jeśli w chwili przełączenia trwa praca, okno zaleca zakończenie pracy przed przejściem. W trybie GPS menu ma też pozycję <strong>Zmień kierowcę</strong>.</li><li><strong>Karta</strong> – przeglądanie danych wczytanej karty kierowcy. Przeglądanie karty nie przerywa rejestracji w wybranym trybie: pasek pokazuje wtedy „Przeglądasz: …” i „● rejestruje: …”, a <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji.</li></ul><p>Wpisy z GPS trafiają na oś czasu karty kierowcy, do którego są przypisane, razem z danymi z karty i z tachografu – oś czasu kierowcy jest jedna, niezależnie od trybu. W trybie GPS bez wybranego kierowcy pasek pyta „Kto jeździ?”.</p>"
     },
     "s3": {
       "title": "Tryb tachografu: pasek tachografu",
-      "content": "<p>W trybie tachografu pod paskiem źródła jest pasek tachografu: zasilanie, stan połączenia z rejestracją pojazdu (Połączono / Łączenie… / Rozłączony, przycisk Połącz), karta w slocie (np. Karta włożona) i stan pracy (W pracy / Poza pracą). Duży przycisk zmienia się z sytuacją:</p><ul><li>poza pracą – <strong>ROZPOCZNIJ PRACĘ</strong>, w pracy – <strong>ZAKOŃCZ PRACĘ</strong>,</li><li>karta wyjęta – <strong>KREATOR WPISÓW</strong> (wpisy oczekujące ⧗),</li><li>brak połączenia – <strong>POTWIERDŹ CZYNNOŚĆ</strong>.</li></ul><p>Szczegóły: <a href=\"../tachograph-daily/\">Tryb tachografu – praca na co dzień</a>.</p>"
+      "content": "<p>W trybie tachografu pod paskiem źródła jest pasek tachografu: zasilanie, stan połączenia z rejestracją pojazdu (Połączono / Łączenie… / Rozłączony, przycisk <strong>Połącz</strong>), karta w slocie (np. Karta włożona) i stan pracy (W pracy / Poza pracą). Duży przycisk zmienia się z sytuacją:</p><ul><li>poza pracą – <strong>ROZPOCZNIJ PRACĘ</strong>, w pracy – <strong>ZAKOŃCZ PRACĘ</strong>,</li><li>karta wyjęta – <strong>KREATOR WPISÓW</strong> (wpisy oczekujące ⧗),</li><li>brak połączenia – <strong>POTWIERDŹ CZYNNOŚĆ</strong>.</li></ul><p>Gdy przy awarii połączenia rejestruje GPS, ekran pokazuje kartę <strong>Tryb GPS</strong>: GPS zapisuje czynności tylko w aplikacji, nie na karcie kierowcy, a pobranie karty je zweryfikuje. Po 5 minutach postoju aplikacja pyta, czy wyłączyć tryb GPS (<strong>Wyłącz GPS</strong> / <strong>Zostaw</strong>).</p><p>Szczegóły: <a href=\"../tachograph-daily/\">Tryb tachografu – praca na co dzień</a>.</p>"
     },
     "s4": {
       "title": "Tryb GPS: wykrywanie jazdy i praca",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Trzy różne rzeczy",
-      "content": "<ul><li><strong>Tryb</strong> (Tachograf / GPS / GPS + Karta / Bez rejestracji) – skąd pochodzą dane.</li><li><strong>Tryb wykrywania jazdy</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Czynność</strong> (jazda / praca / dyspozycyjność / odpoczynek) – co kierowca robi teraz.</li></ul>"
+      "content": "<ul><li><strong>Tryb</strong> (Tachograf / GPS / Bez rejestracji) – co rejestruje na żywo.</li><li><strong>Tryb wykrywania jazdy</strong> (AUTO / RĘCZNE / WYŁĄCZONE) – tylko w trybie GPS.</li><li><strong>Czynność</strong> (jazda / praca / dyspozycyjność / odpoczynek) – co kierowca robi teraz.</li></ul>"
     }
   },
   "navigation": {

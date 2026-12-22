@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "Bağlantı arızasında GPS",
-      "content": "<p>Takografla bağlantı arızalandığında uygulama şunu önerir: <strong>“Bağlantı geri gelene kadar GPS kullan”</strong>. GPS bu durumda sürüşü ve duruşları GPS modundaki gibi algılar ve kayıtlar sürücü kartının zaman çizelgesine gider. Bağlantı geri geldiğinde kaydı yeniden takograf üstlenir ve onun verileri GPS kayıtlarına göre önceliklidir.</p><p>Öneri, takograf bulunamadığında <strong>Bağlan</strong> düğmesine basıldıktan sonra da görünür – ancak yalnızca kart takograftaysa. Bağlantı arızasında GPS Basic sürümde de çalışır.</p>"
+      "content": "<p>Takografla bağlantı koptuğunda uygulama şunu önerir: <strong>“Bağlantı geri gelene kadar GPS kullan”</strong>. GPS o zaman sürüşü ve duraklamaları GPS modundaki gibi tanır ve kayıtlar sürücü kartının zaman çizelgesine gider. Bu sırada ana ekran <strong>GPS modu</strong> kartını gösterir: GPS ile kaydedilen faaliyetler sürücü kartında değil yalnızca uygulamadadır – kart indirme bunları doğrular. 5 dakika durduktan sonra uygulama GPS modunun kapatılıp kapatılmayacağını sorar (<strong>GPS'i kapat</strong> / <strong>Kalsın</strong>). Bağlantı geri geldiğinde kaydı yeniden takograf devralır ve verileri GPS kayıtlarına göre önceliklidir.</p><p>Öneri, takograf bulunamadığında <strong>Bağlan</strong> düğmesine basıldıktan sonra da görünür – ancak yalnızca kart takograftayken. Bağlantı kopmasında GPS Basic sürümde de çalışır.</p>"
     },
     "s5c": {
       "title": "Takograf modu ayarları",

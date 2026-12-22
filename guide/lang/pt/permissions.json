@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Permissões",
-      "content": "<ul><li><strong>Localização Precisa</strong> – velocidade e distância da condução (GPS), local de um registo no modo tacógrafo.</li><li><strong>Localização em Segundo Plano</strong> – deteção de condução com a app fechada. Necessária no modo GPS (opção «Permitir sempre»).</li><li><strong>Reconhecimento de Atividade</strong> – reconhece o movimento do veículo antes de ligar o GPS e poupa bateria.</li><li><strong>Dispositivos próximos (Bluetooth)</strong> – necessário para a ligação ao tacógrafo. No modo GPS é opcional: reconhece o veículo pelo seu áudio Bluetooth, assim uma paragem não termina a condução.</li><li><strong>Notificações</strong> – limites, infrações, estado do registo e perguntas do tacógrafo.</li></ul>"
+      "content": "<ul><li><strong>Localização Precisa</strong> – velocidade e distância da condução (GPS), local de um registo no modo tacógrafo.</li><li><strong>Localização em segundo plano</strong> – deteção de condução com a aplicação fechada (opção «Permitir sempre»). Necessária no modo GPS; recomendada no modo tacógrafo – para o registo por GPS em caso de falha da ligação e para o mapa do percurso.</li><li><strong>Reconhecimento de Atividade</strong> – reconhece o movimento do veículo antes de ligar o GPS e poupa bateria. No modo tacógrafo deteta o arranque e a paragem entre leituras do tacógrafo – importante nos tacógrafos Stoneridge, lidos com menos frequência.</li><li><strong>Dispositivos próximos (Bluetooth)</strong> – necessária para a ligação ao tacógrafo. Opcional no modo GPS: reconhece o veículo pelo seu áudio Bluetooth, para que uma paragem não termine a condução.</li><li><strong>Notificações</strong> – limites, infrações, estado do registo e perguntas do tacógrafo.</li><li><strong>Despertar com o tacógrafo</strong> (modo tacógrafo, Android 13 e posterior) – o telemóvel liga-se sozinho quando o tacógrafo emparelhado está por perto, mesmo com a aplicação fechada. Ativa-se no último passo do emparelhamento ou aqui.</li></ul>"
     },
     "s2": {
       "title": "Bateria",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Sinal GPS",
-      "content": "<p>Qualidade do sinal: excelente, bom, fraco, muito fraco. No modo tacógrafo o GPS não serve para o registo – o estado «NÃO USADO» é então correto.</p>"
+      "content": "<p>Qualidade do sinal: excelente, bom, fraco, muito fraco. No modo tacógrafo o GPS não serve para o registo (exceto o modo GPS em caso de falha da ligação) – o estado «NÃO USADO» é então correto.</p>"
     },
     "s4": {
       "title": "O que é preciso em cada modo",
-      "content": "<ul><li><strong>GPS:</strong> localização precisa, localização em segundo plano, reconhecimento de atividade, notificações, sem otimização de bateria; Bluetooth opcional.</li><li><strong>Tacógrafo:</strong> Dispositivos próximos (Bluetooth), notificações, sem otimização de bateria; localização durante a utilização da app (sugere o país do registo), em segundo plano – só para o mapa da rota.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> localização precisa, localização em segundo plano, reconhecimento de atividade, notificações, sem otimização de bateria; Bluetooth opcional.</li><li><strong>Tacógrafo:</strong> necessárias Dispositivos próximos (Bluetooth) e notificações, sem otimização de bateria; recomendadas a localização sempre («Permitir sempre») e o reconhecimento de atividade – sem elas o registo funciona, mas sem GPS em caso de falha da ligação e com deteção mais lenta do arranque e da paragem; Despertar com o tacógrafo.</li></ul>"
     },
     "s5": {
       "title": "Quando algo não funciona",

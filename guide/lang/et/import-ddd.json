@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Juhid",
-      "content": "<p>Juht lisatakse kaardi lugemisel automaatselt (kaardi number, nimi); kui juht on juba olemas, tema andmed uuendatakse. Menüü ⋮ → <strong>Juhid</strong> näitab loendit, puudutus – juhi lehte:</p><ul><li>kaart (kehtivus, number), tähtajad (kaardi allalaadimine iga 28 päeva järel),</li><li>andmed rakenduses allikate kaupa (kaart, sõidumeerik, GPS, käsitsi) – <strong>Sirvi</strong>, <strong>Analüüs</strong>,</li><li>selle kaardi .ddd lugemised, kaardile salvestatud sündmused ja kontrollid,</li><li>„Määra GPS-juhiks“ – GPS-kirjed kuuluvad sellele juhile.</li></ul>"
+      "content": "<p>Juht lisatakse automaatselt kaardi lugemisel (kaardi number, ees- ja perekonnanimi); kui ta on juba olemas, tema andmeid uuendatakse. Menüü ⋮ → <strong>Juhid</strong> näitab loendit ja vajutus – juhi kaarti:</p><ul><li>kaart (kehtivus, number), tähtajad (kaardi allalaadimine iga 28 päeva järel),</li><li>andmed rakenduses allika järgi (kaart, sõidumeerik, GPS, käsitsi) – vaatamine, analüüs,</li><li>selle kaardi .ddd-lugemised, kaardile kirjutatud sündmused ja kontrollid,</li><li><strong>Määra aktiivseks juhiks</strong> – uued GPS-kirjed salvestatakse sellele juhile.</li></ul><p>Kui rakenduses on GPS-režiimi kirjeid ilma määratud juhita, küsib kaardi lugemine, kas need kuuluvad sellele kaardile („Juhikaart“); pärast kinnitamist (<strong>Jah, määra</strong>) liidetakse need selle kaardi andmetega. Kaardita kirjeid saab määrata ka hiljem: menüü ⋮ → Juhid → <strong>Määra</strong>.</p>"
     },
     "s6": {
       "title": "Järgmised lugemised",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Kaardi andmete sirvimine",
-      "content": "<p>Sirvimiseks on vaja kaardilt imporditud kirjeid (Premium). Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); salvestus jätkub taustal. <strong>Tagasi otse</strong> naaseb praeguse salvestuse juurde. Režiim <strong>GPS + kaart</strong> ühendab kaardi GPS-iga: kus on kaardi andmed, kehtib kaart, ülejäänud ajal GPS. Kaardi andmed ei kirjuta GPS-andmeid üle – need on eraldi allikad.</p>"
+      "content": "<p>Vaatamiseks on vaja kaardilt imporditud kirjeid (Premium). Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); registreerimine jätkub taustal. <strong>Tagasi otse</strong> naaseb jooksva registreerimise juurde.</p><p>Juhil on üks ajatelg: sellele kaardile määratud kaardi-, sõidumeeriku- ja GPS-kirjed on sellel koos. Kus on kaardi andmed, kehtib kaart; ülejäänud ajal – sõidumeeriku- või GPS-kirjed. GPS-kirjeid seejuures ei kustutata, need on ainult peidetud kaardi andmete alla.</p>"
     },
     "s8": {
       "title": "Analüüs",

@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "Nicht verwechseln",
-      "content": "<ul><li><strong>Aufzeichnungsmodus</strong> (Fahrtenschreiber / GPS / GPS + Karte / Keine Aufzeichnung) – Schaltfläche Modus.</li><li><strong>Erkennungsmodus</strong> (AUTO / MANUAL / OFF) – nur im GPS-Modus.</li><li><strong>Erkennungsgenauigkeit</strong> (Hoch / Ausgewogen / Energiesparmodus) – Art der GPS-Nutzung.</li><li><strong>Erkennungsstatus</strong> (im Fahrzeug, außerhalb des Fahrzeugs…) – was die App gerade weiß.</li></ul>"
+      "content": "<ul><li><strong>Aufzeichnungsmodus</strong> (Fahrtenschreiber / GPS / Keine Aufzeichnung) – Schaltfläche Modus.</li><li><strong>Erkennungsmodus</strong> (AUTO / MANUAL / OFF) – nur im GPS-Modus.</li><li><strong>Erkennungsgenauigkeit</strong> (Hoch / Ausgewogen / Energiesparmodus) – Art der GPS-Nutzung.</li><li><strong>Erkennungsstatus</strong> (im Fahrzeug, außerhalb des Fahrzeugs…) – was die App gerade weiß.</li></ul>"
     }
   },
   "navigation": {

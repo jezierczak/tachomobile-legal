@@ -34,7 +34,7 @@
     },
     "s8": {
       "title": "A nu se confunda",
-      "content": "<ul><li><strong>Modul de înregistrare</strong> (Tahograf / GPS / GPS + Card / Fără înregistrare) – butonul Mod.</li><li><strong>Modul de detectare</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Precizia detectării</strong> (Ridicată / Echilibrat / Economisire Baterie) – modul de folosire a GPS-ului.</li><li><strong>Starea detectării</strong> (în vehicul, în afara vehiculului…) – ce știe aplicația în acest moment.</li></ul>"
+      "content": "<ul><li><strong>Modul de înregistrare</strong> (Tahograf / GPS / Fără înregistrare) – butonul Mod.</li><li><strong>Modul de detectare</strong> (AUTO / MANUAL / OFF) – doar în modul GPS.</li><li><strong>Precizia detectării</strong> (Ridicată / Echilibrat / Economisire Baterie) – modul de folosire a GPS-ului.</li><li><strong>Starea detectării</strong> (în vehicul, în afara vehiculului…) – ce știe aplicația în acest moment.</li></ul>"
     }
   },
   "navigation": {

@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Șoferi",
-      "content": "<p>Conducătorul este adăugat automat la citirea cardului (număr de card, nume); dacă există deja, datele lui sunt actualizate. Meniul ⋮ → <strong>Șoferi</strong> arată lista, iar o atingere – fișa conducătorului:</p><ul><li>cardul (valabilitate, număr), termene (descărcarea cardului la fiecare 28 de zile),</li><li>datele din aplicație pe surse (card, tahograf, GPS, manual) – <strong>Răsfoiește</strong>, <strong>Analiză</strong>,</li><li>citirile .ddd ale acestui card, evenimentele și controalele salvate pe card,</li><li>„Setează ca conducător GPS” – înregistrările GPS aparțin acestui conducător.</li></ul>"
+      "content": "<p>Șoferul este adăugat automat la citirea cardului (număr de card, nume); dacă există deja, datele lui sunt actualizate. Meniul ⋮ → <strong>Șoferi</strong> arată lista, iar apăsarea – fișa șoferului:</p><ul><li>card (valabilitate, număr), termene (descărcarea cardului la fiecare 28 de zile),</li><li>date în aplicație pe surse (card, tahograf, GPS, manual) – vizualizare, analiză,</li><li>citirile .ddd ale acestui card, evenimente și controale înregistrate pe card,</li><li><strong>Setează ca șofer activ</strong> – noile înregistrări GPS se fac pentru acest șofer.</li></ul><p>Dacă în aplicație există înregistrări din modul GPS fără șofer atribuit, citirea cardului întreabă dacă aparțin acestui card („Card de șofer”); după confirmare (<strong>Da, atribuie</strong>) se alătură datelor acestui card. Înregistrările fără card pot fi atribuite și mai târziu: meniul ⋮ → Șoferi → <strong>Atribuie</strong>.</p>"
     },
     "s6": {
       "title": "Citirile următoare",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Vizualizarea datelor cardului",
-      "content": "<p>Răsfoirea necesită înregistrări importate de pe card (Premium). Pe ecranul principal, butonul <strong>Card</strong> deschide datele cardului ales („Vizualizare: …”); înregistrarea continuă în fundal. <strong>Înapoi la live</strong> revine la înregistrarea curentă. Modul <strong>GPS + Card</strong> combină cardul cu GPS-ul: unde există date de pe card, contează cardul, în restul timpului GPS-ul. Datele cardului nu suprascriu datele GPS – sunt surse separate.</p>"
+      "content": "<p>Vizualizarea necesită înregistrări importate de pe card (Premium). Pe ecranul principal butonul <strong>Card</strong> deschide datele cardului ales („Vizualizare: …”); înregistrarea continuă în fundal. <strong>Înapoi la live</strong> revine la înregistrarea curentă.</p><p>Șoferul are o singură axă de timp: înregistrările de pe card, ale tahografului și ale GPS-ului atribuite acestui card stau pe ea împreună. Unde există date de pe card contează cardul; în restul timpului – înregistrările tahografului sau ale GPS-ului. Înregistrările GPS nu sunt șterse, ci doar ascunse sub datele cardului.</p>"
     },
     "s8": {
       "title": "Analiză",

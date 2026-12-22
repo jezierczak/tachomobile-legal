@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Sürücüler",
-      "content": "<p>Sürücü kart okunurken otomatik olarak eklenir (kart numarası, ad); zaten varsa bilgileri güncellenir. ⋮ menüsü → <strong>Sürücüler</strong> listeyi gösterir, dokunmak ise sürücü sayfasını:</p><ul><li>kart (geçerlilik, numara), son tarihler (her 28 günde bir kart indirme),</li><li>uygulamadaki veriler kaynağa göre (kart, takograf, GPS, manuel) – <strong>Göz at</strong>, <strong>Analiz</strong>,</li><li>bu kartın .ddd okumaları, kartta kayıtlı olaylar ve denetimler,</li><li>„GPS sürücüsü olarak ayarla“ – GPS kayıtları bu sürücüye aittir.</li></ul>"
+      "content": "<p>Sürücü kart okunurken otomatik eklenir (kart numarası, ad soyad); zaten varsa verileri güncellenir. ⋮ menüsü → <strong>Sürücüler</strong> listeyi gösterir, basmak ise sürücü kartını açar:</p><ul><li>kart (geçerlilik, numara), süreler (her 28 günde bir kart indirme),</li><li>uygulamadaki veriler kaynağa göre (kart, takograf, GPS, manuel) – görüntüleme, analiz,</li><li>bu kartın .ddd okumaları, kartta kayıtlı olaylar ve denetimler,</li><li><strong>Aktif sürücü yap</strong> – yeni GPS kayıtları bu sürücü için kaydedilir.</li></ul><p>Uygulamada atanmış sürücüsü olmayan GPS modu kayıtları varsa, kart okuma bunların bu karta ait olup olmadığını sorar (“Sürücü kartı”); onaydan sonra (<strong>Evet, ata</strong>) bu kartın verilerine eklenir. Kartsız kayıtlar daha sonra da atanabilir: ⋮ menüsü → Sürücüler → <strong>Ata</strong>.</p>"
     },
     "s6": {
       "title": "Sonraki okumalar",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Kart verilerini görüntüleme",
-      "content": "<p>Göz atmak için karttan içe aktarılmış kayıtlar gerekir (Premium). Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar („Görüntüleme: …“); kayıt arka planda sürer. <strong>Canlıya dön</strong> mevcut kayda geri döner. <strong>GPS + Kart</strong> modu kartı GPS ile birleştirir: kart verisi olan yerde kart, kalan sürede GPS sayılır. Kart verileri GPS verilerinin üzerine yazmaz – bunlar ayrı kaynaklardır.</p>"
+      "content": "<p>Görüntüleme karttan içe aktarılmış kayıtlar gerektirir (Premium). Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar (“Görüntüleme: …”); kayıt arka planda sürer. <strong>Canlıya dön</strong> süren kayda döner.</p><p>Sürücünün tek bir zaman çizelgesi vardır: bu karta atanmış kart, takograf ve GPS kayıtları üzerinde birliktedir. Kart verisi olan yerde kart geçerlidir; kalan sürede – takograf veya GPS kayıtları. GPS kayıtları bu sırada silinmez, yalnızca kart verilerinin altında gizlenir.</p>"
     },
     "s8": {
       "title": "Analiz",

@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Autorisations",
-      "content": "<ul><li><strong>Localisation précise</strong> – vitesse et distance de conduite (GPS), lieu d'une saisie en mode tachygraphe.</li><li><strong>Localisation en arrière-plan</strong> – détection de conduite application fermée. Requise en mode GPS (option « Toujours autoriser »).</li><li><strong>Reconnaissance d'activité</strong> – reconnaît le mouvement du véhicule avant l'activation du GPS et économise la batterie.</li><li><strong>Appareils à proximité (Bluetooth)</strong> – requis pour la connexion au tachygraphe. En mode GPS facultatif : reconnaît le véhicule à son audio Bluetooth, ainsi un arrêt ne met pas fin à la conduite.</li><li><strong>Notifications</strong> – limites, infractions, état de l'enregistrement et questions du tachygraphe.</li></ul>"
+      "content": "<ul><li><strong>Localisation précise</strong> – vitesse et distance de conduite (GPS), lieu d'une saisie en mode tachygraphe.</li><li><strong>Position en arrière-plan</strong> – détection de conduite application fermée (option « Toujours autoriser »). Requise en mode GPS ; recommandée en mode tachygraphe – pour l'enregistrement par GPS en cas de panne de connexion et pour la carte du trajet.</li><li><strong>Reconnaissance d'activité</strong> – reconnaît le mouvement du véhicule avant d'allumer le GPS et économise la batterie. En mode tachygraphe, détecte le démarrage et l'arrêt entre les lectures du tachygraphe – important pour les tachygraphes Stoneridge, lus moins souvent.</li><li><strong>Appareils à proximité (Bluetooth)</strong> – requise pour la connexion avec le tachygraphe. Facultative en mode GPS : reconnaît le véhicule à son audio Bluetooth, pour qu'un arrêt ne termine pas la conduite.</li><li><strong>Notifications</strong> – limites, infractions, état de l'enregistrement et questions du tachygraphe.</li><li><strong>Réveil avec le tachygraphe</strong> (mode tachygraphe, Android 13 et plus) – le téléphone se connecte seul quand le tachygraphe appairé est à proximité, même application fermée. S'active à la dernière étape de l'appairage ou ici.</li></ul>"
     },
     "s2": {
       "title": "Batterie",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "Signal GPS",
-      "content": "<p>Qualité du signal : excellent, bon, faible, très faible. En mode tachygraphe, le GPS ne sert pas à l'enregistrement – l'état « NON UTILISÉ » est alors correct.</p>"
+      "content": "<p>Qualité du signal : excellent, bon, faible, très faible. En mode tachygraphe, le GPS ne sert pas à l'enregistrement (sauf le mode GPS en cas de panne de connexion) – l'état « NON UTILISÉ » est alors normal.</p>"
     },
     "s4": {
       "title": "Ce qu'il faut dans quel mode",
-      "content": "<ul><li><strong>GPS :</strong> localisation précise, localisation en arrière-plan, reconnaissance d'activité, notifications, sans optimisation de la batterie ; Bluetooth facultatif.</li><li><strong>Tachygraphe :</strong> Appareils à proximité (Bluetooth), notifications, sans optimisation de la batterie ; localisation pendant l'utilisation de l'application (propose le pays de la saisie), en arrière-plan – uniquement pour la carte de l'itinéraire.</li></ul>"
+      "content": "<ul><li><strong>GPS :</strong> position précise, position en arrière-plan, reconnaissance de l'activité, notifications, pas d'optimisation de batterie ; Bluetooth facultatif.</li><li><strong>Tachygraphe :</strong> requis Appareils à proximité (Bluetooth) et notifications, pas d'optimisation de batterie ; recommandés la position en permanence (« Toujours autoriser ») et la reconnaissance de l'activité – sans elles l'enregistrement fonctionne, mais sans GPS en cas de panne de connexion et avec une détection plus lente du démarrage et de l'arrêt ; Réveil avec le tachygraphe.</li></ul>"
     },
     "s5": {
       "title": "Quand quelque chose ne marche pas",

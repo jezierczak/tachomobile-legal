@@ -10,15 +10,15 @@
   "sections": {
     "s1": {
       "title": "Cabeçalho",
-      "content": "<p>Logótipo, nome da app e tipo de conta (BASIC / PREMIUM). O menu ⋮ leva a: Definições, Estado da App, Conta e Nuvem, Armazenamento e dados, Ler cartão (USB), Tacógrafo (Bluetooth), Veículos, Condutores, Sobre.</p>"
+      "content": "<p>Logótipo, nome da aplicação e tipo de conta (BASIC / TRIAL / PREMIUM). O menu ⋮ leva a: Definições, Estado da App, Conta e Nuvem, Armazenamento e dados, Ler cartão (USB), Tacógrafo (Bluetooth), Veículos, Condutores, Sobre.</p>"
     },
     "s2": {
       "title": "Barra da fonte: Modo e Cartão",
-      "content": "<p>Por baixo do cabeçalho há uma barra com o que o ecrã mostra (p. ex. «Tacógrafo: condutor» ou «GPS: condutor») e dois botões:</p><ul><li><strong>Modo</strong> – o que regista em direto: <strong>Tacógrafo (Bluetooth)</strong>, <strong>Apenas GPS</strong>, <strong>GPS + Cartão</strong> ou <strong>Sem registo (só cartão)</strong>. A mudança de modo exige confirmação e cada modo tem os seus próprios dados. Se no momento da mudança houver trabalho em curso, continua aberto depois da mudança, mas o registo no modo anterior é interrompido.</li><li><strong>Cartão</strong> – consulta dos dados de um cartão de condutor carregado. Consultar o cartão não interrompe o registo no modo escolhido – continua em segundo plano, e <strong>Voltar ao direto</strong> volta ao registo em direto.</li></ul><p>No modo GPS sem condutor escolhido, a barra pergunta «Quem conduz?».</p>"
+      "content": "<p>Por baixo do cabeçalho há uma barra com o que o ecrã mostra (p. ex. «Tacógrafo: condutor» ou «GPS: condutor») e dois botões:</p><ul><li><strong>Modo</strong> – o que regista em direto: <strong>Tacógrafo (Bluetooth)</strong>, <strong>GPS do telefone</strong> ou <strong>Sem registo (só cartão)</strong>. O tacógrafo e o GPS excluem-se – regista sempre só um deles. A mudança de modo requer confirmação, e a janela indica o que será desligado. Se houver trabalho em curso no momento da mudança, a janela recomenda terminar o trabalho antes de mudar. No modo GPS o menu tem também <strong>Mudar de condutor</strong>.</li><li><strong>Cartão</strong> – consulta dos dados de um cartão de condutor lido. A consulta não interrompe o registo no modo escolhido: a barra mostra então «A ver: …» e «● a registar: …», e <strong>Voltar ao direto</strong> volta ao registo em curso.</li></ul><p>Os registos GPS vão para a linha temporal do cartão do condutor a que estão atribuídos, juntamente com os dados do cartão e do tacógrafo – o condutor tem uma só linha temporal, qualquer que seja o modo. No modo GPS sem condutor escolhido, a barra pergunta «Quem conduz?».</p>"
     },
     "s3": {
       "title": "Modo tacógrafo: barra do tacógrafo",
-      "content": "<p>No modo tacógrafo, por baixo da barra da fonte está a barra do tacógrafo: alimentação, estado da ligação com a matrícula (Ligado / A ligar… / Desligado, botão Ligar), cartão na ranhura (p. ex. Cartão inserido) e estado do trabalho (A trabalhar / Fora de serviço). O botão grande muda conforme a situação:</p><ul><li>fora de serviço – <strong>INICIAR TRABALHO</strong>, a trabalhar – <strong>TERMINAR TRABALHO</strong>,</li><li>cartão retirado – <strong>ASSISTENTE DE REGISTOS</strong> (registos pendentes ⧗),</li><li>sem ligação – <strong>CONFIRMAR AÇÃO</strong>.</li></ul><p>Detalhes: <a href=\"../tachograph-daily/\">Modo tacógrafo – trabalho diário</a>.</p>"
+      "content": "<p>No modo tacógrafo, por baixo da barra da fonte está a barra do tacógrafo: alimentação, estado da ligação com a matrícula (Ligado / A ligar… / Desligado, botão <strong>Ligar</strong>), o cartão na ranhura (p. ex. Cartão inserido) e o estado do trabalho (A trabalhar / Fora de serviço). O botão grande muda com a situação:</p><ul><li>fora do trabalho – <strong>INICIAR TRABALHO</strong>, no trabalho – <strong>TERMINAR TRABALHO</strong>,</li><li>cartão retirado – <strong>ASSISTENTE DE REGISTOS</strong> (registos pendentes ⧗),</li><li>sem ligação – <strong>CONFIRMAR AÇÃO</strong>.</li></ul><p>Quando o GPS regista durante uma falha da ligação, o ecrã mostra o cartão <strong>Modo GPS</strong>: o GPS regista as atividades só na aplicação, não no cartão de condutor, e uma descarga do cartão vai verificá-las. Após 5 minutos parado, a aplicação pergunta se deve desligar o modo GPS (<strong>Desligar GPS</strong> / <strong>Manter</strong>).</p><p>Detalhes: <a href=\"../tachograph-daily/\">Modo tacógrafo – trabalho diário</a>.</p>"
     },
     "s4": {
       "title": "Modo GPS: deteção de condução e trabalho",
@@ -58,7 +58,7 @@
     },
     "s13": {
       "title": "Três coisas diferentes",
-      "content": "<ul><li><strong>Modo</strong> (Tacógrafo / GPS / GPS + Cartão / Sem registo) – de onde vêm os dados.</li><li><strong>Modo de deteção de condução</strong> (AUTO / MANUAL / OFF) – só no modo GPS.</li><li><strong>Atividade</strong> (condução / trabalho / disponibilidade / repouso) – o que o condutor está a fazer agora.</li></ul>"
+      "content": "<ul><li><strong>Modo</strong> (Tacógrafo / GPS / Sem registo) – de onde vêm os dados.</li><li><strong>Modo de deteção de condução</strong> (AUTO / MANUAL / OFF) – só no modo GPS.</li><li><strong>Atividade</strong> (condução / trabalho / disponibilidade / repouso) – o que o condutor está a fazer agora.</li></ul>"
     }
   },
   "navigation": {

@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Drivers",
-      "content": "<p>The driver is added automatically during the card read (card number, name); if the driver already exists, their data is updated. Menu ⋮ → <strong>Drivers</strong> shows the list, and a tap – the driver's page:</p><ul><li>card (validity, number), due dates (card download every 28 days),</li><li>data in the app split by source (card, tachograph, GPS, manual) – <strong>Browse</strong>, <strong>Analysis</strong>,</li><li>the .ddd reads of this card, events and controls stored on the card,</li><li>“Set as the GPS driver” – GPS entries belong to this driver.</li></ul>"
+      "content": "<p>The driver is added automatically when the card is read (card number, name); if they already exist, their data is updated. Menu ⋮ → <strong>Drivers</strong> shows the list, and pressing a driver – the driver card:</p><ul><li>card (validity, number), deadlines (card download every 28 days),</li><li>data in the app by source (card, tachograph, GPS, manual) – browsing, analysis,</li><li>the .ddd reads of this card, events and checks recorded on the card,</li><li><strong>Set as the active driver</strong> – new GPS entries are recorded for this driver.</li></ul><p>If the app has GPS-mode entries without an assigned driver, the card read asks whether they belong to this card (“Driver card”); after confirmation (<strong>Yes, assign</strong>) they join this card's data. Entries without a card can also be assigned later: menu ⋮ → Drivers → <strong>Assign</strong>.</p>"
     },
     "s6": {
       "title": "Further reads",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Browsing card data",
-      "content": "<p>Browsing needs entries imported from the card (Premium). On the main screen the <strong>Card</strong> button opens the data of the chosen card (“Browsing: …”); recording goes on in the background. <strong>Back to live</strong> returns to the current recording. The <strong>GPS + Card</strong> mode combines the card with GPS: where card data exists, the card counts, the rest of the time GPS. Card data does not overwrite GPS data – they are separate sources.</p>"
+      "content": "<p>Browsing needs entries imported from the card (Premium). On the main screen the <strong>Card</strong> button opens the data of the chosen card (“Browsing: …”); recording continues in the background. <strong>Back to live</strong> returns to the current recording.</p><p>The driver has one timeline: the entries from the card, from the tachograph and from GPS assigned to this card stand on it together. Where there is card data, the card counts; in the remaining time – the entries from the tachograph or GPS. GPS entries are not deleted, only hidden under the card data.</p>"
     },
     "s8": {
       "title": "Analysis",

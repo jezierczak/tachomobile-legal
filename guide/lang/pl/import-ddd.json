@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Kierowcy",
-      "content": "<p>Kierowca zostaje dodany automatycznie podczas odczytu karty (numer karty, imię i nazwisko); jeśli już istnieje, jego dane są aktualizowane. Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a naciśnięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li>„Ustaw jako kierowcę GPS” – wpisy z GPS należą do tego kierowcy.</li></ul>"
+      "content": "<p>Kierowca zostaje dodany automatycznie podczas odczytu karty (numer karty, imię i nazwisko); jeśli już istnieje, jego dane są aktualizowane. Menu ⋮ → <strong>Kierowcy</strong> pokazuje listę, a naciśnięcie – kartę kierowcy:</p><ul><li>karta (ważność, numer), terminy (pobranie karty co 28 dni),</li><li>dane w programie z podziałem na źródła (karta, tachograf, GPS, ręczne) – <strong>Przeglądaj</strong>, <strong>Analiza</strong>,</li><li>odczyty .ddd tej karty, zdarzenia i kontrole zapisane na karcie,</li><li><strong>Ustaw jako aktywnego kierowcę</strong> – nowe wpisy z GPS zapisują się dla tego kierowcy.</li></ul><p>Jeśli w aplikacji są wpisy z trybu GPS bez przypisanego kierowcy, odczyt karty pyta, czy należą do tej karty („Karta kierowcy”); po potwierdzeniu (<strong>Tak, przypisz</strong>) dołączają do danych tej karty. Wpisy bez karty można też przypisać później: menu ⋮ → Kierowcy → <strong>Przypisz</strong>.</p>"
     },
     "s6": {
       "title": "Kolejne odczyty",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Przeglądanie danych karty",
-      "content": "<p>Przeglądanie wymaga wpisów zaimportowanych z karty (Premium). Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji. Tryb <strong>GPS + Karta</strong> łączy kartę z GPS: tam, gdzie są dane karty, liczy się karta, w pozostałym czasie GPS. Dane karty nie nadpisują danych GPS – to osobne źródła.</p>"
+      "content": "<p>Przeglądanie wymaga wpisów zaimportowanych z karty (Premium). Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji.</p><p>Oś czasu kierowcy jest jedna: wpisy z karty, z tachografu i z GPS przypisane do tej karty stoją na niej razem. Tam, gdzie są dane karty, liczy się karta; w pozostałym czasie – wpisy z tachografu albo z GPS. Wpisy z GPS nie są przy tym usuwane, tylko ukryte pod danymi karty.</p>"
     },
     "s8": {
       "title": "Analiza",

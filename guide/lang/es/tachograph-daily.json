@@ -30,7 +30,7 @@
     },
     "s5b": {
       "title": "GPS en caso de fallo de conexión",
-      "content": "<p>Ante un fallo de la conexión con el tacógrafo, la aplicación propone: <strong>«Usar GPS hasta recuperar la conexión»</strong>. El GPS detecta entonces la conducción y las paradas como en el modo GPS, y las entradas van a la línea de tiempo de la tarjeta del conductor. Cuando vuelve la conexión, el tacógrafo retoma el registro, y sus datos tienen prioridad sobre las entradas GPS.</p><p>La propuesta aparece también al pulsar <strong>Conectar</strong> cuando no se pudo encontrar el tacógrafo – pero solo si la tarjeta está en el tacógrafo. El GPS en caso de fallo de conexión funciona también en la versión Basic.</p>"
+      "content": "<p>Cuando falla la conexión con el tacógrafo, la aplicación ofrece: <strong>«Usar GPS hasta recuperar la conexión»</strong>. El GPS detecta entonces la conducción y las paradas como en el modo GPS, y los registros van a la línea de tiempo de la tarjeta del conductor. Mientras tanto, la pantalla principal muestra la tarjeta <strong>Modo GPS</strong>: las actividades registradas por GPS están solo en la aplicación, no en la tarjeta del conductor – una descarga de la tarjeta las verificará. Tras 5 minutos parado, la aplicación pregunta si desactivar el modo GPS (<strong>Apagar GPS</strong> / <strong>Mantener</strong>). Al volver la conexión, el tacógrafo retoma el registro y sus datos tienen prioridad sobre los registros GPS.</p><p>La oferta aparece también tras pulsar <strong>Conectar</strong> si no se encontró el tacógrafo – pero solo si la tarjeta está en el tacógrafo. El GPS en caso de fallo funciona también en la versión Basic.</p>"
     },
     "s5c": {
       "title": "Ajustes del modo tacógrafo",

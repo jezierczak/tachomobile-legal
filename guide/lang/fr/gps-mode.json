@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Mode GPS et mode tachygraphe",
-      "content": "<p>Le mode se choisit sur l'écran principal avec le bouton <strong>Mode</strong>. Chaque mode a ses propres données :</p><ul><li><strong>GPS uniquement</strong> ou <strong>GPS + Carte</strong> – la conduite est détectée par le téléphone.</li><li><strong>Tachygraphe (Bluetooth)</strong> – activités du tachygraphe en Bluetooth ; la détection de conduite par GPS est désactivée.</li><li><strong>Sans enregistrement (carte seule)</strong> – uniquement la consultation des données de la carte.</li></ul><p>Si un travail est en cours au moment du changement, il reste ouvert après le changement, mais l'enregistrement dans le mode précédent s'arrête.</p>"
+      "content": "<p>Le mode se choisit sur l'écran principal avec le bouton <strong>Mode</strong>. Le tachygraphe et le GPS s'excluent – un seul enregistre à la fois :</p><ul><li><strong>GPS du téléphone</strong> – le téléphone détecte la conduite.</li><li><strong>Tachygraphe (Bluetooth)</strong> – activités du tachygraphe par Bluetooth ; la détection de conduite par GPS est désactivée, sauf le mode GPS en cas de panne de connexion.</li><li><strong>Sans enregistrement (carte seule)</strong> – seulement la consultation des données de la carte.</li></ul><p>Le conducteur a une seule chronologie : les saisies GPS sont rattachées à la carte du conducteur et figurent sur sa chronologie avec les saisies du tachygraphe et de la carte. S'il existe des données du tachygraphe ou de la carte pour la même période, elles priment. Le changement de mode demande une confirmation ; si un travail est en cours, la fenêtre recommande de le terminer avant de changer.</p>"
     },
     "s3": {
       "title": "Basic et Premium",

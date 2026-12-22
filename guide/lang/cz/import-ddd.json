@@ -26,7 +26,7 @@
     },
     "s5": {
       "title": "Řidiči",
-      "content": "<p>Řidič se přidá automaticky při načtení karty (číslo karty, jméno); pokud už existuje, jeho údaje se aktualizují. Menu ⋮ → <strong>Řidiči</strong> ukáže seznam a klepnutí – kartu řidiče:</p><ul><li>karta (platnost, číslo), termíny (stažení karty každých 28 dní),</li><li>data v aplikaci podle zdroje (karta, tachograf, GPS, ruční) – <strong>Procházet</strong>, <strong>Analýza</strong>,</li><li>čtení .ddd této karty, události a kontroly uložené na kartě,</li><li>„Nastavit jako řidiče GPS“ – záznamy z GPS patří tomuto řidiči.</li></ul>"
+      "content": "<p>Řidič se přidá automaticky při čtení karty (číslo karty, jméno a příjmení); pokud už existuje, jeho data se aktualizují. Menu ⋮ → <strong>Řidiči</strong> ukazuje seznam a stisknutí – kartu řidiče:</p><ul><li>karta (platnost, číslo), termíny (stažení karty každých 28 dní),</li><li>data v aplikaci podle zdroje (karta, tachograf, GPS, ruční) – prohlížení, analýza,</li><li>čtení .ddd této karty, události a kontroly zapsané na kartě,</li><li><strong>Nastavit jako aktivního řidiče</strong> – nové záznamy z GPS se ukládají pro tohoto řidiče.</li></ul><p>Pokud jsou v aplikaci záznamy z režimu GPS bez přiřazeného řidiče, čtení karty se zeptá, zda patří k této kartě („Karta řidiče“); po potvrzení (<strong>Ano, přiřadit</strong>) se připojí k datům této karty. Záznamy bez karty lze přiřadit i později: menu ⋮ → Řidiči → <strong>Přiřadit</strong>.</p>"
     },
     "s6": {
       "title": "Další načtení",
@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Prohlížení dat karty",
-      "content": "<p>Procházení vyžaduje záznamy importované z karty (Premium). Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam běží dál na pozadí. <strong>Zpět na živě</strong> vrátí k aktuálnímu záznamu. Režim <strong>GPS + karta</strong> spojuje kartu s GPS: kde jsou data karty, platí karta, ve zbývajícím čase GPS. Data karty nepřepisují data GPS – jsou to oddělené zdroje.</p>"
+      "content": "<p>Prohlížení vyžaduje záznamy importované z karty (Premium). Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam pokračuje na pozadí. <strong>Zpět na živě</strong> se vrací k průběžnému záznamu.</p><p>Řidič má jednu časovou osu: záznamy z karty, z tachografu a z GPS přiřazené k této kartě jsou na ní společně. Tam, kde jsou data karty, platí karta; ve zbývající době – záznamy z tachografu nebo z GPS. Záznamy z GPS se přitom nemažou, jen jsou skryté pod daty karty.</p>"
     },
     "s8": {
       "title": "Analýza",
