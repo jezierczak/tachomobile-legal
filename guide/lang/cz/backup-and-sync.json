@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Soubory: import",
-      "content": "<p><strong>Importovat</strong> se zeptá, co se importuje:</p><ul><li><strong>Záloha programu (.tacho)</strong> – data z jiného telefonu nebo z doby před přeinstalací (Premium). Po zadání hesla, když telefon už data má, volba: <strong>Priorita pro soubor</strong> nebo <strong>Ponechat data v telefonu</strong> při překrytí času. Ze souborů karet v záloze se do archivu přidají jen chybějící.</li><li><strong>Soubor karty řidiče (.ddd, .tgd, .c1b, .esm)</strong> – viz <a href=\"../import-ddd/\">Karta řidiče: načtení a import</a>.</li></ul>"
+      "content": "<p><strong>Importovat</strong> se zeptá, co se importuje:</p><ul><li><strong>Záloha dat programu (.tacho)</strong> – data z jiného telefonu nebo z doby před přeinstalací (Premium). Po zadání hesla, když telefon už data má, volba: <strong>Priorita pro soubor</strong> nebo <strong>Ponechat data v telefonu</strong> při překrytí času. Ze souborů karet v záloze se do archivu přidají jen chybějící.</li><li><strong>Soubor karty řidiče (.ddd, .tgd, .c1b, .esm)</strong> – viz <a href=\"../import-ddd/\">Karta řidiče: načtení a import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Files: import",
-      "content": "<p><strong>Import</strong> asks what is imported:</p><ul><li><strong>Program backup (.tacho)</strong> – data from another phone or from before a reinstall (Premium). After the password: when the phone already has data, the choice – <strong>Priority for file</strong> or <strong>Keep phone data</strong> where the time overlaps. Of the card files in the backup, only the missing ones are added to the archive.</li><li><strong>Driver card file (.ddd, .tgd, .c1b, .esm)</strong> – see <a href=\"../import-ddd/\">Driver card: reading and import</a>.</li></ul>"
+      "content": "<p><strong>Import</strong> asks what is imported:</p><ul><li><strong>Program data backup (.tacho)</strong> – data from another phone or from before a reinstall (Premium). After the password: when the phone already has data, the choice – <strong>Priority for file</strong> or <strong>Keep phone data</strong> where the time overlaps. Of the card files in the backup, only the missing ones are added to the archive.</li><li><strong>Driver card file (.ddd, .tgd, .c1b, .esm)</strong> – see <a href=\"../import-ddd/\">Driver card: reading and import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

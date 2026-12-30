@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Failid: import",
-      "content": "<p><strong>Impordi</strong> küsib, mida imporditakse:</p><ul><li><strong>Programmi varukoopia (.tacho)</strong> – andmed teisest telefonist või enne uuesti installimist (Premium). Pärast parooli, kui telefonis on juba andmeid, valik: kattuva aja korral <strong>Prioriteet failile</strong> või <strong>Säilita telefoni andmed</strong>. Varukoopia kaardifailidest lisatakse arhiivi ainult puuduvad.</li><li><strong>Juhikaardi fail (.ddd, .tgd, .c1b, .esm)</strong> – vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import</a>.</li></ul>"
+      "content": "<p><strong>Impordi</strong> küsib, mida imporditakse:</p><ul><li><strong>Programmi andmete varukoopia (.tacho)</strong> – andmed teisest telefonist või enne uuesti installimist (Premium). Pärast parooli, kui telefonis on juba andmeid, valik: kattuva aja korral <strong>Prioriteet failile</strong> või <strong>Säilita telefoni andmed</strong>. Varukoopia kaardifailidest lisatakse arhiivi ainult puuduvad.</li><li><strong>Juhikaardi fail (.ddd, .tgd, .c1b, .esm)</strong> – vt <a href=\"../import-ddd/\">Juhikaart: lugemine ja import</a>.</li></ul>"
     },
     "s3": {
       "title": "Pilv",

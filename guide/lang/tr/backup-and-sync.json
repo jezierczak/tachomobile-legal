@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Dosyalar: içe aktarma",
-      "content": "<p><strong>İçe Aktar</strong> neyin içe aktarıldığını sorar:</p><ul><li><strong>Program yedeği (.tacho)</strong> – başka bir telefondan veya yeniden kurulumdan önceki veriler (Premium). Paroladan sonra, telefonda zaten veri varsa seçim: süre çakıştığında <strong>Dosya önceliği</strong> veya <strong>Telefon verilerini koru</strong>. Yedekteki kart dosyalarından yalnızca eksik olanlar arşive eklenir.</li><li><strong>Sürücü kartı dosyası (.ddd, .tgd, .c1b, .esm)</strong> – bkz. <a href=\"../import-ddd/\">Sürücü kartı: okuma ve içe aktarma</a>.</li></ul>"
+      "content": "<p><strong>İçe Aktar</strong> neyin içe aktarıldığını sorar:</p><ul><li><strong>Program verilerinin yedeği (.tacho)</strong> – başka bir telefondan veya yeniden kurulumdan önceki veriler (Premium). Paroladan sonra, telefonda zaten veri varsa seçim: süre çakıştığında <strong>Dosya önceliği</strong> veya <strong>Telefon verilerini koru</strong>. Yedekteki kart dosyalarından yalnızca eksik olanlar arşive eklenir.</li><li><strong>Sürücü kartı dosyası (.ddd, .tgd, .c1b, .esm)</strong> – bkz. <a href=\"../import-ddd/\">Sürücü kartı: okuma ve içe aktarma</a>.</li></ul>"
     },
     "s3": {
       "title": "Bulut",

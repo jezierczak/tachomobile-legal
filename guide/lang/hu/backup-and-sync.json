@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Fájlok: importálás",
-      "content": "<p>Az <strong>Importálás</strong> megkérdezi, mit importál:</p><ul><li><strong>Program biztonsági mentése (.tacho)</strong> – adatok másik telefonról vagy újratelepítés előttről (Premium). A jelszó után, ha a telefonon már vannak adatok, választás: <strong>Elsőbbség a fájlnak</strong> vagy <strong>Telefon adatainak megtartása</strong> az átfedő időre. A mentés kártyafájljai közül csak a hiányzók kerülnek az archívumba.</li><li><strong>Járművezetői kártyafájl (.ddd, .tgd, .c1b, .esm)</strong> – lásd <a href=\"../import-ddd/\">Járművezetői kártya: olvasás és importálás</a>.</li></ul>"
+      "content": "<p>Az <strong>Importálás</strong> megkérdezi, mit importál:</p><ul><li><strong>Programadatok biztonsági mentése (.tacho)</strong> – adatok másik telefonról vagy újratelepítés előttről (Premium). A jelszó után, ha a telefonon már vannak adatok, választás: <strong>Elsőbbség a fájlnak</strong> vagy <strong>Telefon adatainak megtartása</strong> az átfedő időre. A mentés kártyafájljai közül csak a hiányzók kerülnek az archívumba.</li><li><strong>Járművezetői kártyafájl (.ddd, .tgd, .c1b, .esm)</strong> – lásd <a href=\"../import-ddd/\">Járművezetői kártya: olvasás és importálás</a>.</li></ul>"
     },
     "s3": {
       "title": "Felhő",

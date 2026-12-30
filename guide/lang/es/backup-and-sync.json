@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Archivos: importación",
-      "content": "<p><strong>Importar</strong> pregunta qué se importa:</p><ul><li><strong>Copia del programa (.tacho)</strong> – datos de otro teléfono o de antes de una reinstalación (Premium). Tras la contraseña, si el teléfono ya tiene datos, se elige: <strong>Prioridad para el archivo</strong> o <strong>Mantener los datos del teléfono</strong> donde el tiempo se solapa. De los archivos de tarjeta de la copia, solo los que faltan se añaden al archivo de lecturas.</li><li><strong>Archivo de tarjeta de conductor (.ddd, .tgd, .c1b, .esm)</strong> – véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
+      "content": "<p><strong>Importar</strong> pregunta qué se importa:</p><ul><li><strong>Copia de los datos del programa (.tacho)</strong> – datos de otro teléfono o de antes de una reinstalación (Premium). Tras la contraseña, si el teléfono ya tiene datos, se elige: <strong>Prioridad para el archivo</strong> o <strong>Mantener los datos del teléfono</strong> donde el tiempo se solapa. De los archivos de tarjeta de la copia, solo los que faltan se añaden al archivo de lecturas.</li><li><strong>Archivo de tarjeta de conductor (.ddd, .tgd, .c1b, .esm)</strong> – véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
     },
     "s3": {
       "title": "Nube",

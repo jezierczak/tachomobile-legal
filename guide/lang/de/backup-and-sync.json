@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Dateien: Import",
-      "content": "<p><strong>Importieren</strong> fragt, was importiert wird:</p><ul><li><strong>Programmsicherung (.tacho)</strong> – Daten von einem anderen Telefon oder von vor einer Neuinstallation (Premium). Nach dem Passwort: hat das Telefon schon Daten, die Wahl – <strong>Priorität für Datei</strong> oder <strong>Telefondaten behalten</strong> bei überlappender Zeit. Von den Kartendateien der Sicherung kommen nur die fehlenden ins Archiv.</li><li><strong>Fahrerkartendatei (.ddd, .tgd, .c1b, .esm)</strong> – siehe <a href=\"../import-ddd/\">Fahrerkarte: Auslesen und Import</a>.</li></ul>"
+      "content": "<p><strong>Importieren</strong> fragt, was importiert wird:</p><ul><li><strong>Sicherung der Programmdaten (.tacho)</strong> – Daten von einem anderen Telefon oder von vor einer Neuinstallation (Premium). Nach dem Passwort: hat das Telefon schon Daten, die Wahl – <strong>Priorität für Datei</strong> oder <strong>Telefondaten behalten</strong> bei überlappender Zeit. Von den Kartendateien der Sicherung kommen nur die fehlenden ins Archiv.</li><li><strong>Fahrerkartendatei (.ddd, .tgd, .c1b, .esm)</strong> – siehe <a href=\"../import-ddd/\">Fahrerkarte: Auslesen und Import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

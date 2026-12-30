@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Fichiers : import",
-      "content": "<p><strong>Importer</strong> demande ce qui est importé :</p><ul><li><strong>Sauvegarde du programme (.tacho)</strong> – données d'un autre téléphone ou d'avant une réinstallation (Premium). Après le mot de passe : si le téléphone a déjà des données, le choix – <strong>Priorité au fichier</strong> ou <strong>Conserver les données du téléphone</strong> là où le temps se chevauche. Des fichiers de carte de la sauvegarde, seuls les manquants sont ajoutés à l'archive.</li><li><strong>Fichier de carte conducteur (.ddd, .tgd, .c1b, .esm)</strong> – voir <a href=\"../import-ddd/\">Carte conducteur : lecture et import</a>.</li></ul>"
+      "content": "<p><strong>Importer</strong> demande ce qui est importé :</p><ul><li><strong>Sauvegarde des données du programme (.tacho)</strong> – données d'un autre téléphone ou d'avant une réinstallation (Premium). Après le mot de passe : si le téléphone a déjà des données, le choix – <strong>Priorité au fichier</strong> ou <strong>Conserver les données du téléphone</strong> là où le temps se chevauche. Des fichiers de carte de la sauvegarde, seuls les manquants sont ajoutés à l'archive.</li><li><strong>Fichier de carte conducteur (.ddd, .tgd, .c1b, .esm)</strong> – voir <a href=\"../import-ddd/\">Carte conducteur : lecture et import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",
