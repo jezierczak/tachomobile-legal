@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Importas į programėlę",
-      "content": "<ul><li><strong>Premium:</strong> kiekvienas atsisiuntimas iš karto importuojamas – kortelės įrašai papildo ir patvirtina tachografo įrašą.</li><li><strong>Basic:</strong> failas lieka archyve, o kartą per 30 dienų kortelės įrašus galima nemokamai importuoti į programėlę importo mygtuku prie nuskaitymo, archyve arba pasirinkus failą. Importo data saugoma „Google“ paskyroje, todėl reikia prisijungti ir turėti interneto ryšį. Importas panaudojamas tik tada, kai nuskaitymas turi naujų įrašų. Atskirai, taip pat nemokamai: pirmasis įrašų sinchronizavimas susiejant su tachografu – vieną kartą kiekvienai transporto priemonei.</li></ul><p>Kito kortelės atsisiuntimo terminas (28 dienos) matomas vairuotojo kortelėje: meniu → Vairuotojai.</p>"
+      "content": "<ul><li><strong>Premium:</strong> kiekvienas atsisiuntimas iš karto importuojamas – kortelės įrašai papildo ir patvirtina tachografo įrašą.</li><li><strong>Basic:</strong> failas lieka archyve, o kartą per 30 dienų kortelės įrašus galima nemokamai importuoti į programėlę importo mygtuku prie nuskaitymo, archyve arba pasirinkus failą. Importo data saugoma „Google“ paskyroje, todėl reikia prisijungti ir turėti interneto ryšį. Importas panaudojamas tik tada, kai nuskaitymas turi naujų įrašų. Atskirai, taip pat nemokamai: pirmasis įrašų sinchronizavimas susiejant su tachografu – vieną kartą kiekvienai transporto priemonei. Jei jis nepavyko arba nepateikė naujų įrašų, juo galima pasinaudoti vėliau nuskaitant kortelę per šį tachografą.</li></ul><p>Kito kortelės atsisiuntimo terminas (28 dienos) matomas vairuotojo kortelėje: meniu → Vairuotojai.</p>"
     },
     "s3": {
       "title": "Įrašų žymos",

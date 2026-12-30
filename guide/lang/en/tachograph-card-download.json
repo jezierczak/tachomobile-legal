@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Import into the app",
-      "content": "<ul><li><strong>Premium:</strong> every download is imported at once – the card entries complete and confirm the tachograph record.</li><li><strong>Basic:</strong> the file stays in the archive, and once every 30 days the card entries can be imported into the app for free, with the import button at the reading, in the archive or after picking a file. The date of the import is kept in the Google account, so sign-in and an internet connection are needed. The import is used up only when the reading brings new entries. Separately, also free: the first entry sync at pairing with the tachograph – once per vehicle.</li></ul><p>The due date of the next card download (28 days) is shown on the driver's page: menu → Drivers.</p>"
+      "content": "<ul><li><strong>Premium:</strong> every download is imported at once – the card entries complete and confirm the tachograph record.</li><li><strong>Basic:</strong> the file stays in the archive, and once every 30 days the card entries can be imported into the app for free, with the import button at the reading, in the archive or after picking a file. The date of the import is kept in the Google account, so sign-in and an internet connection are needed. The import is used up only when the reading brings new entries. Separately, also free: the first entry sync at pairing with the tachograph – once per vehicle. If it did not work or brought no new entries, it stays available for a later card reading through that tachograph.</li></ul><p>The due date of the next card download (28 days) is shown on the driver's page: menu → Drivers.</p>"
     },
     "s3": {
       "title": "Entry marks",

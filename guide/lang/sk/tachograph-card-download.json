@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Import do aplikácie",
-      "content": "<ul><li><strong>Premium:</strong> každé stiahnutie sa hneď importuje – záznamy karty doplnia a potvrdia záznam z tachografu.</li><li><strong>Basic:</strong> súbor zostane v archíve a raz za 30 dní možno záznamy z karty zadarmo importovať do aplikácie tlačidlom importu pri čítaní, v archíve alebo po výbere súboru. Dátum importu sa ukladá v účte Google, preto je potrebné prihlásenie a pripojenie na internet. Import sa využije len vtedy, keď čítanie prinesie nové záznamy. Osobitne, tiež zadarmo: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Termín ďalšieho stiahnutia karty (28 dní) je vidieť na karte vodiča: menu → Vodiči.</p>"
+      "content": "<ul><li><strong>Premium:</strong> každé stiahnutie sa hneď importuje – záznamy karty doplnia a potvrdia záznam z tachografu.</li><li><strong>Basic:</strong> súbor zostane v archíve a raz za 30 dní možno záznamy z karty zadarmo importovať do aplikácie tlačidlom importu pri čítaní, v archíve alebo po výbere súboru. Dátum importu sa ukladá v účte Google, preto je potrebné prihlásenie a pripojenie na internet. Import sa využije len vtedy, keď čítanie prinesie nové záznamy. Osobitne, tiež zadarmo: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo. Ak sa nepodarila alebo nepriniesla nové záznamy, zostáva k dispozícii pri neskoršom načítaní karty cez tento tachograf.</li></ul><p>Termín ďalšieho stiahnutia karty (28 dní) je vidieť na karte vodiča: menu → Vodiči.</p>"
     },
     "s3": {
       "title": "Označenia záznamov",

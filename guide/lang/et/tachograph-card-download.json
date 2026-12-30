@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Import rakendusse",
-      "content": "<ul><li><strong>Premium:</strong> iga allalaadimine imporditakse kohe – kaardi kirjed täiendavad ja kinnitavad sõidumeeriku salvestust.</li><li><strong>Basic:</strong> fail jääb arhiivi ja kord 30 päeva jooksul saab kaardi kirjed tasuta rakendusse importida: impordinupuga lugemise juures, arhiivis või pärast faili valimist. Impordi kuupäev salvestatakse Google'i kontole, seepärast on vaja sisselogimist ja internetiühendust. Import kulub ainult siis, kui lugemine toob uusi kirjeid. Eraldi, samuti tasuta: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Järgmise kaardi allalaadimise tähtaeg (28 päeva) on näha juhi lehel: menüü → Juhid.</p>"
+      "content": "<ul><li><strong>Premium:</strong> iga allalaadimine imporditakse kohe – kaardi kirjed täiendavad ja kinnitavad sõidumeeriku salvestust.</li><li><strong>Basic:</strong> fail jääb arhiivi ja kord 30 päeva jooksul saab kaardi kirjed tasuta rakendusse importida: impordinupuga lugemise juures, arhiivis või pärast faili valimist. Impordi kuupäev salvestatakse Google'i kontole, seepärast on vaja sisselogimist ja internetiühendust. Import kulub ainult siis, kui lugemine toob uusi kirjeid. Eraldi, samuti tasuta: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta. Kui see ei õnnestunud või ei toonud uusi kirjeid, jääb see alles kaardi hilisemaks lugemiseks selle sõidumeeriku kaudu.</li></ul><p>Järgmise kaardi allalaadimise tähtaeg (28 päeva) on näha juhi lehel: menüü → Juhid.</p>"
     },
     "s3": {
       "title": "Kirjete märgised",
