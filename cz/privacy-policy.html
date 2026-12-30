@@ -106,6 +106,7 @@ Polsko
 <p>Synchronizace s cloudem vyžaduje heslo nastavené uživatelem. Před odesláním do cloudu aplikace v zařízení zašifruje celý obsah dat: záznamy činností, polohy a trasy, čísla karet, údaje o vozidlech a řidičích a soubory karet.</p>
 <p>Bez hesla tyto údaje nelze přečíst, a to ani vývojářem aplikace, ani poskytovatelem cloudových služeb.</p>
 <p>Nešifrovaně se ukládají pouze technické údaje potřebné pro synchronizaci: identifikátor záznamu, čas vytvoření a změny, číslo verze, identifikátor zařízení, příznak smazání a typ zdroje záznamu.</p>
+<p>Po přihlášení k účtu Google do něj aplikace v nezašifrované podobě ukládá také: stav Premium zařízení (zda je aktivní, jeho zdroj, platnost záznamu a čas ověření, spolu s identifikátorem zařízení) – při synchronizaci s cloudem, aby bylo možné rozpoznat oprávnění uživatele v aplikaci pro počítač; a datum bezplatného importu dat z karty řidiče ve verzi Basic spolu s jednosměrným identifikátorem vypočteným z čísla karty – i při vypnuté synchronizaci. Samotné číslo karty se v tomto záznamu neukládá. Smazáním dat z cloudu se smažou i tyto záznamy.</p>
 <p>Exportované soubory mohou být chráněny stejným typem šifrování.</p>
 <p>Uživatel odpovídá za uchování hesla. Po jeho ztrátě nelze zašifrovaná data obnovit.</p>
 
