@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic ir Premium",
-      "content": "<ul><li><strong>Nemokamai:</strong> susiejimas, veiklų registravimas iš tachografo, tachografe atliktų įrašų patvirtinimas, laukiantys įrašai ⧗, GPS ryšio gedimo metu, kortelės atsisiuntimas per tachografą į archyvą (.ddd), pirmasis kortelės įrašų sinchronizavimas kiekvienai transporto priemonei, <strong>GPS + Tachografas</strong>.</li><li><strong>Premium:</strong> nuotoliniai įrašai – siunčiami iš programėlės į tachografą – ir kiekvieno kortelės nuskaitymo importas į programėlę.</li></ul>"
+      "content": "<ul><li><strong>Nemokamai:</strong> susiejimas, veiklų registravimas iš tachografo, tachografe atliktų įrašų patvirtinimas, laukiantys įrašai ⧗, GPS ryšio gedimo metu, kortelės atsisiuntimas per tachografą į archyvą (.ddd), pirmasis kortelės įrašų sinchronizavimas kiekvienai transporto priemonei, <strong>GPS + Tachografas</strong>, nemokamas kortelės įrašų importas kartą per 30 dienų (prisijungus per „Google“).</li><li><strong>Premium:</strong> nuotoliniai įrašai – siunčiami iš programėlės į tachografą – ir kiekvieno kortelės nuskaitymo importas į programėlę.</li></ul>"
     },
     "s4": {
       "title": "Svarbu",

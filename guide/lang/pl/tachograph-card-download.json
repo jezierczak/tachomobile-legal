@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Import do aplikacji",
-      "content": "<ul><li><strong>Premium:</strong> każdy odczyt jest od razu importowany – wpisy karty uzupełniają i potwierdzają zapis z tachografu.</li><li><strong>Wersja Basic:</strong> plik zostaje w archiwum, a jego wpisy nie trafiają do aplikacji. Wyjątek: pierwsza synchronizacja wpisów dla każdego pojazdu (przy parowaniu) jest importowana także w wersji Basic – tylko w tym przypadku.</li></ul><p>Termin kolejnego pobrania karty (28 dni) widać na karcie kierowcy: menu → Kierowcy.</p>"
+      "content": "<ul><li><strong>Premium:</strong> każdy odczyt jest od razu importowany – wpisy karty uzupełniają i potwierdzają zapis z tachografu.</li><li><strong>Wersja Basic:</strong> plik zostaje w archiwum, a raz na 30 dni wpisy z karty można za darmo zaimportować do aplikacji przyciskiem importu przy odczycie, w archiwum lub po wskazaniu pliku. Data importu jest zapisywana na koncie Google, dlatego potrzebne jest zalogowanie i połączenie z internetem. Import zostaje wykorzystany tylko wtedy, gdy odczyt wniesie nowe wpisy. Osobno, także bezpłatnie: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Termin kolejnego pobrania karty (28 dni) widać na karcie kierowcy: menu → Kierowcy.</p>"
     },
     "s3": {
       "title": "Oznaczenia wpisów",

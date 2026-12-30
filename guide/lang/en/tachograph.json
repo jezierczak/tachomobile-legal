@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic and Premium",
-      "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, GPS during a connection failure, card download through the tachograph into the archive (.ddd), the first synchronisation of card entries for each vehicle, <strong>GPS + Tachograph</strong>.</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and importing every card read into the app.</li></ul>"
+      "content": "<ul><li><strong>Free:</strong> pairing, recording activities from the tachograph, confirming entries made on the tachograph, pending entries ⧗, GPS during a connection failure, card download through the tachograph into the archive (.ddd), the first synchronisation of card entries for each vehicle, <strong>GPS + Tachograph</strong>, free import of card entries once every 30 days (after signing in with Google).</li><li><strong>Premium:</strong> remote entries – sent from the app to the tachograph – and importing every card read into the app.</li></ul>"
     },
     "s4": {
       "title": "Important",

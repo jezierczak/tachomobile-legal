@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Archiwum odczytów i import",
-      "content": "<p>Każdy odczyt zapisuje się w <strong>Archiwum odczytów</strong> jako pełny, podpisany cyfrowo plik .ddd w formacie wymaganym przepisami – do zapisania lub wyeksportowania, także jako ZIP. Odczyt i archiwum działają w każdej wersji aplikacji.</p><p>Odczyt karty francuskiej jest zapisywany i eksportowany jako plik .C1B, a karty hiszpańskiej jako plik .TGD – z nazwą wymaganą przepisami tych krajów. Decyduje kraj wydania karty, a nie język telefonu.</p><ul><li><strong>Premium:</strong> wpisy z odczytu są od razu importowane do aplikacji – można je przeglądać i analizować.</li><li><strong>Wersja Basic:</strong> plik zostaje w archiwum, a jego wpisy nie trafiają do aplikacji – danych z karty nie można w niej przeglądać ani analizować. Wyjątek: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Plik z archiwum można zaimportować ponownie (<strong>Importuj ponownie</strong>, Premium). Ten sam plik nie trafia do archiwum dwa razy.</p>"
+      "content": "<p>Każdy odczyt zapisuje się w <strong>Archiwum odczytów</strong> jako pełny, podpisany cyfrowo plik .ddd w formacie wymaganym przepisami – do zapisania lub wyeksportowania, także jako ZIP. Odczyt i archiwum działają w każdej wersji aplikacji.</p><p>Odczyt karty francuskiej jest zapisywany i eksportowany jako plik .C1B, a karty hiszpańskiej jako plik .TGD – z nazwą wymaganą przepisami tych krajów. Decyduje kraj wydania karty, a nie język telefonu.</p><ul><li><strong>Premium:</strong> wpisy z odczytu są od razu importowane do aplikacji – można je przeglądać i analizować.</li><li><strong>Wersja Basic:</strong> plik zostaje w archiwum, a raz na 30 dni wpisy z karty można za darmo zaimportować do aplikacji przyciskiem importu przy odczycie, w archiwum lub po wskazaniu pliku. Data importu jest zapisywana na koncie Google, dlatego potrzebne jest zalogowanie i połączenie z internetem. Import zostaje wykorzystany tylko wtedy, gdy odczyt wniesie nowe wpisy. Osobno, także bezpłatnie: pierwsza synchronizacja wpisów przy parowaniu z tachografem – raz na pojazd.</li></ul><p>Plik z archiwum można zaimportować ponownie (<strong>Importuj ponownie</strong>, Premium; Basic: raz na 30 dni, po zalogowaniu przez Google). Ten sam plik nie trafia do archiwum dwa razy.</p>"
     },
     "s5": {
       "title": "Kierowcy",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Przeglądanie danych karty",
-      "content": "<p>Przeglądanie wymaga wpisów zaimportowanych z karty (Premium). Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji.</p><p>Oś czasu kierowcy jest jedna: wpisy z karty, z tachografu i z GPS przypisane do tej karty stoją na niej razem. Tam, gdzie są dane karty, liczy się karta; w pozostałym czasie – wpisy z tachografu albo z GPS. Wpisy z GPS nie są przy tym usuwane, tylko ukryte pod danymi karty.</p>"
+      "content": "<p>Przeglądanie wymaga wpisów zaimportowanych z karty (Premium; Basic: raz na 30 dni, po zalogowaniu przez Google). Na ekranie głównym przycisk <strong>Karta</strong> otwiera dane wybranej karty („Przeglądasz: …”); rejestracja trwa dalej w tle. <strong>Wróć na żywo</strong> wraca do bieżącej rejestracji.</p><p>Oś czasu kierowcy jest jedna: wpisy z karty, z tachografu i z GPS przypisane do tej karty stoją na niej razem. Tam, gdzie są dane karty, liczy się karta; w pozostałym czasie – wpisy z tachografu albo z GPS. Wpisy z GPS nie są przy tym usuwane, tylko ukryte pod danymi karty.</p>"
     },
     "s8": {
       "title": "Analiza",
-      "content": "<p>Analiza danych karty wymaga ich importu do aplikacji (Premium). Dane karty liczy ten sam silnik co GPS i tachograf: jazda, praca, przerwy, odpoczynki, tygodnie i naruszenia. Na karcie mogą być okresy nieznane „?” – aplikacja pokazuje je jako odpoczynek z ?; ustawienie decyduje, czy jest liczony.</p>"
+      "content": "<p>Analiza danych karty wymaga ich importu do aplikacji (Premium; Basic: raz na 30 dni, po zalogowaniu przez Google). Dane karty liczy ten sam silnik co GPS i tachograf: jazda, praca, przerwy, odpoczynki, tygodnie i naruszenia. Na karcie mogą być okresy nieznane „?” – aplikacja pokazuje je jako odpoczynek z ?; ustawienie decyduje, czy jest liczony.</p>"
     },
     "s9": {
       "title": "Usuwanie danych kierowcy",

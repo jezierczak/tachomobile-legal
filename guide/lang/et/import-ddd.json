@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Lugemiste arhiiv ja import",
-      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> täieliku, digitaalselt allkirjastatud .ddd failina õigusaktides nõutud vormingus – salvestamiseks või eksportimiseks, ka ZIP-ina. Lugemine ja arhiiv töötavad rakenduse igas versioonis.</p><p>Prantsuse kaardi lugemine salvestatakse ja eksporditakse .C1B failina ning Hispaania kaardi lugemine .TGD failina – nimega, mida nõuavad nende riikide eeskirjad. Otsustab kaardi väljastanud riik, mitte telefoni keel.</p><ul><li><strong>Premium:</strong> lugemise kirjed imporditakse kohe rakendusse – neid saab sirvida ja analüüsida.</li><li><strong>Basic-versioon:</strong> fail jääb arhiivi ja selle kirjed rakendusse ei jõua – kaardi andmeid ei saa seal sirvida ega analüüsida. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (<strong>Impordi uuesti</strong>, Premium). Sama fail ei satu arhiivi kaks korda.</p>"
+      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> täieliku, digitaalselt allkirjastatud .ddd failina õigusaktides nõutud vormingus – salvestamiseks või eksportimiseks, ka ZIP-ina. Lugemine ja arhiiv töötavad rakenduse igas versioonis.</p><p>Prantsuse kaardi lugemine salvestatakse ja eksporditakse .C1B failina ning Hispaania kaardi lugemine .TGD failina – nimega, mida nõuavad nende riikide eeskirjad. Otsustab kaardi väljastanud riik, mitte telefoni keel.</p><ul><li><strong>Premium:</strong> lugemise kirjed imporditakse kohe rakendusse – neid saab sirvida ja analüüsida.</li><li><strong>Basic-versioon:</strong> fail jääb arhiivi ja kord 30 päeva jooksul saab kaardi kirjed tasuta rakendusse importida: impordinupuga lugemise juures, arhiivis või pärast faili valimist. Impordi kuupäev salvestatakse Google'i kontole, seepärast on vaja sisselogimist ja internetiühendust. Import kulub ainult siis, kui lugemine toob uusi kirjeid. Eraldi, samuti tasuta: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (<strong>Impordi uuesti</strong>, Premium; Basic: kord 30 päeva jooksul, pärast Google'iga sisselogimist). Sama fail ei satu arhiivi kaks korda.</p>"
     },
     "s5": {
       "title": "Juhid",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Kaardi andmete sirvimine",
-      "content": "<p>Vaatamiseks on vaja kaardilt imporditud kirjeid (Premium). Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); registreerimine jätkub taustal. <strong>Tagasi otse</strong> naaseb jooksva registreerimise juurde.</p><p>Juhil on üks ajatelg: sellele kaardile määratud kaardi-, sõidumeeriku- ja GPS-kirjed on sellel koos. Kus on kaardi andmed, kehtib kaart; ülejäänud ajal – sõidumeeriku- või GPS-kirjed. GPS-kirjeid seejuures ei kustutata, need on ainult peidetud kaardi andmete alla.</p>"
+      "content": "<p>Vaatamiseks on vaja kaardilt imporditud kirjeid (Premium; Basic: kord 30 päeva jooksul, pärast Google'iga sisselogimist). Avakuval avab nupp <strong>Kaart</strong> valitud kaardi andmed („Sirvimine: …“); registreerimine jätkub taustal. <strong>Tagasi otse</strong> naaseb jooksva registreerimise juurde.</p><p>Juhil on üks ajatelg: sellele kaardile määratud kaardi-, sõidumeeriku- ja GPS-kirjed on sellel koos. Kus on kaardi andmed, kehtib kaart; ülejäänud ajal – sõidumeeriku- või GPS-kirjed. GPS-kirjeid seejuures ei kustutata, need on ainult peidetud kaardi andmete alla.</p>"
     },
     "s8": {
       "title": "Analüüs",
-      "content": "<p>Kaardi andmete analüüs eeldab nende importimist rakendusse (Premium). Kaardi andmeid arvutab sama mootor nagu GPS-i ja sõidumeeriku omi: sõit, töö, pausid, puhkused, nädalad ja rikkumised. Kaardil võib olla teadmata perioode „?“ – rakendus näitab neid puhkusena ?-ga; seade otsustab, kas seda arvestatakse.</p>"
+      "content": "<p>Kaardi andmete analüüs eeldab nende importimist rakendusse (Premium; Basic: kord 30 päeva jooksul, pärast Google'iga sisselogimist). Kaardi andmeid arvutab sama mootor nagu GPS-i ja sõidumeeriku omi: sõit, töö, pausid, puhkused, nädalad ja rikkumised. Kaardil võib olla teadmata perioode „?“ – rakendus näitab neid puhkusena ?-ga; seade otsustab, kas seda arvestatakse.</p>"
     },
     "s9": {
       "title": "Juhi andmete kustutamine",

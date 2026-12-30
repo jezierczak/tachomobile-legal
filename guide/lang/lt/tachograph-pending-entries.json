@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Praleidimas",
-      "content": "<p>Uždarius vedlį nesiuntus ir nepatvirtinus, įrašai lieka nepatvirtinti. Tada reikia atsisiųsti kortelės duomenis ir nuskaityti įrašus, kuriuos tachografas iš tikrųjų užregistravo (kortelės įrašų įkėlimas – Premium).</p>"
+      "content": "<p>Uždarius vedlį nesiuntus ir nepatvirtinus, įrašai lieka nepatvirtinti. Tada reikia atsisiųsti kortelės duomenis ir nuskaityti įrašus, kuriuos tachografas iš tikrųjų užregistravo (kortelės įrašų įkėlimas – Premium; Basic: kartą per 30 dienų, prisijungus per „Google“).</p>"
     }
   },
   "navigation": {

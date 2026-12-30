@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic und Premium",
-      "content": "<ul><li><strong>Kostenlos:</strong> Kopplung, Aufzeichnung der Tätigkeiten vom Fahrtenschreiber, Bestätigen von am Fahrtenschreiber vorgenommenen Einträgen, wartende Einträge ⧗, GPS bei Verbindungsstörung, Kartendownload über den Fahrtenschreiber ins Archiv (.ddd), die erste Synchronisierung der Karteneinträge für jedes Fahrzeug, <strong>GPS + Fahrtenschreiber</strong>.</li><li><strong>Premium:</strong> Ferneinträge – von der App an den Fahrtenschreiber gesendet – und der Import jedes Kartendownloads in die App.</li></ul>"
+      "content": "<ul><li><strong>Kostenlos:</strong> Kopplung, Aufzeichnung der Tätigkeiten vom Fahrtenschreiber, Bestätigen von am Fahrtenschreiber vorgenommenen Einträgen, wartende Einträge ⧗, GPS bei Verbindungsstörung, Kartendownload über den Fahrtenschreiber ins Archiv (.ddd), die erste Synchronisierung der Karteneinträge für jedes Fahrzeug, <strong>GPS + Fahrtenschreiber</strong>, kostenloser Import der Karteneinträge einmal in 30 Tagen (nach Anmeldung mit Google).</li><li><strong>Premium:</strong> Ferneinträge – von der App an den Fahrtenschreiber gesendet – und der Import jedes Kartendownloads in die App.</li></ul>"
     },
     "s4": {
       "title": "Wichtig",

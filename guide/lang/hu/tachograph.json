@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic és Premium",
-      "content": "<ul><li><strong>Ingyenes:</strong> párosítás, a tevékenységek rögzítése a tachográfról, a tachográfon végzett bejegyzések megerősítése, várakozó bejegyzések ⧗, GPS kapcsolati hiba esetén, kártyaletöltés a tachográfon keresztül az archívumba (.ddd), a kártyabejegyzések első szinkronizálása minden járműnél, <strong>GPS + Menetíró</strong>.</li><li><strong>Premium:</strong> távoli bejegyzések – az alkalmazásból a tachográfnak küldve – és minden kártyaletöltés importálása az alkalmazásba.</li></ul>"
+      "content": "<ul><li><strong>Ingyenes:</strong> párosítás, a tevékenységek rögzítése a tachográfról, a tachográfon végzett bejegyzések megerősítése, várakozó bejegyzések ⧗, GPS kapcsolati hiba esetén, kártyaletöltés a tachográfon keresztül az archívumba (.ddd), a kártyabejegyzések első szinkronizálása minden járműnél, <strong>GPS + Menetíró</strong>, a kártyabejegyzések ingyenes importálása 30 naponta egyszer (Google-bejelentkezés után).</li><li><strong>Premium:</strong> távoli bejegyzések – az alkalmazásból a tachográfnak küldve – és minden kártyaletöltés importálása az alkalmazásba.</li></ul>"
     },
     "s4": {
       "title": "Fontos",

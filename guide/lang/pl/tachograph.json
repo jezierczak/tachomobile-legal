@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic i Premium",
-      "content": "<ul><li><strong>Bez opłat:</strong> parowanie, rejestracja czynności z tachografu, tryb GPS + Tachograf, potwierdzanie wpisów dokonanych na tachografie, wpisy oczekujące ⧗, GPS przy awarii połączenia, pobieranie karty przez tachograf do archiwum (.ddd), pierwsza synchronizacja wpisów karty dla każdego pojazdu.</li><li><strong>Premium:</strong> wpisy zdalne – wysyłane z aplikacji do tachografu – oraz import każdego odczytu karty do aplikacji.</li></ul>"
+      "content": "<ul><li><strong>Bez opłat:</strong> parowanie, rejestracja czynności z tachografu, tryb GPS + Tachograf, potwierdzanie wpisów dokonanych na tachografie, wpisy oczekujące ⧗, GPS przy awarii połączenia, pobieranie karty przez tachograf do archiwum (.ddd), pierwsza synchronizacja wpisów karty dla każdego pojazdu, darmowy import wpisów z karty raz na 30 dni (po zalogowaniu przez Google).</li><li><strong>Premium:</strong> wpisy zdalne – wysyłane z aplikacji do tachografu – oraz import każdego odczytu karty do aplikacji.</li></ul>"
     },
     "s4": {
       "title": "Ważne",

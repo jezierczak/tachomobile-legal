@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Import dans l'application",
-      "content": "<ul><li><strong>Premium :</strong> chaque téléchargement est importé aussitôt – les saisies de la carte complètent et confirment l'enregistrement du tachygraphe.</li><li><strong>Basic :</strong> le fichier reste dans l'archive et ses saisies n'arrivent pas dans l'application. Exception : la première synchronisation des saisies de chaque véhicule (à l'appairage) est importée aussi en Basic – uniquement dans ce cas.</li></ul><p>L'échéance du prochain téléchargement de la carte (28 jours) figure sur la fiche du conducteur : menu → Conducteurs.</p>"
+      "content": "<ul><li><strong>Premium :</strong> chaque téléchargement est importé aussitôt – les saisies de la carte complètent et confirment l'enregistrement du tachygraphe.</li><li><strong>Basic :</strong> le fichier reste dans l'archive et, une fois tous les 30 jours, les saisies de la carte peuvent être importées gratuitement dans l'application, avec le bouton d'import à la lecture, dans l'archive ou après le choix d'un fichier. La date de l'import est enregistrée dans le compte Google : la connexion au compte et à internet est donc nécessaire. L'import n'est utilisé que si la lecture apporte de nouvelles saisies. Séparément, gratuite aussi : la première synchronisation des saisies à l'appairage avec le tachygraphe – une fois par véhicule.</li></ul><p>L'échéance du prochain téléchargement de la carte (28 jours) figure sur la fiche du conducteur : menu → Conducteurs.</p>"
     },
     "s3": {
       "title": "Marques des saisies",

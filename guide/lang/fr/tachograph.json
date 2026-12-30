@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic et Premium",
-      "content": "<ul><li><strong>Gratuit :</strong> appairage, enregistrement des activités depuis le tachygraphe, confirmation des saisies faites sur le tachygraphe, saisies en attente ⧗, GPS en cas de panne de connexion, téléchargement de la carte par le tachygraphe dans l'archive (.ddd), première synchronisation des saisies de la carte pour chaque véhicule, <strong>GPS + Tachygraphe</strong>.</li><li><strong>Premium :</strong> saisies à distance – envoyées de l'application au tachygraphe – et import de chaque lecture de carte dans l'application.</li></ul>"
+      "content": "<ul><li><strong>Gratuit :</strong> appairage, enregistrement des activités depuis le tachygraphe, confirmation des saisies faites sur le tachygraphe, saisies en attente ⧗, GPS en cas de panne de connexion, téléchargement de la carte par le tachygraphe dans l'archive (.ddd), première synchronisation des saisies de la carte pour chaque véhicule, <strong>GPS + Tachygraphe</strong>, import gratuit des saisies de la carte une fois tous les 30 jours (après connexion avec Google).</li><li><strong>Premium :</strong> saisies à distance – envoyées de l'application au tachygraphe – et import de chaque lecture de carte dans l'application.</li></ul>"
     },
     "s4": {
       "title": "Important",

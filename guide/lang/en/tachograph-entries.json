@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Without a connection",
-      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an activity performed on the tachograph (also card withdrawal and insertion) with a time to adjust.</p><p>When the connection is back, the app compares its entries with the tachograph's data and corrects them – for example the start time of the current activity. However, the tachograph does not provide the full list of past entries via Bluetooth – if the break in the connection was longer and several activities changed during it, reliable data only comes from downloading the card and updating the app's record with it (loading entries from the card – Premium). See <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</p>"
+      "content": "<p>When there is no connection, the button on the bar is <strong>CONFIRM ACTION</strong>. It records an activity performed on the tachograph (also card withdrawal and insertion) with a time to adjust.</p><p>When the connection is back, the app compares its entries with the tachograph's data and corrects them – for example the start time of the current activity. However, the tachograph does not provide the full list of past entries via Bluetooth – if the break in the connection was longer and several activities changed during it, reliable data only comes from downloading the card and updating the app's record with it (loading entries from the card – Premium; Basic: once every 30 days, after signing in with Google). See <a href=\"../tachograph-card-download/\">Tachograph mode – card download and entry marks</a>.</p>"
     },
     "s7": {
       "title": "Log in tachograph mode",

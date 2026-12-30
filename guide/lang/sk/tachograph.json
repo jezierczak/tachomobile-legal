@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic a Premium",
-      "content": "<ul><li><strong>Zadarmo:</strong> párovanie, záznam činností z tachografu, potvrdzovanie záznamov urobených na tachografe, čakajúce záznamy ⧗, GPS pri poruche pripojenia, stiahnutie karty cez tachograf do archívu (.ddd), prvá synchronizácia záznamov karty pre každé vozidlo, <strong>GPS + Tachograf</strong>.</li><li><strong>Premium:</strong> vzdialené záznamy – odosielané z aplikácie do tachografu – a import každého čítania karty do aplikácie.</li></ul>"
+      "content": "<ul><li><strong>Zadarmo:</strong> párovanie, záznam činností z tachografu, potvrdzovanie záznamov urobených na tachografe, čakajúce záznamy ⧗, GPS pri poruche pripojenia, stiahnutie karty cez tachograf do archívu (.ddd), prvá synchronizácia záznamov karty pre každé vozidlo, <strong>GPS + Tachograf</strong>, bezplatný import záznamov z karty raz za 30 dní (po prihlásení cez Google).</li><li><strong>Premium:</strong> vzdialené záznamy – odosielané z aplikácie do tachografu – a import každého čítania karty do aplikácie.</li></ul>"
     },
     "s4": {
       "title": "Dôležité",

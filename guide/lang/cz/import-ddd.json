@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Archiv čtení a import",
-      "content": "<p>Každé načtení se uloží do <strong>Archivu čtení karet</strong> jako úplný, digitálně podepsaný soubor .ddd ve formátu požadovaném předpisy – k uložení nebo exportu, i jako ZIP. Načtení a archiv fungují v každé verzi aplikace.</p><p>Načtení francouzské karty se ukládá a exportuje jako soubor .C1B a španělské karty jako soubor .TGD – s názvem, který vyžadují předpisy těchto zemí. Rozhoduje země vydání karty, ne jazyk telefonu.</p><ul><li><strong>Premium:</strong> záznamy z načtení se hned importují do aplikace – lze je procházet a analyzovat.</li><li><strong>Verze Basic:</strong> soubor zůstane v archivu a jeho záznamy se do aplikace nedostanou – data karty v ní nelze procházet ani analyzovat. Výjimka: první synchronizace záznamů při párování s tachografem – jednou na vozidlo.</li></ul><p>Soubor z archivu lze importovat znovu (<strong>Importovat znovu</strong>, Premium). Stejný soubor se do archivu nedostane dvakrát.</p>"
+      "content": "<p>Každé načtení se uloží do <strong>Archivu čtení karet</strong> jako úplný, digitálně podepsaný soubor .ddd ve formátu požadovaném předpisy – k uložení nebo exportu, i jako ZIP. Načtení a archiv fungují v každé verzi aplikace.</p><p>Načtení francouzské karty se ukládá a exportuje jako soubor .C1B a španělské karty jako soubor .TGD – s názvem, který vyžadují předpisy těchto zemí. Rozhoduje země vydání karty, ne jazyk telefonu.</p><ul><li><strong>Premium:</strong> záznamy z načtení se hned importují do aplikace – lze je procházet a analyzovat.</li><li><strong>Verze Basic:</strong> soubor zůstane v archivu a jednou za 30 dní lze záznamy z karty zdarma importovat do aplikace tlačítkem importu u čtení, v archivu nebo po výběru souboru. Datum importu se ukládá v účtu Google, proto je nutné přihlášení a připojení k internetu. Import se využije jen tehdy, když čtení přinese nové záznamy. Zvlášť, také zdarma: první synchronizace záznamů při párování s tachografem – jednou na vozidlo.</li></ul><p>Soubor z archivu lze importovat znovu (<strong>Importovat znovu</strong>, Premium; Basic: jednou za 30 dní, po přihlášení přes Google). Stejný soubor se do archivu nedostane dvakrát.</p>"
     },
     "s5": {
       "title": "Řidiči",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Prohlížení dat karty",
-      "content": "<p>Prohlížení vyžaduje záznamy importované z karty (Premium). Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam pokračuje na pozadí. <strong>Zpět na živě</strong> se vrací k průběžnému záznamu.</p><p>Řidič má jednu časovou osu: záznamy z karty, z tachografu a z GPS přiřazené k této kartě jsou na ní společně. Tam, kde jsou data karty, platí karta; ve zbývající době – záznamy z tachografu nebo z GPS. Záznamy z GPS se přitom nemažou, jen jsou skryté pod daty karty.</p>"
+      "content": "<p>Prohlížení vyžaduje záznamy importované z karty (Premium; Basic: jednou za 30 dní, po přihlášení přes Google). Na hlavní obrazovce tlačítko <strong>Karta</strong> otevře data zvolené karty („Prohlížení: …“); záznam pokračuje na pozadí. <strong>Zpět na živě</strong> se vrací k průběžnému záznamu.</p><p>Řidič má jednu časovou osu: záznamy z karty, z tachografu a z GPS přiřazené k této kartě jsou na ní společně. Tam, kde jsou data karty, platí karta; ve zbývající době – záznamy z tachografu nebo z GPS. Záznamy z GPS se přitom nemažou, jen jsou skryté pod daty karty.</p>"
     },
     "s8": {
       "title": "Analýza",
-      "content": "<p>Analýza dat karty vyžaduje jejich import do aplikace (Premium). Data karty počítá stejný engine jako GPS a tachograf: jízda, práce, přestávky, odpočinky, týdny a porušení. Na kartě mohou být neznámá období „?“ – aplikace je ukazuje jako odpočinek s ?; nastavení rozhoduje, zda se počítá.</p>"
+      "content": "<p>Analýza dat karty vyžaduje jejich import do aplikace (Premium; Basic: jednou za 30 dní, po přihlášení přes Google). Data karty počítá stejný engine jako GPS a tachograf: jízda, práce, přestávky, odpočinky, týdny a porušení. Na kartě mohou být neznámá období „?“ – aplikace je ukazuje jako odpočinek s ?; nastavení rozhoduje, zda se počítá.</p>"
     },
     "s9": {
       "title": "Mazání dat řidiče",

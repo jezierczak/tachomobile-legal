@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Sem ligação",
-      "content": "<p>Sem ligação, o botão na barra é <strong>CONFIRMAR AÇÃO</strong>. Guarda uma atividade feita no tacógrafo (também a retirada e a inserção do cartão) com uma hora a ajustar.</p><p>Quando a ligação volta, a aplicação compara os seus registos com os dados do tacógrafo e corrige-os – por exemplo, a hora de início da atividade atual. No entanto, o tacógrafo não fornece por Bluetooth a lista completa dos registos anteriores – se a interrupção foi mais longa e nesse tempo mudaram várias atividades, dados seguros só vêm da descarga do cartão e da atualização com eles do registo na aplicação (carregamento dos registos a partir do cartão – Premium). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</p>"
+      "content": "<p>Sem ligação, o botão na barra é <strong>CONFIRMAR AÇÃO</strong>. Guarda uma atividade feita no tacógrafo (também a retirada e a inserção do cartão) com uma hora a ajustar.</p><p>Quando a ligação volta, a aplicação compara os seus registos com os dados do tacógrafo e corrige-os – por exemplo, a hora de início da atividade atual. No entanto, o tacógrafo não fornece por Bluetooth a lista completa dos registos anteriores – se a interrupção foi mais longa e nesse tempo mudaram várias atividades, dados seguros só vêm da descarga do cartão e da atualização com eles do registo na aplicação (carregamento dos registos a partir do cartão – Premium; Basic: uma vez a cada 30 dias, após iniciar sessão com o Google). Ver <a href=\"../tachograph-card-download/\">Modo tacógrafo – descarga do cartão e marcas dos registos</a>.</p>"
     },
     "s7": {
       "title": "Registo em modo tacógrafo",

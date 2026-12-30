@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Bağlantı olmadan",
-      "content": "<p>Bağlantı yokken çubuktaki düğme <strong>İŞLEMİ ONAYLA</strong> olur. Takografta yapılan bir faaliyeti (kartın çıkarılması ve takılması da dahil) ayarlanacak bir saatle kaydeder.</p><p>Bağlantı geri geldiğinde uygulama kendi kayıtlarını takograf verileriyle karşılaştırır ve düzeltir – örneğin geçerli faaliyetin başlangıç saatini. Ancak takograf Bluetooth üzerinden geçmiş kayıtların tam listesini vermez – kesinti daha uzunsa ve bu sırada birkaç faaliyet değiştiyse kesin verileri ancak kart indirme ve uygulamadaki kaydın bunlarla güncellenmesi sağlar (karttan kayıtların yüklenmesi – Premium). Bkz. <a href=\"../tachograph-card-download/\">Takograf modu – kart indirme ve kayıt işaretleri</a>.</p>"
+      "content": "<p>Bağlantı yokken çubuktaki düğme <strong>İŞLEMİ ONAYLA</strong> olur. Takografta yapılan bir faaliyeti (kartın çıkarılması ve takılması da dahil) ayarlanacak bir saatle kaydeder.</p><p>Bağlantı geri geldiğinde uygulama kendi kayıtlarını takograf verileriyle karşılaştırır ve düzeltir – örneğin geçerli faaliyetin başlangıç saatini. Ancak takograf Bluetooth üzerinden geçmiş kayıtların tam listesini vermez – kesinti daha uzunsa ve bu sırada birkaç faaliyet değiştiyse kesin verileri ancak kart indirme ve uygulamadaki kaydın bunlarla güncellenmesi sağlar (karttan kayıtların yüklenmesi – Premium; Basic: 30 günde bir, Google ile oturum açtıktan sonra). Bkz. <a href=\"../tachograph-card-download/\">Takograf modu – kart indirme ve kayıt işaretleri</a>.</p>"
     },
     "s7": {
       "title": "Takograf modunda Günlük",

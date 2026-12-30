@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Importálás az alkalmazásba",
-      "content": "<ul><li><strong>Premium:</strong> minden letöltés azonnal importálódik – a kártya bejegyzései kiegészítik és megerősítik a menetíró rögzítését.</li><li><strong>Basic:</strong> a fájl az archívumban marad, a bejegyzései nem kerülnek az alkalmazásba. Kivétel: az egyes járművek első bejegyzés-szinkronizálása (párosításkor) a Basicben is importálódik – csak ebben az esetben.</li></ul><p>A következő kártyaletöltés határideje (28 nap) a járművezető lapján látható: menü → Sofőrök.</p>"
+      "content": "<ul><li><strong>Premium:</strong> minden letöltés azonnal importálódik – a kártya bejegyzései kiegészítik és megerősítik a menetíró rögzítését.</li><li><strong>Basic:</strong> a fájl az archívumban marad, és 30 naponta egyszer a kártya bejegyzései ingyen importálhatók az alkalmazásba az importálás gombbal: a kiolvasásnál, az archívumban vagy egy fájl kiválasztása után. Az importálás dátuma a Google-fiókba kerül, ezért bejelentkezés és internetkapcsolat szükséges. Az importálás csak akkor számít felhasználtnak, ha a kiolvasás új bejegyzéseket hoz. Külön, szintén ingyenes: a bejegyzések első szinkronizálása a menetíróval való párosításkor – járművenként egyszer.</li></ul><p>A következő kártyaletöltés határideje (28 nap) a járművezető lapján látható: menü → Sofőrök.</p>"
     },
     "s3": {
       "title": "A bejegyzések jelölései",

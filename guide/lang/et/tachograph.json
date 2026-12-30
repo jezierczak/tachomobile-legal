@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic ja Premium",
-      "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste registreerimine tahhograafist, tahhograafis tehtud kannete kinnitamine, ootel kanded ⧗, GPS ühenduse rikke ajal, kaardi allalaadimine tahhograafi kaudu arhiivi (.ddd), kaardikannete esimene sünkroonimine iga sõiduki jaoks, <strong>GPS + Sõidumeerik</strong>.</li><li><strong>Premium:</strong> kaugkanded – saadetakse rakendusest tahhograafi – ja iga kaardilugemise import rakendusse.</li></ul>"
+      "content": "<ul><li><strong>Tasuta:</strong> sidumine, tegevuste registreerimine tahhograafist, tahhograafis tehtud kannete kinnitamine, ootel kanded ⧗, GPS ühenduse rikke ajal, kaardi allalaadimine tahhograafi kaudu arhiivi (.ddd), kaardikannete esimene sünkroonimine iga sõiduki jaoks, <strong>GPS + Sõidumeerik</strong>, kaardi kirjete tasuta import kord 30 päeva jooksul (pärast Google'iga sisselogimist).</li><li><strong>Premium:</strong> kaugkanded – saadetakse rakendusest tahhograafi – ja iga kaardilugemise import rakendusse.</li></ul>"
     },
     "s4": {
       "title": "Oluline",

@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic y Premium",
-      "content": "<ul><li><strong>Gratis:</strong> vinculación, registro de actividades desde el tacógrafo, confirmación de entradas hechas en el tacógrafo, entradas pendientes ⧗, GPS en caso de fallo de conexión, descarga de la tarjeta a través del tacógrafo al archivo (.ddd), primera sincronización de las entradas de la tarjeta para cada vehículo, <strong>GPS + Tacógrafo</strong>.</li><li><strong>Premium:</strong> entradas remotas – enviadas desde la aplicación al tacógrafo – e importación de cada lectura de la tarjeta a la aplicación.</li></ul>"
+      "content": "<ul><li><strong>Gratis:</strong> vinculación, registro de actividades desde el tacógrafo, confirmación de entradas hechas en el tacógrafo, entradas pendientes ⧗, GPS en caso de fallo de conexión, descarga de la tarjeta a través del tacógrafo al archivo (.ddd), primera sincronización de las entradas de la tarjeta para cada vehículo, <strong>GPS + Tacógrafo</strong>, importación gratuita de los registros de la tarjeta una vez cada 30 días (tras iniciar sesión con Google).</li><li><strong>Premium:</strong> entradas remotas – enviadas desde la aplicación al tacógrafo – e importación de cada lectura de la tarjeta a la aplicación.</li></ul>"
     },
     "s4": {
       "title": "Importante",

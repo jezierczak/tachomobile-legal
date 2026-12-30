@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic ve Premium",
-      "content": "<ul><li><strong>Ücretsiz:</strong> eşleme, takograftan faaliyet kaydı, takografta yapılan kayıtların onaylanması, bekleyen kayıtlar ⧗, bağlantı arızasında GPS, takograf üzerinden kartın arşive (.ddd) indirilmesi, her araç için kart kayıtlarının ilk senkronizasyonu, <strong>GPS + Takograf</strong>.</li><li><strong>Premium:</strong> uzaktan kayıtlar – uygulamadan takografa gönderilir – ve her kart okumasının uygulamaya aktarılması.</li></ul>"
+      "content": "<ul><li><strong>Ücretsiz:</strong> eşleme, takograftan faaliyet kaydı, takografta yapılan kayıtların onaylanması, bekleyen kayıtlar ⧗, bağlantı arızasında GPS, takograf üzerinden kartın arşive (.ddd) indirilmesi, her araç için kart kayıtlarının ilk senkronizasyonu, <strong>GPS + Takograf</strong>, kart kayıtlarının 30 günde bir ücretsiz içe aktarılması (Google ile oturum açtıktan sonra).</li><li><strong>Premium:</strong> uzaktan kayıtlar – uygulamadan takografa gönderilir – ve her kart okumasının uygulamaya aktarılması.</li></ul>"
     },
     "s4": {
       "title": "Önemli",

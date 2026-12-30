@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Pominięcie",
-      "content": "<p>Zamknięcie kreatora bez wysłania i bez potwierdzenia zostawia wpisy bez potwierdzenia. Należy wtedy pobrać dane z karty, aby odczytać wpisy, które zostały rzeczywiście zapisane przez tachograf (wczytanie wpisów z karty – Premium).</p>"
+      "content": "<p>Zamknięcie kreatora bez wysłania i bez potwierdzenia zostawia wpisy bez potwierdzenia. Należy wtedy pobrać dane z karty, aby odczytać wpisy, które zostały rzeczywiście zapisane przez tachograf (wczytanie wpisów z karty – Premium; Basic: raz na 30 dni, po zalogowaniu przez Google).</p>"
     }
   },
   "navigation": {

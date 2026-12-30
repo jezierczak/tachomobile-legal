@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Skipping",
-      "content": "<p>Closing the wizard without sending and without confirming leaves the entries unconfirmed. The card data should then be downloaded to read the entries actually recorded by the tachograph (loading the card entries – Premium).</p>"
+      "content": "<p>Closing the wizard without sending and without confirming leaves the entries unconfirmed. The card data should then be downloaded to read the entries actually recorded by the tachograph (loading the card entries – Premium; Basic: once every 30 days, after signing in with Google).</p>"
     }
   },
   "navigation": {

@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Auslassen",
-      "content": "<p>Wird der Assistent ohne Senden und ohne Bestätigen geschlossen, bleiben die Einträge unbestätigt. Dann sollten die Kartendaten heruntergeladen werden, um die vom Fahrtenschreiber tatsächlich aufgezeichneten Einträge zu lesen (Laden der Karteneinträge – Premium).</p>"
+      "content": "<p>Wird der Assistent ohne Senden und ohne Bestätigen geschlossen, bleiben die Einträge unbestätigt. Dann sollten die Kartendaten heruntergeladen werden, um die vom Fahrtenschreiber tatsächlich aufgezeichneten Einträge zu lesen (Laden der Karteneinträge – Premium; Basic: einmal in 30 Tagen, nach Anmeldung mit Google).</p>"
     }
   },
   "navigation": {

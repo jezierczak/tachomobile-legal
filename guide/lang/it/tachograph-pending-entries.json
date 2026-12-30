@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omissione",
-      "content": "<p>Chiudere la procedura senza inviare né confermare lascia le registrazioni non confermate. Occorre allora scaricare i dati della carta per leggere le registrazioni effettivamente salvate dal tachigrafo (caricamento delle registrazioni della carta – Premium).</p>"
+      "content": "<p>Chiudere la procedura senza inviare né confermare lascia le registrazioni non confermate. Occorre allora scaricare i dati della carta per leggere le registrazioni effettivamente salvate dal tachigrafo (caricamento delle registrazioni della carta – Premium; Basic: una volta ogni 30 giorni, dopo l'accesso con Google).</p>"
     }
   },
   "navigation": {

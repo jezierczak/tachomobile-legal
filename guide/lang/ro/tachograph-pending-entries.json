@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omiterea",
-      "content": "<p>Închiderea asistentului fără trimitere și fără confirmare lasă înregistrările neconfirmate. Trebuie atunci descărcate datele cardului pentru a citi înregistrările salvate efectiv de tahograf (încărcarea înregistrărilor de pe card – Premium).</p>"
+      "content": "<p>Închiderea asistentului fără trimitere și fără confirmare lasă înregistrările neconfirmate. Trebuie atunci descărcate datele cardului pentru a citi înregistrările salvate efectiv de tahograf (încărcarea înregistrărilor de pe card – Premium; Basic: o dată la 30 de zile, după conectarea cu Google).</p>"
     }
   },
   "navigation": {

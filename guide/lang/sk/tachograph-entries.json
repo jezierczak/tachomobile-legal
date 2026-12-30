@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Bez pripojenia",
-      "content": "<p>Bez pripojenia je tlačidlo na lište <strong>POTVRDIŤ AKCIU</strong>. Uloží činnosť vykonanú na tachografe (aj vytiahnutie a vloženie karty) s časom na úpravu.</p><p>Po obnovení pripojenia aplikácia porovná svoje záznamy s údajmi tachografu a opraví ich – napríklad čas začiatku aktuálnej činnosti. Tachograf však cez Bluetooth neposkytuje úplný zoznam záznamov spätne – ak bolo prerušenie dlhšie a počas neho sa zmenilo niekoľko činností, spoľahlivé údaje dá až stiahnutie karty a aktualizácia záznamu v aplikácii podľa nich (načítanie záznamov z karty – Premium). Pozri <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</p>"
+      "content": "<p>Bez pripojenia je tlačidlo na lište <strong>POTVRDIŤ AKCIU</strong>. Uloží činnosť vykonanú na tachografe (aj vytiahnutie a vloženie karty) s časom na úpravu.</p><p>Po obnovení pripojenia aplikácia porovná svoje záznamy s údajmi tachografu a opraví ich – napríklad čas začiatku aktuálnej činnosti. Tachograf však cez Bluetooth neposkytuje úplný zoznam záznamov spätne – ak bolo prerušenie dlhšie a počas neho sa zmenilo niekoľko činností, spoľahlivé údaje dá až stiahnutie karty a aktualizácia záznamu v aplikácii podľa nich (načítanie záznamov z karty – Premium; Basic: raz za 30 dní, po prihlásení cez Google). Pozri <a href=\"../tachograph-card-download/\">Režim tachografu – stiahnutie karty a označenia záznamov</a>.</p>"
     },
     "s7": {
       "title": "Denník v režime tachografu",

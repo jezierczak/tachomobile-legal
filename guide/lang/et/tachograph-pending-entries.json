@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Vahelejätmine",
-      "content": "<p>Viisardi sulgemine ilma saatmata ja kinnitamata jätab kanded kinnitamata. Siis tuleb kaardi andmed alla laadida, et lugeda kanded, mille sõidumeerik tegelikult salvestas (kaardi kannete laadimine – Premium).</p>"
+      "content": "<p>Viisardi sulgemine ilma saatmata ja kinnitamata jätab kanded kinnitamata. Siis tuleb kaardi andmed alla laadida, et lugeda kanded, mille sõidumeerik tegelikult salvestas (kaardi kannete laadimine – Premium; Basic: kord 30 päeva jooksul, pärast Google'iga sisselogimist).</p>"
     }
   },
   "navigation": {

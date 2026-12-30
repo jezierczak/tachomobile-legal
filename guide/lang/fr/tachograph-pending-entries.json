@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Omission",
-      "content": "<p>Fermer l'assistant sans envoyer ni confirmer laisse les saisies non confirmées. Il faut alors télécharger les données de la carte pour lire les saisies réellement enregistrées par le tachygraphe (chargement des saisies de la carte – Premium).</p>"
+      "content": "<p>Fermer l'assistant sans envoyer ni confirmer laisse les saisies non confirmées. Il faut alors télécharger les données de la carte pour lire les saisies réellement enregistrées par le tachygraphe (chargement des saisies de la carte – Premium; Basic : une fois tous les 30 jours, après connexion avec Google).</p>"
     }
   },
   "navigation": {

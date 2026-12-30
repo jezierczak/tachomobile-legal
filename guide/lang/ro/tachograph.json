@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic și Premium",
-      "content": "<ul><li><strong>Gratuit:</strong> asociere, înregistrarea activităților de la tahograf, confirmarea înregistrărilor făcute pe tahograf, înregistrări în așteptare ⧗, GPS la defectarea conexiunii, descărcarea cardului prin tahograf în arhivă (.ddd), prima sincronizare a înregistrărilor cardului pentru fiecare vehicul, <strong>GPS + Tahograf</strong>.</li><li><strong>Premium:</strong> înregistrări de la distanță – trimise din aplicație la tahograf – și importul fiecărei citiri a cardului în aplicație.</li></ul>"
+      "content": "<ul><li><strong>Gratuit:</strong> asociere, înregistrarea activităților de la tahograf, confirmarea înregistrărilor făcute pe tahograf, înregistrări în așteptare ⧗, GPS la defectarea conexiunii, descărcarea cardului prin tahograf în arhivă (.ddd), prima sincronizare a înregistrărilor cardului pentru fiecare vehicul, <strong>GPS + Tahograf</strong>, import gratuit al înregistrărilor cardului o dată la 30 de zile (după conectarea cu Google).</li><li><strong>Premium:</strong> înregistrări de la distanță – trimise din aplicație la tahograf – și importul fiecărei citiri a cardului în aplicație.</li></ul>"
     },
     "s4": {
       "title": "Important",

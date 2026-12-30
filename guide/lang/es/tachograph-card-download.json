@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Importación en la aplicación",
-      "content": "<ul><li><strong>Premium:</strong> cada descarga se importa al instante; los registros de la tarjeta completan y confirman el registro del tacógrafo.</li><li><strong>Basic:</strong> el archivo queda en el archivo de lecturas y sus registros no pasan a la aplicación. Excepción: la primera sincronización de registros de cada vehículo (al emparejar) se importa también en Basic, solo en este caso.</li></ul><p>La fecha de la siguiente descarga de la tarjeta (28 días) aparece en la ficha del conductor: menú → Conductores.</p>"
+      "content": "<ul><li><strong>Premium:</strong> cada descarga se importa al instante; los registros de la tarjeta completan y confirman el registro del tacógrafo.</li><li><strong>Basic:</strong> el fichero se queda en el archivo de lecturas y, una vez cada 30 días, los registros de la tarjeta se pueden importar gratis a la aplicación con el botón de importación en la lectura, en el archivo de lecturas o tras elegir un fichero. La fecha de la importación se guarda en la cuenta de Google, por lo que hace falta iniciar sesión y tener conexión a internet. La importación solo se gasta si la lectura aporta registros nuevos. Aparte, también gratis: la primera sincronización de registros al emparejar con el tacógrafo, una vez por vehículo.</li></ul><p>La fecha de la siguiente descarga de la tarjeta (28 días) aparece en la ficha del conductor: menú → Conductores.</p>"
     },
     "s3": {
       "title": "Marcas de los registros",

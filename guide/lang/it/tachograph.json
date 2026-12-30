@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic e Premium",
-      "content": "<ul><li><strong>Gratis:</strong> accoppiamento, registrazione delle attività dal tachigrafo, conferma degli inserimenti fatti sul tachigrafo, inserimenti in attesa ⧗, GPS in caso di guasto della connessione, scaricamento della carta tramite il tachigrafo nell'archivio (.ddd), prima sincronizzazione degli inserimenti della carta per ogni veicolo, <strong>GPS + Tachigrafo</strong>.</li><li><strong>Premium:</strong> inserimenti remoti – inviati dall'app al tachigrafo – e importazione di ogni lettura della carta nell'app.</li></ul>"
+      "content": "<ul><li><strong>Gratis:</strong> accoppiamento, registrazione delle attività dal tachigrafo, conferma degli inserimenti fatti sul tachigrafo, inserimenti in attesa ⧗, GPS in caso di guasto della connessione, scaricamento della carta tramite il tachigrafo nell'archivio (.ddd), prima sincronizzazione degli inserimenti della carta per ogni veicolo, <strong>GPS + Tachigrafo</strong>, importazione gratuita delle registrazioni della carta una volta ogni 30 giorni (dopo l'accesso con Google).</li><li><strong>Premium:</strong> inserimenti remoti – inviati dall'app al tachigrafo – e importazione di ogni lettura della carta nell'app.</li></ul>"
     },
     "s4": {
       "title": "Importante",

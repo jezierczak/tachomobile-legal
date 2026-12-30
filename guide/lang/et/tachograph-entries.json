@@ -30,7 +30,7 @@
     },
     "s6": {
       "title": "Ilma ühenduseta",
-      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab tahhograafis tehtud tegevuse (ka kaardi väljavõtmise ja sisestamise) kellaajaga, mida tuleb kohandada.</p><p>Kui ühendus taastub, võrdleb rakendus oma kandeid tahhograafi andmetega ja parandab neid – näiteks praeguse tegevuse algusaega. Tahhograaf ei anna aga Bluetoothi kaudu varasemate kannete täielikku loetelu – kui katkestus oli pikem ja selle ajal muutus mitu tegevust, annab kindlad andmed alles kaardi allalaadimine ja nendega rakenduse andmete uuendamine (kannete laadimine kaardilt – Premium). Vt <a href=\"../tachograph-card-download/\">Tahhograafi režiim – kaardi allalaadimine ja kannete tähised</a>.</p>"
+      "content": "<p>Kui ühendust pole, on riba nupp <strong>KINNITA TOIMING</strong>. See salvestab tahhograafis tehtud tegevuse (ka kaardi väljavõtmise ja sisestamise) kellaajaga, mida tuleb kohandada.</p><p>Kui ühendus taastub, võrdleb rakendus oma kandeid tahhograafi andmetega ja parandab neid – näiteks praeguse tegevuse algusaega. Tahhograaf ei anna aga Bluetoothi kaudu varasemate kannete täielikku loetelu – kui katkestus oli pikem ja selle ajal muutus mitu tegevust, annab kindlad andmed alles kaardi allalaadimine ja nendega rakenduse andmete uuendamine (kannete laadimine kaardilt – Premium; Basic: kord 30 päeva jooksul, pärast Google'iga sisselogimist). Vt <a href=\"../tachograph-card-download/\">Tahhograafi režiim – kaardi allalaadimine ja kannete tähised</a>.</p>"
     },
     "s7": {
       "title": "Logi sõidumeeriku režiimis",

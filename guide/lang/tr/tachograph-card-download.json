@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Uygulamaya aktarma",
-      "content": "<ul><li><strong>Premium:</strong> her indirme hemen içe aktarılır – kart kayıtları takograf kaydını tamamlar ve onaylar.</li><li><strong>Basic:</strong> dosya arşivde kalır ve kayıtları uygulamaya aktarılmaz. İstisna: her araç için ilk kayıt senkronizasyonu (eşleştirmede) Basic'te de içe aktarılır – yalnızca bu durumda.</li></ul><p>Bir sonraki kart indirmenin son tarihi (28 gün) sürücü sayfasında görünür: menü → Sürücüler.</p>"
+      "content": "<ul><li><strong>Premium:</strong> her indirme hemen içe aktarılır – kart kayıtları takograf kaydını tamamlar ve onaylar.</li><li><strong>Basic:</strong> dosya arşivde kalır; kartın kayıtları 30 günde bir kez ücretsiz olarak uygulamaya aktarılabilir: okuma ekranındaki, arşivdeki veya dosya seçildikten sonra çıkan içe aktarma düğmesiyle. İçe aktarmanın tarihi Google hesabında saklanır, bu nedenle oturum açmak ve internet bağlantısı gerekir. Hak yalnızca okuma yeni kayıt getirdiğinde kullanılmış sayılır. Ayrıca, yine ücretsiz: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Bir sonraki kart indirmenin son tarihi (28 gün) sürücü sayfasında görünür: menü → Sürücüler.</p>"
     },
     "s3": {
       "title": "Kayıt işaretleri",

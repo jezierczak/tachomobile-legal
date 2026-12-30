@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Okuma arşivi ve içe aktarma",
-      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne, mevzuatın istediği biçimde eksiksiz ve dijital imzalı bir .ddd dosyası olarak kaydedilir – kaydetmek veya dışa aktarmak için, ZIP olarak da. Okuma ve arşiv uygulamanın her sürümünde çalışır.</p><p>Fransız kartının okuması .C1B, İspanyol kartının okuması .TGD dosyası olarak, bu ülkelerin kurallarının gerektirdiği adla kaydedilir ve dışa aktarılır. Telefonun dili değil, kartı veren ülke belirleyicidir.</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya aktarılır – göz atılabilir ve analiz edilebilir.</li><li><strong>Basic sürüm:</strong> dosya arşivde kalır, kayıtları uygulamaya girmez – kart verilerine uygulamada göz atılamaz ve analiz edilemez. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (<strong>Yeniden içe aktar</strong>, Premium). Aynı dosya arşive iki kez girmez.</p>"
+      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne, mevzuatın istediği biçimde eksiksiz ve dijital imzalı bir .ddd dosyası olarak kaydedilir – kaydetmek veya dışa aktarmak için, ZIP olarak da. Okuma ve arşiv uygulamanın her sürümünde çalışır.</p><p>Fransız kartının okuması .C1B, İspanyol kartının okuması .TGD dosyası olarak, bu ülkelerin kurallarının gerektirdiği adla kaydedilir ve dışa aktarılır. Telefonun dili değil, kartı veren ülke belirleyicidir.</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya aktarılır – göz atılabilir ve analiz edilebilir.</li><li><strong>Basic sürüm:</strong> dosya arşivde kalır; kartın kayıtları 30 günde bir kez ücretsiz olarak uygulamaya aktarılabilir: okuma ekranındaki, arşivdeki veya dosya seçildikten sonra çıkan içe aktarma düğmesiyle. İçe aktarmanın tarihi Google hesabında saklanır, bu nedenle oturum açmak ve internet bağlantısı gerekir. Hak yalnızca okuma yeni kayıt getirdiğinde kullanılmış sayılır. Ayrıca, yine ücretsiz: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (<strong>Yeniden içe aktar</strong>, Premium; Basic: 30 günde bir, Google ile oturum açtıktan sonra). Aynı dosya arşive iki kez girmez.</p>"
     },
     "s5": {
       "title": "Sürücüler",
@@ -34,11 +34,11 @@
     },
     "s7": {
       "title": "Kart verilerini görüntüleme",
-      "content": "<p>Görüntüleme karttan içe aktarılmış kayıtlar gerektirir (Premium). Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar (“Görüntüleme: …”); kayıt arka planda sürer. <strong>Canlıya dön</strong> süren kayda döner.</p><p>Sürücünün tek bir zaman çizelgesi vardır: bu karta atanmış kart, takograf ve GPS kayıtları üzerinde birliktedir. Kart verisi olan yerde kart geçerlidir; kalan sürede – takograf veya GPS kayıtları. GPS kayıtları bu sırada silinmez, yalnızca kart verilerinin altında gizlenir.</p>"
+      "content": "<p>Görüntüleme karttan içe aktarılmış kayıtlar gerektirir (Premium; Basic: 30 günde bir, Google ile oturum açtıktan sonra). Ana ekranda <strong>Kart</strong> düğmesi seçilen kartın verilerini açar (“Görüntüleme: …”); kayıt arka planda sürer. <strong>Canlıya dön</strong> süren kayda döner.</p><p>Sürücünün tek bir zaman çizelgesi vardır: bu karta atanmış kart, takograf ve GPS kayıtları üzerinde birliktedir. Kart verisi olan yerde kart geçerlidir; kalan sürede – takograf veya GPS kayıtları. GPS kayıtları bu sırada silinmez, yalnızca kart verilerinin altında gizlenir.</p>"
     },
     "s8": {
       "title": "Analiz",
-      "content": "<p>Kart verilerinin analizi, verilerin uygulamaya aktarılmasını gerektirir (Premium). Kart verilerini GPS ve takografla aynı motor hesaplar: sürüş, çalışma, molalar, dinlenmeler, haftalar ve ihlaller. Kartta bilinmeyen „?“ süreler olabilir – uygulama bunları ? ile dinlenme olarak gösterir; bir ayar sayılıp sayılmayacağına karar verir.</p>"
+      "content": "<p>Kart verilerinin analizi, verilerin uygulamaya aktarılmasını gerektirir (Premium; Basic: 30 günde bir, Google ile oturum açtıktan sonra). Kart verilerini GPS ve takografla aynı motor hesaplar: sürüş, çalışma, molalar, dinlenmeler, haftalar ve ihlaller. Kartta bilinmeyen „?“ süreler olabilir – uygulama bunları ? ile dinlenme olarak gösterir; bir ayar sayılıp sayılmayacağına karar verir.</p>"
     },
     "s9": {
       "title": "Sürücü verilerini silme",

@@ -18,7 +18,7 @@
     },
     "s3": {
       "title": "Basic e Premium",
-      "content": "<ul><li><strong>Grátis:</strong> emparelhamento, registo das atividades a partir do tacógrafo, confirmação dos registos feitos no tacógrafo, registos pendentes ⧗, GPS em caso de falha da ligação, descarga do cartão através do tacógrafo para o arquivo (.ddd), primeira sincronização dos registos do cartão para cada veículo, <strong>GPS + Tacógrafo</strong>.</li><li><strong>Premium:</strong> registos remotos – enviados da aplicação para o tacógrafo – e importação de cada leitura do cartão para a aplicação.</li></ul>"
+      "content": "<ul><li><strong>Grátis:</strong> emparelhamento, registo das atividades a partir do tacógrafo, confirmação dos registos feitos no tacógrafo, registos pendentes ⧗, GPS em caso de falha da ligação, descarga do cartão através do tacógrafo para o arquivo (.ddd), primeira sincronização dos registos do cartão para cada veículo, <strong>GPS + Tacógrafo</strong>, importação gratuita dos registos do cartão uma vez a cada 30 dias (após iniciar sessão com o Google).</li><li><strong>Premium:</strong> registos remotos – enviados da aplicação para o tacógrafo – e importação de cada leitura do cartão para a aplicação.</li></ul>"
     },
     "s4": {
       "title": "Importante",
