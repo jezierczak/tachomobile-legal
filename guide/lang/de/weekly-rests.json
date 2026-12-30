@@ -33,12 +33,12 @@
       "content": "<p>Die App bestimmt selbst, welche Ruhezeit welcher Woche zugerechnet wird. Der Fahrer kann das ändern, auch in Basic:</p><ul><li><strong>während der Ruhezeit</strong> – die Schaltfläche <strong>Auswählen</strong> im Fenster <a href=\"../rest-options/\">Ruhezeit-Ziele</a>,</li><li><strong>nach einer Ruhezeit von mindestens 24 Std.</strong>, die als tägliche gezählt wurde – die Schaltfläche <strong>Das war meine wöchentliche</strong>.</li></ul><p>Die Wochen werden dann neu berechnet. Eine vom Fahrer zugerechnete Ruhezeit hat ein Handzeichen an ihrer Kennzeichnung.</p>"
     },
     "s7": {
-      "title": "Grenzüberschreitender Verkehr (Premium)",
+      "title": "Grenzüberschreitender Verkehr",
       "content": "<p>Im grenzüberschreitenden Verkehr sind zwei reduzierte wöchentliche Ruhezeiten hintereinander unter bestimmten Bedingungen zulässig, unter anderem wenn beide im Ausland begonnen haben. Kann die App das nicht feststellen, fragt sie: <strong>Haben beide reduzierten wöchentlichen Ruhezeiten im Ausland begonnen?</strong> Ohne Antwort gelten die Regeln für den Inlandsverkehr. Ist das Land des Arbeitgebers im Fahrerprofil angegeben, werden Ruhezeiten im Ausland am Ort erkannt.</p>"
     },
     "s8": {
       "title": "Basic und Premium",
-      "content": "<ul><li><strong>Basic:</strong> spätester Beginn und Mindestdauer der nächsten Ruhezeit, Erreichen von 24 Std. und 45 Std. durch die laufende Ruhezeit, Zählen einer Ruhezeit als wöchentliche.</li><li><strong>Premium:</strong> Möglichkeiten und ihre Folgen, Ausgleich, die laufende Woche und frühere Wochen, Regeln des grenzüberschreitenden Verkehrs.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> spätester Beginn und Mindestdauer der nächsten Ruhezeit, Erreichen von 24 Std. und 45 Std. durch die laufende Ruhezeit, Zählen einer Ruhezeit als wöchentliche, Regeln des grenzüberschreitenden Verkehrs.</li><li><strong>Premium:</strong> Möglichkeiten und ihre Folgen, Ausgleich, die laufende Woche und frühere Wochen.</li></ul>"
     }
   },
   "navigation": {

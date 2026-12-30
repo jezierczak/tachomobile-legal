@@ -33,12 +33,12 @@
       "content": "<p>È l'app a stabilire quale riposo conta per quale settimana. Il conducente può cambiarlo, anche in Basic:</p><ul><li><strong>durante il riposo</strong> – il pulsante <strong>Seleziona</strong> nel pannello <a href=\"../rest-options/\">Obiettivi di riposo</a>,</li><li><strong>dopo un riposo di almeno 24 h</strong> contato come giornaliero – il pulsante <strong>Era il mio settimanale</strong>.</li></ul><p>Le settimane vengono allora ricalcolate. Un riposo contato dal conducente porta il segno di una mano.</p>"
     },
     "s7": {
-      "title": "Trasporto internazionale (Premium)",
+      "title": "Trasporto internazionale",
       "content": "<p>Nel trasporto internazionale due riposi settimanali ridotti consecutivi sono ammessi a certe condizioni, tra cui che entrambi siano iniziati all'estero. Quando l'app non può stabilirlo, chiede: <strong>Entrambi i riposi settimanali ridotti sono iniziati all’estero?</strong> Senza risposta applica le regole nazionali. Se il paese del datore di lavoro è indicato nel profilo del conducente, i riposi all'estero sono riconosciuti dal luogo.</p>"
     },
     "s8": {
       "title": "Basic e Premium",
-      "content": "<ul><li><strong>Basic:</strong> termine di inizio e durata minima del prossimo riposo, raggiungimento di 24 h e 45 h da parte del riposo in corso, conteggio di un riposo come settimanale.</li><li><strong>Premium:</strong> possibilità e loro effetti, compensazioni, settimana in corso e settimane passate, regole del trasporto internazionale.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> termine di inizio e durata minima del prossimo riposo, raggiungimento di 24 h e 45 h da parte del riposo in corso, conteggio di un riposo come settimanale, regole del trasporto internazionale.</li><li><strong>Premium:</strong> possibilità e loro effetti, compensazioni, settimana in corso e settimane passate.</li></ul>"
     }
   },
   "navigation": {

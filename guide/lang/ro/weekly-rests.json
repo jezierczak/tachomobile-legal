@@ -33,12 +33,12 @@
       "content": "<p>Aplicația stabilește singură care repaus contează pentru care săptămână. Șoferul poate schimba acest lucru, și în Basic:</p><ul><li><strong>în timpul repausului</strong> – butonul <strong>Selectați</strong> din panoul <a href=\"../rest-options/\">Obiective de odihnă</a>,</li><li><strong>după un repaus de cel puțin 24 h</strong> considerat zilnic – butonul <strong>A fost repausul meu săptămânal</strong>.</li></ul><p>Săptămânile se recalculează atunci. Un repaus atribuit de șofer poartă semnul unei mâini.</p>"
     },
     "s7": {
-      "title": "Transport internațional (Premium)",
+      "title": "Transport internațional",
       "content": "<p>În transportul internațional sunt permise, în anumite condiții, două repausuri săptămânale reduse consecutive, între altele dacă ambele au început în străinătate. Când aplicația nu poate stabili acest lucru, întreabă: <strong>Ambele repausuri săptămânale reduse au început în străinătate?</strong> Fără răspuns aplică regulile pentru transportul național. Dacă țara angajatorului este indicată în profilul șoferului, repausurile din străinătate sunt recunoscute după loc.</p>"
     },
     "s8": {
       "title": "Basic și Premium",
-      "content": "<ul><li><strong>Basic:</strong> începerea cea mai târzie și durata minimă a următorului repaus, atingerea a 24 h și 45 h de către repausul în curs, considerarea unui repaus ca săptămânal.</li><li><strong>Premium:</strong> posibilitățile și efectele lor, compensațiile, săptămâna curentă și săptămânile trecute, regulile transportului internațional.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> începerea cea mai târzie și durata minimă a următorului repaus, atingerea a 24 h și 45 h de către repausul în curs, considerarea unui repaus ca săptămânal, regulile transportului internațional.</li><li><strong>Premium:</strong> posibilitățile și efectele lor, compensațiile, săptămâna curentă și săptămânile trecute.</li></ul>"
     }
   },
   "navigation": {

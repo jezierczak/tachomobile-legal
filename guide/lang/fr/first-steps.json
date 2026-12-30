@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Basic et Premium",
-      "content": "<p>Basic est gratuit et utilise le même moteur de calcul que Premium : l'enregistrement par GPS et manuel, la liaison avec le tachygraphe avec confirmation des saisies à l'insertion de la carte, la lecture de la carte vers l'archive et les notifications d'infractions fonctionnent de la même façon. Premium ajoute les saisies à distance dans le tachygraphe, le chargement des saisies .ddd dans l'analyse, les alertes anticipées, l'analyse sur deux semaines, l'historique complet (Basic : 2 semaines) et les rapports PDF. Premium peut être essayé gratuitement pendant 7 jours. Comparaison complète : <a href=\"/fr/\">page d'accueil</a>. Premium comprend aussi le plan des repos hebdomadaires avec les compensations et le suivi en direct des missions dans le planning.</p>"
+      "content": "<p>Basic est gratuit et utilise le même moteur de calcul que Premium : l'enregistrement par GPS et manuel, la liaison avec le tachygraphe avec confirmation des saisies à l'insertion de la carte, la lecture de la carte vers l'archive et les notifications d'infractions fonctionnent de la même façon. Premium ajoute les saisies à distance dans le tachygraphe, l'import des saisies de la carte sans limite (Basic : une fois tous les 30 jours, après connexion avec Google), les alertes anticipées, l'analyse sur deux semaines, l'historique complet (Basic : 2 semaines) et les rapports PDF. Premium peut être essayé gratuitement pendant 7 jours. Comparaison complète : <a href=\"/fr/\">page d'accueil</a>. Premium comprend aussi le plan des repos hebdomadaires avec les compensations et le suivi en direct des missions dans le planning.</p>"
     },
     "s8": {
       "title": "Information importante",

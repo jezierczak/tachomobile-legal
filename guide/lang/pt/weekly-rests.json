@@ -33,12 +33,12 @@
       "content": "<p>É a aplicação que determina que descanso conta para que semana. O condutor pode alterá-lo, também no Basic:</p><ul><li><strong>durante o descanso</strong> – o botão <strong>Selecionar</strong> no painel <a href=\"../rest-options/\">Objetivos de repouso</a>,</li><li><strong>depois de um descanso de pelo menos 24 h</strong> contado como diário – o botão <strong>Foi o meu descanso semanal</strong>.</li></ul><p>As semanas são então recalculadas. Um descanso contado pelo condutor tem o sinal de uma mão.</p>"
     },
     "s7": {
-      "title": "Transporte internacional (Premium)",
+      "title": "Transporte internacional",
       "content": "<p>No transporte internacional são admitidos dois descansos semanais reduzidos seguidos em certas condições, entre elas que ambos tenham começado no estrangeiro. Quando a aplicação não o consegue determinar, pergunta: <strong>Os dois descansos semanais reduzidos começaram no estrangeiro?</strong> Sem resposta aplica as regras nacionais. Com o país do empregador indicado no perfil do condutor, os descansos no estrangeiro são reconhecidos pelo local.</p>"
     },
     "s8": {
       "title": "Basic e Premium",
-      "content": "<ul><li><strong>Basic:</strong> início mais tardio e duração mínima do próximo descanso, alcance de 24 h e 45 h pelo descanso em curso, contagem de um descanso como semanal.</li><li><strong>Premium:</strong> possibilidades e os seus efeitos, compensações, semana atual e semanas anteriores, regras do transporte internacional.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> início mais tardio e duração mínima do próximo descanso, alcance de 24 h e 45 h pelo descanso em curso, contagem de um descanso como semanal, regras do transporte internacional.</li><li><strong>Premium:</strong> possibilidades e os seus efeitos, compensações, semana atual e semanas anteriores.</li></ul>"
     }
   },
   "navigation": {

@@ -33,12 +33,12 @@
       "content": "<p>L'application détermine elle-même quel repos compte pour quelle semaine. Le conducteur peut le modifier, même en Basic :</p><ul><li><strong>pendant le repos</strong> – le bouton <strong>Sélectionner</strong> dans le panneau <a href=\"../rest-options/\">Objectifs de repos</a>,</li><li><strong>après un repos d'au moins 24 h</strong> compté comme journalier – le bouton <strong>C’était mon repos hebdomadaire</strong>.</li></ul><p>Les semaines sont alors recalculées. Un repos compté par le conducteur porte le signe d'une main.</p>"
     },
     "s7": {
-      "title": "Transport international (Premium)",
+      "title": "Transport international",
       "content": "<p>En transport international, deux repos hebdomadaires réduits consécutifs sont admis sous certaines conditions, notamment s'ils ont tous deux commencé à l'étranger. Lorsque l'application ne peut pas l'établir, elle demande : <strong>Les deux repos hebdomadaires réduits ont-ils commencé à l’étranger ?</strong> Sans réponse, elle applique les règles nationales. Si le pays de l'employeur est indiqué dans le profil du conducteur, les repos à l'étranger sont reconnus d'après le lieu.</p>"
     },
     "s8": {
       "title": "Basic et Premium",
-      "content": "<ul><li><strong>Basic :</strong> début au plus tard et durée minimale du prochain repos, atteinte de 24 h et 45 h par le repos en cours, prise en compte d'un repos comme hebdomadaire.</li><li><strong>Premium :</strong> possibilités et leurs conséquences, compensations, semaine en cours et semaines passées, règles du transport international.</li></ul>"
+      "content": "<ul><li><strong>Basic :</strong> début au plus tard et durée minimale du prochain repos, atteinte de 24 h et 45 h par le repos en cours, prise en compte d'un repos comme hebdomadaire, règles du transport international.</li><li><strong>Premium :</strong> possibilités et leurs conséquences, compensations, semaine en cours et semaines passées.</li></ul>"
     }
   },
   "navigation": {

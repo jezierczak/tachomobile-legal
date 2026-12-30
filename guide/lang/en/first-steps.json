@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Basic and Premium",
-      "content": "<p>Basic is free and uses the same calculation engine as Premium: GPS and manual recording, the tachograph link with confirming entries at card insertion, the card read to the archive and violation notifications work the same. Premium adds remote entries to the tachograph, loading .ddd entries into the analysis, advance warnings, the two-week analysis, the full history (Basic: 2 weeks) and PDF reports. Premium can be tried free for 7 days. Full comparison: <a href=\"/en/\">home page</a>. Premium also includes the plan of weekly rests with compensations and live tracking of jobs in the planner.</p>"
+      "content": "<p>Basic is free and uses the same calculation engine as Premium: GPS and manual recording, the tachograph link with confirming entries at card insertion, the card read to the archive and violation notifications work the same. Premium adds remote entries to the tachograph, the import of card entries without a limit (Basic: once every 30 days, after signing in with Google), advance warnings, the two-week analysis, the full history (Basic: 2 weeks) and PDF reports. Premium can be tried free for 7 days. Full comparison: <a href=\"/en/\">home page</a>. Premium also includes the plan of weekly rests with compensations and live tracking of jobs in the planner.</p>"
     },
     "s8": {
       "title": "Important information",

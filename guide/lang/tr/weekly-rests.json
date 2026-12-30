@@ -33,12 +33,12 @@
       "content": "<p>Hangi dinlenmenin hangi haftaya sayılacağını uygulama kendisi belirler. Sürücü bunu Basic sürümünde de değiştirebilir:</p><ul><li><strong>dinlenme sırasında</strong> – <a href=\"../rest-options/\">Dinlenme hedefleri</a> panelindeki <strong>Seç</strong> düğmesi,</li><li>günlük sayılan <strong>en az 24 saatlik bir dinlenmeden sonra</strong> – <strong>Haftalık dinlenmemdi</strong> düğmesi.</li></ul><p>Haftalar bu durumda yeniden hesaplanır. Sürücünün saydığı dinlenmede el işareti bulunur.</p>"
     },
     "s7": {
-      "title": "Uluslararası taşımacılık (Premium)",
+      "title": "Uluslararası taşımacılık",
       "content": "<p>Uluslararası taşımacılıkta, her ikisinin de yurt dışında başlamış olması gibi belirli koşullarda art arda iki azaltılmış haftalık dinlenmeye izin verilir. Uygulama bunu belirleyemediğinde sorar: <strong>Azaltılmış iki haftalık dinlenme de yurt dışında mı başladı?</strong> Yanıt verilmezse yurt içi kuralları uygulanır. Sürücü profilinde işverenin ülkesi belirtilmişse yurt dışındaki dinlenmeler konuma göre tanınır.</p>"
     },
     "s8": {
       "title": "Basic ve Premium",
-      "content": "<ul><li><strong>Basic:</strong> sonraki dinlenmenin en geç başlangıcı ve asgari süresi, süren dinlenmenin 24 saat ve 45 saate ulaşması, bir dinlenmeyi haftalık sayma.</li><li><strong>Premium:</strong> olanaklar ve sonuçları, telafiler, geçerli hafta ve geçmiş haftalar, uluslararası taşımacılık kuralları.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> sonraki dinlenmenin en geç başlangıcı ve asgari süresi, süren dinlenmenin 24 saat ve 45 saate ulaşması, bir dinlenmeyi haftalık sayma, uluslararası taşımacılık kuralları.</li><li><strong>Premium:</strong> olanaklar ve sonuçları, telafiler, geçerli hafta ve geçmiş haftalar.</li></ul>"
     }
   },
   "navigation": {

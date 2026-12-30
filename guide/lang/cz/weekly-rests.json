@@ -33,12 +33,12 @@
       "content": "<p>Aplikace sama určuje, který odpočinek započítat do kterého týdne. Řidič to může změnit, i ve verzi Basic:</p><ul><li><strong>během odpočinku</strong> – tlačítko <strong>Vybrat</strong> v panelu <a href=\"../rest-options/\">Cíle odpočinku</a>,</li><li><strong>po odpočinku trvajícím alespoň 24 h</strong>, započítaném jako denní – tlačítko <strong>Byl to můj týdenní</strong>.</li></ul><p>Týdny se poté přepočítají. Odpočinek započítaný řidičem má u označení znak ruky.</p>"
     },
     "s7": {
-      "title": "Mezinárodní přeprava (Premium)",
+      "title": "Mezinárodní přeprava",
       "content": "<p>V mezinárodní přepravě jsou za určitých podmínek přípustné dva zkrácené týdenní odpočinky po sobě, mimo jiné když oba začaly v zahraničí. Když to aplikace nemůže zjistit, zeptá se: <strong>Začaly oba zkrácené týdenní odpočinky v zahraničí?</strong> Bez odpovědi použije pravidla pro vnitrostátní přepravu. Je-li v profilu řidiče uvedena země zaměstnavatele, odpočinky v zahraničí se rozpoznají podle místa.</p>"
     },
     "s8": {
       "title": "Basic a Premium",
-      "content": "<ul><li><strong>Basic:</strong> nejpozdější zahájení a minimální délka dalšího odpočinku, dosažení 24 h a 45 h probíhajícím odpočinkem, započítání odpočinku jako týdenního.</li><li><strong>Premium:</strong> možnosti a jejich důsledky, náhrady, aktuální týden a historie týdnů, pravidla mezinárodní přepravy.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> nejpozdější zahájení a minimální délka dalšího odpočinku, dosažení 24 h a 45 h probíhajícím odpočinkem, započítání odpočinku jako týdenního, pravidla mezinárodní přepravy.</li><li><strong>Premium:</strong> možnosti a jejich důsledky, náhrady, aktuální týden a historie týdnů.</li></ul>"
     }
   },
   "navigation": {

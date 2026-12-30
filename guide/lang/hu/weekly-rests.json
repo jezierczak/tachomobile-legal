@@ -33,12 +33,12 @@
       "content": "<p>Az alkalmazás maga határozza meg, melyik pihenő melyik héthez számít. A járművezető ezt módosíthatja, a Basic verzióban is:</p><ul><li><strong>pihenő közben</strong> – a(z) <strong>Kiválasztás</strong> gomb a(z) <a href=\"../rest-options/\">Pihenőcélok</a> panelen,</li><li><strong>legalább 24 órás, napiként számított pihenő után</strong> – a(z) <strong>Ez volt a heti pihenőm</strong> gomb.</li></ul><p>A hetek ekkor újraszámítódnak. A járművezető által beszámított pihenőt kéz jele jelöli.</p>"
     },
     "s7": {
-      "title": "Nemzetközi fuvarozás (Premium)",
+      "title": "Nemzetközi fuvarozás",
       "content": "<p>A nemzetközi fuvarozásban bizonyos feltételekkel két egymást követő csökkentett heti pihenő megengedett, többek között akkor, ha mindkettő külföldön kezdődött. Ha az alkalmazás ezt nem tudja megállapítani, megkérdezi: <strong>Mindkét csökkentett heti pihenő külföldön kezdődött?</strong> Válasz nélkül a belföldi szabályokat alkalmazza. Ha a járművezető profiljában meg van adva a munkáltató országa, a külföldi pihenőket a hely alapján ismeri fel.</p>"
     },
     "s8": {
       "title": "Basic és Premium",
-      "content": "<ul><li><strong>Basic:</strong> a következő pihenő legkésőbbi kezdete és minimális hossza, a 24 és 45 óra elérése a folyamatban lévő pihenővel, pihenő beszámítása hetiként.</li><li><strong>Premium:</strong> lehetőségek és következményeik, kompenzációk, az aktuális hét és a korábbi hetek, a nemzetközi fuvarozás szabályai.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> a következő pihenő legkésőbbi kezdete és minimális hossza, a 24 és 45 óra elérése a folyamatban lévő pihenővel, pihenő beszámítása hetiként, a nemzetközi fuvarozás szabályai.</li><li><strong>Premium:</strong> lehetőségek és következményeik, kompenzációk, az aktuális hét és a korábbi hetek.</li></ul>"
     }
   },
   "navigation": {

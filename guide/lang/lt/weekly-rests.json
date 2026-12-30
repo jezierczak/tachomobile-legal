@@ -33,12 +33,12 @@
       "content": "<p>Programėlė pati nustato, kuris poilsis priskiriamas kuriai savaitei. Vairuotojas gali tai pakeisti, taip pat Basic versijoje:</p><ul><li><strong>poilsio metu</strong> – mygtukas <strong>Pasirinkti</strong> lange <a href=\"../rest-options/\">Poilsio tikslai</a>,</li><li><strong>po ne trumpesnio kaip 24 h poilsio</strong>, įskaityto kaip paros – mygtukas <strong>Tai buvo mano savaitinis</strong>.</li></ul><p>Tada savaitės perskaičiuojamos. Vairuotojo priskirtas poilsis turi rankos ženklą.</p>"
     },
     "s7": {
-      "title": "Tarptautiniai vežimai (Premium)",
+      "title": "Tarptautiniai vežimai",
       "content": "<p>Tarptautiniuose vežimuose tam tikromis sąlygomis leidžiami du sutrumpinti savaitiniai poilsiai iš eilės, be kita ko, kai abu prasidėjo užsienyje. Kai programėlė negali to nustatyti, ji klausia: <strong>Ar abu sutrumpinti savaitiniai poilsiai prasidėjo užsienyje?</strong> Be atsakymo taikomos vietinių vežimų taisyklės. Jei vairuotojo profilyje nurodyta darbdavio šalis, poilsis užsienyje atpažįstamas pagal vietą.</p>"
     },
     "s8": {
       "title": "Basic ir Premium",
-      "content": "<ul><li><strong>Basic:</strong> vėliausia kito poilsio pradžia ir mažiausia trukmė, vykstančio poilsio 24 h ir 45 h pasiekimas, poilsio priskyrimas savaitiniam.</li><li><strong>Premium:</strong> galimybės ir jų pasekmės, kompensacijos, dabartinė savaitė ir ankstesnės savaitės, tarptautinių vežimų taisyklės.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> vėliausia kito poilsio pradžia ir mažiausia trukmė, vykstančio poilsio 24 h ir 45 h pasiekimas, poilsio priskyrimas savaitiniam, tarptautinių vežimų taisyklės.</li><li><strong>Premium:</strong> galimybės ir jų pasekmės, kompensacijos, dabartinė savaitė ir ankstesnės savaitės.</li></ul>"
     }
   },
   "navigation": {

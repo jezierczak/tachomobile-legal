@@ -33,12 +33,12 @@
       "content": "<p>Aplikacja sama ustala, który odpoczynek zaliczyć do którego tygodnia. Kierowca może to zmienić, także w wersji Basic:</p><ul><li><strong>w czasie odpoczynku</strong> – przycisk <strong>Wybierz</strong> w arkuszu <a href=\"../rest-options/\">Cele odpoczynku</a>,</li><li><strong>po odpoczynku trwającym co najmniej 24 h</strong>, policzonym jako dobowy – przycisk <strong>To był mój tygodniowy</strong>.</li></ul><p>Tygodnie zostaną wtedy przeliczone. Odpoczynek zaliczony przez kierowcę ma na oznaczeniu znak dłoni.</p>"
     },
     "s7": {
-      "title": "Przewozy międzynarodowe (Premium)",
+      "title": "Przewozy międzynarodowe",
       "content": "<p>W przewozach międzynarodowych dwa skrócone odpoczynki tygodniowe z rzędu są dopuszczalne pod pewnymi warunkami, między innymi gdy oba rozpoczęto za granicą. Gdy aplikacja nie może tego ustalić, pyta: <strong>Czy oba skrócone odpoczynki tygodniowe rozpoczęto za granicą?</strong> Bez odpowiedzi stosuje zasady krajowe. Po podaniu kraju siedziby pracodawcy w profilu kierowcy odpoczynki za granicą są rozpoznawane po miejscu.</p>"
     },
     "s8": {
       "title": "Basic i Premium",
-      "content": "<ul><li><strong>Basic:</strong> najpóźniejsze rozpoczęcie i minimalna długość następnego odpoczynku, osiągnięcie 24 h i 45 h przez trwający odpoczynek, zaliczenie odpoczynku jako tygodniowego.</li><li><strong>Premium:</strong> możliwości i ich skutki, rekompensaty, bieżący tydzień i historia tygodni, zasady przewozów międzynarodowych.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> najpóźniejsze rozpoczęcie i minimalna długość następnego odpoczynku, osiągnięcie 24 h i 45 h przez trwający odpoczynek, zaliczenie odpoczynku jako tygodniowego, zasady przewozów międzynarodowych.</li><li><strong>Premium:</strong> możliwości i ich skutki, rekompensaty, bieżący tydzień i historia tygodni.</li></ul>"
     }
   },
   "navigation": {

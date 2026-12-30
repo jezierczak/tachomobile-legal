@@ -33,12 +33,12 @@
       "content": "<p>Rakendus määrab ise, milline puhkeaeg millisesse nädalasse arvestatakse. Juht saab seda muuta, ka Basic-versioonis:</p><ul><li><strong>puhkeaja ajal</strong> – nupp <strong>Märgi nädalapuhkuseks</strong> paneelil <a href=\"../rest-options/\">Puhkuse eesmärgid</a>,</li><li><strong>pärast vähemalt 24 h puhkeaega</strong>, mis loeti ööpäevaseks – nupp <strong>See oli minu nädalapuhkus</strong>.</li></ul><p>Nädalad arvutatakse siis ümber. Juhi arvestatud puhkeajal on käe märk.</p>"
     },
     "s7": {
-      "title": "Rahvusvahelised veod (Premium)",
+      "title": "Rahvusvahelised veod",
       "content": "<p>Rahvusvahelistel vedudel on teatud tingimustel lubatud kaks järjestikust vähendatud iganädalast puhkeaega, muu hulgas kui mõlemad algasid välismaal. Kui rakendus ei saa seda kindlaks teha, küsib see: <strong>Kas mõlemad vähendatud nädalapuhkused algasid välismaal?</strong> Vastuseta kohaldatakse riigisiseste vedude reegleid. Kui juhi profiilis on märgitud tööandja riik, tuntakse välismaal veedetud puhkeajad ära asukoha järgi.</p>"
     },
     "s8": {
       "title": "Basic ja Premium",
-      "content": "<ul><li><strong>Basic:</strong> järgmise puhkeaja hiliseim algus ja vähim kestus, 24 h ja 45 h täitumine käimasoleva puhkeajaga, puhkeaja arvestamine iganädalaseks.</li><li><strong>Premium:</strong> võimalused ja nende tagajärjed, hüvitised, käesolev nädal ja varasemad nädalad, rahvusvaheliste vedude reeglid.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> järgmise puhkeaja hiliseim algus ja vähim kestus, 24 h ja 45 h täitumine käimasoleva puhkeajaga, puhkeaja arvestamine iganädalaseks, rahvusvaheliste vedude reeglid.</li><li><strong>Premium:</strong> võimalused ja nende tagajärjed, hüvitised, käesolev nädal ja varasemad nädalad.</li></ul>"
     }
   },
   "navigation": {

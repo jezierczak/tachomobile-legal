@@ -33,12 +33,12 @@
       "content": "<p>The app itself decides which rest counts for which week. The driver can change it, also in Basic:</p><ul><li><strong>during the rest</strong> – the <strong>Mark weekly rest</strong> button in the <a href=\"../rest-options/\">Rest goals</a> sheet,</li><li><strong>after a rest of at least 24 h</strong> counted as a daily one – the <strong>It was my weekly rest</strong> button.</li></ul><p>The weeks are then recalculated. A rest counted by the driver has a hand sign on its badge.</p>"
     },
     "s7": {
-      "title": "International transport (Premium)",
+      "title": "International transport",
       "content": "<p>In international transport two reduced weekly rests in a row are allowed under certain conditions, one of them being that both began abroad. When the app cannot tell, it asks: <strong>Did both reduced weekly rests start abroad?</strong> Without an answer it applies the domestic rules. With the employer's country given in the driver's profile, rests abroad are recognised by their location.</p>"
     },
     "s8": {
       "title": "Basic and Premium",
-      "content": "<ul><li><strong>Basic:</strong> the latest start and the minimum length of the next rest, the current rest reaching 24 h and 45 h, counting a rest as the weekly one.</li><li><strong>Premium:</strong> the options and their effects, compensations, the current week and past weeks, the rules of international transport.</li></ul>"
+      "content": "<ul><li><strong>Basic:</strong> the latest start and the minimum length of the next rest, the current rest reaching 24 h and 45 h, counting a rest as the weekly one, the rules of international transport.</li><li><strong>Premium:</strong> the options and their effects, compensations, the current week and past weeks.</li></ul>"
     }
   },
   "navigation": {

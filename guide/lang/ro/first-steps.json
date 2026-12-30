@@ -34,7 +34,7 @@
     },
     "s7": {
       "title": "Basic și Premium",
-      "content": "<p>Basic este gratuit și folosește același motor de calcul ca Premium: înregistrarea prin GPS și manuală, conexiunea cu tahograful cu confirmarea înregistrărilor la introducerea cardului, citirea cardului în arhivă și notificările de încălcări funcționează la fel. Premium adaugă înregistrări la distanță în tahograf, încărcarea înregistrărilor .ddd în analiză, avertizări din timp, analiza pe două săptămâni, istoricul complet (Basic: 2 săptămâni) și rapoarte PDF. Premium poate fi încercat gratuit timp de 7 zile. Comparație completă: <a href=\"/ro/\">pagina principală</a>. Premium cuprinde și planul repausurilor săptămânale cu compensații și urmărirea în timp real a comenzilor în planificator.</p>"
+      "content": "<p>Basic este gratuit și folosește același motor de calcul ca Premium: înregistrarea prin GPS și manuală, conexiunea cu tahograful cu confirmarea înregistrărilor la introducerea cardului, citirea cardului în arhivă și notificările de încălcări funcționează la fel. Premium adaugă înregistrări la distanță în tahograf, importul înregistrărilor de pe card fără limită (Basic: o dată la 30 de zile, după conectarea cu Google), avertizări din timp, analiza pe două săptămâni, istoricul complet (Basic: 2 săptămâni) și rapoarte PDF. Premium poate fi încercat gratuit timp de 7 zile. Comparație completă: <a href=\"/ro/\">pagina principală</a>. Premium cuprinde și planul repausurilor săptămânale cu compensații și urmărirea în timp real a comenzilor în planificator.</p>"
     },
     "s8": {
       "title": "Informație importantă",
