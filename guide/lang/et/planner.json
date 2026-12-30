@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Planeerija - TachoMobile 2",
+    "heading": "Planeerija",
+    "intro": "Planeerija paigutab juhi tellimused kalendrisse, kontrollib, kas need mahuvad sõidu- ja puhkeaja piiridesse, ning näitab töö ajal reaalajas, kui palju on tellimuse lõpuni jäänud."
+  },
+  "sections": {
+    "s1": {
+      "title": "Otse ja Kalender",
+      "content": "<p>Planeerija avaneb alumise menüü nupuga <strong>Planeerija</strong>. Sellel on kaks vaadet:</p><ul><li><strong>Otse</strong> – ainult käimasolev tellimus ja sellele järgnev (Premium).</li><li><strong>Kalender</strong> – nädalapäevad tellimustega kellaajast kellaajani, puhkeajad nende vahel ja kogu vahetuse riba. Tellimuse puudutamine avab selle üksikasjad.</li></ul>"
+    },
+    "s2": {
+      "title": "Uus tellimus",
+      "content": "<p>Kalendri nupp <strong>Lisa tellimus</strong> avab vormi. Salvestamiseks piisab algusest ning sõiduajast või sõiduvälisest ajast.</p><ul><li><strong>Lühinimi (valikuline)</strong>.</li><li><strong>Algus</strong> – kuupäev ja kellaaeg. Kui enne on juba töö või tellimus, pakub vorm kellaaegu pärast nõutavat puhkeaega.</li><li><strong>Plaanitud lõpp</strong> – valikuline. Rakendus arvutab siis varu selle kellaajani ja hoiatab hilinemise eest.</li><li><strong>Sõit</strong> – eeldatav sõiduaeg.</li><li><strong>Peale sõidu</strong> – töö, valmisolek ja vaheajad kokku. Rakendus jälgib, et see aeg ei oleks lühem kui nõutavad vaheajad.</li><li><strong>Varu</strong> – vaba aeg pärast tellimust; saadaval, kui plaanitud lõppu ei ole märgitud.</li><li><strong>Marsruut ja üksikasjad (valikuline)</strong> – kust, kuhu, vahepeatused, kilomeetrid, ettevõte ja märkus.</li></ul><p>Korduva tellimuse saab salvestada nupuga <strong>Salvesta mallina</strong>. Järgmisel korral piisab, kui valida <strong>Mallist</strong> ja märkida algus.</p>"
+    },
+    "s3": {
+      "title": "Piirid ja puhkeajad",
+      "content": "<p>Rakendus jaotab tellimused ise vahetustesse ja lisab ööpäevased puhkeajad, arvestades sellega, mis on juhi ajajoonel juba olemas. Juht otsustab ainult selle, mida plaan võib kasutada: 10 h sõitmist ning 11 h, 9 h või 3 h + 9 h puhkeaega.</p><p>Kui tellimus ei mahu, ütleb vorm põhjuse ja pakub lahenduse, näiteks lubada 10 h sõitmist. Rakendus teavitab, kuid ei takista tellimuse salvestamist.</p>"
+    },
+    "s4": {
+      "title": "Käimasolev tellimus reaalajas (Premium)",
+      "content": "<p>Tellimus algab ise pärast täisminutit sõitmist või tööd. Alguse kellaaega saab parandada. Tellimuse saab alustada ka nupuga <strong>Alusta kohe</strong>.</p><ul><li><strong>Sõit</strong>, <strong>Muu</strong> ja <strong>Varu</strong> – kui palju on igast osast järel. Pöörlev märk näitab, milline neist parajasti kestab. Negatiivne väärtus tähendab, et plaan on ületatud.</li><li><strong>Kokku koos varuga</strong> – kogu aeg, mis on plaani lõpuni jäänud.</li><li><strong>Sõidu lõpp</strong> ja <strong>Tellimuse lõpp</strong> – eeldatavad kellaajad, mida arvutatakse pidevalt ümber.</li><li>Märge <strong>hiljem</strong> ilmub alles siis, kui hilinemine on varust suurem.</li></ul><p>Nupp <strong>Järelejäänud sõit</strong> võimaldab sisestada navigatsiooni näidatava sõiduaja. Ülejäänud kellaajad arvutatakse kohe ümber.</p><p>Kui tänaseks plaanitud tellimus vajab 10 h sõitmist või 9 h puhkeaega, hoiatab rakendus sellest ette. Kui ka sellest ei piisa, teatab see, et ülejäänu jääb ööpäevase puhkeaja järele.</p>"
+    },
+    "s5": {
+      "title": "Töö lõpp ja tellimus: peatamine",
+      "content": "<p>Töö lõpetamine ei lõpeta tellimust, vaid ainult <strong>peatab</strong> selle: kaardi väljavõtmine võib tähendada tellimuse lõppu, aga ka lihtsalt sõiduki vahetust. Rakendus küsib kohe: <strong>Kas tellimus on lõpetatud?</strong> – telefonis töö lõpetamise aknas või näiteks pärast kaardi väljavõtmist sõidumeerikust teavituses (Premium). Küsimus ootab ka planeerijas.</p><ul><li><strong>Lõpetatud</strong> – tellimus lõpeb töö lõpetamise kellaajaga.</li><li><strong>Veel mitte</strong> või vastuseta – tellimus jääb peatatuks. Järgmine sõitmine või töö, ka teises sõidukis, on selle jätk.</li></ul><p>Peatatud tellimusel on märge <strong>Peatatud alates</strong> koos kellaajaga – reaalajas vaates, kalendris ja põhiekraanil. Järelejäänud sõitmine ja muud tegevused siis ei muutu, väheneb ainult varu. Aeg töö lõpust kuni selle jätkamiseni on näidatud eraldi kui <strong>Töövälisel ajal</strong>.</p>"
+    },
+    "s6": {
+      "title": "Tellimuse lõpetamine ja tühistamine",
+      "content": "<p>Rakendus ei lõpeta tellimust kunagi ise. Seda saab igal ajal teha nupuga <strong>Lõpeta tellimus</strong>. Kui tellimuse plaanitud aeg on möödas ja vaheaeg on kestnud juba 15 minutit, küsib rakendus, kas tellimus on lõpetatud, ja pakub viimase sõitmise või töö kellaaega. Kellaaega saab parandada.</p><p><strong>Tühista tellimus</strong> jätab tellimuse kalendrisse tühistatuna ning juba tehtud sõitmine loetakse endiselt piiridesse. Lõpetamise saab tagasi võtta (<strong>Võta lõpetamine tagasi</strong>) ja tühistatud tellimuse taastada (<strong>Taasta</strong>).</p><p>Õigel ajal alustamata tellimus ootab hilinenuna. Selle saab alustada, muutmisel teisele ajale viia või tühistada.</p>"
+    },
+    "s7": {
+      "title": "Põhiekraan ja teavitused",
+      "content": "<p>Jaotises Seaded → Üldine on kaks lülitit:</p><ul><li><strong>Planeerija põhikuval</strong> – käimasolev tellimus loendurite all. Vaikimisi väljas.</li><li><strong>Planeerija teavitused</strong> (Premium) – hilinemine plaanitud lõpu suhtes, tellimus, mis ei mahu vahetusse, ja küsimus, kas tellimus on lõpetatud.</li></ul>"
+    },
+    "s8": {
+      "title": "Puhkus ja kokkuvõtted",
+      "content": "<p>Kalendri päise menüü sisaldab:</p><ul><li><strong>Puhkus</strong> – puhkuse- ja haiguspäevad. Need loetakse ainult WTD keskmise tööaja hulka: terve nädal kui 48 h, üksik päev kui 8 h.</li><li><strong>Nädala kokkuvõte</strong> – hilinenud, teisele ajale viidud ja nädalasse mittemahtuvad tellimused ning sõitmise ja töö summad pärast plaani täitmist (summad – Premium).</li></ul><p>Premium-versioonis saab pärast lõpetatud vahetust avada võrdluse <strong>Plaan ja tegelik</strong>, mis näitab, millest erinevus tuleb.</p>"
+    },
+    "s9": {
+      "title": "Basic ja Premium",
+      "content": "<ul><li><strong>Basic:</strong> tellimuste lisamine ja muutmine, mallid, puhkus, piirid vormis, plaan tänaseks ja homseks, küsimus tellimuse lõpetamise kohta töö lõpetamise aknas ja planeerijas. Alustatud tellimusel on näha algus, olek ja sõitmine.</li><li><strong>Premium:</strong> jälgimine reaalajas koos varu ja eeldatava lõpuga, järgmiste päevade kellaajad ja piirid, mitme vahetuse tellimused, planeerija teavitused, plaani ja tegelikkuse võrdlus.</li></ul>"
+    },
+    "s10": {
+      "title": "Oluline",
+      "content": "<p>Planeerija on abivahend planeerimiseks. Kellaajad on eeldatavad ning sõltuvad märgitud aegadest ja ajajoone kirjetest. Nõuete täitmist hinnatakse sõidumeeriku ja juhikaardi andmete järgi.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

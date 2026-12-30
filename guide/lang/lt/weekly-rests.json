@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "Savaitiniai poilsiai - TachoMobile 2",
+    "heading": "Savaitiniai poilsiai",
+    "intro": "Savaitinių poilsių vaizdas rodo, kada vėliausiai pradėti kitą savaitinį poilsį, kiek jis turi trukti ir kokios kompensacijos dar nepanaudotos."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kur rasti šį vaizdą",
+      "content": "<ul><li>pagrindiniame ekrane – savaitinio poilsio eilutė po skaitikliais,</li><li>ekrane <strong>Atitiktis</strong> – mygtukas <strong>Savaitiniai poilsiai</strong>,</li><li>lange <strong>Poilsio tikslai</strong> – mygtukas <strong>Savaitinių poilsių analizė</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Kitas savaitinis poilsis",
+      "content": "<ul><li><strong>Vėliausia pradžia</strong> – savaitinis poilsis turi prasidėti ne vėliau kaip po 144 valandų (šešių 24 valandų laikotarpių) nuo ankstesnio pabaigos.</li><li><strong>Reikalinga trukmė</strong> – ar poilsis gali būti sutrumpintas (ne mažiau kaip 24 h), ar turi būti normalus (ne mažiau kaip 45 h).</li><li><strong>Galimybės</strong> (Premium) – variantai su pradžios valanda, mažiausia trukme ir kompensacija, kuri iš kiekvieno atsiranda.</li></ul>"
+    },
+    "s3": {
+      "title": "Vykstantis poilsis",
+      "content": "<p>Poilsio metu vaizdas rodo jo trukmę ir valandas, kada jis pasieks 24 h ir 45 h. Premium versijoje rodoma ir tai, kiek kompensacijos jis gali padengti.</p>"
+    },
+    "s4": {
+      "title": "Savaitės (Premium)",
+      "content": "<p>Kiekviena savaitė nuo pirmadienio iki sekmadienio rodoma juostoje. Spalvos žymi normalų, sutrumpintą ar paros poilsį, kompensaciją ir kitai savaitei priskirtą poilsį. Paspaudus poilsį atidaroma išsami informacija, o rodyklės veda į senesnes savaites.</p>"
+    },
+    "s5": {
+      "title": "Kompensacijos (Premium)",
+      "content": "<p>Savaitinio poilsio sutrumpinimą reikia kompensuoti. Kompensacija panaudojama ištisai, kartu su kitu ne trumpesniu kaip 9 valandų poilsiu, iki trečios savaitės po sutrumpinimo savaitės pabaigos. Sąrašas rodo, kiek dar liko, iš kurio poilsio ir iki kada.</p>"
+    },
+    "s6": {
+      "title": "Poilsio priskyrimas savaitiniam",
+      "content": "<p>Programėlė pati nustato, kuris poilsis priskiriamas kuriai savaitei. Vairuotojas gali tai pakeisti, taip pat Basic versijoje:</p><ul><li><strong>poilsio metu</strong> – mygtukas <strong>Pasirinkti</strong> lange <a href=\"../rest-options/\">Poilsio tikslai</a>,</li><li><strong>po ne trumpesnio kaip 24 h poilsio</strong>, įskaityto kaip paros – mygtukas <strong>Tai buvo mano savaitinis</strong>.</li></ul><p>Tada savaitės perskaičiuojamos. Vairuotojo priskirtas poilsis turi rankos ženklą.</p>"
+    },
+    "s7": {
+      "title": "Tarptautiniai vežimai (Premium)",
+      "content": "<p>Tarptautiniuose vežimuose tam tikromis sąlygomis leidžiami du sutrumpinti savaitiniai poilsiai iš eilės, be kita ko, kai abu prasidėjo užsienyje. Kai programėlė negali to nustatyti, ji klausia: <strong>Ar abu sutrumpinti savaitiniai poilsiai prasidėjo užsienyje?</strong> Be atsakymo taikomos vietinių vežimų taisyklės. Jei vairuotojo profilyje nurodyta darbdavio šalis, poilsis užsienyje atpažįstamas pagal vietą.</p>"
+    },
+    "s8": {
+      "title": "Basic ir Premium",
+      "content": "<ul><li><strong>Basic:</strong> vėliausia kito poilsio pradžia ir mažiausia trukmė, vykstančio poilsio 24 h ir 45 h pasiekimas, poilsio priskyrimas savaitiniam.</li><li><strong>Premium:</strong> galimybės ir jų pasekmės, kompensacijos, dabartinė savaitė ir ankstesnės savaitės, tarptautinių vežimų taisyklės.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

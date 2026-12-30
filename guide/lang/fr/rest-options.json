@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Objectifs de repos hebdomadaire",
-        "text": "Les objectifs de repos hebdomadaires sont affichés sous les objectifs quotidiens : <strong>24 heures</strong> et <strong>45 heures</strong>. Chaque objectif indique le temps restant, sa date limite, ainsi que le jour et l'heure auxquels l'objectif sera atteint ou expirera."
+        "text": "Les objectifs de repos hebdomadaires sont affichés sous les objectifs quotidiens : <strong>24 heures</strong> et <strong>45 heures</strong>. Chaque objectif indique le temps restant, sa date limite, ainsi que le jour et l'heure auxquels l'objectif sera atteint ou expirera. Le détail des objectifs hebdomadaires est affiché en Premium. Le bouton <strong>Analyse des repos hebdomadaires</strong> ouvre la vue des <a href=\"../weekly-rests/\">repos hebdomadaires</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Sélectionnez un repos hebdomadaire",
-        "text": "Les objectifs de repos hebdomadaire ont une action Sélectionner. En le sélectionnant, le repos actuel est marqué comme repos hebdomadaire prévu. Il ne choisit pas entre l’objectif de 24 heures et celui de 45 heures. La durée atteinte pendant le repos détermine s'il satisfait à l'exigence de 24 heures ou de 45 heures. La sélection traite simplement le repos comme un repos hebdomadaire si la durée requise est respectée, au lieu de le laisser uniquement comme un candidat attendant la fin de la fenêtre de 144 heures."
+        "text": "À côté du titre <strong>Repos hebdomadaires</strong> se trouve le bouton <strong>Sélectionner</strong>. Il marque le repos en cours comme repos hebdomadaire prévu et fonctionne aussi en Basic. C'est la durée réelle du repos qui détermine s'il satisfait à l'exigence de 24 ou 45 heures. Sans cette marque, l'application détermine elle-même quel repos compte comme hebdomadaire."
       },
       "alarm": {
         "title": "3. Définir une alarme",
-        "text": "Une icône de réveil apparaît à côté de chaque échéance de repos. Appuyez dessus pour ouvrir l'application alarme/horloge du système et définir une alarme pour l'heure à laquelle l'objectif de repos sélectionné sera atteint ou atteindra sa date limite. TachoMobile ouvre la fonctionnalité d'alarme du système ; il ne crée pas d'alarme personnalisée dans l'application."
+        "text": "Une icône de réveil apparaît à côté de chaque échéance de repos. Appuyez dessus pour ouvrir l'application alarme/horloge du système et définir une alarme pour l'heure à laquelle l'objectif de repos sélectionné sera atteint ou atteindra sa date limite. TachoMobile ouvre la fonctionnalité d'alarme du système ; il ne crée pas d'alarme personnalisée dans l'application. Le réglage d'une alarme est disponible en Premium."
       }
     },
     "manual": {

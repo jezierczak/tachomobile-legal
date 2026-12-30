@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "hu"
+  },
+  "page": {
+    "title": "Tervező - TachoMobile 2",
+    "heading": "Tervező",
+    "intro": "A tervező naptárba rendezi a járművezető megbízásait, ellenőrzi, hogy beleférnek-e a vezetési és pihenési korlátokba, munka közben pedig élőben mutatja, mennyi van hátra a megbízás végéig."
+  },
+  "sections": {
+    "s1": {
+      "title": "Élő és Naptár",
+      "content": "<p>A tervező az alsó menü <strong>Tervező</strong> gombjával nyitható meg. Két nézete van:</p><ul><li><strong>Élő</strong> – csak az aktuális megbízás és az utána következő (Premium).</li><li><strong>Naptár</strong> – a hét napjai a megbízásokkal órától óráig, a köztük lévő pihenőkkel és a teljes műszak sávjával. Egy megbízás megérintése megnyitja a részleteit.</li></ul>"
+    },
+    "s2": {
+      "title": "Új megbízás",
+      "content": "<p>A naptár <strong>Megbízás hozzáadása</strong> gombja megnyitja az űrlapot. A mentéshez elég megadni a kezdést és vagy a vezetési időt, vagy a vezetésen kívüli időt.</p><ul><li><strong>Rövid név (nem kötelező)</strong>.</li><li><strong>Kezdés</strong> – dátum és óra. Ha előtte már van munka vagy megbízás, az űrlap a kötelező pihenő utáni órákat javasol.</li><li><strong>Tervezett befejezés</strong> – nem kötelező. Az alkalmazás ekkor kiszámítja a tartalékot eddig az óráig, és figyelmeztet a késésre.</li><li><strong>Vezetés</strong> – a várható vezetési idő.</li><li><strong>Vezetésen kívül</strong> – munka, készenlét és szünetek együtt. Az alkalmazás ügyel arra, hogy ez az idő ne legyen rövidebb a kötelező szüneteknél.</li><li><strong>Tartalék</strong> – szabad idő a megbízás után; akkor érhető el, ha nincs megadva tervezett befejezés.</li><li><strong>Útvonal és részletek (nem kötelező)</strong> – honnan, hová, megállók, kilométer, cég és megjegyzés.</li></ul><p>Az ismétlődő megbízás a(z) <strong>Mentés sablonként</strong> gombbal menthető. Legközelebb elég a(z) <strong>Sablonból</strong> gombot választani és megadni a kezdést.</p>"
+    },
+    "s3": {
+      "title": "Korlátok és pihenők",
+      "content": "<p>Az alkalmazás maga osztja be a megbízásokat műszakokba, és hozzáadja a napi pihenőket, figyelembe véve, ami már a járművezető idővonalán van. A járművezető csak arról dönt, mit használhat fel a terv: 10 óra vezetést, valamint 11 órás, 9 órás vagy 3 + 9 órás pihenőt.</p><p>Ha egy megbízás nem fér bele, az űrlap megmondja, miért, és megoldást javasol, például 10 óra vezetés engedélyezését. Az alkalmazás tájékoztat, de nem akadályozza a megbízás mentését.</p>"
+    },
+    "s4": {
+      "title": "Az aktuális megbízás élőben (Premium)",
+      "content": "<p>A megbízás egy teljes perc vezetés vagy munka után magától elindul. A kezdés órája javítható. A megbízás a(z) <strong>Kezdés most</strong> gombbal is elindítható.</p><ul><li><strong>Vezetés</strong>, <strong>Egyéb</strong> és <strong>Tartalék</strong> – mennyi maradt az egyes részekből. Forgó jel mutatja, melyik van éppen folyamatban. A negatív érték a terv túllépését jelenti.</li><li><strong>Összesen tartalékkal</strong> – a terv végéig hátralévő teljes idő.</li><li><strong>Vezetés vége</strong> és <strong>Megbízás vége</strong> – a várható órák, folyamatosan újraszámítva.</li><li>A(z) <strong>késéssel</strong> jelzés csak akkor jelenik meg, ha a késés nagyobb a tartaléknál.</li></ul><p>A(z) <strong>Hátralévő vezetés</strong> gombbal megadható a navigáció által mutatott vezetési idő. A többi óra azonnal újraszámítódik.</p><p>Ha a mára tervezett megbízáshoz 10 óra vezetés vagy 9 órás pihenő szükséges, az alkalmazás előre figyelmeztet. Ha ez sem elég, közli, hogy a többi a napi pihenő utánra marad.</p>"
+    },
+    "s5": {
+      "title": "A munka vége és a megbízás: szüneteltetés",
+      "content": "<p>A munka befejezése nem zárja le a megbízást, csak <strong>szünetelteti</strong>: a kártya kivétele jelentheti a megbízás végét, de egyszerű járműváltást is. Az alkalmazás azonnal megkérdezi: <strong>Befejeződött a megbízás?</strong> – a telefonon a munka befejezésének ablakában, vagy például a kártya menetíróból való kivétele után értesítésben (Premium). A kérdés a tervezőben is vár.</p><ul><li><strong>Befejezve</strong> – a megbízás a munka befejezésének órájával zárul.</li><li><strong>Még nem</strong> vagy válasz nélkül – a megbízás szüneteltetve marad. A következő vezetés vagy munka, akár másik járművel, ennek a folytatása.</li></ul><p>A szüneteltetett megbízáson a(z) <strong>Szüneteltetve ettől:</strong> jelzés látható az időponttal – az élő nézetben, a naptárban és a főképernyőn. A hátralévő vezetés és az egyéb tevékenységek ilyenkor nem változnak, csak a tartalék csökken. A munka befejezésétől az újrakezdésig eltelt idő külön, <strong>Szolgálaton kívül</strong> néven látható.</p>"
+    },
+    "s6": {
+      "title": "A megbízás befejezése és törlése",
+      "content": "<p>Az alkalmazás soha nem zár le megbízást magától. Ez bármikor megtehető a(z) <strong>Megbízás befejezése</strong> gombbal. Ha a megbízás tervezett ideje letelt, és a szünet már 15 perce tart, az alkalmazás megkérdezi, hogy befejeződött-e a megbízás, és az utolsó vezetés vagy munka óráját javasolja. Az óra javítható.</p><p>A(z) <strong>Megbízás törlése</strong> gomb a megbízást töröltként a naptárban hagyja, a már teljesített vezetés pedig továbbra is beleszámít a korlátokba. A befejezés visszavonható (<strong>Befejezés visszavonása</strong>), a törölt megbízás pedig visszaállítható (<strong>Visszaállítás</strong>).</p><p>Az időben el nem kezdett megbízás elmaradtként várakozik. Elindítható, szerkesztéssel áthelyezhető vagy törölhető.</p>"
+    },
+    "s7": {
+      "title": "Főképernyő és értesítések",
+      "content": "<p>A Beállítások → Általános alatt két kapcsoló van:</p><ul><li><strong>Tervező a főképernyőn</strong> – az aktuális megbízás a számlálók alatt. Alapértelmezés szerint kikapcsolva.</li><li><strong>A tervező értesítései</strong> (Premium) – késés a tervezett befejezéshez képest, a műszakba nem férő megbízás és a kérdés, hogy befejeződött-e egy megbízás.</li></ul>"
+    },
+    "s8": {
+      "title": "Szabadság és összesítések",
+      "content": "<p>A naptár fejlécének menüje tartalmazza:</p><ul><li><strong>Szabadság</strong> – szabadság és betegszabadság napjai. Csak a WTD szerinti átlagos munkaidőbe számítanak: egy teljes hét 48 óraként, egy különálló nap 8 óraként.</li><li><strong>Heti összefoglaló</strong> – az elmaradt, áthelyezett és a hétbe nem férő megbízások, valamint a vezetés és a munka összege a terv teljesítése után (összegek – Premium).</li></ul><p>A Premium verzióban a befejezett műszak után megnyitható a(z) <strong>Terv és tény</strong> összehasonlítás, amely megmutatja, honnan ered a különbség.</p>"
+    },
+    "s9": {
+      "title": "Basic és Premium",
+      "content": "<ul><li><strong>Basic:</strong> megbízások hozzáadása és módosítása, sablonok, szabadság, korlátok az űrlapon, terv mára és holnapra, kérdés a megbízás befejezéséről a munka befejezésének ablakában és a tervezőben. A megkezdett megbízásnál látható a kezdése, az állapota és a vezetés.</li><li><strong>Premium:</strong> élő követés a tartalékkal és a várható befejezéssel, a következő napok órái és korlátai, több műszakos megbízások, a tervező értesítései, a terv és a teljesítés összehasonlítása.</li></ul>"
+    },
+    "s10": {
+      "title": "Fontos",
+      "content": "<p>A tervező a tervezést segíti. Az órák várható értékek, és a megadott időktől, valamint az idővonal bejegyzéseitől függnek. Az előírások betartását a menetíró és a járművezetői kártya adatai alapján ítélik meg.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Vissza az útmutatóhoz"
+  },
+  "footer": "© TachoMobile 2"
+}

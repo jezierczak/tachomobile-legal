@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Obiective de odihnă săptămânală",
-        "text": "Obiectivele săptămânale de odihnă sunt afișate sub obiectivele zilnice: <strong>24 de ore</strong> și <strong>45 de ore</strong>. Fiecare obiectiv arată cât timp rămâne, termenul limită și ziua și ora la care obiectivul va fi atins sau expiră."
+        "text": "Obiectivele săptămânale de odihnă sunt afișate sub obiectivele zilnice: <strong>24 de ore</strong> și <strong>45 de ore</strong>. Fiecare obiectiv arată cât timp rămâne, termenul limită și ziua și ora la care obiectivul va fi atins sau expiră. Detaliile obiectivelor săptămânale sunt afișate în Premium. Butonul <strong>Analiza repausurilor săptămânale</strong> deschide ecranul <a href=\"../weekly-rests/\">repausurilor săptămânale</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Selectați o repaus săptămânal",
-        "text": "Obiectivele de odihnă săptămânală au o acțiune Selectare. Selectarea acesteia marchează odihna curentă ca odihnă săptămânală dorită. Nu alege între obiectivul de 24 de ore și 45 de ore. Durata atinsă în timpul repausului determină dacă îndeplinește cerința de 24 de ore sau 45 de ore. Selecția tratează pur și simplu restul ca repaus săptămânal dacă durata cerută este îndeplinită, în loc să o lase doar ca candidat în așteptarea sfârșitului ferestrei de 144 de ore."
+        "text": "Lângă titlul <strong>Repausuri săptămânale</strong> se află butonul <strong>Selectați</strong>. Marchează repausul în curs ca repaus săptămânal intenționat și funcționează și în Basic. Dacă repausul îndeplinește cerința de 24 sau 45 de ore depinde de durata lui reală. Fără acest marcaj, aplicația stabilește singură care repaus este considerat săptămânal."
       },
       "alarm": {
         "title": "3. Setați o alarmă",
-        "text": "O pictogramă cu ceas cu alarmă apare lângă fiecare termen de odihnă. Atingeți-l pentru a deschide aplicația de alarmă/ceas de sistem și pentru a seta o alarmă pentru momentul în care obiectivul de odihnă selectat va fi îndeplinit sau va ajunge la termenul limită. TachoMobile deschide funcționalitatea de alarmă a sistemului; nu creează o alarmă personalizată în aplicație."
+        "text": "O pictogramă cu ceas cu alarmă apare lângă fiecare termen de odihnă. Atingeți-l pentru a deschide aplicația de alarmă/ceas de sistem și pentru a seta o alarmă pentru momentul în care obiectivul de odihnă selectat va fi îndeplinit sau va ajunge la termenul limită. TachoMobile deschide funcționalitatea de alarmă a sistemului; nu creează o alarmă personalizată în aplicație. Setarea alarmei este disponibilă în Premium."
       }
     },
     "manual": {

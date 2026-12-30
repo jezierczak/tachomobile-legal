@@ -58,6 +58,16 @@
       "description": "Scopri gli elementi, le informazioni e le azioni disponibili nella schermata principale di TachoMobile 2.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Pianificatore",
+      "description": "Pianifica gli incarichi in un calendario, segui l'incarico in corso in tempo reale e controlla se rientra nei limiti.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Riposi settimanali",
+      "description": "L'inizio più tardi possibile del prossimo riposo settimanale, la durata richiesta e le compensazioni ancora da effettuare.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Carta conducente: lettura e importazione (.ddd)",
       "description": "Lettura della carta con lettore USB o tramite il tachigrafo, importazione di file .ddd, archivio letture, conducenti.",

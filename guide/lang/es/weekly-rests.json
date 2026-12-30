@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Descansos semanales - TachoMobile 2",
+    "heading": "Descansos semanales",
+    "intro": "La vista de descansos semanales muestra el inicio más tardío del próximo descanso semanal, su duración exigida y las compensaciones pendientes."
+  },
+  "sections": {
+    "s1": {
+      "title": "Dónde está esta vista",
+      "content": "<ul><li>en la pantalla principal – la fila del descanso semanal bajo los contadores,</li><li>en la pantalla <strong>Cumplimiento</strong> – el botón <strong>Descansos semanales</strong>,</li><li>en el panel <strong>Objetivos de descanso</strong> – el botón <strong>Análisis de descansos semanales</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Próximo descanso semanal",
+      "content": "<ul><li><strong>Inicio más tardío</strong> – un descanso semanal debe empezar como máximo 144 horas (seis períodos de 24 horas) después del final del anterior.</li><li><strong>Duración exigida</strong> – si el descanso puede ser reducido (al menos 24 h) o debe ser normal (al menos 45 h).</li><li><strong>Posibilidades</strong> (Premium) – variantes con la hora de inicio, la duración mínima y la compensación que resulta de cada una.</li></ul>"
+    },
+    "s3": {
+      "title": "Descanso en curso",
+      "content": "<p>Durante un descanso la vista muestra su duración y las horas en que alcanza 24 h y 45 h. En Premium muestra también cuánta compensación puede cubrir.</p>"
+    },
+    "s4": {
+      "title": "Semanas (Premium)",
+      "content": "<p>Cada semana, de lunes a domingo, se muestra en una barra. Los colores indican un descanso normal, reducido o diario, una compensación y un descanso contado para otra semana. Al tocar un descanso se abren sus detalles, y las flechas llevan a semanas anteriores.</p>"
+    },
+    "s5": {
+      "title": "Compensaciones (Premium)",
+      "content": "<p>La reducción de un descanso semanal debe compensarse. La compensación se toma de una sola vez, junto con otro descanso de al menos 9 horas, antes del final de la tercera semana siguiente a la de la reducción. La lista muestra cuánto queda pendiente, de qué descanso y hasta cuándo.</p>"
+    },
+    "s6": {
+      "title": "Contar un descanso como semanal",
+      "content": "<p>La propia aplicación determina qué descanso cuenta para qué semana. El conductor puede cambiarlo, también en Basic:</p><ul><li><strong>durante el descanso</strong> – el botón <strong>Seleccionar</strong> en el panel <a href=\"../rest-options/\">Objetivos de descanso</a>,</li><li><strong>tras un descanso de al menos 24 h</strong> contado como diario – el botón <strong>Fue mi descanso semanal</strong>.</li></ul><p>Las semanas se recalculan entonces. Un descanso contado por el conductor lleva el signo de una mano.</p>"
+    },
+    "s7": {
+      "title": "Transporte internacional (Premium)",
+      "content": "<p>En el transporte internacional se admiten dos descansos semanales reducidos seguidos en determinadas condiciones, entre otras que ambos hayan empezado en el extranjero. Cuando la aplicación no puede determinarlo, pregunta: <strong>¿Empezaron en el extranjero los dos descansos semanales reducidos?</strong> Sin respuesta aplica las normas nacionales. Si el país del empleador figura en el perfil del conductor, los descansos en el extranjero se reconocen por el lugar.</p>"
+    },
+    "s8": {
+      "title": "Basic y Premium",
+      "content": "<ul><li><strong>Basic:</strong> inicio más tardío y duración mínima del próximo descanso, alcance de 24 h y 45 h por el descanso en curso, contar un descanso como semanal.</li><li><strong>Premium:</strong> posibilidades y sus efectos, compensaciones, semana actual y semanas anteriores, normas del transporte internacional.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

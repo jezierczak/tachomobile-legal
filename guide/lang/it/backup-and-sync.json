@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "File: importazione",
-      "content": "<p><strong>Importa</strong> chiede cosa si importa:</p><ul><li><strong>Backup del programma (.tacho)</strong> – dati da un altro telefono o da prima di una reinstallazione (Premium). Dopo la password, se il telefono ha già dei dati, la scelta: <strong>Priorità al file</strong> o <strong>Mantieni i dati del telefono</strong> dove il tempo si sovrappone. Dei file delle carte nel backup, nell'archivio arrivano solo quelli mancanti.</li><li><strong>File della carta conducente (.ddd)</strong> – vedi <a href=\"../import-ddd/\">Carta conducente: lettura e importazione</a>.</li></ul>"
+      "content": "<p><strong>Importa</strong> chiede cosa si importa:</p><ul><li><strong>Backup del programma (.tacho)</strong> – dati da un altro telefono o da prima di una reinstallazione (Premium). Dopo la password, se il telefono ha già dei dati, la scelta: <strong>Priorità al file</strong> o <strong>Mantieni i dati del telefono</strong> dove il tempo si sovrappone. Dei file delle carte nel backup, nell'archivio arrivano solo quelli mancanti.</li><li><strong>File della carta conducente (.ddd, .tgd, .c1b, .esm)</strong> – vedi <a href=\"../import-ddd/\">Carta conducente: lettura e importazione</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

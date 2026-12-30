@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Repos hebdomadaires - TachoMobile 2",
+    "heading": "Repos hebdomadaires",
+    "intro": "La vue des repos hebdomadaires montre le début au plus tard du prochain repos hebdomadaire, sa durée requise et les compensations restant à prendre."
+  },
+  "sections": {
+    "s1": {
+      "title": "Où trouver cette vue",
+      "content": "<ul><li>sur l'écran principal – la ligne du repos hebdomadaire sous les compteurs,</li><li>sur l'écran <strong>Conformité</strong> – le bouton <strong>Repos hebdomadaires</strong>,</li><li>dans le panneau <strong>Objectifs de repos</strong> – le bouton <strong>Analyse des repos hebdomadaires</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Prochain repos hebdomadaire",
+      "content": "<ul><li><strong>Début au plus tard</strong> – un repos hebdomadaire doit commencer au plus tard 144 heures (six périodes de 24 heures) après la fin du précédent.</li><li><strong>Durée requise</strong> – si le repos peut être réduit (au moins 24 h) ou doit être normal (au moins 45 h).</li><li><strong>Possibilités</strong> (Premium) – des variantes avec l'heure de début, la durée minimale et la compensation qui découle de chacune.</li></ul>"
+    },
+    "s3": {
+      "title": "Repos en cours",
+      "content": "<p>Pendant un repos, la vue montre sa durée et les heures auxquelles il atteint 24 h et 45 h. En Premium, elle indique aussi quelle compensation ce repos peut couvrir.</p>"
+    },
+    "s4": {
+      "title": "Semaines (Premium)",
+      "content": "<p>Chaque semaine, du lundi au dimanche, est présentée sur une barre. Les couleurs indiquent un repos normal, réduit ou journalier, une compensation et un repos compté pour une autre semaine. Toucher un repos ouvre ses détails, et les flèches mènent aux semaines plus anciennes.</p>"
+    },
+    "s5": {
+      "title": "Compensations (Premium)",
+      "content": "<p>La réduction d'un repos hebdomadaire doit être compensée. La compensation se prend en bloc, avec un autre repos d'au moins 9 heures, avant la fin de la troisième semaine suivant celle de la réduction. La liste indique ce qui reste à prendre, de quel repos et avant quelle date.</p>"
+    },
+    "s6": {
+      "title": "Compter un repos comme hebdomadaire",
+      "content": "<p>L'application détermine elle-même quel repos compte pour quelle semaine. Le conducteur peut le modifier, même en Basic :</p><ul><li><strong>pendant le repos</strong> – le bouton <strong>Sélectionner</strong> dans le panneau <a href=\"../rest-options/\">Objectifs de repos</a>,</li><li><strong>après un repos d'au moins 24 h</strong> compté comme journalier – le bouton <strong>C’était mon repos hebdomadaire</strong>.</li></ul><p>Les semaines sont alors recalculées. Un repos compté par le conducteur porte le signe d'une main.</p>"
+    },
+    "s7": {
+      "title": "Transport international (Premium)",
+      "content": "<p>En transport international, deux repos hebdomadaires réduits consécutifs sont admis sous certaines conditions, notamment s'ils ont tous deux commencé à l'étranger. Lorsque l'application ne peut pas l'établir, elle demande : <strong>Les deux repos hebdomadaires réduits ont-ils commencé à l’étranger ?</strong> Sans réponse, elle applique les règles nationales. Si le pays de l'employeur est indiqué dans le profil du conducteur, les repos à l'étranger sont reconnus d'après le lieu.</p>"
+    },
+    "s8": {
+      "title": "Basic et Premium",
+      "content": "<ul><li><strong>Basic :</strong> début au plus tard et durée minimale du prochain repos, atteinte de 24 h et 45 h par le repos en cours, prise en compte d'un repos comme hebdomadaire.</li><li><strong>Premium :</strong> possibilités et leurs conséquences, compensations, semaine en cours et semaines passées, règles du transport international.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

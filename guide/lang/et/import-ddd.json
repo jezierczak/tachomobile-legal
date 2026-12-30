@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Kolm teed",
-      "content": "<ul><li><strong>Kaardilugeja (USB)</strong> – menüü ⋮ → Loe kaarti (USB). Lugeja OTG-adapteri kaudu, kaart lugejas, <strong>Loe kaarti</strong>.</li><li><strong>Sõidumeeriku kaudu (Bluetooth)</strong> – Sõidumeerik → Kaardi allalaadimine → Alusta lugemist (umbes 4 min). Vt <a href=\"../tachograph-card-download/\">kaardi allalaadimine sõidumeeriku kaudu</a>.</li><li><strong>.ddd fail</strong> – menüü ⋮ → Varundamine ja sünroonimine → Failid → Impordi → <strong>Juhikaardi fail (.ddd)</strong>.</li></ul><p>Avakuval on samad teed kaardi päises nupu <strong>Laadi alla värsked andmed</strong> all.</p>"
+      "content": "<ul><li><strong>Kaardilugeja (USB)</strong> – menüü ⋮ → Loe kaarti (USB). Lugeja OTG-adapteri kaudu, kaart lugejas, <strong>Loe kaarti</strong>.</li><li><strong>Sõidumeeriku kaudu (Bluetooth)</strong> – Sõidumeerik → Kaardi allalaadimine → Alusta lugemist (umbes 4 min). Vt <a href=\"../tachograph-card-download/\">kaardi allalaadimine sõidumeeriku kaudu</a>.</li><li><strong>.ddd fail</strong> – menüü ⋮ → Varundamine ja sünroonimine → Failid → Impordi → <strong>Juhikaardi fail (.ddd, .tgd, .c1b, .esm)</strong>.</li></ul><p>Juhikaardi failidel on olenevalt riigist ja programmist erinevad laiendid: .ddd, .tgd (Hispaania), .c1b (Prantsusmaa) või .esm. Andmed failis on samad, seetõttu tunneb rakendus faili ära sisu, mitte nime järgi. Sõidumeerikust endast alla laaditud andmetega faile (näiteks .v1b) ei impordita.</p><p>Avakuval on samad teed kaardi päises nupu <strong>Laadi alla värsked andmed</strong> all.</p>"
     },
     "s2": {
       "title": "Toetatud lugejad (USB-C OTG)",
@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Lugemiste arhiiv ja import",
-      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> täieliku, digitaalselt allkirjastatud .ddd failina õigusaktides nõutud vormingus – salvestamiseks või eksportimiseks, ka ZIP-ina. Lugemine ja arhiiv töötavad rakenduse igas versioonis.</p><ul><li><strong>Premium:</strong> lugemise kirjed imporditakse kohe rakendusse – neid saab sirvida ja analüüsida.</li><li><strong>Basic-versioon:</strong> fail jääb arhiivi ja selle kirjed rakendusse ei jõua – kaardi andmeid ei saa seal sirvida ega analüüsida. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (<strong>Impordi uuesti</strong>, Premium). Sama fail ei satu arhiivi kaks korda.</p>"
+      "content": "<p>Iga lugemine salvestatakse <strong>Kaardilugemiste arhiivi</strong> täieliku, digitaalselt allkirjastatud .ddd failina õigusaktides nõutud vormingus – salvestamiseks või eksportimiseks, ka ZIP-ina. Lugemine ja arhiiv töötavad rakenduse igas versioonis.</p><p>Prantsuse kaardi lugemine salvestatakse ja eksporditakse .C1B failina ning Hispaania kaardi lugemine .TGD failina – nimega, mida nõuavad nende riikide eeskirjad. Otsustab kaardi väljastanud riik, mitte telefoni keel.</p><ul><li><strong>Premium:</strong> lugemise kirjed imporditakse kohe rakendusse – neid saab sirvida ja analüüsida.</li><li><strong>Basic-versioon:</strong> fail jääb arhiivi ja selle kirjed rakendusse ei jõua – kaardi andmeid ei saa seal sirvida ega analüüsida. Erand: kirjete esimene sünkroonimine sidumisel sõidumeerikuga – üks kord sõiduki kohta.</li></ul><p>Arhiivist saab faili uuesti importida (<strong>Impordi uuesti</strong>, Premium). Sama fail ei satu arhiivi kaks korda.</p>"
     },
     "s5": {
       "title": "Juhid",

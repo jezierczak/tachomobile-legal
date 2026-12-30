@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Failai: importas",
-      "content": "<p><strong>Importuoti</strong> klausia, kas importuojama:</p><ul><li><strong>Programos atsarginė kopija (.tacho)</strong> – duomenys iš kito telefono arba iš laiko prieš įdiegiant iš naujo (Premium). Įvedus slaptažodį, jei telefone jau yra duomenų, pasirinkimas: persidengiant laikui <strong>Pirmenybė failui</strong> arba <strong>Išsaugoti telefono duomenis</strong>. Iš kopijos kortelių failų į archyvą pridedami tik trūkstami.</li><li><strong>Vairuotojo kortelės failas (.ddd)</strong> – žr. <a href=\"../import-ddd/\">Vairuotojo kortelė: nuskaitymas ir importas</a>.</li></ul>"
+      "content": "<p><strong>Importuoti</strong> klausia, kas importuojama:</p><ul><li><strong>Programos atsarginė kopija (.tacho)</strong> – duomenys iš kito telefono arba iš laiko prieš įdiegiant iš naujo (Premium). Įvedus slaptažodį, jei telefone jau yra duomenų, pasirinkimas: persidengiant laikui <strong>Pirmenybė failui</strong> arba <strong>Išsaugoti telefono duomenis</strong>. Iš kopijos kortelių failų į archyvą pridedami tik trūkstami.</li><li><strong>Vairuotojo kortelės failas (.ddd, .tgd, .c1b, .esm)</strong> – žr. <a href=\"../import-ddd/\">Vairuotojo kortelė: nuskaitymas ir importas</a>.</li></ul>"
     },
     "s3": {
       "title": "Debesis",

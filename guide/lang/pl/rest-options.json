@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Tygodniowe cele odpoczynku",
-        "text": "Tygodniowe cele odpoczynku są wyświetlane poniżej celów dziennych: <strong>24 godziny</strong> i <strong>45 godzin</strong>. Każdy cel pokazuje, ile czasu pozostało, ostateczny termin oraz dzień i godzinę osiągnięcia celu lub wygaśnięcia."
+        "text": "Tygodniowe cele odpoczynku są wyświetlane poniżej celów dziennych: <strong>24 godziny</strong> i <strong>45 godzin</strong>. Każdy cel pokazuje, ile czasu pozostało, ostateczny termin oraz dzień i godzinę osiągnięcia celu lub wygaśnięcia. Szczegóły celów tygodniowych pokazuje wersja Premium. Przycisk <strong>Analiza odpoczynków tygodniowych</strong> otwiera widok <a href=\"../weekly-rests/\">odpoczynków tygodniowych</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Wybierz odpoczynek tygodniowy",
-        "text": "Cele odpoczynku tygodniowego mają akcję Wybierz. Wybranie tej opcji oznacza bieżący odpoczynek jako zamierzony odpoczynek tygodniowy. Nie wybiera ona celu 24-godzinnego ani 45-godzinnego. O tym, czy odpoczynek spełni wymaganie 24 lub 45 godzin, decyduje jego rzeczywisty czas trwania. Wybranie tej opcji powoduje traktowanie odpoczynku jako tygodniowego, jeśli wymagany czas zostanie spełniony, zamiast pozostawienia go jedynie jako kandydata oczekującego na koniec 144-godzinnego okna."
+        "text": "Przy nagłówku <strong>Odpoczynki tygodniowe</strong> jest przycisk <strong>Wybierz</strong>. Oznacza on trwający odpoczynek jako zamierzony odpoczynek tygodniowy i działa także w wersji Basic. O tym, czy odpoczynek spełni wymaganie 24 lub 45 godzin, decyduje jego rzeczywisty czas trwania. Bez tego oznaczenia aplikacja sama ustala, który odpoczynek zaliczyć jako tygodniowy."
       },
       "alarm": {
         "title": "3. Ustaw alarm",
-        "text": "Obok każdego terminu odpoczynku wyświetlana jest ikona budzika. Naciśnij, aby otworzyć aplikację alarmu/zegara systemowego i ustawić alarm na czas, w którym wybrany cel odpoczynku zostanie zrealizowany lub osiągnie swój ostateczny termin. TachoMobile otwiera funkcjonalność alarmu systemowego; nie tworzy niestandardowego alarmu w aplikacji."
+        "text": "Obok każdego terminu odpoczynku wyświetlana jest ikona budzika. Naciśnij, aby otworzyć aplikację alarmu/zegara systemowego i ustawić alarm na czas, w którym wybrany cel odpoczynku zostanie zrealizowany lub osiągnie swój ostateczny termin. TachoMobile otwiera funkcjonalność alarmu systemowego; nie tworzy niestandardowego alarmu w aplikacji. Ustawianie alarmu jest dostępne w wersji Premium."
       }
     },
     "manual": {

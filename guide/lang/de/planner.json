@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "Planer - TachoMobile 2",
+    "heading": "Planer",
+    "intro": "Der Planer ordnet die Aufträge des Fahrers in einem Kalender an, prüft, ob sie in die Lenk- und Ruhezeitgrenzen passen, und zeigt während der Arbeit live, wie viel bis zum Ende des Auftrags bleibt."
+  },
+  "sections": {
+    "s1": {
+      "title": "Live und Kalender",
+      "content": "<p>Der Planer wird mit der Schaltfläche <strong>Planer</strong> im unteren Menü geöffnet. Er hat zwei Ansichten:</p><ul><li><strong>Live</strong> – nur der laufende Auftrag und der nächste danach (Premium).</li><li><strong>Kalender</strong> – die Wochentage mit den Aufträgen von Uhrzeit bis Uhrzeit, den Ruhezeiten dazwischen und einem Balken der ganzen Schicht. Tippen auf einen Auftrag öffnet seine Details.</li></ul>"
+    },
+    "s2": {
+      "title": "Neuer Auftrag",
+      "content": "<p>Die Schaltfläche <strong>Auftrag hinzufügen</strong> im Kalender öffnet das Formular. Zum Speichern genügen der Beginn und entweder die Lenkzeit oder die Zeit außerhalb der Fahrt.</p><ul><li><strong>Kurzname (optional)</strong>.</li><li><strong>Beginn</strong> – Datum und Uhrzeit. Liegt davor schon Arbeit oder ein Auftrag, schlägt das Formular Uhrzeiten nach der erforderlichen Ruhezeit vor.</li><li><strong>Geplantes Ende</strong> – optional. Die App berechnet dann die Reserve bis zu dieser Uhrzeit und warnt vor Verspätung.</li><li><strong>Fahren</strong> – die voraussichtliche Lenkzeit.</li><li><strong>Außer Fahren</strong> – Arbeit, Bereitschaft und Pausen zusammen. Die App achtet darauf, dass diese Zeit nicht kürzer ist als die erforderlichen Pausen.</li><li><strong>Reserve</strong> – freie Zeit nach dem Auftrag; verfügbar, wenn kein geplantes Ende angegeben ist.</li><li><strong>Route und Details (optional)</strong> – Start, Ziel, Zwischenstopps, Kilometer, Firma und Notiz.</li></ul><p>Ein wiederkehrender Auftrag lässt sich mit <strong>Als Vorlage speichern</strong> sichern. Beim nächsten Mal genügt es, <strong>Aus Vorlage</strong> zu wählen und den Beginn anzugeben.</p>"
+    },
+    "s3": {
+      "title": "Grenzwerte und Ruhezeiten",
+      "content": "<p>Die App verteilt die Aufträge selbst auf Schichten und fügt die täglichen Ruhezeiten hinzu; dabei berücksichtigt sie, was schon auf der Zeitachse des Fahrers steht. Der Fahrer entscheidet nur, was der Plan nutzen darf: 10 Std. Lenkzeit sowie eine Ruhezeit von 11 Std., 9 Std. oder 3 Std. + 9 Std.</p><p>Passt ein Auftrag nicht hinein, nennt das Formular den Grund und schlägt eine Lösung vor, zum Beispiel 10 Std. Lenkzeit zu erlauben. Die App informiert, verhindert das Speichern aber nicht.</p>"
+    },
+    "s4": {
+      "title": "Der laufende Auftrag live (Premium)",
+      "content": "<p>Ein Auftrag beginnt von selbst nach einer vollen Minute Fahrt oder Arbeit. Die Uhrzeit des Beginns lässt sich korrigieren. Er kann auch mit <strong>Jetzt beginnen</strong> gestartet werden.</p><ul><li><strong>Fahren</strong>, <strong>Sonstiges</strong> und <strong>Reserve</strong> – wie viel von jedem Teil übrig ist. Ein drehendes Zeichen zeigt, welcher Teil gerade läuft. Ein negativer Wert bedeutet, dass der Plan überschritten ist.</li><li><strong>Gesamt mit Reserve</strong> – die gesamte Zeit bis zum Ende des Plans.</li><li><strong>Ende der Fahrt</strong> und <strong>Ende des Auftrags</strong> – die voraussichtlichen Uhrzeiten, laufend neu berechnet.</li><li>Der Hinweis <strong>später</strong> erscheint erst, wenn die Verspätung größer als die Reserve ist.</li></ul><p>Mit <strong>Restfahrzeit</strong> lässt sich die Fahrzeit eingeben, die das Navigationsgerät anzeigt. Die übrigen Uhrzeiten werden sofort neu berechnet.</p><p>Braucht ein für heute geplanter Auftrag 10 Std. Lenkzeit oder eine Ruhezeit von 9 Std., weist die App vorher darauf hin. Reicht auch das nicht, meldet sie, dass der Rest erst nach der täglichen Ruhezeit folgt.</p>"
+    },
+    "s5": {
+      "title": "Arbeitsende und Auftrag: Pausieren",
+      "content": "<p>Das Arbeitsende beendet den Auftrag nicht, es <strong>pausiert</strong> ihn nur: Die Kartenentnahme kann das Ende des Auftrags bedeuten, aber auch nur einen Fahrzeugwechsel. Die App fragt sofort: <strong>Ist der Auftrag abgeschlossen?</strong> – im Fenster zum Beenden der Arbeit auf dem Telefon oder, zum Beispiel nach der Entnahme der Karte aus dem Fahrtenschreiber, in einer Benachrichtigung (Premium). Die Frage wartet auch im Planer.</p><ul><li><strong>Abgeschlossen</strong> – der Auftrag endet mit der Uhrzeit des Arbeitsendes.</li><li><strong>Noch nicht</strong> oder keine Antwort – der Auftrag bleibt pausiert. Die nächste Fahrt oder Arbeit, auch in einem anderen Fahrzeug, setzt ihn fort.</li></ul><p>Ein pausierter Auftrag trägt die Kennzeichnung <strong>Pausiert seit</strong> mit der Uhrzeit – in der Live-Ansicht, im Kalender und auf dem Hauptbildschirm. Die restliche Fahrt und die sonstigen Tätigkeiten ändern sich dann nicht, nur die Reserve nimmt ab. Die Zeit vom Arbeitsende bis zum erneuten Beginn wird gesondert als <strong>Außer Dienst</strong> angezeigt.</p>"
+    },
+    "s6": {
+      "title": "Auftrag beenden und stornieren",
+      "content": "<p>Die App beendet einen Auftrag nie von selbst. Das geht jederzeit mit der Schaltfläche <strong>Auftrag abschließen</strong>. Ist die geplante Zeit des Auftrags vorbei und dauert eine Pause schon 15 Minuten, fragt die App, ob der Auftrag abgeschlossen ist, und schlägt die Uhrzeit der letzten Fahrt oder Arbeit vor. Die Uhrzeit lässt sich korrigieren.</p><p><strong>Auftrag stornieren</strong> lässt den Auftrag als storniert im Kalender stehen; die bereits geleistete Lenkzeit zählt weiter zu den Grenzwerten. Das Beenden lässt sich rückgängig machen (<strong>Abschluss rückgängig machen</strong>), ein stornierter Auftrag lässt sich zurückholen (<strong>Wiederherstellen</strong>).</p><p>Ein Auftrag, der nicht rechtzeitig begonnen hat, wartet als überfällig. Er kann gestartet, beim Bearbeiten verschoben oder storniert werden.</p>"
+    },
+    "s7": {
+      "title": "Hauptbildschirm und Benachrichtigungen",
+      "content": "<p>Unter Einstellungen → Allgemein gibt es zwei Schalter:</p><ul><li><strong>Planer auf dem Hauptbildschirm</strong> – der laufende Auftrag unter den Zählern. Standardmäßig aus.</li><li><strong>Planer-Benachrichtigungen</strong> (Premium) – Verspätung gegenüber dem geplanten Ende, ein Auftrag, der nicht in die Schicht passt, und die Frage, ob ein Auftrag abgeschlossen ist.</li></ul>"
+    },
+    "s8": {
+      "title": "Urlaub und Übersichten",
+      "content": "<p>Das Menü in der Kopfzeile des Kalenders enthält:</p><ul><li><strong>Urlaub</strong> – Urlaubs- und Krankheitstage. Sie zählen nur zur durchschnittlichen Arbeitszeit nach WTD: eine ganze Woche als 48 Std., ein einzelner Tag als 8 Std.</li><li><strong>Wochenübersicht</strong> – überfällige, verschobene und nicht in die Woche passende Aufträge sowie die Summen von Fahrt und Arbeit nach Erfüllung des Plans (Summen – Premium).</li></ul><p>In Premium lässt sich nach einer beendeten Schicht der Vergleich <strong>Plan und Ausführung</strong> öffnen. Er zeigt, woher die Abweichung kommt.</p>"
+    },
+    "s9": {
+      "title": "Basic und Premium",
+      "content": "<ul><li><strong>Basic:</strong> Aufträge hinzufügen und ändern, Vorlagen, Urlaub, Grenzwerte im Formular, Plan für heute und morgen, die Frage nach dem Abschluss des Auftrags im Fenster zum Beenden der Arbeit und im Planer. Von einem begonnenen Auftrag sind Beginn, Status und Fahrt zu sehen.</li><li><strong>Premium:</strong> Live-Verfolgung mit Reserve und voraussichtlichem Ende, Uhrzeiten und Grenzwerte der folgenden Tage, Aufträge über mehrere Schichten, Benachrichtigungen des Planers, Vergleich von Plan und Ausführung.</li></ul>"
+    },
+    "s10": {
+      "title": "Wichtig",
+      "content": "<p>Der Planer ist eine Planungshilfe. Die Uhrzeiten sind voraussichtliche Werte und hängen von den angegebenen Zeiten und den Einträgen auf der Zeitachse ab. Über die Einhaltung der Vorschriften entscheiden die Aufzeichnungen des Fahrtenschreibers und der Fahrerkarte.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Planlayıcı - TachoMobile 2",
+    "heading": "Planlayıcı",
+    "intro": "Planlayıcı, sürücünün seferlerini takvime yerleştirir, sürüş ve dinlenme sınırlarına sığıp sığmadıklarını kontrol eder ve çalışma sırasında seferin sonuna ne kadar kaldığını canlı gösterir."
+  },
+  "sections": {
+    "s1": {
+      "title": "Canlı ve Takvim",
+      "content": "<p>Planlayıcı alt menüdeki <strong>Planlayıcı</strong> düğmesiyle açılır. İki görünümü vardır:</p><ul><li><strong>Canlı</strong> – yalnızca geçerli sefer ve ondan sonraki sefer (Premium).</li><li><strong>Takvim</strong> – saatten saate seferler, aralarındaki dinlenmeler ve tüm vardiyanın çubuğuyla haftanın günleri. Bir sefere dokununca ayrıntıları açılır.</li></ul>"
+    },
+    "s2": {
+      "title": "Yeni sefer",
+      "content": "<p>Takvimdeki <strong>Sefer ekle</strong> düğmesi formu açar. Kaydetmek için başlangıcı ve sürüş süresini ya da sürüş dışındaki süreyi belirtmek yeterlidir.</p><ul><li><strong>Kısa ad (isteğe bağlı)</strong>.</li><li><strong>Başlangıç</strong> – tarih ve saat. Öncesinde çalışma veya başka bir sefer varsa form, gereken dinlenmeden sonraki saatleri önerir.</li><li><strong>Planlanan bitiş</strong> – isteğe bağlı. Uygulama bu durumda o saate kadar olan payı hesaplar ve gecikme konusunda uyarır.</li><li><strong>Sürüş</strong> – öngörülen sürüş süresi.</li><li><strong>Sürüş dışı</strong> – çalışma, hazır bekleme ve molalar birlikte. Uygulama bu sürenin gereken molalardan kısa olmamasına dikkat eder.</li><li><strong>Yedek süre</strong> – seferden sonraki boş süre; planlanan bitiş belirtilmediğinde kullanılabilir.</li><li><strong>Güzergâh ve ayrıntılar (isteğe bağlı)</strong> – nereden, nereye, duraklar, kilometre, şirket ve not.</li></ul><p>Tekrarlanan bir sefer <strong>Şablon olarak kaydet</strong> ile kaydedilebilir. Bir dahaki sefere <strong>Şablondan</strong> seçip başlangıcı belirtmek yeterlidir.</p>"
+    },
+    "s3": {
+      "title": "Sınırlar ve dinlenmeler",
+      "content": "<p>Uygulama seferleri kendisi vardiyalara dağıtır ve günlük dinlenmeleri ekler; bunu yaparken sürücünün zaman çizelgesinde zaten bulunanları dikkate alır. Sürücü yalnızca planın neyi kullanabileceğine karar verir: 10 saat sürüş ve 11 saat, 9 saat veya 3 + 9 saat dinlenme.</p><p>Bir sefer sığmadığında form nedenini söyler ve bir çözüm önerir, örneğin 10 saat sürüşe izin vermek. Uygulama bilgi verir, ancak seferin kaydedilmesini engellemez.</p>"
+    },
+    "s4": {
+      "title": "Canlı olarak geçerli sefer (Premium)",
+      "content": "<p>Bir sefer, tam bir dakikalık sürüş veya çalışmadan sonra kendiliğinden başlar. Başlangıç saati düzeltilebilir. Sefer <strong>Şimdi başla</strong> düğmesiyle de başlatılabilir.</p><ul><li><strong>Sürüş</strong>, <strong>Diğer</strong> ve <strong>Yedek süre</strong> – her bölümden ne kadar kaldığı. Dönen bir işaret hangisinin sürdüğünü gösterir. Eksi değer planın aşıldığı anlamına gelir.</li><li><strong>Yedek süreyle toplam</strong> – planın sonuna kadar kalan sürenin tamamı.</li><li><strong>Sürüşün bitişi</strong> ve <strong>Seferin bitişi</strong> – sürekli yeniden hesaplanan öngörülen saatler.</li><li><strong>daha geç</strong> ibaresi yalnızca gecikme paydan büyük olduğunda görünür.</li></ul><p><strong>Kalan sürüş</strong> düğmesi, navigasyonun gösterdiği sürüş süresini girmeyi sağlar. Diğer saatler hemen yeniden hesaplanır.</p><p>Bugün için planlanan bir sefer 10 saat sürüş veya 9 saat dinlenme gerektiriyorsa uygulama bunu önceden bildirir. Bu da yetmezse geri kalanın günlük dinlenmeden sonraya kalacağını bildirir.</p>"
+    },
+    "s5": {
+      "title": "Çalışmanın bitişi ve sefer: duraklatma",
+      "content": "<p>Çalışmayı bitirmek seferi bitirmez, yalnızca <strong>duraklatır</strong>: kartın çıkarılması seferin bittiği anlamına gelebileceği gibi yalnızca araç değişikliği de olabilir. Uygulama hemen sorar: <strong>Sefer tamamlandı mı?</strong> – telefondaki çalışmayı bitirme penceresinde veya örneğin kart takograftan çıkarıldıktan sonra bir bildirimde (Premium). Soru planlayıcıda da bekler.</p><ul><li><strong>Tamamlandı</strong> – sefer, çalışmanın bitiş saatiyle sona erer.</li><li><strong>Henüz değil</strong> veya yanıt yok – sefer duraklatılmış kalır. Sonraki sürüş veya çalışma, başka bir araçta da olsa, onun devamıdır.</li></ul><p>Duraklatılmış bir seferde saatiyle birlikte <strong>Duraklatıldı:</strong> işareti bulunur – canlı görünümde, takvimde ve ana ekranda. Kalan sürüş ve diğer faaliyetler bu sırada değişmez, yalnızca pay azalır. Çalışmanın bitişinden yeniden başlamasına kadar geçen süre ayrıca <strong>İş dışında</strong> olarak gösterilir.</p>"
+    },
+    "s6": {
+      "title": "Bir seferi bitirme ve iptal etme",
+      "content": "<p>Uygulama bir seferi hiçbir zaman kendiliğinden bitirmez. Bu, <strong>Seferi tamamla</strong> düğmesiyle her zaman yapılabilir. Seferin planlanan süresi geçmiş ve bir mola 15 dakikadır sürüyorsa uygulama seferin tamamlanıp tamamlanmadığını sorar ve son sürüşün veya çalışmanın saatini önerir. Saat düzeltilebilir.</p><p><strong>Seferi iptal et</strong> seferi takvimde iptal edilmiş olarak bırakır; yapılmış sürüş sınırlara sayılmaya devam eder. Bitirme geri alınabilir (<strong>Tamamlamayı geri al</strong>), iptal edilmiş bir sefer de geri getirilebilir (<strong>Geri yükle</strong>).</p><p>Zamanında başlamayan bir sefer gecikmiş olarak bekler. Başlatılabilir, düzenlenerek başka zamana alınabilir veya iptal edilebilir.</p>"
+    },
+    "s7": {
+      "title": "Ana ekran ve bildirimler",
+      "content": "<p>Ayarlar → Genel bölümünde iki anahtar vardır:</p><ul><li><strong>Ana ekranda planlayıcı</strong> – sayaçların altında geçerli sefer. Varsayılan olarak kapalıdır.</li><li><strong>Planlayıcı bildirimleri</strong> (Premium) – planlanan bitişe göre gecikme, vardiyaya sığmayan sefer ve bir seferin tamamlanıp tamamlanmadığı sorusu.</li></ul>"
+    },
+    "s8": {
+      "title": "İzin ve özetler",
+      "content": "<p>Takvim başlığındaki menü şunları içerir:</p><ul><li><strong>İzin</strong> – izin ve hastalık günleri. Yalnızca WTD ortalama çalışma süresine sayılırlar: tam hafta 48 saat, tek gün 8 saat olarak.</li><li><strong>Hafta özeti</strong> – gecikmiş, başka zamana alınmış ve haftaya sığmayan seferler ile plan yerine getirildiğinde sürüş ve çalışma toplamları (toplamlar – Premium).</li></ul><p>Premium sürümünde biten bir vardiyadan sonra farkın nereden kaynaklandığını gösteren <strong>Plan ve gerçekleşen</strong> karşılaştırması açılabilir.</p>"
+    },
+    "s9": {
+      "title": "Basic ve Premium",
+      "content": "<ul><li><strong>Basic:</strong> sefer ekleme ve değiştirme, şablonlar, izin, formdaki sınırlar, bugün ve yarın için plan, çalışmayı bitirme penceresinde ve planlayıcıda seferin tamamlanmasına ilişkin soru. Başlamış bir seferin başlangıcı, durumu ve sürüşü görünür.</li><li><strong>Premium:</strong> pay ve öngörülen bitişle canlı izleme, sonraki günlerin saatleri ve sınırları, birden çok vardiyalık seferler, planlayıcı bildirimleri, planla gerçekleşenin karşılaştırması.</li></ul>"
+    },
+    "s10": {
+      "title": "Önemli",
+      "content": "<p>Planlayıcı, planlamaya yardımcı bir araçtır. Saatler öngörüdür ve belirtilen sürelere ve zaman çizelgesindeki kayıtlara bağlıdır. Kurallara uygunluk, takograf ve sürücü kartı kayıtlarına göre değerlendirilir.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

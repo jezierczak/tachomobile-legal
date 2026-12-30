@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Heti pihenőcélok",
-        "text": "A heti pihenési célok a napi célok alatt láthatók: <strong>24 óra</strong> és <strong>45 óra</strong>. Minden cél megmutatja, hogy mennyi idő van még hátra, annak határideje, valamint a cél elérésének vagy lejáratának napja és időpontja."
+        "text": "A heti pihenési célok a napi célok alatt láthatók: <strong>24 óra</strong> és <strong>45 óra</strong>. Minden cél megmutatja, hogy mennyi idő van még hátra, annak határideje, valamint a cél elérésének vagy lejáratának napja és időpontja. A heti célok részleteit a Premium verzió mutatja. A(z) <strong>Heti pihenők elemzése</strong> gomb megnyitja a <a href=\"../weekly-rests/\">heti pihenők</a> nézetét."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Válasszon heti pihenőidőt",
-        "text": "A heti pihenőcélokhoz tartozik egy Select művelet. Ha kiválasztja, az aktuális pihenőidőt jelöli meg tervezett heti pihenőként. Nem válogat a 24 órás és a 45 órás cél között. A pihenő alatt elért időtartam határozza meg, hogy teljesíti-e a 24 órás vagy a 45 órás követelményt. A kiválasztás az előírt időtartam teljesülése esetén a pihenőidőt egyszerűen heti pihenőként kezeli, ahelyett, hogy csak jelöltként várja meg a 144 órás ablak végét."
+        "text": "A(z) <strong>Heti pihenők</strong> cím mellett található a(z) <strong>Kiválasztás</strong> gomb. A folyamatban lévő pihenőt tervezett heti pihenőként jelöli meg, és a Basic verzióban is működik. Azt, hogy a pihenő teljesíti-e a 24 vagy 45 órás követelményt, a tényleges hossza dönti el. E jelölés nélkül az alkalmazás maga határozza meg, melyik pihenő számít hetinek."
       },
       "alarm": {
         "title": "3. Állítson be ébresztést",
-        "text": "Minden pihenőidő mellett megjelenik egy ébresztőóra ikon. Érintse meg a rendszer ébresztő/óra alkalmazásának megnyitásához, és állítson be ébresztést arra az időpontra, amikor a kiválasztott pihenési cél teljesítésre kerül, vagy eléri a határidőt. A TachoMobile megnyitja a rendszer riasztási funkcióját; nem hoz létre egyéni alkalmazáson belüli riasztást."
+        "text": "Minden pihenőidő mellett megjelenik egy ébresztőóra ikon. Érintse meg a rendszer ébresztő/óra alkalmazásának megnyitásához, és állítson be ébresztést arra az időpontra, amikor a kiválasztott pihenési cél teljesítésre kerül, vagy eléri a határidőt. A TachoMobile megnyitja a rendszer riasztási funkcióját; nem hoz létre egyéni alkalmazáson belüli riasztást. Az ébresztő beállítása a Premium verzióban érhető el."
       }
     },
     "manual": {

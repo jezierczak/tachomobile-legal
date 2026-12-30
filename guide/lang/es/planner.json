@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "es"
+  },
+  "page": {
+    "title": "Planificador - TachoMobile 2",
+    "heading": "Planificador",
+    "intro": "El planificador coloca los encargos del conductor en un calendario, comprueba si caben en los límites de conducción y descanso y, durante el trabajo, muestra en directo cuánto queda hasta el final del encargo."
+  },
+  "sections": {
+    "s1": {
+      "title": "En vivo y Calendario",
+      "content": "<p>El planificador se abre con el botón <strong>Planificador</strong> del menú inferior. Tiene dos vistas:</p><ul><li><strong>En vivo</strong> – solo el encargo actual y el siguiente (Premium).</li><li><strong>Calendario</strong> – los días de la semana con los encargos de hora a hora, los descansos entre ellos y una barra de todo el turno. Al tocar un encargo se abren sus detalles.</li></ul>"
+    },
+    "s2": {
+      "title": "Nuevo encargo",
+      "content": "<p>El botón <strong>Añadir encargo</strong> del calendario abre el formulario. Para guardar basta con indicar el inicio y el tiempo de conducción o el tiempo fuera de la conducción.</p><ul><li><strong>Nombre corto (opcional)</strong>.</li><li><strong>Inicio</strong> – fecha y hora. Si antes hay trabajo u otro encargo, el formulario propone horas posteriores al descanso exigido.</li><li><strong>Fin previsto</strong> – opcional. La aplicación calcula entonces el margen hasta esa hora y avisa de un retraso.</li><li><strong>Conducción</strong> – el tiempo de conducción previsto.</li><li><strong>Aparte de conducir</strong> – trabajo, disponibilidad y pausas juntos. La aplicación vigila que este tiempo no sea más corto que las pausas exigidas.</li><li><strong>Margen</strong> – tiempo libre después del encargo; disponible cuando no hay fin previsto.</li><li><strong>Ruta y detalles (opcional)</strong> – origen, destino, paradas, kilómetros, empresa y nota.</li></ul><p>Un encargo que se repite se puede guardar con <strong>Guardar como plantilla</strong>. La próxima vez basta con elegir <strong>De plantilla</strong> e indicar el inicio.</p>"
+    },
+    "s3": {
+      "title": "Límites y descansos",
+      "content": "<p>La aplicación reparte los encargos en turnos y añade los descansos diarios, teniendo en cuenta lo que ya está en la línea de tiempo del conductor. El conductor solo decide qué puede usar el plan: 10 h de conducción y un descanso de 11 h, 9 h o 3 h + 9 h.</p><p>Cuando un encargo no cabe, el formulario dice por qué y propone una solución, por ejemplo permitir 10 h de conducción. La aplicación informa, pero no impide guardar el encargo.</p>"
+    },
+    "s4": {
+      "title": "El encargo actual en directo (Premium)",
+      "content": "<p>Un encargo empieza solo tras un minuto completo de conducción o trabajo. La hora de inicio se puede corregir. También se puede iniciar con el botón <strong>Empezar ahora</strong>.</p><ul><li><strong>Conducción</strong>, <strong>Otros</strong> y <strong>Margen</strong> – cuánto queda de cada parte. Un signo que gira indica cuál está en curso. Un valor negativo significa que se ha superado el plan.</li><li><strong>Total con margen</strong> – todo el tiempo que queda hasta el final del plan.</li><li><strong>Fin de la conducción</strong> y <strong>Fin del encargo</strong> – las horas previstas, recalculadas continuamente.</li><li>La indicación <strong>más tarde</strong> aparece solo cuando el retraso es mayor que el margen.</li></ul><p>El botón <strong>Conducción restante</strong> permite introducir el tiempo de conducción que muestra el navegador. Las demás horas se recalculan al momento.</p><p>Si un encargo previsto para hoy necesita 10 h de conducción o un descanso de 9 h, la aplicación lo advierte con antelación. Si tampoco eso basta, informa de que el resto quedará para después del descanso diario.</p>"
+    },
+    "s5": {
+      "title": "Fin del trabajo y encargo: la pausa",
+      "content": "<p>El fin del trabajo no termina el encargo, solo lo deja <strong>en pausa</strong>: extraer la tarjeta puede significar el fin del encargo, pero también un simple cambio de vehículo. La aplicación pregunta enseguida: <strong>¿Está terminado el encargo?</strong> – en la ventana de fin del trabajo en el teléfono o, por ejemplo tras extraer la tarjeta del tacógrafo, en una notificación (Premium). La pregunta espera también en el planificador.</p><ul><li><strong>Terminado</strong> – el encargo termina a la hora del fin del trabajo.</li><li><strong>Todavía no</strong> o sin respuesta – el encargo sigue en pausa. La siguiente conducción o trabajo, también en otro vehículo, es su continuación.</li></ul><p>Un encargo en pausa lleva la indicación <strong>En pausa desde</strong> con la hora: en la vista en directo, en el calendario y en la pantalla principal. La conducción y las otras actividades restantes no cambian entonces, solo disminuye el margen. El tiempo desde el fin del trabajo hasta que se reanuda se muestra aparte como <strong>Fuera de servicio</strong>.</p>"
+    },
+    "s6": {
+      "title": "Terminar y cancelar un encargo",
+      "content": "<p>La aplicación nunca termina un encargo por sí sola. Se puede hacer en cualquier momento con el botón <strong>Terminar el encargo</strong>. Cuando ha pasado el tiempo previsto del encargo y una pausa dura ya 15 minutos, la aplicación pregunta si el encargo ha terminado y propone la hora de la última conducción o trabajo. La hora se puede corregir.</p><p><strong>Cancelar el encargo</strong> deja el encargo en el calendario como cancelado, y la conducción ya realizada sigue contando para los límites. El fin se puede deshacer (<strong>Deshacer la finalización</strong>) y un encargo cancelado se puede recuperar (<strong>Restaurar</strong>).</p><p>Un encargo que no empezó a tiempo espera como atrasado. Se puede iniciar, mover al editarlo o cancelar.</p>"
+    },
+    "s7": {
+      "title": "Pantalla principal y notificaciones",
+      "content": "<p>En Ajustes → General hay dos interruptores:</p><ul><li><strong>Planificador en la pantalla principal</strong> – el encargo actual bajo los contadores. Desactivado por defecto.</li><li><strong>Notificaciones del planificador</strong> (Premium) – retraso respecto al fin previsto, un encargo que no cabe en el turno y la pregunta de si un encargo ha terminado.</li></ul>"
+    },
+    "s8": {
+      "title": "Vacaciones y resúmenes",
+      "content": "<p>El menú de la cabecera del calendario contiene:</p><ul><li><strong>Vacaciones</strong> – días de vacaciones y de baja por enfermedad. Solo cuentan para la media de tiempo de trabajo WTD: una semana entera como 48 h, un día suelto como 8 h.</li><li><strong>Resumen de la semana</strong> – encargos atrasados, movidos o que no caben en la semana, y los totales de conducción y trabajo una vez cumplido el plan (totales – Premium).</li></ul><p>En Premium, tras un turno terminado, se puede abrir la comparación <strong>Plan y realizado</strong>, que muestra de dónde viene la diferencia.</p>"
+    },
+    "s9": {
+      "title": "Basic y Premium",
+      "content": "<ul><li><strong>Basic:</strong> añadir y cambiar encargos, plantillas, vacaciones, límites en el formulario, plan para hoy y mañana, la pregunta sobre el fin del encargo en la ventana de fin del trabajo y en el planificador. De un encargo iniciado se ven su inicio, su estado y la conducción.</li><li><strong>Premium:</strong> seguimiento en directo con el margen y el fin previsto, horas y límites de los días siguientes, encargos de varios turnos, notificaciones del planificador, comparación del plan con lo realizado.</li></ul>"
+    },
+    "s10": {
+      "title": "Importante",
+      "content": "<p>El planificador es una ayuda para planificar. Las horas son previsiones y dependen de los tiempos indicados y de los registros de la línea de tiempo. Sobre el cumplimiento de las normas deciden los registros del tacógrafo y de la tarjeta de conductor.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Volver a la guía"
+  },
+  "footer": "© TachoMobile 2"
+}

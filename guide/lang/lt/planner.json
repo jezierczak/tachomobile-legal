@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "lt"
+  },
+  "page": {
+    "title": "Planuoklė - TachoMobile 2",
+    "heading": "Planuoklė",
+    "intro": "Planuoklė išdėsto vairuotojo užsakymus kalendoriuje, patikrina, ar jie telpa į vairavimo ir poilsio ribas, o darbo metu tiesiogiai rodo, kiek liko iki užsakymo pabaigos."
+  },
+  "sections": {
+    "s1": {
+      "title": "Tiesiogiai ir Kalendorius",
+      "content": "<p>Planuoklė atidaroma mygtuku <strong>Planuoklė</strong> apatiniame meniu. Ji turi du vaizdus:</p><ul><li><strong>Tiesiogiai</strong> – tik vykdomas užsakymas ir kitas po jo (Premium).</li><li><strong>Kalendorius</strong> – savaitės dienos su užsakymais nuo valandos iki valandos, poilsiu tarp jų ir visos pamainos juosta. Paspaudus užsakymą atidaroma išsami informacija.</li></ul>"
+    },
+    "s2": {
+      "title": "Naujas užsakymas",
+      "content": "<p>Mygtukas <strong>Pridėti užsakymą</strong> kalendoriuje atidaro formą. Kad būtų galima išsaugoti, pakanka nurodyti pradžią ir vairavimo laiką arba laiką be vairavimo.</p><ul><li><strong>Trumpas pavadinimas (nebūtina)</strong>.</li><li><strong>Pradžia</strong> – data ir valanda. Jei prieš tai jau yra darbas ar užsakymas, forma pasiūlo valandas po privalomo poilsio.</li><li><strong>Planuojama pabaiga</strong> – neprivaloma. Tada programėlė skaičiuoja rezervą iki šios valandos ir įspėja apie vėlavimą.</li><li><strong>Vairavimas</strong> – numatomas vairavimo laikas.</li><li><strong>Be vairavimo</strong> – darbas, budėjimas ir pertraukos kartu. Programėlė žiūri, kad šis laikas nebūtų trumpesnis už privalomas pertraukas.</li><li><strong>Rezervas</strong> – laisvas laikas po užsakymo; galimas, kai nenurodyta planinė pabaiga.</li><li><strong>Maršrutas ir informacija (nebūtina)</strong> – iš kur, į kur, tarpiniai taškai, kilometrai, įmonė ir pastaba.</li></ul><p>Pasikartojantį užsakymą galima išsaugoti mygtuku <strong>Išsaugoti kaip šabloną</strong>. Kitą kartą pakanka pasirinkti <strong>Iš šablono</strong> ir nurodyti pradžią.</p>"
+    },
+    "s3": {
+      "title": "Ribos ir poilsis",
+      "content": "<p>Programėlė pati išdėsto užsakymus į pamainas ir prideda paros poilsį, atsižvelgdama į tai, kas jau yra vairuotojo laiko juostoje. Vairuotojas sprendžia tik tai, kuo planas gali naudotis: 10 h vairavimo ir 11 h, 9 h arba 3 h + 9 h poilsiu.</p><p>Kai užsakymas netelpa, forma nurodo priežastį ir pasiūlo sprendimą, pavyzdžiui, leisti 10 h vairavimo. Programėlė informuoja, bet netrukdo išsaugoti užsakymo.</p>"
+    },
+    "s4": {
+      "title": "Vykdomas užsakymas tiesiogiai (Premium)",
+      "content": "<p>Užsakymas prasideda pats po visos vairavimo ar darbo minutės. Pradžios valandą galima pataisyti. Užsakymą galima pradėti ir mygtuku <strong>Pradėti dabar</strong>.</p><ul><li><strong>Vairavimas</strong>, <strong>Kita</strong> ir <strong>Rezervas</strong> – kiek liko kiekvienos dalies. Besisukantis ženklas rodo, kuri dalis dabar vyksta. Neigiama reikšmė reiškia, kad planas viršytas.</li><li><strong>Iš viso su rezervu</strong> – visas laikas, likęs iki plano pabaigos.</li><li><strong>Vairavimo pabaiga</strong> ir <strong>Užsakymo pabaiga</strong> – numatomos valandos, nuolat perskaičiuojamos.</li><li>Nuoroda <strong>vėliau</strong> rodoma tik tada, kai vėlavimas didesnis už rezervą.</li></ul><p>Mygtuku <strong>Likęs vairavimas</strong> galima įvesti navigacijos rodomą vairavimo laiką. Kitos valandos iš karto perskaičiuojamos.</p><p>Jei šiandien suplanuotam užsakymui reikia 10 h vairavimo arba 9 h poilsio, programėlė apie tai įspėja iš anksto. Jei ir to nepakanka, ji praneša, kad likusi dalis bus po paros poilsio.</p>"
+    },
+    "s5": {
+      "title": "Darbo pabaiga ir užsakymas: pristabdymas",
+      "content": "<p>Darbo pabaiga užsakymo neužbaigia, tik jį <strong>pristabdo</strong>: kortelės ištraukimas gali reikšti užsakymo pabaigą, bet ir tik transporto priemonės keitimą. Programėlė iš karto klausia: <strong>Ar užsakymas baigtas?</strong> – darbo pabaigos lange telefone arba, pavyzdžiui, ištraukus kortelę iš tachografo, pranešime (Premium). Klausimas laukia ir planuoklėje.</p><ul><li><strong>Baigtas</strong> – užsakymas baigiasi darbo pabaigos valandą.</li><li><strong>Dar ne</strong> arba jokio atsakymo – užsakymas lieka pristabdytas. Kitas vairavimas ar darbas, taip pat kita transporto priemone, yra jo tęsinys.</li></ul><p>Pristabdytas užsakymas turi žymą <strong>Pristabdytas nuo</strong> su valanda – tiesioginiame vaizde, kalendoriuje ir pagrindiniame ekrane. Likęs vairavimas ir kitos veiklos tuo metu nesikeičia, mažėja tik rezervas. Laikas nuo darbo pabaigos iki jo atnaujinimo rodomas atskirai kaip <strong>Ne darbo metu</strong>.</p>"
+    },
+    "s6": {
+      "title": "Užsakymo užbaigimas ir atšaukimas",
+      "content": "<p>Programėlė niekada pati neužbaigia užsakymo. Tai galima padaryti bet kada mygtuku <strong>Baigti užsakymą</strong>. Kai planuotas užsakymo laikas praėjo ir pertrauka trunka jau 15 minučių, programėlė klausia, ar užsakymas baigtas, ir pasiūlo paskutinio vairavimo ar darbo valandą. Valandą galima pataisyti.</p><p><strong>Atšaukti užsakymą</strong> palieka užsakymą kalendoriuje kaip atšauktą, o jau atliktas vairavimas toliau įskaičiuojamas į ribas. Užbaigimą galima atšaukti (<strong>Anuliuoti užbaigimą</strong>), o atšauktą užsakymą – grąžinti (<strong>Atkurti</strong>).</p><p>Laiku nepradėtas užsakymas laukia kaip vėluojantis. Jį galima pradėti, perkelti redaguojant arba atšaukti.</p>"
+    },
+    "s7": {
+      "title": "Pagrindinis ekranas ir pranešimai",
+      "content": "<p>Nustatymai → Bendra yra du jungikliai:</p><ul><li><strong>Planuoklė pagrindiniame ekrane</strong> – vykdomas užsakymas po skaitikliais. Pagal numatytuosius nustatymus išjungta.</li><li><strong>Planuoklės pranešimai</strong> (Premium) – vėlavimas, palyginti su planine pabaiga, į pamainą netelpantis užsakymas ir klausimas, ar užsakymas baigtas.</li></ul>"
+    },
+    "s8": {
+      "title": "Atostogos ir suvestinės",
+      "content": "<p>Kalendoriaus antraštės meniu yra:</p><ul><li><strong>Atostogos</strong> – atostogų ir nedarbingumo dienos. Jos įskaičiuojamos tik į WTD darbo laiko vidurkį: visa savaitė kaip 48 h, viena diena kaip 8 h.</li><li><strong>Savaitės suvestinė</strong> – vėluojantys, perkelti ir į savaitę netelpantys užsakymai bei vairavimo ir darbo sumos įvykdžius planą (sumos – Premium).</li></ul><p>Premium versijoje pasibaigus pamainai galima atidaryti palyginimą <strong>Planas ir įvykdymas</strong>, kuris rodo, iš kur atsirado skirtumas.</p>"
+    },
+    "s9": {
+      "title": "Basic ir Premium",
+      "content": "<ul><li><strong>Basic:</strong> užsakymų pridėjimas ir keitimas, šablonai, atostogos, ribos formoje, planas šiandienai ir rytojui, klausimas apie užsakymo pabaigą darbo pabaigos lange ir planuoklėje. Matoma pradėto užsakymo pradžia, būsena ir vairavimas.</li><li><strong>Premium:</strong> stebėjimas tiesiogiai su rezervu ir numatoma pabaiga, kitų dienų valandos ir ribos, kelių pamainų užsakymai, planuoklės pranešimai, plano ir įvykdymo palyginimas.</li></ul>"
+    },
+    "s10": {
+      "title": "Svarbu",
+      "content": "<p>Planuoklė yra pagalbinė planavimo priemonė. Valandos yra numatomos ir priklauso nuo nurodyto laiko bei laiko juostos įrašų. Dėl atitikties taisyklėms sprendžia tachografo ir vairuotojo kortelės įrašai.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Atgal į vadovą"
+  },
+  "footer": "© TachoMobile 2"
+}

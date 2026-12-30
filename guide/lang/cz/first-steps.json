@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "1. Způsoby používání aplikace",
-      "content": "<ul><li><strong>Tachograf (Bluetooth) – živě z tachografu.</strong> Když má vozidlo inteligentní tachograf 2. generace s Bluetooth. Plná podpora: VDO DTCO 4.1a a 4.1b. Stoneridge SE5000 – částečná podpora, bez vzdálených záznamů a s možnými výpadky spojení. Podrobnosti: <a href=\"../tachograph-compatibility/\">Kompatibilní tachografy</a>. Činnosti a jejich trvání přímo z tachografu, vzdálené záznamy, analýza těchto záznamů a stažení karty, které záznamy potvrzuje.</li><li><strong>GPS – živě z telefonu.</strong> Když má vozidlo starší tachograf (např. ve vnitrostátní dopravě) nebo když telefon nemá být spojen s tachografem. Telefon sám rozpoznává jízdu a zastávky, vytváří záznamy jako tachograf a počítá stejné limity. Trvání takto zaznamenaných činností je orientační.</li><li><strong>Jen karta řidiče – prohlížení a analýza.</strong> Když chcete zkontrolovat, co už je na kartě, bez průběžného záznamu. Nejprve je třeba stáhnout data z karty.</li></ul><p>Způsob používání lze kdykoli změnit tlačítkem <strong>Režim</strong> nahoře na hlavní obrazovce.</p>"
+      "content": "<ul><li><strong>Tachograf (Bluetooth) – živě z tachografu.</strong> Když má vozidlo inteligentní tachograf 2. generace s Bluetooth. Plná podpora: VDO DTCO 4.1a a 4.1b. Stoneridge SE5000 – částečná podpora, bez vzdálených záznamů a s možnými výpadky spojení. Podrobnosti: <a href=\"../tachograph-compatibility/\">Kompatibilní tachografy</a>. Činnosti a jejich trvání přímo z tachografu, vzdálené záznamy, analýza těchto záznamů a stažení karty, které záznamy potvrzuje.</li><li><strong>GPS – živě z telefonu.</strong> Když má vozidlo starší tachograf (např. ve vnitrostátní dopravě) nebo když telefon nemá být spojen s tachografem. Telefon sám rozpoznává jízdu a zastávky, vytváří záznamy jako tachograf a počítá stejné limity. Trvání takto zaznamenaných činností je orientační.</li><li><strong>Jen karta řidiče – prohlížení a analýza.</strong> Když chcete zkontrolovat, co už je na kartě, bez průběžného záznamu. Nejprve je třeba stáhnout data z karty.</li></ul><p>Pokud se tachograf často odpojuje, lze oba způsoby spojit v režimu <strong>GPS + Tachograf</strong>: jízdu rozpoznává hlavně telefon a tachograf záznamy potvrzuje a opravuje. Viz <a href=\"../tachograph-daily/\">Režim tachografu – každodenní práce</a>.</p><p>Způsob používání lze kdykoli změnit tlačítkem <strong>Režim</strong> nahoře na hlavní obrazovce.</p>"
     },
     "s2": {
       "title": "2. Tachograf (Bluetooth) – první kroky",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Každý den",
-      "content": "<ul><li>Limity, přestávky a odpočinky – počítané průběžně na hlavní obrazovce; podrobnosti na obrazovkách Předpisy a Analýza.</li><li>Změna a oprava záznamů – aktuální činnost lze změnit na hlavní obrazovce; dřívější záznamy lze přidat, opravit nebo smazat v Deníku.</li></ul>"
+      "content": "<ul><li>Limity, přestávky a odpočinky – počítané průběžně na hlavní obrazovce; podrobnosti na obrazovkách Předpisy a Analýza.</li><li>Změna a oprava záznamů – aktuální činnost lze změnit na hlavní obrazovce; dřívější záznamy lze přidat, opravit nebo smazat v Deníku.</li><li>Plánování zakázek – obrazovka <a href=\"../planner/\">Plánovač</a>.</li></ul>"
     },
     "s7": {
       "title": "Basic a Premium",
-      "content": "<p>Basic je zdarma a používá stejný výpočetní engine jako Premium: záznam z GPS i ruční, spojení s tachografem s potvrzováním záznamů při vložení karty, čtení karty do archivu a oznámení o porušení fungují stejně. Premium přidává vzdálené záznamy do tachografu, načtení záznamů ze souborů .ddd do analýzy, upozornění předem, dvoutýdenní analýzu, úplnou historii (Basic: 2 týdny) a zprávy PDF. Premium lze 7 dní vyzkoušet zdarma. Úplné srovnání: <a href=\"/cz/\">hlavní stránka</a>.</p>"
+      "content": "<p>Basic je zdarma a používá stejný výpočetní engine jako Premium: záznam z GPS i ruční, spojení s tachografem s potvrzováním záznamů při vložení karty, čtení karty do archivu a oznámení o porušení fungují stejně. Premium přidává vzdálené záznamy do tachografu, načtení záznamů ze souborů .ddd do analýzy, upozornění předem, dvoutýdenní analýzu, úplnou historii (Basic: 2 týdny) a zprávy PDF. Premium lze 7 dní vyzkoušet zdarma. Úplné srovnání: <a href=\"/cz/\">hlavní stránka</a>. Premium zahrnuje také plán týdenních odpočinků s náhradami a sledování zakázek živě v plánovači.</p>"
     },
     "s8": {
       "title": "Důležitá informace",

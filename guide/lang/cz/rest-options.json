@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Týdenní cíle odpočinku",
-        "text": "Týdenní cíle odpočinku jsou uvedeny pod denními cíli: <strong>24 hodin</strong> a <strong>45 hodin</strong>. Každý cíl ukazuje, kolik času zbývá, jeho termín a den a čas, kdy bude cíle dosaženo nebo vyprší."
+        "text": "Týdenní cíle odpočinku jsou uvedeny pod denními cíli: <strong>24 hodin</strong> a <strong>45 hodin</strong>. Každý cíl ukazuje, kolik času zbývá, jeho termín a den a čas, kdy bude cíle dosaženo nebo vyprší. Podrobnosti týdenních cílů zobrazuje verze Premium. Tlačítko <strong>Analýza týdenních odpočinků</strong> otevře přehled <a href=\"../weekly-rests/\">týdenních odpočinků</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Zvolte týdenní odpočinek",
-        "text": "Týdenní cíle odpočinku mají akci Select. Jeho zvolením označíte aktuální odpočinek jako zamýšlený týdenní odpočinek. Nevybírá si mezi 24hodinovým a 45hodinovým cílem. Doba dosažená během odpočinku určuje, zda splní požadavek na 24 nebo 45 hodin. Výběr jednoduše zachází se zbytkem jako s týdenním odpočinkem, pokud je splněna požadovaná doba, místo toho, aby jej nechal pouze jako kandidáta čekajícího na konec 144hodinového okna."
+        "text": "U nadpisu <strong>Týdenní odpočinky</strong> je tlačítko <strong>Vybrat</strong>. Označí probíhající odpočinek jako zamýšlený týdenní odpočinek a funguje i ve verzi Basic. O tom, zda odpočinek splní požadavek 24 nebo 45 hodin, rozhoduje jeho skutečná délka. Bez tohoto označení aplikace sama určí, který odpočinek započítat jako týdenní."
       },
       "alarm": {
         "title": "3. Nastavte budík",
-        "text": "Vedle každého termínu odpočinku se zobrazí ikona budíku. Klepnutím na něj otevřete aplikaci systémového budíku/hodiny a nastavíte budík na čas, kdy bude vybraný cíl odpočinku dokončen nebo kdy dosáhne svého termínu. TachoMobile otevře funkci systémového alarmu; nevytváří vlastní budík v aplikaci."
+        "text": "Vedle každého termínu odpočinku se zobrazí ikona budíku. Klepnutím na něj otevřete aplikaci systémového budíku/hodiny a nastavíte budík na čas, kdy bude vybraný cíl odpočinku dokončen nebo kdy dosáhne svého termínu. TachoMobile otevře funkci systémového alarmu; nevytváří vlastní budík v aplikaci. Nastavení budíku je dostupné ve verzi Premium."
       }
     },
     "manual": {

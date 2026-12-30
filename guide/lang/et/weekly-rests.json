@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "et"
+  },
+  "page": {
+    "title": "Nädalapuhkused - TachoMobile 2",
+    "heading": "Nädalapuhkused",
+    "intro": "Iganädalaste puhkeaegade vaade näitab, millal hiljemalt alustada järgmist iganädalast puhkeaega, kui kaua see peab kestma ja millised hüvitised on veel kasutamata."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kust selle vaate leiab",
+      "content": "<ul><li>põhiekraanil – iganädalase puhkeaja rida loendurite all,</li><li>ekraanil <strong>Vastavus</strong> – nupp <strong>Nädalapuhkused</strong>,</li><li>paneelil <strong>Puhkuse eesmärgid</strong> – nupp <strong>Nädalapuhkuste analüüs</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Järgmine iganädalane puhkeaeg",
+      "content": "<ul><li><strong>Hiliseim algus</strong> – iganädalane puhkeaeg peab algama hiljemalt 144 tundi (kuus 24-tunnist ajavahemikku) pärast eelmise lõppu.</li><li><strong>Nõutav kestus</strong> – kas puhkeaeg võib olla vähendatud (vähemalt 24 h) või peab olema regulaarne (vähemalt 45 h).</li><li><strong>Võimalused</strong> (Premium) – variandid alguse kellaaja, vähima kestuse ja igaühest tuleneva hüvitisega.</li></ul>"
+    },
+    "s3": {
+      "title": "Käimasolev puhkeaeg",
+      "content": "<p>Puhkeaja jooksul näitab vaade selle kestust ning kellaaegu, mil täitub 24 h ja 45 h. Premium-versioonis ka seda, kui palju hüvitist see katta saab.</p>"
+    },
+    "s4": {
+      "title": "Nädalad (Premium)",
+      "content": "<p>Iga nädal esmaspäevast pühapäevani on näidatud ribal. Värvid tähistavad regulaarset, vähendatud või ööpäevast puhkeaega, hüvitist ja teise nädalasse arvestatud puhkeaega. Puhkeaja puudutamine avab selle üksikasjad ja nooled viivad vanemate nädalate juurde.</p>"
+    },
+    "s5": {
+      "title": "Hüvitised (Premium)",
+      "content": "<p>Iganädalase puhkeaja vähendamine tuleb hüvitada. Hüvitis kasutatakse ühes osas koos teise vähemalt 9-tunnise puhkeajaga enne vähendamise nädalale järgneva kolmanda nädala lõppu. Loend näitab, kui palju on veel kasutada, millisest puhkeajast ja mis ajani.</p>"
+    },
+    "s6": {
+      "title": "Puhkeaja arvestamine iganädalaseks",
+      "content": "<p>Rakendus määrab ise, milline puhkeaeg millisesse nädalasse arvestatakse. Juht saab seda muuta, ka Basic-versioonis:</p><ul><li><strong>puhkeaja ajal</strong> – nupp <strong>Märgi nädalapuhkuseks</strong> paneelil <a href=\"../rest-options/\">Puhkuse eesmärgid</a>,</li><li><strong>pärast vähemalt 24 h puhkeaega</strong>, mis loeti ööpäevaseks – nupp <strong>See oli minu nädalapuhkus</strong>.</li></ul><p>Nädalad arvutatakse siis ümber. Juhi arvestatud puhkeajal on käe märk.</p>"
+    },
+    "s7": {
+      "title": "Rahvusvahelised veod (Premium)",
+      "content": "<p>Rahvusvahelistel vedudel on teatud tingimustel lubatud kaks järjestikust vähendatud iganädalast puhkeaega, muu hulgas kui mõlemad algasid välismaal. Kui rakendus ei saa seda kindlaks teha, küsib see: <strong>Kas mõlemad vähendatud nädalapuhkused algasid välismaal?</strong> Vastuseta kohaldatakse riigisiseste vedude reegleid. Kui juhi profiilis on märgitud tööandja riik, tuntakse välismaal veedetud puhkeajad ära asukoha järgi.</p>"
+    },
+    "s8": {
+      "title": "Basic ja Premium",
+      "content": "<ul><li><strong>Basic:</strong> järgmise puhkeaja hiliseim algus ja vähim kestus, 24 h ja 45 h täitumine käimasoleva puhkeajaga, puhkeaja arvestamine iganädalaseks.</li><li><strong>Premium:</strong> võimalused ja nende tagajärjed, hüvitised, käesolev nädal ja varasemad nädalad, rahvusvaheliste vedude reeglid.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Tagasi juhendisse"
+  },
+  "footer": "© TachoMobile 2"
+}

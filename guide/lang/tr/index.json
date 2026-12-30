@@ -58,6 +58,16 @@
       "description": "TachoMobile 2 ana ekranında bulunan öğeleri, bilgileri ve işlemleri öğrenin.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planlayıcı",
+      "description": "Seferleri takvimde planlama, geçerli seferi canlı izleme ve sınırlara sığıp sığmadığını kontrol etme.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Haftalık dinlenmeler",
+      "description": "Bir sonraki haftalık dinlenmenin en geç başlangıcı, gereken süresi ve henüz kullanılmamış telafiler.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Sürücü kartı: okuma ve içe aktarma (.ddd)",
       "description": "USB okuyucuyla veya takograf üzerinden kart okuma, .ddd dosyalarını içe aktarma, okuma arşivi, sürücüler.",

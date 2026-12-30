@@ -53,6 +53,16 @@
       "description": "Poznaj elementy, informacje i akcje dostępne na głównym ekranie TachoMobile 2.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planer",
+      "description": "Planuj zlecenia w kalendarzu, śledź bieżące zlecenie na żywo i sprawdzaj, czy mieści się w limitach.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Odpoczynki tygodniowe",
+      "description": "Sprawdź, kiedy najpóźniej rozpocząć następny odpoczynek tygodniowy, jak długi musi być i jakie rekompensaty pozostały do odebrania.",
+      "url": "weekly-rests/"
+    },
     "activityEntry": {
       "title": "Rozpoczęcie i zakończenie pracy, zmiana czynności (tryb GPS)",
       "description": "Dowiedz się, jak rozpoczynać i kończyć pracę oraz szybko wprowadzać kolejne aktywności kierowcy.",

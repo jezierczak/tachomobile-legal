@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Savaitės poilsio tikslai",
-        "text": "Savaitės poilsio tikslai rodomi po dienos tikslais: <strong>24 valandos</strong> ir <strong>45 valandos</strong>. Kiekvienas tikslas parodo, kiek liko laiko, jo terminą ir dieną bei laiką, kada tikslas bus pasiektas arba baigsis."
+        "text": "Savaitės poilsio tikslai rodomi po dienos tikslais: <strong>24 valandos</strong> ir <strong>45 valandos</strong>. Kiekvienas tikslas parodo, kiek liko laiko, jo terminą ir dieną bei laiką, kada tikslas bus pasiektas arba baigsis. Savaitinių tikslų išsamią informaciją rodo Premium versija. Mygtukas <strong>Savaitinių poilsių analizė</strong> atidaro <a href=\"../weekly-rests/\">savaitinių poilsių</a> vaizdą."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Pasirinkite savaitinį poilsį",
-        "text": "Savaitės poilsio tikslai turi veiksmą Select. Jį pasirinkus esamas poilsis pažymimas kaip numatytas savaitinis poilsis. Ji nesirenka tarp 24 valandų ir 45 valandų tikslo. Poilsio metu pasiekta trukmė lemia, ar ji atitinka 24 valandų ar 45 valandų reikalavimą. Atranka tiesiog traktuoja poilsį kaip savaitinį poilsį, jei yra įvykdyta reikalaujama trukmė, o ne palieka jį tik kaip kandidatą, laukiantį 144 valandų lango pabaigos."
+        "text": "Prie antraštės <strong>Kassavaitinis poilsis</strong> yra mygtukas <strong>Pasirinkti</strong>. Jis pažymi vykstantį poilsį kaip numatytą savaitinį poilsį ir veikia ir Basic versijoje. Ar poilsis atitiks 24 arba 45 valandų reikalavimą, lemia jo tikroji trukmė. Be šios žymos programėlė pati nustato, kuris poilsis laikomas savaitiniu."
       },
       "alarm": {
         "title": "3. Nustatykite žadintuvą",
-        "text": "Šalia kiekvieno poilsio termino rodoma žadintuvo piktograma. Bakstelėkite jį, kad atidarytumėte sistemos žadintuvo / laikrodžio programą ir nustatytumėte žadintuvą tam laikui, kai pasirinktas poilsio tikslas bus pasiektas arba pasibaigs terminas. TachoMobile atidaro sistemos signalizacijos funkciją; jis nesukuria pasirinktinio signalo programoje."
+        "text": "Šalia kiekvieno poilsio termino rodoma žadintuvo piktograma. Bakstelėkite jį, kad atidarytumėte sistemos žadintuvo / laikrodžio programą ir nustatytumėte žadintuvą tam laikui, kai pasirinktas poilsio tikslas bus pasiektas arba pasibaigs terminas. TachoMobile atidaro sistemos signalizacijos funkciją; jis nesukuria pasirinktinio signalo programoje. Žadintuvą nustatyti galima Premium versijoje."
       }
     },
     "manual": {

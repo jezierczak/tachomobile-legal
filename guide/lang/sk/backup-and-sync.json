@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Súbory: import",
-      "content": "<p><strong>Importovať</strong> sa spýta, čo sa importuje:</p><ul><li><strong>Záloha programu (.tacho)</strong> – údaje z iného telefónu alebo spred preinštalovania (Premium). Po zadaní hesla, keď telefón už údaje má, voľba: <strong>Priorita pre súbor</strong> alebo <strong>Ponechať údaje v telefóne</strong> pri prekrytí času. Zo súborov kariet v zálohe sa do archívu pridajú len chýbajúce.</li><li><strong>Súbor karty vodiča (.ddd)</strong> – pozri <a href=\"../import-ddd/\">Karta vodiča: načítanie a import</a>.</li></ul>"
+      "content": "<p><strong>Importovať</strong> sa spýta, čo sa importuje:</p><ul><li><strong>Záloha programu (.tacho)</strong> – údaje z iného telefónu alebo spred preinštalovania (Premium). Po zadaní hesla, keď telefón už údaje má, voľba: <strong>Priorita pre súbor</strong> alebo <strong>Ponechať údaje v telefóne</strong> pri prekrytí času. Zo súborov kariet v zálohe sa do archívu pridajú len chýbajúce.</li><li><strong>Súbor karty vodiča (.ddd, .tgd, .c1b, .esm)</strong> – pozri <a href=\"../import-ddd/\">Karta vodiča: načítanie a import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

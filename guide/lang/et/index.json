@@ -58,6 +58,16 @@
       "description": "Tutvu TachoMobile 2 põhiekraanil olevate elementide, teabe ja toimingutega.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planeerija",
+      "description": "Planeerige tellimusi kalendris, jälgige käimasolevat tellimust reaalajas ja kontrollige, kas see mahub piiridesse.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Nädalapuhkused",
+      "description": "Järgmise iganädalase puhkeaja hiliseim algus, nõutav kestus ja veel kasutamata hüvitised.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Juhikaart: lugemine ja import (.ddd)",
       "description": "Kaardi lugemine USB-lugejaga või sõidumeeriku kaudu, .ddd failide import, lugemiste arhiiv, juhid.",

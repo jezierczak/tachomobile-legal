@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Ficheiros: importação",
-      "content": "<p><strong>Importar</strong> pergunta o que é importado:</p><ul><li><strong>Cópia do programa (.tacho)</strong> – dados de outro telemóvel ou de antes de uma reinstalação (Premium). Após a palavra-passe, se o telemóvel já tiver dados, a escolha: <strong>Prioridade para o arquivo</strong> ou <strong>Manter dados do telefone</strong> onde o tempo se sobrepõe. Dos ficheiros de cartão da cópia, só os que faltam são adicionados ao arquivo.</li><li><strong>Ficheiro de cartão de condutor (.ddd)</strong> – ver <a href=\"../import-ddd/\">Cartão de condutor: leitura e importação</a>.</li></ul>"
+      "content": "<p><strong>Importar</strong> pergunta o que é importado:</p><ul><li><strong>Cópia do programa (.tacho)</strong> – dados de outro telemóvel ou de antes de uma reinstalação (Premium). Após a palavra-passe, se o telemóvel já tiver dados, a escolha: <strong>Prioridade para o arquivo</strong> ou <strong>Manter dados do telefone</strong> onde o tempo se sobrepõe. Dos ficheiros de cartão da cópia, só os que faltam são adicionados ao arquivo.</li><li><strong>Ficheiro de cartão de condutor (.ddd, .tgd, .c1b, .esm)</strong> – ver <a href=\"../import-ddd/\">Cartão de condutor: leitura e importação</a>.</li></ul>"
     },
     "s3": {
       "title": "Nuvem",

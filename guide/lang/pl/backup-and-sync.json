@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Pliki: import",
-      "content": "<p><strong>Import</strong> pyta, co jest importowane:</p><ul><li><strong>Kopia programu (.tacho)</strong> – dane z innego telefonu lub sprzed ponownej instalacji (Premium). Po haśle: gdy telefon ma już dane, wybór – <strong>Priorytet dla pliku</strong> albo <strong>Zachowaj dane z telefonu</strong> przy nakładaniu się czasu. Pliki kart z kopii dochodzą do archiwum tylko te, których brakuje.</li><li><strong>Plik karty kierowcy (.ddd)</strong> – zobacz <a href=\"../import-ddd/\">Karta kierowcy: odczyt i import</a>.</li></ul>"
+      "content": "<p><strong>Import</strong> pyta, co jest importowane:</p><ul><li><strong>Kopia programu (.tacho)</strong> – dane z innego telefonu lub sprzed ponownej instalacji (Premium). Po haśle: gdy telefon ma już dane, wybór – <strong>Priorytet dla pliku</strong> albo <strong>Zachowaj dane z telefonu</strong> przy nakładaniu się czasu. Pliki kart z kopii dochodzą do archiwum tylko te, których brakuje.</li><li><strong>Plik karty kierowcy (.ddd, .tgd, .c1b, .esm)</strong> – zobacz <a href=\"../import-ddd/\">Karta kierowcy: odczyt i import</a>.</li></ul>"
     },
     "s3": {
       "title": "Chmura",

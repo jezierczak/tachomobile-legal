@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "1. Uygulamayı kullanma yolları",
-      "content": "<ul><li><strong>Takograf (Bluetooth) – takograftan canlı.</strong> Araçta Bluetooth'lu 2. nesil akıllı takograf varsa. Tam destek: VDO DTCO 4.1a ve 4.1b. Stoneridge SE5000 – kısmi destek, uzaktan kayıt yok ve bağlantı kopmaları olabilir. Ayrıntılar: <a href=\"../tachograph-compatibility/\">Uyumlu takograflar</a>. Faaliyetler ve süreleri doğrudan takograftan, uzaktan kayıtlar, bu kayıtların analizi ve kayıtları doğrulayan kart indirme.</li><li><strong>GPS – telefondan canlı.</strong> Araçta eski bir takograf varsa (ör. yurt içi taşımacılıkta) veya telefonun takografa bağlanması istenmiyorsa. Telefon sürüşü ve duraklamaları kendisi tanır, takograf gibi kayıt oluşturur ve aynı limitleri hesaplar. Bu şekilde kaydedilen faaliyetlerin süreleri yaklaşıktır.</li><li><strong>Yalnızca sürücü kartı – görüntüleme ve analiz.</strong> Kartta zaten olanı canlı kayıt olmadan kontrol etmek istediğinizde. Önce kart verilerinin indirilmesi gerekir.</li></ul><p>Kullanım şekli ana ekranın üstündeki <strong>Mod</strong> düğmesiyle istendiği zaman değiştirilebilir.</p>"
+      "content": "<ul><li><strong>Takograf (Bluetooth) – takograftan canlı.</strong> Araçta Bluetooth'lu 2. nesil akıllı takograf varsa. Tam destek: VDO DTCO 4.1a ve 4.1b. Stoneridge SE5000 – kısmi destek, uzaktan kayıt yok ve bağlantı kopmaları olabilir. Ayrıntılar: <a href=\"../tachograph-compatibility/\">Uyumlu takograflar</a>. Faaliyetler ve süreleri doğrudan takograftan, uzaktan kayıtlar, bu kayıtların analizi ve kayıtları doğrulayan kart indirme.</li><li><strong>GPS – telefondan canlı.</strong> Araçta eski bir takograf varsa (ör. yurt içi taşımacılıkta) veya telefonun takografa bağlanması istenmiyorsa. Telefon sürüşü ve duraklamaları kendisi tanır, takograf gibi kayıt oluşturur ve aynı limitleri hesaplar. Bu şekilde kaydedilen faaliyetlerin süreleri yaklaşıktır.</li><li><strong>Yalnızca sürücü kartı – görüntüleme ve analiz.</strong> Kartta zaten olanı canlı kayıt olmadan kontrol etmek istediğinizde. Önce kart verilerinin indirilmesi gerekir.</li></ul><p>Takografın bağlantısı sık kopuyorsa iki yöntem <strong>GPS + Takograf</strong> modunda birleştirilebilir: sürüşü esas olarak telefon algılar, takograf da kayıtları doğrular ve düzeltir. Bkz. <a href=\"../tachograph-daily/\">Takograf modu – günlük çalışma</a>.</p><p>Kullanım şekli ana ekranın üstündeki <strong>Mod</strong> düğmesiyle istendiği zaman değiştirilebilir.</p>"
     },
     "s2": {
       "title": "2. Takograf (Bluetooth) – ilk adımlar",
@@ -30,11 +30,11 @@
     },
     "s6": {
       "title": "Günlük",
-      "content": "<ul><li>Limitler, molalar ve dinlenmeler – ana ekranda canlı hesaplanır; ayrıntılar Uyumluluk ve Analiz ekranlarında.</li><li>Kayıtları değiştirme ve düzeltme – mevcut faaliyet ana ekranda değiştirilebilir; önceki kayıtlar Günlük'te eklenebilir, düzeltilebilir veya silinebilir.</li></ul>"
+      "content": "<ul><li>Limitler, molalar ve dinlenmeler – ana ekranda canlı hesaplanır; ayrıntılar Uyumluluk ve Analiz ekranlarında.</li><li>Kayıtları değiştirme ve düzeltme – mevcut faaliyet ana ekranda değiştirilebilir; önceki kayıtlar Günlük'te eklenebilir, düzeltilebilir veya silinebilir.</li><li>Seferleri planlama – <a href=\"../planner/\">Planlayıcı</a> ekranı.</li></ul>"
     },
     "s7": {
       "title": "Basic ve Premium",
-      "content": "<p>Basic ücretsizdir ve Premium ile aynı hesaplama motorunu kullanır: GPS ile ve elle kayıt, kart takılırken kayıtların onaylandığı takograf bağlantısı, kartın arşive okunması ve ihlal bildirimleri aynı şekilde çalışır. Premium; takografa uzaktan kayıtlar, .ddd kayıtlarının analize yüklenmesi, önceden uyarılar, iki haftalık analiz, tam geçmiş (Basic: 2 hafta) ve PDF raporları ekler. Premium 7 gün ücretsiz denenebilir. Tam karşılaştırma: <a href=\"/tr/\">ana sayfa</a>.</p>"
+      "content": "<p>Basic ücretsizdir ve Premium ile aynı hesaplama motorunu kullanır: GPS ile ve elle kayıt, kart takılırken kayıtların onaylandığı takograf bağlantısı, kartın arşive okunması ve ihlal bildirimleri aynı şekilde çalışır. Premium; takografa uzaktan kayıtlar, .ddd kayıtlarının analize yüklenmesi, önceden uyarılar, iki haftalık analiz, tam geçmiş (Basic: 2 hafta) ve PDF raporları ekler. Premium 7 gün ücretsiz denenebilir. Tam karşılaştırma: <a href=\"/tr/\">ana sayfa</a>. Premium ayrıca telafileriyle haftalık dinlenme planını ve planlayıcıda seferlerin canlı izlenmesini içerir.</p>"
     },
     "s8": {
       "title": "Önemli bilgi",

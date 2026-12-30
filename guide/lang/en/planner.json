@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Planner - TachoMobile 2",
+    "heading": "Planner",
+    "intro": "The planner puts the driver's jobs in a calendar, checks whether they fit within the driving and rest limits, and during work shows live how much is left to the end of the job."
+  },
+  "sections": {
+    "s1": {
+      "title": "Live and Calendar",
+      "content": "<p>The planner opens with the <strong>Planner</strong> button in the bottom menu. It has two views:</p><ul><li><strong>Live</strong> – only the current job and the next one after it (Premium).</li><li><strong>Calendar</strong> – the days of the week with their jobs from hour to hour, the rests between them and a bar of the whole shift. Tapping a job opens its details.</li></ul>"
+    },
+    "s2": {
+      "title": "New job",
+      "content": "<p>The <strong>Add a job</strong> button in the calendar opens the form. To save a job it is enough to give its start and either the driving time or the time besides driving.</p><ul><li><strong>Short name (optional)</strong>.</li><li><strong>Start</strong> – date and hour. If there is work or a job before it, the form suggests hours after the required rest.</li><li><strong>Planned end</strong> – optional. The app then counts the time in hand up to that hour and warns of a delay.</li><li><strong>Driving</strong> – the expected driving time.</li><li><strong>Besides driving</strong> – work, availability and breaks together. The app makes sure that this time is not shorter than the required breaks.</li><li><strong>Time in hand</strong> – free time after the job; available when there is no planned end.</li><li><strong>Route and details (optional)</strong> – from, to, stops on the way, kilometres, company and a note.</li></ul><p>A job that repeats can be saved with <strong>Save as template</strong>. Next time it is enough to choose <strong>From template</strong> and give the start.</p>"
+    },
+    "s3": {
+      "title": "Limits and rests",
+      "content": "<p>The app itself lays the jobs out into shifts and adds the daily rests, taking into account what is already on the driver's timeline. The driver only decides what the plan may use: 10 h of driving and a rest of 11 h, 9 h or 3 h + 9 h.</p><p>When a job does not fit, the form says why and proposes a solution, for example allowing 10 h of driving. The app informs, but does not block saving the job.</p>"
+    },
+    "s4": {
+      "title": "The current job live (Premium)",
+      "content": "<p>A job begins by itself after a full minute of driving or work. The start hour can be corrected. A job can also be started with the <strong>Begin now</strong> button.</p><ul><li><strong>Driving</strong>, <strong>Other</strong> and <strong>Time in hand</strong> – how much is left of each part. A turning sign shows which of them is running now. A negative value means that the plan has been exceeded.</li><li><strong>Total with the time in hand</strong> – all the time left to the end of the plan.</li><li><strong>End of driving</strong> and <strong>End of the job</strong> – the expected hours, recalculated all the time.</li><li>The word <strong>later</strong> appears only when the delay is greater than the time in hand.</li></ul><p>The <strong>Driving left</strong> button lets you enter the driving time shown by the navigation. The other hours are recalculated at once.</p><p>If a job planned for today needs 10 h of driving or a 9 h rest, the app says so in advance. If even that is not enough, it says that the rest of the job will come after the daily rest.</p>"
+    },
+    "s5": {
+      "title": "End of work and the job: pausing",
+      "content": "<p>Ending work does not end the job, it only <strong>pauses</strong> it: withdrawing the card may mean the end of the job, but also just a change of vehicle. The app asks at once: <strong>Is the job completed?</strong> – in the window that ends work on the phone or, for example after the card is withdrawn from the tachograph, in a notification (Premium). The question also waits in the planner.</p><ul><li><strong>Completed</strong> – the job ends at the hour when work ended.</li><li><strong>Not yet</strong> or no answer – the job stays paused. The next driving or work, also in another vehicle, continues it.</li></ul><p>A paused job is marked <strong>Paused since</strong> with the hour – in the live view, in the calendar and on the main screen. The remaining driving and other activities do not change then, only the time in hand decreases. The time from the end of work until it starts again is shown separately as <strong>Off work</strong>.</p>"
+    },
+    "s6": {
+      "title": "Finishing and cancelling a job",
+      "content": "<p>The app never ends a job by itself. It can be done at any time with the <strong>Finish the job</strong> button. When the planned time of the job is over and a break has lasted 15 minutes, the app asks whether the job is finished and suggests the hour of the last driving or work. The hour can be corrected.</p><p><strong>Cancel the job</strong> leaves the job in the calendar as cancelled, and the driving already done still counts towards the limits. Finishing can be undone (<strong>Undo the completion</strong>), and a cancelled job can be brought back (<strong>Restore</strong>).</p><p>A job that did not begin on time waits as overdue. It can be started, moved by editing or cancelled.</p>"
+    },
+    "s7": {
+      "title": "Main screen and notifications",
+      "content": "<p>There are two switches in Settings → General:</p><ul><li><strong>Planner on the main screen</strong> – the current job under the counters. Off by default.</li><li><strong>Planner notifications</strong> (Premium) – a delay against the planned end, a job that does not fit in the shift, and the question whether a job is finished.</li></ul>"
+    },
+    "s8": {
+      "title": "Leave and summaries",
+      "content": "<p>The menu in the calendar header contains:</p><ul><li><strong>Leave</strong> – days of leave and sick leave. They count only towards the WTD average working time: a whole week as 48 h, a single day as 8 h.</li><li><strong>Week summary</strong> – jobs that are overdue, moved or do not fit in the week, and the totals of driving and work once the plan is done (totals – Premium).</li></ul><p>In Premium, after a finished shift, the comparison <strong>Plan and actual</strong> can be opened. It shows where the difference came from.</p>"
+    },
+    "s9": {
+      "title": "Basic and Premium",
+      "content": "<ul><li><strong>Basic:</strong> adding and changing jobs, templates, leave, limits in the form, the plan for today and tomorrow, the question whether the job is finished in the window that ends work and in the planner. A job that has begun shows its start, state and driving.</li><li><strong>Premium:</strong> live tracking with the time in hand and the expected end, hours and limits of the following days, jobs over several shifts, planner notifications, the plan compared with what was done.</li></ul>"
+    },
+    "s10": {
+      "title": "Important",
+      "content": "<p>The planner is a planning aid. The hours are expected ones and depend on the times given and on the entries on the timeline. Compliance with the rules is decided by the records of the tachograph and the driver card.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Odpoczynki tygodniowe - TachoMobile 2",
+    "heading": "Odpoczynki tygodniowe",
+    "intro": "Widok odpoczynków tygodniowych pokazuje, kiedy najpóźniej rozpocząć następny odpoczynek tygodniowy, jak długi musi być i jakie rekompensaty pozostały do odebrania."
+  },
+  "sections": {
+    "s1": {
+      "title": "Gdzie znaleźć ten widok",
+      "content": "<ul><li>na ekranie głównym – wiersz odpoczynku tygodniowego pod licznikami,</li><li>na ekranie <strong>Przepisy</strong> – przycisk <strong>Odpoczynki tygodniowe</strong>,</li><li>w arkuszu <strong>Cele odpoczynku</strong> – przycisk <strong>Analiza odpoczynków tygodniowych</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Następny odpoczynek tygodniowy",
+      "content": "<ul><li><strong>Najpóźniejsze rozpoczęcie</strong> – odpoczynek tygodniowy trzeba rozpocząć najpóźniej po 144 godzinach (6 okresach po 24 godziny) od końca poprzedniego.</li><li><strong>Wymagana długość</strong> – informacja, czy odpoczynek może być skrócony (co najmniej 24 h), czy musi być regularny (co najmniej 45 h).</li><li><strong>Możliwości</strong> (Premium) – warianty z godziną rozpoczęcia, minimalną długością i rekompensatą, która wyniknie z każdego z nich.</li></ul>"
+    },
+    "s3": {
+      "title": "Trwający odpoczynek",
+      "content": "<p>W czasie odpoczynku widok pokazuje jego długość i godziny osiągnięcia 24 h i 45 h. W wersji Premium także to, ile rekompensaty może on oddać.</p>"
+    },
+    "s4": {
+      "title": "Tygodnie (Premium)",
+      "content": "<p>Każdy tydzień od poniedziałku do niedzieli jest pokazany na pasku. Kolory oznaczają odpoczynek regularny, skrócony, dobowy, rekompensatę i odpoczynek zaliczony do innego tygodnia. Naciśnięcie odpoczynku otwiera jego szczegóły, a strzałki prowadzą do starszych tygodni.</p>"
+    },
+    "s5": {
+      "title": "Rekompensaty (Premium)",
+      "content": "<p>Skrócenie odpoczynku tygodniowego trzeba zrekompensować. Rekompensatę odbiera się jednorazowo, razem z innym odpoczynkiem trwającym co najmniej 9 godzin, przed końcem trzeciego tygodnia po tygodniu skrócenia. Lista pokazuje, ile pozostało do odebrania, z którego odpoczynku i do kiedy.</p>"
+    },
+    "s6": {
+      "title": "Zaliczenie odpoczynku jako tygodniowego",
+      "content": "<p>Aplikacja sama ustala, który odpoczynek zaliczyć do którego tygodnia. Kierowca może to zmienić, także w wersji Basic:</p><ul><li><strong>w czasie odpoczynku</strong> – przycisk <strong>Wybierz</strong> w arkuszu <a href=\"../rest-options/\">Cele odpoczynku</a>,</li><li><strong>po odpoczynku trwającym co najmniej 24 h</strong>, policzonym jako dobowy – przycisk <strong>To był mój tygodniowy</strong>.</li></ul><p>Tygodnie zostaną wtedy przeliczone. Odpoczynek zaliczony przez kierowcę ma na oznaczeniu znak dłoni.</p>"
+    },
+    "s7": {
+      "title": "Przewozy międzynarodowe (Premium)",
+      "content": "<p>W przewozach międzynarodowych dwa skrócone odpoczynki tygodniowe z rzędu są dopuszczalne pod pewnymi warunkami, między innymi gdy oba rozpoczęto za granicą. Gdy aplikacja nie może tego ustalić, pyta: <strong>Czy oba skrócone odpoczynki tygodniowe rozpoczęto za granicą?</strong> Bez odpowiedzi stosuje zasady krajowe. Po podaniu kraju siedziby pracodawcy w profilu kierowcy odpoczynki za granicą są rozpoznawane po miejscu.</p>"
+    },
+    "s8": {
+      "title": "Basic i Premium",
+      "content": "<ul><li><strong>Basic:</strong> najpóźniejsze rozpoczęcie i minimalna długość następnego odpoczynku, osiągnięcie 24 h i 45 h przez trwający odpoczynek, zaliczenie odpoczynku jako tygodniowego.</li><li><strong>Premium:</strong> możliwości i ich skutki, rekompensaty, bieżący tydzień i historia tygodni, zasady przewozów międzynarodowych.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

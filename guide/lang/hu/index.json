@@ -58,6 +58,16 @@
       "description": "Ismerje meg a TachoMobile 2 főképernyőjén elérhető elemeket, információkat és műveleteket.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Tervező",
+      "description": "Megbízások tervezése naptárban, az aktuális megbízás élő követése és annak ellenőrzése, hogy belefér-e a korlátokba.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Heti pihenők",
+      "description": "A következő heti pihenő legkésőbbi kezdete, előírt hossza és a még kiveendő kompenzációk.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Járművezetői kártya: olvasás és importálás (.ddd)",
       "description": "Kártyaolvasás USB-olvasóval vagy a menetírón keresztül, .ddd fájlok importálása, kártyaolvasási archívum, sofőrök.",

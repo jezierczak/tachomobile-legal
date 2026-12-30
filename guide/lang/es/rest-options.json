@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Objetivos de descanso semanal",
-        "text": "Los objetivos de descanso semanal se muestran debajo de los objetivos diarios: <strong>24 horas</strong> y <strong>45 horas</strong>. Cada objetivo muestra cuánto tiempo queda, su fecha límite y el día y la hora en que se alcanzará o expirará el objetivo."
+        "text": "Los objetivos de descanso semanal se muestran debajo de los objetivos diarios: <strong>24 horas</strong> y <strong>45 horas</strong>. Cada objetivo muestra cuánto tiempo queda, su fecha límite y el día y la hora en que se alcanzará o expirará el objetivo. Los detalles de los objetivos semanales se muestran en Premium. El botón <strong>Análisis de descansos semanales</strong> abre la vista de <a href=\"../weekly-rests/\">descansos semanales</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Selecciona un descanso semanal",
-        "text": "Los objetivos de descanso semanal tienen una acción Seleccionar. Al seleccionarlo, se marca el descanso actual como el descanso semanal previsto. No elige entre el objetivo de 24 horas y el de 45 horas. La duración alcanzada durante el descanso determina si se cumple el requisito de 24 horas o de 45 horas. La selección simplemente trata el resto como descanso semanal si se cumple la duración requerida, en lugar de dejarlo solo como candidato esperando el final de la ventana de 144 horas."
+        "text": "Junto al título <strong>Descansos semanales</strong> está el botón <strong>Seleccionar</strong>. Marca el descanso en curso como descanso semanal previsto y funciona también en Basic. Que el descanso cumpla el requisito de 24 o 45 horas depende de su duración real. Sin esta marca, la propia aplicación determina qué descanso cuenta como semanal."
       },
       "alarm": {
         "title": "3. Poner una alarma",
-        "text": "Aparece un icono de despertador junto a cada fecha límite de descanso. Tóquelo para abrir la aplicación de alarma/reloj del sistema y configurar una alarma para la hora en que se completará el objetivo de descanso seleccionado o llegará a su fecha límite. TachoMobile abre la funcionalidad de alarma del sistema; no crea una alarma personalizada en la aplicación."
+        "text": "Aparece un icono de despertador junto a cada fecha límite de descanso. Tóquelo para abrir la aplicación de alarma/reloj del sistema y configurar una alarma para la hora en que se completará el objetivo de descanso seleccionado o llegará a su fecha límite. TachoMobile abre la funcionalidad de alarma del sistema; no crea una alarma personalizada en la aplicación. Poner una alarma está disponible en Premium."
       }
     },
     "manual": {

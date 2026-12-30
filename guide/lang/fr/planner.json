@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "fr"
+  },
+  "page": {
+    "title": "Planning - TachoMobile 2",
+    "heading": "Planning",
+    "intro": "Le planning place les missions du conducteur dans un calendrier, vérifie qu'elles tiennent dans les limites de conduite et de repos et, pendant le travail, montre en direct ce qui reste jusqu'à la fin de la mission."
+  },
+  "sections": {
+    "s1": {
+      "title": "En direct et Calendrier",
+      "content": "<p>Le planning s'ouvre avec le bouton <strong>Planning</strong> du menu inférieur. Il comporte deux vues :</p><ul><li><strong>En direct</strong> – uniquement la mission en cours et la suivante (Premium).</li><li><strong>Calendrier</strong> – les jours de la semaine avec les missions d'heure à heure, les repos entre elles et une barre de tout le service. Toucher une mission ouvre ses détails.</li></ul>"
+    },
+    "s2": {
+      "title": "Nouvelle mission",
+      "content": "<p>Le bouton <strong>Ajouter une mission</strong> du calendrier ouvre le formulaire. Pour enregistrer, il suffit d'indiquer le début et soit le temps de conduite, soit le temps hors conduite.</p><ul><li><strong>Nom court (facultatif)</strong>.</li><li><strong>Début</strong> – date et heure. S'il y a déjà un travail ou une mission avant, le formulaire propose des heures après le repos requis.</li><li><strong>Fin prévue</strong> – facultatif. L'application calcule alors la marge jusqu'à cette heure et avertit d'un retard.</li><li><strong>Conduite</strong> – le temps de conduite prévu.</li><li><strong>Hors conduite</strong> – travail, disponibilité et pauses ensemble. L'application veille à ce que ce temps ne soit pas plus court que les pauses requises.</li><li><strong>Marge</strong> – temps libre après la mission ; disponible sans fin prévue.</li><li><strong>Itinéraire et détails (facultatif)</strong> – départ, arrivée, étapes, kilomètres, entreprise et note.</li></ul><p>Une mission qui se répète peut être conservée avec <strong>Enregistrer comme modèle</strong>. La fois suivante, il suffit de choisir <strong>Depuis un modèle</strong> et d'indiquer le début.</p>"
+    },
+    "s3": {
+      "title": "Limites et repos",
+      "content": "<p>L'application répartit elle-même les missions en services et ajoute les repos journaliers, en tenant compte de ce qui figure déjà sur la chronologie du conducteur. Le conducteur décide seulement de ce que le plan peut utiliser : 10 h de conduite et un repos de 11 h, 9 h ou 3 h + 9 h.</p><p>Lorsqu'une mission ne tient pas, le formulaire explique pourquoi et propose une solution, par exemple autoriser 10 h de conduite. L'application informe, mais n'empêche pas d'enregistrer la mission.</p>"
+    },
+    "s4": {
+      "title": "La mission en cours en direct (Premium)",
+      "content": "<p>Une mission commence d'elle-même après une minute entière de conduite ou de travail. L'heure de début peut être corrigée. La mission peut aussi être lancée avec le bouton <strong>Commencer maintenant</strong>.</p><ul><li><strong>Conduite</strong>, <strong>Autre</strong> et <strong>Marge</strong> – ce qui reste de chaque partie. Un signe qui tourne indique laquelle est en cours. Une valeur négative signifie que le plan est dépassé.</li><li><strong>Total avec la marge</strong> – tout le temps restant jusqu'à la fin du plan.</li><li><strong>Fin de la conduite</strong> et <strong>Fin de la mission</strong> – les heures prévues, recalculées en continu.</li><li>L'indication <strong>plus tard</strong> n'apparaît que lorsque le retard dépasse la marge.</li></ul><p>Le bouton <strong>Conduite restante</strong> permet de saisir le temps de conduite indiqué par la navigation. Les autres heures sont recalculées aussitôt.</p><p>Si une mission prévue pour aujourd'hui exige 10 h de conduite ou un repos de 9 h, l'application prévient à l'avance. Si cela ne suffit pas non plus, elle indique que la suite aura lieu après le repos journalier.</p>"
+    },
+    "s5": {
+      "title": "Fin du travail et mission : mise en pause",
+      "content": "<p>La fin du travail ne termine pas la mission, elle la met seulement <strong>en pause</strong> : le retrait de la carte peut signifier la fin de la mission, mais aussi un simple changement de véhicule. L'application demande aussitôt : <strong>La mission est-elle terminée ?</strong> – dans la fenêtre de fin du travail sur le téléphone ou, par exemple après le retrait de la carte du tachygraphe, dans une notification (Premium). La question attend aussi dans le planning.</p><ul><li><strong>Terminée</strong> – la mission se termine à l'heure de la fin du travail.</li><li><strong>Pas encore</strong> ou aucune réponse – la mission reste en pause. La conduite ou le travail suivant, même dans un autre véhicule, en est la suite.</li></ul><p>Une mission en pause porte la mention <strong>En pause depuis</strong> avec l'heure : dans la vue en direct, dans le calendrier et sur l'écran principal. La conduite et les autres activités restantes ne changent pas pendant ce temps, seule la marge diminue. Le temps entre la fin et la reprise du travail est indiqué séparément comme <strong>Hors service</strong>.</p>"
+    },
+    "s6": {
+      "title": "Terminer et annuler une mission",
+      "content": "<p>L'application ne termine jamais une mission d'elle-même. Cela se fait à tout moment avec le bouton <strong>Terminer la mission</strong>. Lorsque le temps prévu de la mission est écoulé et qu'une pause dure depuis 15 minutes, l'application demande si la mission est terminée et propose l'heure de la dernière conduite ou du dernier travail. L'heure peut être corrigée.</p><p><strong>Annuler la mission</strong> laisse la mission dans le calendrier comme annulée, et la conduite déjà effectuée compte toujours dans les limites. La fin peut être annulée (<strong>Annuler la clôture</strong>) et une mission annulée peut être rétablie (<strong>Rétablir</strong>).</p><p>Une mission qui n'a pas commencé à l'heure attend comme mission en retard. Elle peut être commencée, déplacée en la modifiant ou annulée.</p>"
+    },
+    "s7": {
+      "title": "Écran principal et notifications",
+      "content": "<p>Paramètres → Général contient deux interrupteurs :</p><ul><li><strong>Planning sur l’écran principal</strong> – la mission en cours sous les compteurs. Désactivé par défaut.</li><li><strong>Notifications du planning</strong> (Premium) – un retard par rapport à la fin prévue, une mission qui ne tient pas dans le service et la question sur la fin d'une mission.</li></ul>"
+    },
+    "s8": {
+      "title": "Congés et résumés",
+      "content": "<p>Le menu dans l'en-tête du calendrier contient :</p><ul><li><strong>Congé</strong> – jours de congé et d'arrêt maladie. Ils ne comptent que dans la moyenne du temps de travail WTD : une semaine entière pour 48 h, un jour isolé pour 8 h.</li><li><strong>Résumé de la semaine</strong> – les missions en retard, déplacées ou ne tenant pas dans la semaine, ainsi que les totaux de conduite et de travail une fois le plan exécuté (totaux – Premium).</li></ul><p>En Premium, après un service terminé, il est possible d'ouvrir la comparaison <strong>Plan et réalisé</strong>, qui montre d'où vient l'écart.</p>"
+    },
+    "s9": {
+      "title": "Basic et Premium",
+      "content": "<ul><li><strong>Basic :</strong> ajout et modification des missions, modèles, congés, limites dans le formulaire, plan pour aujourd'hui et demain, question sur la fin de la mission dans la fenêtre de fin du travail et dans le planning. Pour une mission commencée : son début, son état et la conduite.</li><li><strong>Premium :</strong> suivi en direct avec la marge et la fin prévue, heures et limites des jours suivants, missions sur plusieurs services, notifications du planning, comparaison du plan et de la réalisation.</li></ul>"
+    },
+    "s10": {
+      "title": "Important",
+      "content": "<p>Le planning est une aide à la planification. Les heures sont prévisionnelles et dépendent des temps indiqués et des saisies de la chronologie. Pour la conformité à la réglementation, ce sont les enregistrements du tachygraphe et de la carte conducteur qui font foi.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Retour au Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

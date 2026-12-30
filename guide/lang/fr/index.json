@@ -58,6 +58,16 @@
       "description": "Découvrez les éléments, informations et actions disponibles sur l’écran principal de TachoMobile 2.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planning",
+      "description": "Planifiez les missions dans un calendrier, suivez la mission en cours en direct et vérifiez qu'elle tient dans les limites.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Repos hebdomadaires",
+      "description": "Le début au plus tard du prochain repos hebdomadaire, sa durée requise et les compensations restant à prendre.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Carte conducteur : lecture et import (.ddd)",
       "description": "Lecture de la carte avec un lecteur USB ou par le tachygraphe, import de fichiers .ddd, archive des lectures, conducteurs.",

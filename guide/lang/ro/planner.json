@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Planificator - TachoMobile 2",
+    "heading": "Planificator",
+    "intro": "Planificatorul așază comenzile șoferului într-un calendar, verifică dacă se încadrează în limitele de conducere și repaus, iar în timpul lucrului arată în timp real cât a rămas până la sfârșitul comenzii."
+  },
+  "sections": {
+    "s1": {
+      "title": "În direct și Calendar",
+      "content": "<p>Planificatorul se deschide cu butonul <strong>Planificator</strong> din meniul de jos. Are două vizualizări:</p><ul><li><strong>În direct</strong> – numai comanda curentă și următoarea (Premium).</li><li><strong>Calendar</strong> – zilele săptămânii cu comenzile de la o oră la alta, repausurile dintre ele și o bară a întregii ture. Atingerea unei comenzi îi deschide detaliile.</li></ul>"
+    },
+    "s2": {
+      "title": "Comandă nouă",
+      "content": "<p>Butonul <strong>Adaugă comandă</strong> din calendar deschide formularul. Pentru salvare este suficient să indicați începutul și fie timpul de conducere, fie timpul în afara conducerii.</p><ul><li><strong>Nume scurt (opțional)</strong>.</li><li><strong>Început</strong> – data și ora. Dacă înainte există deja lucru sau o comandă, formularul propune ore de după repausul cerut.</li><li><strong>Sfârșit planificat</strong> – opțional. Aplicația calculează atunci rezerva până la acea oră și avertizează despre întârziere.</li><li><strong>Conducere</strong> – timpul de conducere estimat.</li><li><strong>În afara conducerii</strong> – lucrul, disponibilitatea și pauzele împreună. Aplicația are grijă ca acest timp să nu fie mai scurt decât pauzele cerute.</li><li><strong>Rezervă</strong> – timp liber după comandă; disponibil când nu este indicat un sfârșit planificat.</li><li><strong>Traseu și detalii (opțional)</strong> – de unde, unde, opriri, kilometri, firmă și notă.</li></ul><p>O comandă care se repetă poate fi salvată cu <strong>Salvează ca șablon</strong>. Data viitoare este suficient să alegeți <strong>Din șablon</strong> și să indicați începutul.</p>"
+    },
+    "s3": {
+      "title": "Limite și repausuri",
+      "content": "<p>Aplicația împarte singură comenzile pe ture și adaugă repausurile zilnice, ținând seama de ce se află deja pe axa timpului șoferului. Șoferul decide doar ce poate folosi planul: 10 h de conducere și un repaus de 11 h, 9 h sau 3 h + 9 h.</p><p>Când o comandă nu încape, formularul spune de ce și propune o soluție, de exemplu să permiteți 10 h de conducere. Aplicația informează, dar nu împiedică salvarea comenzii.</p>"
+    },
+    "s4": {
+      "title": "Comanda curentă în timp real (Premium)",
+      "content": "<p>O comandă începe singură după un minut întreg de conducere sau de lucru. Ora de începere poate fi corectată. Comanda poate fi începută și cu butonul <strong>Începe acum</strong>.</p><ul><li><strong>Conducere</strong>, <strong>Altele</strong> și <strong>Rezervă</strong> – cât a rămas din fiecare parte. Un semn care se rotește arată care este în curs. O valoare negativă înseamnă depășirea planului.</li><li><strong>Total cu rezervă</strong> – tot timpul rămas până la sfârșitul planului.</li><li><strong>Sfârșitul conducerii</strong> și <strong>Sfârșitul comenzii</strong> – orele estimate, recalculate continuu.</li><li>Mențiunea <strong>mai târziu</strong> apare numai când întârzierea depășește rezerva.</li></ul><p>Butonul <strong>Conducere rămasă</strong> permite introducerea timpului de conducere indicat de navigație. Celelalte ore se recalculează imediat.</p><p>Dacă o comandă planificată pentru azi necesită 10 h de conducere sau un repaus de 9 h, aplicația anunță din timp. Dacă nici acestea nu ajung, anunță că restul va urma după repausul zilnic.</p>"
+    },
+    "s5": {
+      "title": "Sfârșitul lucrului și comanda: întreruperea",
+      "content": "<p>Încheierea lucrului nu încheie comanda, ci doar o <strong>întrerupe</strong>: scoaterea cardului poate însemna sfârșitul comenzii, dar și o simplă schimbare a vehiculului. Aplicația întreabă imediat: <strong>Comanda este finalizată?</strong> – în fereastra de încheiere a lucrului de pe telefon sau, de exemplu după scoaterea cardului din tahograf, într-o notificare (Premium). Întrebarea așteaptă și în planificator.</p><ul><li><strong>Finalizată</strong> – comanda se încheie la ora încheierii lucrului.</li><li><strong>Încă nu</strong> sau niciun răspuns – comanda rămâne întreruptă. Următoarea conducere sau următorul lucru, și în alt vehicul, este continuarea ei.</li></ul><p>O comandă întreruptă poartă mențiunea <strong>Întreruptă de la</strong> cu ora – în vizualizarea în timp real, în calendar și pe ecranul principal. Conducerea și celelalte activități rămase nu se schimbă atunci, scade doar rezerva. Timpul de la încheierea lucrului până la reluarea lui este arătat separat ca <strong>În afara serviciului</strong>.</p>"
+    },
+    "s6": {
+      "title": "Încheierea și anularea unei comenzi",
+      "content": "<p>Aplicația nu încheie niciodată singură o comandă. Acest lucru se poate face oricând cu butonul <strong>Finalizează comanda</strong>. Când timpul planificat al comenzii a trecut și o pauză durează deja 15 minute, aplicația întreabă dacă s-a încheiat comanda și propune ora ultimei conduceri sau a ultimului lucru. Ora poate fi corectată.</p><p><strong>Anulează comanda</strong> lasă comanda în calendar ca anulată, iar conducerea deja efectuată contează în continuare la limite. Încheierea poate fi anulată (<strong>Anulează finalizarea</strong>), iar o comandă anulată poate fi readusă (<strong>Restabilește</strong>).</p><p>O comandă care nu a început la timp așteaptă ca restantă. Poate fi începută, mutată la editare sau anulată.</p>"
+    },
+    "s7": {
+      "title": "Ecranul principal și notificările",
+      "content": "<p>În Setări → General sunt două comutatoare:</p><ul><li><strong>Planificator pe ecranul principal</strong> – comanda curentă sub contoare. Implicit dezactivat.</li><li><strong>Notificările planificatorului</strong> (Premium) – întârzierea față de sfârșitul planificat, o comandă care nu încape în tură și întrebarea dacă o comandă s-a încheiat.</li></ul>"
+    },
+    "s8": {
+      "title": "Concediu și rezumate",
+      "content": "<p>Meniul din antetul calendarului cuprinde:</p><ul><li><strong>Concediu</strong> – zile de concediu și de concediu medical. Contează numai la media timpului de lucru WTD: o săptămână întreagă ca 48 h, o zi separată ca 8 h.</li><li><strong>Rezumatul săptămânii</strong> – comenzile restante, mutate și cele care nu încap în săptămână, precum și totalurile de conducere și lucru după îndeplinirea planului (totaluri – Premium).</li></ul><p>În Premium, după o tură încheiată, se poate deschide comparația <strong>Plan și realizat</strong>, care arată de unde provine diferența.</p>"
+    },
+    "s9": {
+      "title": "Basic și Premium",
+      "content": "<ul><li><strong>Basic:</strong> adăugarea și modificarea comenzilor, șabloane, concediu, limite în formular, planul pentru azi și mâine, întrebarea despre încheierea comenzii în fereastra de încheiere a lucrului și în planificator. La o comandă începută se văd începutul, starea și conducerea.</li><li><strong>Premium:</strong> urmărirea în timp real cu rezerva și sfârșitul estimat, orele și limitele zilelor următoare, comenzi pe mai multe ture, notificările planificatorului, comparația dintre plan și realizare.</li></ul>"
+    },
+    "s10": {
+      "title": "Important",
+      "content": "<p>Planificatorul este un ajutor pentru planificare. Orele sunt estimate și depind de timpii indicați și de înregistrările de pe axa timpului. Respectarea regulilor se stabilește după înregistrările tahografului și ale cardului de conducător.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

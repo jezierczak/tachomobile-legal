@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "ro"
+  },
+  "page": {
+    "title": "Repausuri săptămânale - TachoMobile 2",
+    "heading": "Repausuri săptămânale",
+    "intro": "Ecranul repausurilor săptămânale arată până când trebuie început următorul repaus săptămânal, cât trebuie să dureze și ce compensații au rămas de efectuat."
+  },
+  "sections": {
+    "s1": {
+      "title": "Unde se găsește acest ecran",
+      "content": "<ul><li>pe ecranul principal – rândul repausului săptămânal de sub contoare,</li><li>pe ecranul <strong>Conformitate</strong> – butonul <strong>Repausuri săptămânale</strong>,</li><li>în panoul <strong>Obiective de odihnă</strong> – butonul <strong>Analiza repausurilor săptămânale</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Următorul repaus săptămânal",
+      "content": "<ul><li><strong>Începerea cea mai târzie</strong> – un repaus săptămânal trebuie să înceapă cel târziu la 144 de ore (șase perioade de 24 de ore) după sfârșitul celui precedent.</li><li><strong>Durata cerută</strong> – dacă repausul poate fi redus (cel puțin 24 h) sau trebuie să fie normal (cel puțin 45 h).</li><li><strong>Posibilități</strong> (Premium) – variante cu ora de începere, durata minimă și compensația care rezultă din fiecare.</li></ul>"
+    },
+    "s3": {
+      "title": "Repausul în curs",
+      "content": "<p>În timpul unui repaus, ecranul arată durata lui și orele la care atinge 24 h și 45 h. În Premium arată și câtă compensație poate acoperi.</p>"
+    },
+    "s4": {
+      "title": "Săptămâni (Premium)",
+      "content": "<p>Fiecare săptămână, de luni până duminică, este prezentată pe o bară. Culorile indică un repaus normal, redus sau zilnic, o compensație și un repaus atribuit altei săptămâni. Atingerea unui repaus îi deschide detaliile, iar săgețile duc la săptămâni mai vechi.</p>"
+    },
+    "s5": {
+      "title": "Compensații (Premium)",
+      "content": "<p>Reducerea unui repaus săptămânal trebuie compensată. Compensația se efectuează în bloc, împreună cu un alt repaus de cel puțin 9 ore, înainte de sfârșitul celei de-a treia săptămâni care urmează săptămânii reducerii. Lista arată cât a rămas de efectuat, din care repaus și până când.</p>"
+    },
+    "s6": {
+      "title": "Considerarea unui repaus ca săptămânal",
+      "content": "<p>Aplicația stabilește singură care repaus contează pentru care săptămână. Șoferul poate schimba acest lucru, și în Basic:</p><ul><li><strong>în timpul repausului</strong> – butonul <strong>Selectați</strong> din panoul <a href=\"../rest-options/\">Obiective de odihnă</a>,</li><li><strong>după un repaus de cel puțin 24 h</strong> considerat zilnic – butonul <strong>A fost repausul meu săptămânal</strong>.</li></ul><p>Săptămânile se recalculează atunci. Un repaus atribuit de șofer poartă semnul unei mâini.</p>"
+    },
+    "s7": {
+      "title": "Transport internațional (Premium)",
+      "content": "<p>În transportul internațional sunt permise, în anumite condiții, două repausuri săptămânale reduse consecutive, între altele dacă ambele au început în străinătate. Când aplicația nu poate stabili acest lucru, întreabă: <strong>Ambele repausuri săptămânale reduse au început în străinătate?</strong> Fără răspuns aplică regulile pentru transportul național. Dacă țara angajatorului este indicată în profilul șoferului, repausurile din străinătate sunt recunoscute după loc.</p>"
+    },
+    "s8": {
+      "title": "Basic și Premium",
+      "content": "<ul><li><strong>Basic:</strong> începerea cea mai târzie și durata minimă a următorului repaus, atingerea a 24 h și 45 h de către repausul în curs, considerarea unui repaus ca săptămânal.</li><li><strong>Premium:</strong> posibilitățile și efectele lor, compensațiile, săptămâna curentă și săptămânile trecute, regulile transportului internațional.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Înapoi la Ghid"
+  },
+  "footer": "© TachoMobile 2"
+}

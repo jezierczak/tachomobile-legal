@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Tri cesty",
-      "content": "<ul><li><strong>Čítačka kariet (USB)</strong> – menu ⋮ → Načítať kartu (USB). Čítačka cez adaptér OTG, karta v čítačke, <strong>Načítať kartu</strong>.</li><li><strong>Cez tachograf (Bluetooth)</strong> – Tachograf → Stiahnutie karty → Spustiť čítanie (asi 4 min). Pozri <a href=\"../tachograph-card-download/\">stiahnutie karty cez tachograf</a>.</li><li><strong>Súbor .ddd</strong> – menu ⋮ → Účet a cloud → Súbory → Importovať → <strong>Súbor karty vodiča (.ddd)</strong>.</li></ul><p>Na hlavnej obrazovke sú rovnaké cesty pod <strong>Stiahnuť aktuálne údaje</strong> v hlavičke karty.</p>"
+      "content": "<ul><li><strong>Čítačka kariet (USB)</strong> – menu ⋮ → Načítať kartu (USB). Čítačka cez adaptér OTG, karta v čítačke, <strong>Načítať kartu</strong>.</li><li><strong>Cez tachograf (Bluetooth)</strong> – Tachograf → Stiahnutie karty → Spustiť čítanie (asi 4 min). Pozri <a href=\"../tachograph-card-download/\">stiahnutie karty cez tachograf</a>.</li><li><strong>Súbor .ddd</strong> – menu ⋮ → Účet a cloud → Súbory → Importovať → <strong>Súbor karty vodiča (.ddd, .tgd, .c1b, .esm)</strong>.</li></ul><p>Súbory z karty vodiča majú rôzne prípony podľa krajiny a programu: .ddd, .tgd (Španielsko), .c1b (Francúzsko) alebo .esm. Údaje vnútri sú rovnaké, preto aplikácia rozpozná súbor podľa obsahu, nie podľa názvu. Súbory s údajmi stiahnutými zo samotného tachografu (napríklad .v1b) sa neimportujú.</p><p>Na hlavnej obrazovke sú rovnaké cesty pod <strong>Stiahnuť aktuálne údaje</strong> v hlavičke karty.</p>"
     },
     "s2": {
       "title": "Podporované čítačky (USB-C OTG)",
@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Archív čítaní a import",
-      "content": "<p>Každé načítanie sa uloží do <strong>Archívu čítaní kariet</strong> ako úplný, digitálne podpísaný súbor .ddd vo formáte požadovanom predpismi – na uloženie alebo export, aj ako ZIP. Načítanie a archív fungujú v každej verzii aplikácie.</p><ul><li><strong>Premium:</strong> záznamy z načítania sa hneď importujú do aplikácie – dajú sa prehliadať a analyzovať.</li><li><strong>Verzia Basic:</strong> súbor zostane v archíve a jeho záznamy sa do aplikácie nedostanú – údaje karty v nej nemožno prehliadať ani analyzovať. Výnimka: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Súbor z archívu sa dá importovať znova (<strong>Importovať znova</strong>, Premium). Rovnaký súbor sa do archívu nedostane dvakrát.</p>"
+      "content": "<p>Každé načítanie sa uloží do <strong>Archívu čítaní kariet</strong> ako úplný, digitálne podpísaný súbor .ddd vo formáte požadovanom predpismi – na uloženie alebo export, aj ako ZIP. Načítanie a archív fungujú v každej verzii aplikácie.</p><p>Načítanie francúzskej karty sa ukladá a exportuje ako súbor .C1B a španielskej karty ako súbor .TGD – s názvom, ktorý vyžadujú predpisy týchto krajín. Rozhoduje krajina vydania karty, nie jazyk telefónu.</p><ul><li><strong>Premium:</strong> záznamy z načítania sa hneď importujú do aplikácie – dajú sa prehliadať a analyzovať.</li><li><strong>Verzia Basic:</strong> súbor zostane v archíve a jeho záznamy sa do aplikácie nedostanú – údaje karty v nej nemožno prehliadať ani analyzovať. Výnimka: prvá synchronizácia záznamov pri párovaní s tachografom – raz na vozidlo.</li></ul><p>Súbor z archívu sa dá importovať znova (<strong>Importovať znova</strong>, Premium). Rovnaký súbor sa do archívu nedostane dvakrát.</p>"
     },
     "s5": {
       "title": "Vodiči",

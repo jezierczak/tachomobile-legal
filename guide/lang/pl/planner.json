@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "pl"
+  },
+  "page": {
+    "title": "Planer - TachoMobile 2",
+    "heading": "Planer",
+    "intro": "Planer układa zlecenia kierowcy w kalendarzu, sprawdza, czy mieszczą się w limitach jazdy i odpoczynku, a w czasie pracy pokazuje na żywo, ile zostało do końca zlecenia."
+  },
+  "sections": {
+    "s1": {
+      "title": "Na żywo i Kalendarz",
+      "content": "<p>Planer otwiera się przyciskiem <strong>Planer</strong> w dolnym menu. Ma dwa widoki:</p><ul><li><strong>Na żywo</strong> – tylko bieżące zlecenie i następne po nim (Premium).</li><li><strong>Kalendarz</strong> – dni tygodnia ze zleceniami od godziny do godziny, przerwami na odpoczynek i paskiem całej zmiany. Naciśnięcie zlecenia otwiera jego szczegóły.</li></ul>"
+    },
+    "s2": {
+      "title": "Nowe zlecenie",
+      "content": "<p>Przycisk <strong>Dodaj zlecenie</strong> w Kalendarzu otwiera formularz. Do zapisania wystarczą: rozpoczęcie oraz czas jazdy albo czas poza jazdą.</p><ul><li><strong>Krótka nazwa</strong> – opcjonalna.</li><li><strong>Rozpoczęcie</strong> – data i godzina. Jeśli wcześniej jest już praca lub zlecenie, formularz podpowiada godziny po wymaganym odpoczynku.</li><li><strong>Planowe zakończenie</strong> – opcjonalne. Aplikacja liczy wtedy zapas do tej godziny i ostrzega o opóźnieniu.</li><li><strong>Jazda</strong> – przewidywany czas jazdy.</li><li><strong>Poza jazdą</strong> – praca, dyspozycyjność i przerwy razem. Aplikacja pilnuje, aby ten czas nie był krótszy niż wymagane przerwy.</li><li><strong>Zapas</strong> – wolny czas po zleceniu; dostępny, gdy nie ma planowego zakończenia.</li><li><strong>Trasa i szczegóły</strong> – skąd, dokąd, punkty po drodze, kilometry, firma i notatka; wszystko opcjonalnie.</li></ul><p>Powtarzające się zlecenie można zapisać przyciskiem <strong>Zapisz jako szablon</strong>. Następnym razem wystarczy wybrać <strong>Z szablonu</strong> i podać rozpoczęcie.</p>"
+    },
+    "s3": {
+      "title": "Limity i odpoczynki",
+      "content": "<p>Aplikacja sama układa zlecenia w zmiany i dodaje odpoczynki dzienne, z uwzględnieniem tego, co jest już zapisane na osi czasu kierowcy. Kierowca decyduje tylko, z czego plan może skorzystać: z jazdy do 10 h oraz z odpoczynku 11 h, 9 h albo 3 h + 9 h.</p><p>Gdy zlecenie się nie mieści, formularz mówi dlaczego i proponuje rozwiązanie, na przykład dozwolenie 10 h jazdy. Aplikacja informuje, ale nie blokuje zapisania zlecenia.</p>"
+    },
+    "s4": {
+      "title": "Bieżące zlecenie na żywo (Premium)",
+      "content": "<p>Zlecenie rozpoczyna się samo po pełnej minucie jazdy lub pracy. Godzinę rozpoczęcia można poprawić. Zlecenie można też rozpocząć przyciskiem <strong>Rozpocznij teraz</strong>.</p><ul><li><strong>Jazda</strong>, <strong>Inne</strong> i <strong>Zapas</strong> – ile zostało z każdej części. Obracający się znak pokazuje, która z nich właśnie biegnie. Wartość ujemna oznacza przekroczenie planu.</li><li><strong>Razem z zapasem</strong> – cały czas, który został do końca planu.</li><li><strong>Koniec jazdy</strong> i <strong>Koniec zlecenia</strong> – przewidywane godziny, przeliczane na bieżąco.</li><li>Informacja <strong>później</strong> pojawia się dopiero wtedy, gdy opóźnienie jest większe niż zapas.</li></ul><p>Przycisk <strong>Korekta jazdy</strong> pozwala wpisać czas jazdy, który pokazuje nawigacja. Pozostałe godziny przeliczą się od razu.</p><p>Jeśli zlecenie zaplanowane na dziś wymaga 10 h jazdy albo odpoczynku 9 h, aplikacja o tym uprzedza. Gdy i to nie wystarczy, informuje, że dalszy ciąg przypadnie po odpoczynku dziennym.</p>"
+    },
+    "s5": {
+      "title": "Koniec pracy a zlecenie: wstrzymywanie",
+      "content": "<p>Zakończenie pracy nie kończy zlecenia, tylko je <strong>wstrzymuje</strong>. Wyjęcie karty może przecież oznaczać zarówno koniec zlecenia, jak i samą zmianę pojazdu. Aplikacja pyta od razu: <strong>„Czy zlecenie zakończone?”</strong> – w oknie zakończenia pracy w telefonie albo, na przykład po wyjęciu karty z tachografu, w powiadomieniu (Premium). Pytanie czeka też w planerze.</p><ul><li><strong>Zakończone</strong> – zlecenie kończy się z godziną zakończenia pracy.</li><li><strong>Jeszcze nie</strong> albo brak odpowiedzi – zlecenie pozostaje wstrzymane. Następna jazda lub praca, także w innym pojeździe, jest jego dalszym ciągiem.</li></ul><p>Wstrzymane zlecenie ma oznaczenie <strong>Wstrzymane od</strong> z godziną – w widoku Na żywo, w Kalendarzu i na ekranie głównym. Pozostała jazda i inne czynności się wtedy nie zmieniają, ubywa tylko zapasu. Czas od zakończenia do ponownego rozpoczęcia pracy jest pokazany osobno jako <strong>Poza pracą</strong>.</p>"
+    },
+    "s6": {
+      "title": "Zakończenie i anulowanie zlecenia",
+      "content": "<p>Aplikacja nigdy nie kończy zlecenia sama. Można to zrobić w każdej chwili przyciskiem <strong>Zakończ zlecenie</strong>. Gdy zaplanowany czas zlecenia minął, a przerwa trwa już 15 minut, aplikacja pyta, czy zlecenie jest zakończone, i podpowiada godzinę ostatniej jazdy lub pracy. Godzinę można poprawić.</p><p><strong>Anuluj zlecenie</strong> zostawia zlecenie w kalendarzu jako anulowane, a wykonana już jazda nadal liczy się do limitów. Zakończenie można cofnąć (<strong>Cofnij zakończenie</strong>), a anulowane zlecenie – przywrócić (<strong>Przywróć</strong>).</p><p>Zlecenie, które nie rozpoczęło się o czasie, czeka jako zaległe. Można je rozpocząć, przenieść w edycji albo anulować.</p>"
+    },
+    "s7": {
+      "title": "Ekran główny i powiadomienia",
+      "content": "<p>W Ustawienia → Ogólne są dwa przełączniki:</p><ul><li><strong>Planer na ekranie głównym</strong> – bieżące zlecenie pod licznikami. Domyślnie wyłączony.</li><li><strong>Powiadomienia planera</strong> (Premium) – opóźnienie względem planowego zakończenia, zlecenie, które nie mieści się w zmianie, i pytanie o zakończenie zlecenia.</li></ul>"
+    },
+    "s8": {
+      "title": "Urlop i podsumowania",
+      "content": "<p>Menu w nagłówku Kalendarza zawiera:</p><ul><li><strong>Urlop</strong> – dni urlopu i zwolnienia lekarskiego. Liczą się tylko do średniej czasu pracy WTD: cały tydzień jako 48 h, pojedynczy dzień jako 8 h.</li><li><strong>Podsumowanie tygodnia</strong> – zlecenia zaległe, przesunięte i niemieszczące się w tygodniu oraz sumy jazdy i pracy po wykonaniu planu (sumy – Premium).</li></ul><p>W wersji Premium po zakończonej zmianie można otworzyć porównanie <strong>Plan a wykonanie</strong>, które pokazuje, skąd wzięła się różnica.</p>"
+    },
+    "s9": {
+      "title": "Basic i Premium",
+      "content": "<ul><li><strong>Basic:</strong> dodawanie i zmiana zleceń, szablony, urlop, limity w formularzu, plan na dziś i jutro, pytanie o zakończenie zlecenia w oknie zakończenia pracy i w planerze. Z rozpoczętego zlecenia widać jego początek, stan i jazdę.</li><li><strong>Premium:</strong> śledzenie na żywo z zapasem i przewidywanym końcem, godziny i limity kolejnych dni, zlecenia na kilka zmian, powiadomienia planera, porównanie planu z wykonaniem.</li></ul>"
+    },
+    "s10": {
+      "title": "Ważne",
+      "content": "<p>Planer jest pomocą w planowaniu. Godziny są przewidywane i zależą od podanych czasów oraz od wpisów na osi czasu. O zgodności z przepisami rozstrzygają zapisy tachografu i karty kierowcy.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Powrót do Przewodnika"
+  },
+  "footer": "© TachoMobile 2"
+}

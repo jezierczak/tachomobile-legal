@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Nädalased puhkuse eesmärgid",
-        "text": "Nädalased puhkuse eesmärgid on näidatud päevaste eesmärkide all: <strong>24 tundi</strong> ja <strong>45 tundi</strong>. Iga eesmärk näitab, kui palju aega on jäänud, selle tähtaega ning päeva ja kellaaega, millal eesmärk saavutatakse või aegub."
+        "text": "Nädalased puhkuse eesmärgid on näidatud päevaste eesmärkide all: <strong>24 tundi</strong> ja <strong>45 tundi</strong>. Iga eesmärk näitab, kui palju aega on jäänud, selle tähtaega ning päeva ja kellaaega, millal eesmärk saavutatakse või aegub. Nädalaeesmärkide üksikasju näitab Premium-versioon. Nupp <strong>Nädalapuhkuste analüüs</strong> avab <a href=\"../weekly-rests/\">iganädalaste puhkeaegade</a> vaate."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Vali nädalane puhkus",
-        "text": "Nädalastel puhkuse eesmärkidel on toiming <strong>Vali</strong>. Ühe valimine märgib selle puhkuse kavandatud nädalaseks puhkuseks. Kui saadud puhkus saavutab nõutava kestuse, näiteks 24 tundi 24-tunnise eesmärgi puhul, arvestatakse see otse nädalase puhkusena, mitte ei jää lihtsalt kandidaadiks, mis ootab 144-tunnise akna lõppu. Vaata jaotist Seotud sisu, et saada rohkem teavet nädalase puhkuse kandidaatide kohta."
+        "text": "Pealkirja <strong>Nädalapuhkused</strong> juures on nupp <strong>Märgi nädalapuhkuseks</strong>. See märgib käimasoleva puhkeaja kavandatud iganädalaseks puhkeajaks ja töötab ka Basic-versioonis. Kas puhkeaeg täidab 24 või 45 tunni nõude, sõltub selle tegelikust kestusest. Ilma selle märketa määrab rakendus ise, milline puhkeaeg loetakse iganädalaseks."
       },
       "alarm": {
         "title": "3. Sea äratus",
-        "text": "Iga puhkuse tähtaja kõrval on äratuskella ikoon. Puuduta seda, et avada süsteemi äratuse/kella rakendus ja seada äratus ajaks, millal valitud puhkuse eesmärk saab täidetud või jõuab oma tähtajani. TachoMobile avab süsteemi äratusfunktsiooni; see ei loo rakendusesisest kohandatud äratust."
+        "text": "Iga puhkuse tähtaja kõrval on äratuskella ikoon. Puuduta seda, et avada süsteemi äratuse/kella rakendus ja seada äratus ajaks, millal valitud puhkuse eesmärk saab täidetud või jõuab oma tähtajani. TachoMobile avab süsteemi äratusfunktsiooni; see ei loo rakendusesisest kohandatud äratust. Äratuse seadmine on saadaval Premium-versioonis."
       }
     },
     "manual": {

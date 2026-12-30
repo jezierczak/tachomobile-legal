@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Üç yol",
-      "content": "<ul><li><strong>Kart okuyucu (USB)</strong> – ⋮ menüsü → Kartı oku (USB). OTG adaptörüyle okuyucu, kart okuyucuda, <strong>Kartı oku</strong>.</li><li><strong>Takograf üzerinden (Bluetooth)</strong> – Takograf → Kart indirme → Okumayı başlat (yaklaşık 4 dk). Bkz. <a href=\"../tachograph-card-download/\">takograf üzerinden kart indirme</a>.</li><li><strong>.ddd dosyası</strong> – ⋮ menüsü → Hesap ve Bulut → Dosyalar → İçe Aktar → <strong>Sürücü kartı dosyası (.ddd)</strong>.</li></ul><p>Ana ekranda aynı yollar kart başlığındaki <strong>Güncel verileri indir</strong> altındadır.</p>"
+      "content": "<ul><li><strong>Kart okuyucu (USB)</strong> – ⋮ menüsü → Kartı oku (USB). OTG adaptörüyle okuyucu, kart okuyucuda, <strong>Kartı oku</strong>.</li><li><strong>Takograf üzerinden (Bluetooth)</strong> – Takograf → Kart indirme → Okumayı başlat (yaklaşık 4 dk). Bkz. <a href=\"../tachograph-card-download/\">takograf üzerinden kart indirme</a>.</li><li><strong>.ddd dosyası</strong> – ⋮ menüsü → Hesap ve Bulut → Dosyalar → İçe Aktar → <strong>Sürücü kartı dosyası (.ddd, .tgd, .c1b, .esm)</strong>.</li></ul><p>Sürücü kartı dosyalarının uzantısı ülkeye ve programa göre değişir: .ddd, .tgd (İspanya), .c1b (Fransa) veya .esm. İçlerindeki veriler aynıdır; bu nedenle uygulama dosyayı adından değil, içeriğinden tanır. Takografın kendisinden indirilen verileri içeren dosyalar (örneğin .v1b) içe aktarılmaz.</p><p>Ana ekranda aynı yollar kart başlığındaki <strong>Güncel verileri indir</strong> altındadır.</p>"
     },
     "s2": {
       "title": "Desteklenen okuyucular (USB-C OTG)",
@@ -22,7 +22,7 @@
     },
     "s4": {
       "title": "Okuma arşivi ve içe aktarma",
-      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne, mevzuatın istediği biçimde eksiksiz ve dijital imzalı bir .ddd dosyası olarak kaydedilir – kaydetmek veya dışa aktarmak için, ZIP olarak da. Okuma ve arşiv uygulamanın her sürümünde çalışır.</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya aktarılır – göz atılabilir ve analiz edilebilir.</li><li><strong>Basic sürüm:</strong> dosya arşivde kalır, kayıtları uygulamaya girmez – kart verilerine uygulamada göz atılamaz ve analiz edilemez. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (<strong>Yeniden içe aktar</strong>, Premium). Aynı dosya arşive iki kez girmez.</p>"
+      "content": "<p>Her okuma <strong>Kart Okuma Arşivi</strong>'ne, mevzuatın istediği biçimde eksiksiz ve dijital imzalı bir .ddd dosyası olarak kaydedilir – kaydetmek veya dışa aktarmak için, ZIP olarak da. Okuma ve arşiv uygulamanın her sürümünde çalışır.</p><p>Fransız kartının okuması .C1B, İspanyol kartının okuması .TGD dosyası olarak, bu ülkelerin kurallarının gerektirdiği adla kaydedilir ve dışa aktarılır. Telefonun dili değil, kartı veren ülke belirleyicidir.</p><ul><li><strong>Premium:</strong> okumadaki kayıtlar hemen uygulamaya aktarılır – göz atılabilir ve analiz edilebilir.</li><li><strong>Basic sürüm:</strong> dosya arşivde kalır, kayıtları uygulamaya girmez – kart verilerine uygulamada göz atılamaz ve analiz edilemez. İstisna: takografla eşleştirmede kayıtların ilk senkronizasyonu – araç başına bir kez.</li></ul><p>Arşivdeki bir dosya yeniden içe aktarılabilir (<strong>Yeniden içe aktar</strong>, Premium). Aynı dosya arşive iki kez girmez.</p>"
     },
     "s5": {
       "title": "Sürücüler",

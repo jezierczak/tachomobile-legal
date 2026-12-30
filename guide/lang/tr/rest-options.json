@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Haftalık dinlenme hedefleri",
-        "text": "Haftalık dinlenme hedefleri, günlük hedeflerin altında gösterilir: <strong>24 saat</strong> ve <strong>45 saat</strong>. Her hedef, ne kadar süre kaldığını, son tarihini ve hedefe ulaşılacağı veya sona ereceği gün ve saati gösterir."
+        "text": "Haftalık dinlenme hedefleri, günlük hedeflerin altında gösterilir: <strong>24 saat</strong> ve <strong>45 saat</strong>. Her hedef, ne kadar süre kaldığını, son tarihini ve hedefe ulaşılacağı veya sona ereceği gün ve saati gösterir. Haftalık hedeflerin ayrıntıları Premium sürümünde gösterilir. <strong>Haftalık dinlenme analizi</strong> düğmesi <a href=\"../weekly-rests/\">haftalık dinlenmeler</a> görünümünü açar."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Haftalık bir dinlenme seçin",
-        "text": "Haftalık dinlenme hedeflerinde Seç işlemi bulunur. Bunu seçmek mevcut dinlenmeyi amaçlanan haftalık dinlenme olarak işaretler. 24 saatlik ve 45 saatlik hedef arasında seçim yapmaz. Dinlenme sırasında ulaşılan süre, 24 saat veya 45 saat şartını yerine getirip getirmediğini belirler. Seçim, geri kalanı yalnızca 144 saatlik pencerenin sonunu bekleyen bir aday olarak bırakmak yerine, gerekli sürenin karşılanması durumunda haftalık dinlenme olarak ele alır."
+        "text": "<strong>Haftalık Dinlenmeler</strong> başlığının yanında <strong>Seç</strong> düğmesi bulunur. Süren dinlenmeyi amaçlanan haftalık dinlenme olarak işaretler ve Basic sürümünde de çalışır. Dinlenmenin 24 veya 45 saatlik koşulu karşılayıp karşılamadığını gerçek süresi belirler. Bu işaret olmadan hangi dinlenmenin haftalık sayılacağını uygulama kendisi belirler."
       },
       "alarm": {
         "title": "3. Bir alarm ayarlayın",
-        "text": "Her dinlenme süresinin yanında bir çalar saat simgesi görünür. Sistem alarmı/saat uygulamasını açmak ve seçilen dinlenme hedefinin tamamlanacağı veya son teslim tarihine ulaşacağı zamana alarm ayarlamak için buna dokunun. TachoMobile sistem alarm işlevini açar; özel bir uygulama içi alarm oluşturmaz."
+        "text": "Her dinlenme süresinin yanında bir çalar saat simgesi görünür. Sistem alarmı/saat uygulamasını açmak ve seçilen dinlenme hedefinin tamamlanacağı veya son teslim tarihine ulaşacağı zamana alarm ayarlamak için buna dokunun. TachoMobile sistem alarm işlevini açar; özel bir uygulama içi alarm oluşturmaz. Alarm kurma Premium sürümünde kullanılabilir."
       }
     },
     "manual": {

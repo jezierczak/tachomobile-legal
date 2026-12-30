@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "en"
+  },
+  "page": {
+    "title": "Weekly rests - TachoMobile 2",
+    "heading": "Weekly rests",
+    "intro": "The weekly rests view shows the latest start of the next weekly rest, how long it must be and which compensations are still to be taken."
+  },
+  "sections": {
+    "s1": {
+      "title": "Where to find this view",
+      "content": "<ul><li>on the main screen – the weekly rest row under the counters,</li><li>on the <strong>Compliance</strong> screen – the <strong>Weekly rests</strong> button,</li><li>in the <strong>Rest goals</strong> sheet – the <strong>Weekly rest analysis</strong> button.</li></ul>"
+    },
+    "s2": {
+      "title": "The next weekly rest",
+      "content": "<ul><li><strong>Latest start</strong> – a weekly rest must begin no later than 144 hours (six 24-hour periods) after the end of the previous one.</li><li><strong>Required length</strong> – whether the rest may be reduced (at least 24 h) or must be regular (at least 45 h).</li><li><strong>Options</strong> (Premium) – variants with the start hour, the minimum length and the compensation that results from each of them.</li></ul>"
+    },
+    "s3": {
+      "title": "The rest going on",
+      "content": "<p>During a rest the view shows its length and the hours at which it reaches 24 h and 45 h. In Premium it also shows how much compensation the rest may cover.</p>"
+    },
+    "s4": {
+      "title": "Weeks (Premium)",
+      "content": "<p>Each week from Monday to Sunday is shown on a bar. The colours mean a regular, reduced or daily rest, a compensation, and a rest counted for another week. Tapping a rest opens its details, and the arrows lead to older weeks.</p>"
+    },
+    "s5": {
+      "title": "Compensations (Premium)",
+      "content": "<p>A reduction of a weekly rest has to be compensated. The compensation is taken in one piece, together with another rest of at least 9 hours, before the end of the third week following the week of the reduction. The list shows how much is still to be taken, from which rest and by when.</p>"
+    },
+    "s6": {
+      "title": "Counting a rest as the weekly one",
+      "content": "<p>The app itself decides which rest counts for which week. The driver can change it, also in Basic:</p><ul><li><strong>during the rest</strong> – the <strong>Mark weekly rest</strong> button in the <a href=\"../rest-options/\">Rest goals</a> sheet,</li><li><strong>after a rest of at least 24 h</strong> counted as a daily one – the <strong>It was my weekly rest</strong> button.</li></ul><p>The weeks are then recalculated. A rest counted by the driver has a hand sign on its badge.</p>"
+    },
+    "s7": {
+      "title": "International transport (Premium)",
+      "content": "<p>In international transport two reduced weekly rests in a row are allowed under certain conditions, one of them being that both began abroad. When the app cannot tell, it asks: <strong>Did both reduced weekly rests start abroad?</strong> Without an answer it applies the domestic rules. With the employer's country given in the driver's profile, rests abroad are recognised by their location.</p>"
+    },
+    "s8": {
+      "title": "Basic and Premium",
+      "content": "<ul><li><strong>Basic:</strong> the latest start and the minimum length of the next rest, the current rest reaching 24 h and 45 h, counting a rest as the weekly one.</li><li><strong>Premium:</strong> the options and their effects, compensations, the current week and past weeks, the rules of international transport.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Back to Guide"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -58,6 +58,16 @@
       "description": "Poznejte prvky, informace a akce dostupné na hlavní obrazovce TachoMobile 2.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Plánovač",
+      "description": "Plánujte zakázky v kalendáři, sledujte aktuální zakázku živě a ověřte, zda se vejde do limitů.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Týdenní odpočinky",
+      "description": "Nejpozdější zahájení dalšího týdenního odpočinku, jeho požadovaná délka a náhrady, které zbývá vyčerpat.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Karta řidiče: načtení a import (.ddd)",
       "description": "Načtení karty čtečkou USB nebo přes tachograf, import souborů .ddd, archiv čtení, řidiči.",

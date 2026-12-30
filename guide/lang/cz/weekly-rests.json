@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "Týdenní odpočinky - TachoMobile 2",
+    "heading": "Týdenní odpočinky",
+    "intro": "Přehled týdenních odpočinků ukazuje, kdy nejpozději zahájit další týdenní odpočinek, jak dlouhý musí být a jaké náhrady zbývá vyčerpat."
+  },
+  "sections": {
+    "s1": {
+      "title": "Kde přehled najdete",
+      "content": "<ul><li>na hlavní obrazovce – řádek týdenního odpočinku pod počítadly,</li><li>na obrazovce <strong>Předpisy</strong> – tlačítko <strong>Týdenní odpočinky</strong>,</li><li>v panelu <strong>Cíle odpočinku</strong> – tlačítko <strong>Analýza týdenních odpočinků</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Další týdenní odpočinek",
+      "content": "<ul><li><strong>Nejpozdější zahájení</strong> – týdenní odpočinek musí začít nejpozději 144 hodin (šest období po 24 hodinách) po skončení předchozího.</li><li><strong>Požadovaná délka</strong> – zda odpočinek může být zkrácený (alespoň 24 h), nebo musí být běžný (alespoň 45 h).</li><li><strong>Možnosti</strong> (Premium) – varianty s hodinou zahájení, minimální délkou a náhradou, která z každé vyplyne.</li></ul>"
+    },
+    "s3": {
+      "title": "Probíhající odpočinek",
+      "content": "<p>Během odpočinku přehled ukazuje jeho délku a hodiny, kdy dosáhne 24 h a 45 h. Ve verzi Premium také to, kolik náhrady může pokrýt.</p>"
+    },
+    "s4": {
+      "title": "Týdny (Premium)",
+      "content": "<p>Každý týden od pondělí do neděle je zobrazen na pruhu. Barvy označují odpočinek běžný, zkrácený, denní, náhradu a odpočinek započítaný do jiného týdne. Klepnutí na odpočinek otevře jeho podrobnosti a šipky vedou ke starším týdnům.</p>"
+    },
+    "s5": {
+      "title": "Náhrady (Premium)",
+      "content": "<p>Zkrácení týdenního odpočinku je třeba nahradit. Náhrada se čerpá vcelku, spolu s jiným odpočinkem trvajícím alespoň 9 hodin, před koncem třetího týdne následujícího po týdnu zkrácení. Seznam ukazuje, kolik zbývá vyčerpat, z kterého odpočinku a do kdy.</p>"
+    },
+    "s6": {
+      "title": "Započítání odpočinku jako týdenního",
+      "content": "<p>Aplikace sama určuje, který odpočinek započítat do kterého týdne. Řidič to může změnit, i ve verzi Basic:</p><ul><li><strong>během odpočinku</strong> – tlačítko <strong>Vybrat</strong> v panelu <a href=\"../rest-options/\">Cíle odpočinku</a>,</li><li><strong>po odpočinku trvajícím alespoň 24 h</strong>, započítaném jako denní – tlačítko <strong>Byl to můj týdenní</strong>.</li></ul><p>Týdny se poté přepočítají. Odpočinek započítaný řidičem má u označení znak ruky.</p>"
+    },
+    "s7": {
+      "title": "Mezinárodní přeprava (Premium)",
+      "content": "<p>V mezinárodní přepravě jsou za určitých podmínek přípustné dva zkrácené týdenní odpočinky po sobě, mimo jiné když oba začaly v zahraničí. Když to aplikace nemůže zjistit, zeptá se: <strong>Začaly oba zkrácené týdenní odpočinky v zahraničí?</strong> Bez odpovědi použije pravidla pro vnitrostátní přepravu. Je-li v profilu řidiče uvedena země zaměstnavatele, odpočinky v zahraničí se rozpoznají podle místa.</p>"
+    },
+    "s8": {
+      "title": "Basic a Premium",
+      "content": "<ul><li><strong>Basic:</strong> nejpozdější zahájení a minimální délka dalšího odpočinku, dosažení 24 h a 45 h probíhajícím odpočinkem, započítání odpočinku jako týdenního.</li><li><strong>Premium:</strong> možnosti a jejich důsledky, náhrady, aktuální týden a historie týdnů, pravidla mezinárodní přepravy.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
+}

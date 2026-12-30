@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Riposi settimanali - TachoMobile 2",
+    "heading": "Riposi settimanali",
+    "intro": "La vista dei riposi settimanali mostra entro quando iniziare il prossimo riposo settimanale, quanto deve durare e quali compensazioni restano da effettuare."
+  },
+  "sections": {
+    "s1": {
+      "title": "Dove si trova questa vista",
+      "content": "<ul><li>nella schermata principale – la riga del riposo settimanale sotto i contatori,</li><li>nella schermata <strong>Conformità</strong> – il pulsante <strong>Riposi settimanali</strong>,</li><li>nel pannello <strong>Obiettivi di riposo</strong> – il pulsante <strong>Analisi dei riposi settimanali</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Prossimo riposo settimanale",
+      "content": "<ul><li><strong>Termine di inizio</strong> – un riposo settimanale deve iniziare al più tardi 144 ore (sei periodi di 24 ore) dopo la fine del precedente.</li><li><strong>Durata richiesta</strong> – se il riposo può essere ridotto (almeno 24 h) o deve essere regolare (almeno 45 h).</li><li><strong>Possibilità</strong> (Premium) – varianti con l'ora di inizio, la durata minima e la compensazione che risulta da ciascuna.</li></ul>"
+    },
+    "s3": {
+      "title": "Riposo in corso",
+      "content": "<p>Durante un riposo la vista mostra la sua durata e gli orari in cui raggiunge 24 h e 45 h. In Premium mostra anche quanta compensazione può coprire.</p>"
+    },
+    "s4": {
+      "title": "Settimane (Premium)",
+      "content": "<p>Ogni settimana, da lunedì a domenica, è mostrata su una barra. I colori indicano un riposo regolare, ridotto o giornaliero, una compensazione e un riposo assegnato a un'altra settimana. Toccando un riposo si aprono i dettagli, e le frecce portano alle settimane precedenti.</p>"
+    },
+    "s5": {
+      "title": "Compensazioni (Premium)",
+      "content": "<p>La riduzione di un riposo settimanale deve essere compensata. La compensazione si effettua in un'unica volta, insieme a un altro riposo di almeno 9 ore, prima della fine della terza settimana successiva a quella della riduzione. L'elenco mostra quanto resta, da quale riposo ed entro quando.</p>"
+    },
+    "s6": {
+      "title": "Contare un riposo come settimanale",
+      "content": "<p>È l'app a stabilire quale riposo conta per quale settimana. Il conducente può cambiarlo, anche in Basic:</p><ul><li><strong>durante il riposo</strong> – il pulsante <strong>Seleziona</strong> nel pannello <a href=\"../rest-options/\">Obiettivi di riposo</a>,</li><li><strong>dopo un riposo di almeno 24 h</strong> contato come giornaliero – il pulsante <strong>Era il mio settimanale</strong>.</li></ul><p>Le settimane vengono allora ricalcolate. Un riposo contato dal conducente porta il segno di una mano.</p>"
+    },
+    "s7": {
+      "title": "Trasporto internazionale (Premium)",
+      "content": "<p>Nel trasporto internazionale due riposi settimanali ridotti consecutivi sono ammessi a certe condizioni, tra cui che entrambi siano iniziati all'estero. Quando l'app non può stabilirlo, chiede: <strong>Entrambi i riposi settimanali ridotti sono iniziati all’estero?</strong> Senza risposta applica le regole nazionali. Se il paese del datore di lavoro è indicato nel profilo del conducente, i riposi all'estero sono riconosciuti dal luogo.</p>"
+    },
+    "s8": {
+      "title": "Basic e Premium",
+      "content": "<ul><li><strong>Basic:</strong> termine di inizio e durata minima del prossimo riposo, raggiungimento di 24 h e 45 h da parte del riposo in corso, conteggio di un riposo come settimanale.</li><li><strong>Premium:</strong> possibilità e loro effetti, compensazioni, settimana in corso e settimane passate, regole del trasporto internazionale.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -58,6 +58,16 @@
       "description": "Die Elemente, Informationen und Aktionen des TachoMobile-2-Hauptbildschirms kennenlernen.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planer",
+      "description": "Aufträge im Kalender planen, den laufenden Auftrag live verfolgen und prüfen, ob er in die Grenzwerte passt.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Wöchentliche Ruhezeiten",
+      "description": "Spätester Beginn der nächsten wöchentlichen Ruhezeit, ihre erforderliche Dauer und der noch zu nehmende Ausgleich.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Fahrerkarte: Auslesen und Import (.ddd)",
       "description": "Auslesen der Karte mit USB-Leser oder über den Fahrtenschreiber, Import von .ddd-Dateien, Kartenlese-Archiv, Fahrer.",

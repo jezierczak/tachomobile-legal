@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "tr"
+  },
+  "page": {
+    "title": "Haftalık dinlenmeler - TachoMobile 2",
+    "heading": "Haftalık dinlenmeler",
+    "intro": "Haftalık dinlenmeler görünümü, bir sonraki haftalık dinlenmeye en geç ne zaman başlanacağını, ne kadar sürmesi gerektiğini ve hangi telafilerin kaldığını gösterir."
+  },
+  "sections": {
+    "s1": {
+      "title": "Bu görünüm nerede bulunur",
+      "content": "<ul><li>ana ekranda – sayaçların altındaki haftalık dinlenme satırı,</li><li><strong>Uyumluluk</strong> ekranında – <strong>Haftalık dinlenmeler</strong> düğmesi,</li><li><strong>Dinlenme hedefleri</strong> panelinde – <strong>Haftalık dinlenme analizi</strong> düğmesi.</li></ul>"
+    },
+    "s2": {
+      "title": "Sonraki haftalık dinlenme",
+      "content": "<ul><li><strong>En geç başlangıç</strong> – haftalık dinlenme, bir öncekinin bitiminden en geç 144 saat (altı adet 24 saatlik dönem) sonra başlamalıdır.</li><li><strong>Gereken süre</strong> – dinlenmenin azaltılmış (en az 24 saat) olup olamayacağı veya normal (en az 45 saat) olması gerekip gerekmediği.</li><li><strong>Olanaklar</strong> (Premium) – başlangıç saati, asgari süre ve her birinden doğan telafiyle seçenekler.</li></ul>"
+    },
+    "s3": {
+      "title": "Süren dinlenme",
+      "content": "<p>Dinlenme sırasında görünüm, süresini ve 24 saat ile 45 saate ulaşacağı saatleri gösterir. Premium sürümünde ne kadar telafi karşılayabileceğini de gösterir.</p>"
+    },
+    "s4": {
+      "title": "Haftalar (Premium)",
+      "content": "<p>Pazartesiden pazara her hafta bir çubukta gösterilir. Renkler normal, azaltılmış veya günlük dinlenmeyi, telafiyi ve başka bir haftaya sayılan dinlenmeyi belirtir. Bir dinlenmeye dokununca ayrıntıları açılır, oklar daha eski haftalara götürür.</p>"
+    },
+    "s5": {
+      "title": "Telafiler (Premium)",
+      "content": "<p>Haftalık dinlenmenin azaltılması telafi edilmelidir. Telafi, en az 9 saatlik başka bir dinlenmeyle birlikte tek seferde, azaltma haftasını izleyen üçüncü haftanın sonundan önce kullanılır. Liste ne kadar kaldığını, hangi dinlenmeden kaynaklandığını ve son tarihini gösterir.</p>"
+    },
+    "s6": {
+      "title": "Bir dinlenmeyi haftalık sayma",
+      "content": "<p>Hangi dinlenmenin hangi haftaya sayılacağını uygulama kendisi belirler. Sürücü bunu Basic sürümünde de değiştirebilir:</p><ul><li><strong>dinlenme sırasında</strong> – <a href=\"../rest-options/\">Dinlenme hedefleri</a> panelindeki <strong>Seç</strong> düğmesi,</li><li>günlük sayılan <strong>en az 24 saatlik bir dinlenmeden sonra</strong> – <strong>Haftalık dinlenmemdi</strong> düğmesi.</li></ul><p>Haftalar bu durumda yeniden hesaplanır. Sürücünün saydığı dinlenmede el işareti bulunur.</p>"
+    },
+    "s7": {
+      "title": "Uluslararası taşımacılık (Premium)",
+      "content": "<p>Uluslararası taşımacılıkta, her ikisinin de yurt dışında başlamış olması gibi belirli koşullarda art arda iki azaltılmış haftalık dinlenmeye izin verilir. Uygulama bunu belirleyemediğinde sorar: <strong>Azaltılmış iki haftalık dinlenme de yurt dışında mı başladı?</strong> Yanıt verilmezse yurt içi kuralları uygulanır. Sürücü profilinde işverenin ülkesi belirtilmişse yurt dışındaki dinlenmeler konuma göre tanınır.</p>"
+    },
+    "s8": {
+      "title": "Basic ve Premium",
+      "content": "<ul><li><strong>Basic:</strong> sonraki dinlenmenin en geç başlangıcı ve asgari süresi, süren dinlenmenin 24 saat ve 45 saate ulaşması, bir dinlenmeyi haftalık sayma.</li><li><strong>Premium:</strong> olanaklar ve sonuçları, telafiler, geçerli hafta ve geçmiş haftalar, uluslararası taşımacılık kuralları.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Rehber'e geri dön"
+  },
+  "footer": "© TachoMobile 2"
+}

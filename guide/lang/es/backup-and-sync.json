@@ -10,11 +10,11 @@
   "sections": {
     "s1": {
       "title": "Archivos: copia de seguridad (.tacho)",
-      "content": "<p><strong>Exportar</strong> guarda todos los datos (conductores, vehículos, registros, mapas) en un archivo .tacho cifrado con contraseña. La exportación es gratuita.</p><ul><li><strong>Incluir archivos de tarjeta de conductor (.ddd)</strong> – la copia contiene también el archivo de lecturas. Las versiones antiguas de la aplicación no abren una copia con archivos de tarjeta.</li><li>Hay que recordar la contraseña: sin ella el archivo no se puede leer.</li></ul>"
+      "content": "<p><strong>Exportar</strong> guarda todos los datos (conductores, vehículos, registros, mapas) en un archivo .tacho cifrado con contraseña. La exportación es gratuita.</p><ul><li><strong>Incluir archivos de tarjeta de conductor (.TGD/.ddd)</strong> – la copia contiene también el archivo de lecturas. Las versiones antiguas de la aplicación no abren una copia con archivos de tarjeta.</li><li>Hay que recordar la contraseña: sin ella el archivo no se puede leer.</li></ul>"
     },
     "s2": {
       "title": "Archivos: importación",
-      "content": "<p><strong>Importar</strong> pregunta qué se importa:</p><ul><li><strong>Copia del programa (.tacho)</strong> – datos de otro teléfono o de antes de una reinstalación (Premium). Tras la contraseña, si el teléfono ya tiene datos, se elige: <strong>Prioridad para el archivo</strong> o <strong>Mantener los datos del teléfono</strong> donde el tiempo se solapa. De los archivos de tarjeta de la copia, solo los que faltan se añaden al archivo de lecturas.</li><li><strong>Archivo de tarjeta de conductor (.ddd)</strong> – véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
+      "content": "<p><strong>Importar</strong> pregunta qué se importa:</p><ul><li><strong>Copia del programa (.tacho)</strong> – datos de otro teléfono o de antes de una reinstalación (Premium). Tras la contraseña, si el teléfono ya tiene datos, se elige: <strong>Prioridad para el archivo</strong> o <strong>Mantener los datos del teléfono</strong> donde el tiempo se solapa. De los archivos de tarjeta de la copia, solo los que faltan se añaden al archivo de lecturas.</li><li><strong>Archivo de tarjeta de conductor (.ddd, .tgd, .c1b, .esm)</strong> – véase <a href=\"../import-ddd/\">Tarjeta de conductor: lectura e importación</a>.</li></ul>"
     },
     "s3": {
       "title": "Nube",

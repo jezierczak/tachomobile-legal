@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "it"
+  },
+  "page": {
+    "title": "Pianificatore - TachoMobile 2",
+    "heading": "Pianificatore",
+    "intro": "Il pianificatore dispone gli incarichi del conducente in un calendario, controlla se rientrano nei limiti di guida e di riposo e, durante il lavoro, mostra in tempo reale quanto manca alla fine dell'incarico."
+  },
+  "sections": {
+    "s1": {
+      "title": "In diretta e Calendario",
+      "content": "<p>Il pianificatore si apre con il pulsante <strong>Pianificatore</strong> nel menu in basso. Ha due viste:</p><ul><li><strong>In diretta</strong> – solo l'incarico in corso e il successivo (Premium).</li><li><strong>Calendario</strong> – i giorni della settimana con gli incarichi da ora a ora, i riposi tra loro e una barra dell'intero turno. Toccando un incarico si aprono i dettagli.</li></ul>"
+    },
+    "s2": {
+      "title": "Nuovo incarico",
+      "content": "<p>Il pulsante <strong>Aggiungi incarico</strong> nel calendario apre il modulo. Per salvare basta indicare l'inizio e il tempo di guida oppure il tempo fuori dalla guida.</p><ul><li><strong>Nome breve (facoltativo)</strong>.</li><li><strong>Inizio</strong> – data e ora. Se prima c'è già un lavoro o un incarico, il modulo propone orari dopo il riposo richiesto.</li><li><strong>Fine prevista</strong> – facoltativa. L'app calcola allora il margine fino a quell'ora e avvisa di un ritardo.</li><li><strong>Guida</strong> – il tempo di guida previsto.</li><li><strong>Oltre alla guida</strong> – lavoro, disponibilità e pause insieme. L'app controlla che questo tempo non sia più breve delle pause richieste.</li><li><strong>Margine</strong> – tempo libero dopo l'incarico; disponibile senza una fine prevista.</li><li><strong>Percorso e dettagli (facoltativo)</strong> – partenza, destinazione, tappe, chilometri, azienda e nota.</li></ul><p>Un incarico che si ripete si può salvare con <strong>Salva come modello</strong>. La volta dopo basta scegliere <strong>Da modello</strong> e indicare l'inizio.</p>"
+    },
+    "s3": {
+      "title": "Limiti e riposi",
+      "content": "<p>L'app distribuisce da sola gli incarichi nei turni e aggiunge i riposi giornalieri, tenendo conto di ciò che è già sulla linea temporale del conducente. Il conducente decide solo che cosa può usare il piano: 10 h di guida e un riposo di 11 h, 9 h oppure 3 h + 9 h.</p><p>Quando un incarico non ci sta, il modulo spiega perché e propone una soluzione, per esempio consentire 10 h di guida. L'app informa, ma non impedisce di salvare l'incarico.</p>"
+    },
+    "s4": {
+      "title": "L'incarico in corso in tempo reale (Premium)",
+      "content": "<p>Un incarico inizia da solo dopo un minuto intero di guida o di lavoro. L'ora di inizio si può correggere. L'incarico si può avviare anche con il pulsante <strong>Inizia ora</strong>.</p><ul><li><strong>Guida</strong>, <strong>Altro</strong> e <strong>Margine</strong> – quanto resta di ogni parte. Un segno che gira indica quale è in corso. Un valore negativo significa che il piano è stato superato.</li><li><strong>Totale con margine</strong> – tutto il tempo che resta fino alla fine del piano.</li><li><strong>Fine della guida</strong> e <strong>Fine dell’incarico</strong> – gli orari previsti, ricalcolati di continuo.</li><li>L'indicazione <strong>più tardi</strong> compare solo quando il ritardo supera il margine.</li></ul><p>Il pulsante <strong>Guida rimanente</strong> permette di inserire il tempo di guida indicato dal navigatore. Gli altri orari si ricalcolano subito.</p><p>Se un incarico previsto per oggi richiede 10 h di guida o un riposo di 9 h, l'app lo segnala in anticipo. Se nemmeno questo basta, informa che il resto seguirà dopo il riposo giornaliero.</p>"
+    },
+    "s5": {
+      "title": "Fine del lavoro e incarico: la pausa",
+      "content": "<p>La fine del lavoro non conclude l'incarico, lo mette solo <strong>in pausa</strong>: l'estrazione della carta può significare la fine dell'incarico, ma anche un semplice cambio di veicolo. L'app chiede subito: <strong>L’incarico è completato?</strong> – nella finestra di fine lavoro sul telefono oppure, per esempio dopo l'estrazione della carta dal tachigrafo, in una notifica (Premium). La domanda attende anche nel pianificatore.</p><ul><li><strong>Completato</strong> – l'incarico finisce all'ora della fine del lavoro.</li><li><strong>Non ancora</strong> o nessuna risposta – l'incarico resta in pausa. La guida o il lavoro successivo, anche su un altro veicolo, ne è la continuazione.</li></ul><p>Un incarico in pausa porta l'indicazione <strong>In pausa dalle</strong> con l'ora: nella vista in tempo reale, nel calendario e nella schermata principale. La guida e le altre attività rimanenti allora non cambiano, diminuisce solo il margine. Il tempo dalla fine alla ripresa del lavoro è mostrato a parte come <strong>Fuori servizio</strong>.</p>"
+    },
+    "s6": {
+      "title": "Concludere e annullare un incarico",
+      "content": "<p>L'app non conclude mai un incarico da sola. Si può fare in qualsiasi momento con il pulsante <strong>Termina l’incarico</strong>. Quando il tempo previsto dell'incarico è trascorso e una pausa dura già da 15 minuti, l'app chiede se l'incarico è concluso e propone l'ora dell'ultima guida o dell'ultimo lavoro. L'ora si può correggere.</p><p><strong>Annulla l’incarico</strong> lascia l'incarico nel calendario come annullato, e la guida già effettuata conta ancora nei limiti. La conclusione si può revocare (<strong>Annulla il completamento</strong>) e un incarico annullato si può ripristinare (<strong>Ripristina</strong>).</p><p>Un incarico non iniziato in tempo attende come arretrato. Si può iniziare, spostare modificandolo o annullare.</p>"
+    },
+    "s7": {
+      "title": "Schermata principale e notifiche",
+      "content": "<p>In Impostazioni → Generale ci sono due interruttori:</p><ul><li><strong>Pianificatore nella schermata principale</strong> – l'incarico in corso sotto i contatori. Di norma disattivato.</li><li><strong>Notifiche del pianificatore</strong> (Premium) – un ritardo rispetto alla fine prevista, un incarico che non sta nel turno e la domanda se un incarico è concluso.</li></ul>"
+    },
+    "s8": {
+      "title": "Ferie e riepiloghi",
+      "content": "<p>Il menu nell'intestazione del calendario contiene:</p><ul><li><strong>Ferie</strong> – giorni di ferie e di malattia. Contano solo per la media dell'orario di lavoro WTD: una settimana intera come 48 h, un singolo giorno come 8 h.</li><li><strong>Riepilogo della settimana</strong> – incarichi arretrati, spostati o che non stanno nella settimana, e i totali di guida e lavoro a piano eseguito (totali – Premium).</li></ul><p>In Premium, dopo un turno concluso, si può aprire il confronto <strong>Piano ed effettivo</strong>, che mostra da dove viene la differenza.</p>"
+    },
+    "s9": {
+      "title": "Basic e Premium",
+      "content": "<ul><li><strong>Basic:</strong> aggiunta e modifica degli incarichi, modelli, ferie, limiti nel modulo, piano per oggi e domani, la domanda sulla conclusione dell'incarico nella finestra di fine lavoro e nel pianificatore. Di un incarico iniziato si vedono l'inizio, lo stato e la guida.</li><li><strong>Premium:</strong> monitoraggio in tempo reale con il margine e la fine prevista, orari e limiti dei giorni successivi, incarichi su più turni, notifiche del pianificatore, confronto tra piano ed esecuzione.</li></ul>"
+    },
+    "s10": {
+      "title": "Importante",
+      "content": "<p>Il pianificatore è un aiuto alla pianificazione. Gli orari sono previsioni e dipendono dai tempi indicati e dalle registrazioni sulla linea temporale. Sulla conformità alle norme fanno fede le registrazioni del tachigrafo e della carta del conducente.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Torna alla guida"
+  },
+  "footer": "© TachoMobile 2"
+}

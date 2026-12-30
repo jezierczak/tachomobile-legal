@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "htmlLang": "de"
+  },
+  "page": {
+    "title": "Wöchentliche Ruhezeiten - TachoMobile 2",
+    "heading": "Wöchentliche Ruhezeiten",
+    "intro": "Die Ansicht der wöchentlichen Ruhezeiten zeigt den spätesten Beginn der nächsten wöchentlichen Ruhezeit, ihre erforderliche Dauer und den noch zu nehmenden Ausgleich."
+  },
+  "sections": {
+    "s1": {
+      "title": "Wo diese Ansicht zu finden ist",
+      "content": "<ul><li>auf dem Hauptbildschirm – die Zeile der wöchentlichen Ruhezeit unter den Zählern,</li><li>auf dem Bildschirm <strong>Vorschriften</strong> – die Schaltfläche <strong>Wöchentliche Ruhezeiten</strong>,</li><li>im Fenster <strong>Ruhezeit-Ziele</strong> – die Schaltfläche <strong>Analyse der wöchentlichen Ruhezeiten</strong>.</li></ul>"
+    },
+    "s2": {
+      "title": "Nächste wöchentliche Ruhezeit",
+      "content": "<ul><li><strong>Spätester Beginn</strong> – eine wöchentliche Ruhezeit muss spätestens 144 Stunden (sechs 24-Stunden-Zeiträume) nach dem Ende der vorherigen beginnen.</li><li><strong>Erforderliche Dauer</strong> – ob die Ruhezeit reduziert sein darf (mindestens 24 Std.) oder regelmäßig sein muss (mindestens 45 Std.).</li><li><strong>Möglichkeiten</strong> (Premium) – Varianten mit Beginn, Mindestdauer und dem Ausgleich, der sich aus jeder ergibt.</li></ul>"
+    },
+    "s3": {
+      "title": "Laufende Ruhezeit",
+      "content": "<p>Während einer Ruhezeit zeigt die Ansicht ihre Dauer und die Uhrzeiten, zu denen 24 Std. und 45 Std. erreicht werden. In Premium zeigt sie auch, wie viel Ausgleich die Ruhezeit abdecken kann.</p>"
+    },
+    "s4": {
+      "title": "Wochen (Premium)",
+      "content": "<p>Jede Woche von Montag bis Sonntag wird auf einem Balken dargestellt. Die Farben stehen für eine regelmäßige, reduzierte oder tägliche Ruhezeit, für Ausgleich und für eine Ruhezeit, die einer anderen Woche zugerechnet ist. Tippen auf eine Ruhezeit öffnet ihre Details, die Pfeile führen zu älteren Wochen.</p>"
+    },
+    "s5": {
+      "title": "Ausgleich (Premium)",
+      "content": "<p>Eine Verkürzung der wöchentlichen Ruhezeit muss ausgeglichen werden. Der Ausgleich wird zusammenhängend zusammen mit einer anderen Ruhezeit von mindestens 9 Stunden genommen, vor dem Ende der dritten Woche nach der Woche der Verkürzung. Die Liste zeigt, wie viel noch zu nehmen ist, aus welcher Ruhezeit und bis wann.</p>"
+    },
+    "s6": {
+      "title": "Eine Ruhezeit als wöchentliche zählen",
+      "content": "<p>Die App bestimmt selbst, welche Ruhezeit welcher Woche zugerechnet wird. Der Fahrer kann das ändern, auch in Basic:</p><ul><li><strong>während der Ruhezeit</strong> – die Schaltfläche <strong>Auswählen</strong> im Fenster <a href=\"../rest-options/\">Ruhezeit-Ziele</a>,</li><li><strong>nach einer Ruhezeit von mindestens 24 Std.</strong>, die als tägliche gezählt wurde – die Schaltfläche <strong>Das war meine wöchentliche</strong>.</li></ul><p>Die Wochen werden dann neu berechnet. Eine vom Fahrer zugerechnete Ruhezeit hat ein Handzeichen an ihrer Kennzeichnung.</p>"
+    },
+    "s7": {
+      "title": "Grenzüberschreitender Verkehr (Premium)",
+      "content": "<p>Im grenzüberschreitenden Verkehr sind zwei reduzierte wöchentliche Ruhezeiten hintereinander unter bestimmten Bedingungen zulässig, unter anderem wenn beide im Ausland begonnen haben. Kann die App das nicht feststellen, fragt sie: <strong>Haben beide reduzierten wöchentlichen Ruhezeiten im Ausland begonnen?</strong> Ohne Antwort gelten die Regeln für den Inlandsverkehr. Ist das Land des Arbeitgebers im Fahrerprofil angegeben, werden Ruhezeiten im Ausland am Ort erkannt.</p>"
+    },
+    "s8": {
+      "title": "Basic und Premium",
+      "content": "<ul><li><strong>Basic:</strong> spätester Beginn und Mindestdauer der nächsten Ruhezeit, Erreichen von 24 Std. und 45 Std. durch die laufende Ruhezeit, Zählen einer Ruhezeit als wöchentliche.</li><li><strong>Premium:</strong> Möglichkeiten und ihre Folgen, Ausgleich, die laufende Woche und frühere Wochen, Regeln des grenzüberschreitenden Verkehrs.</li></ul>"
+    }
+  },
+  "navigation": {
+    "back": "← Zurück zum Leitfaden"
+  },
+  "footer": "© TachoMobile 2"
+}

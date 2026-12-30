@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Wöchentliche Ruheziele",
-        "text": "Wöchentliche Ruheziele werden unter den Tageszielen angezeigt: <strong>24 Stunden</strong> und <strong>45 Stunden</strong>. Für jedes Ziel wird angezeigt, wie viel Zeit noch verbleibt, welche Frist festgelegt ist und an welchem ​​Tag und zu welcher Uhrzeit das Ziel erreicht wird oder abläuft."
+        "text": "Wöchentliche Ruheziele werden unter den Tageszielen angezeigt: <strong>24 Stunden</strong> und <strong>45 Stunden</strong>. Für jedes Ziel wird angezeigt, wie viel Zeit noch verbleibt, welche Frist festgelegt ist und an welchem ​​Tag und zu welcher Uhrzeit das Ziel erreicht wird oder abläuft. Die Details der wöchentlichen Ziele zeigt Premium. Die Schaltfläche <strong>Analyse der wöchentlichen Ruhezeiten</strong> öffnet die Ansicht der <a href=\"../weekly-rests/\">wöchentlichen Ruhezeiten</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Wählen Sie eine wöchentliche Ruhezeit",
-        "text": "Wöchentliche Ruheziele verfügen über eine Auswahlaktion. Wenn Sie es auswählen, wird die aktuelle Ruhezeit als geplante wöchentliche Ruhezeit markiert. Es wird nicht zwischen dem 24-Stunden- und dem 45-Stunden-Ziel gewählt. Die während der Ruhezeit erreichte Dauer entscheidet darüber, ob die 24-Stunden- oder 45-Stunden-Anforderung erfüllt wird. Die Auswahl behandelt die Ruhezeit einfach als wöchentliche Ruhezeit, wenn die erforderliche Dauer erfüllt ist, anstatt sie nur als Kandidaten zu belassen, der auf das Ende des 144-Stunden-Fensters wartet."
+        "text": "Neben der Überschrift <strong>Wöchentliche Ruhezeiten</strong> steht die Schaltfläche <strong>Auswählen</strong>. Sie kennzeichnet die laufende Ruhezeit als beabsichtigte wöchentliche Ruhezeit und funktioniert auch in Basic. Ob die Ruhezeit die Anforderung von 24 oder 45 Stunden erfüllt, entscheidet ihre tatsächliche Dauer. Ohne diese Kennzeichnung bestimmt die App selbst, welche Ruhezeit als wöchentliche zählt."
       },
       "alarm": {
         "title": "3. Stellen Sie einen Alarm ein",
-        "text": "Neben jeder Ruhefrist erscheint ein Weckersymbol. Tippen Sie darauf, um die Alarm-/Uhranwendung des Systems zu öffnen und einen Alarm für die Zeit einzustellen, zu der das ausgewählte Ruheziel erreicht wird oder seine Frist erreicht. TachoMobile öffnet die Systemalarmfunktion; Es wird kein benutzerdefinierter In-App-Alarm erstellt."
+        "text": "Neben jeder Ruhefrist erscheint ein Weckersymbol. Tippen Sie darauf, um die Alarm-/Uhranwendung des Systems zu öffnen und einen Alarm für die Zeit einzustellen, zu der das ausgewählte Ruheziel erreicht wird oder seine Frist erreicht. TachoMobile öffnet die Systemalarmfunktion; Es wird kein benutzerdefinierter In-App-Alarm erstellt. Das Stellen eines Weckers ist in Premium verfügbar."
       }
     },
     "manual": {

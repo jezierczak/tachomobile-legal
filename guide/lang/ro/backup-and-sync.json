@@ -14,7 +14,7 @@
     },
     "s2": {
       "title": "Fișiere: import",
-      "content": "<p><strong>Importă</strong> întreabă ce se importă:</p><ul><li><strong>Copie de rezervă a programului (.tacho)</strong> – date de pe alt telefon sau dinaintea unei reinstalări (Premium). După parolă, dacă telefonul are deja date, alegerea: <strong>Prioritate pentru fișier</strong> sau <strong>Păstrează datele telefonului</strong> acolo unde timpul se suprapune. Din fișierele de card din copie, în arhivă ajung doar cele care lipsesc.</li><li><strong>Fișier de card de conducător (.ddd)</strong> – vezi <a href=\"../import-ddd/\">Cardul de conducător: citire și import</a>.</li></ul>"
+      "content": "<p><strong>Importă</strong> întreabă ce se importă:</p><ul><li><strong>Copie de rezervă a programului (.tacho)</strong> – date de pe alt telefon sau dinaintea unei reinstalări (Premium). După parolă, dacă telefonul are deja date, alegerea: <strong>Prioritate pentru fișier</strong> sau <strong>Păstrează datele telefonului</strong> acolo unde timpul se suprapune. Din fișierele de card din copie, în arhivă ajung doar cele care lipsesc.</li><li><strong>Fișier de card de conducător (.ddd, .tgd, .c1b, .esm)</strong> – vezi <a href=\"../import-ddd/\">Cardul de conducător: citire și import</a>.</li></ul>"
     },
     "s3": {
       "title": "Cloud",

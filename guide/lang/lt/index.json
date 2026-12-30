@@ -58,6 +58,16 @@
       "description": "Sužinokite apie „TachoMobile 2“ pagrindiniame ekrane pateikiamus elementus, informaciją ir veiksmus.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planuoklė",
+      "description": "Planuokite užsakymus kalendoriuje, stebėkite vykdomą užsakymą tiesiogiai ir tikrinkite, ar jis telpa į ribas.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Savaitiniai poilsiai",
+      "description": "Vėliausia kito savaitinio poilsio pradžia, reikalinga jo trukmė ir dar nepanaudotos kompensacijos.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Vairuotojo kortelė: nuskaitymas ir importas (.ddd)",
       "description": "Kortelės nuskaitymas USB skaitytuvu arba per tachografą, .ddd failų importas, nuskaitymų archyvas, vairuotojai.",

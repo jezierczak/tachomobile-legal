@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "cz"
+  },
+  "page": {
+    "title": "Plánovač - TachoMobile 2",
+    "heading": "Plánovač",
+    "intro": "Plánovač řadí zakázky řidiče do kalendáře, kontroluje, zda se vejdou do limitů jízdy a odpočinku, a během práce živě ukazuje, kolik zbývá do konce zakázky."
+  },
+  "sections": {
+    "s1": {
+      "title": "Živě a Kalendář",
+      "content": "<p>Plánovač se otevírá tlačítkem <strong>Plánovač</strong> v dolním menu. Má dva pohledy:</p><ul><li><strong>Živě</strong> – pouze aktuální zakázka a následující po ní (Premium).</li><li><strong>Kalendář</strong> – dny týdne se zakázkami od hodiny do hodiny, odpočinky mezi nimi a pruhem celé směny. Klepnutí na zakázku otevře její podrobnosti.</li></ul>"
+    },
+    "s2": {
+      "title": "Nová zakázka",
+      "content": "<p>Tlačítko <strong>Přidat zakázku</strong> v kalendáři otevře formulář. K uložení stačí zadat zahájení a buď dobu jízdy, nebo dobu mimo jízdu.</p><ul><li><strong>Krátký název (volitelné)</strong>.</li><li><strong>Začátek</strong> – datum a hodina. Je-li předtím již práce nebo zakázka, formulář navrhne hodiny po požadovaném odpočinku.</li><li><strong>Plánovaný konec</strong> – nepovinné. Aplikace pak počítá rezervu do této hodiny a upozorní na zpoždění.</li><li><strong>Jízda</strong> – předpokládaná doba jízdy.</li><li><strong>Mimo jízdu</strong> – práce, pohotovost a přestávky dohromady. Aplikace hlídá, aby tato doba nebyla kratší než požadované přestávky.</li><li><strong>Rezerva</strong> – volný čas po zakázce; dostupný, když není zadáno plánované ukončení.</li><li><strong>Trasa a podrobnosti (volitelné)</strong> – odkud, kam, zastávky, kilometry, firma a poznámka.</li></ul><p>Opakující se zakázku lze uložit tlačítkem <strong>Uložit jako šablonu</strong>. Příště stačí zvolit <strong>Ze šablony</strong> a zadat zahájení.</p>"
+    },
+    "s3": {
+      "title": "Limity a odpočinky",
+      "content": "<p>Aplikace sama rozloží zakázky do směn a přidá denní odpočinky; zohlední přitom to, co už je na časové ose řidiče. Řidič rozhoduje jen o tom, co smí plán využít: 10 h jízdy a odpočinek 11 h, 9 h nebo 3 h + 9 h.</p><p>Když se zakázka nevejde, formulář uvede důvod a navrhne řešení, například povolit 10 h jízdy. Aplikace informuje, ale uložení zakázky neblokuje.</p>"
+    },
+    "s4": {
+      "title": "Aktuální zakázka živě (Premium)",
+      "content": "<p>Zakázka začne sama po celé minutě jízdy nebo práce. Hodinu zahájení lze opravit. Zakázku lze zahájit i tlačítkem <strong>Začít teď</strong>.</p><ul><li><strong>Jízda</strong>, <strong>Ostatní</strong> a <strong>Rezerva</strong> – kolik zbývá z každé části. Otáčející se znak ukazuje, která z nich právě běží. Záporná hodnota znamená překročení plánu.</li><li><strong>Celkem s rezervou</strong> – všechen čas, který zbývá do konce plánu.</li><li><strong>Konec jízdy</strong> a <strong>Konec zakázky</strong> – předpokládané hodiny, průběžně přepočítávané.</li><li>Údaj <strong>o později</strong> se objeví teprve tehdy, když je zpoždění větší než rezerva.</li></ul><p>Tlačítko <strong>Zbývající jízda</strong> umožňuje zadat dobu jízdy, kterou ukazuje navigace. Ostatní hodiny se ihned přepočítají.</p><p>Pokud zakázka naplánovaná na dnešek vyžaduje 10 h jízdy nebo odpočinek 9 h, aplikace na to předem upozorní. Když ani to nestačí, sdělí, že zbytek připadne až po denním odpočinku.</p>"
+    },
+    "s5": {
+      "title": "Konec práce a zakázka: pozastavení",
+      "content": "<p>Ukončení práce zakázku neukončí, pouze ji <strong>pozastaví</strong>: vyjmutí karty může znamenat konec zakázky, ale také jen změnu vozidla. Aplikace se ihned zeptá: <strong>Je zakázka dokončena?</strong> – v okně ukončení práce v telefonu, nebo například po vyjmutí karty z tachografu v oznámení (Premium). Dotaz čeká i v plánovači.</p><ul><li><strong>Dokončeno</strong> – zakázka končí hodinou ukončení práce.</li><li><strong>Ještě ne</strong> nebo žádná odpověď – zakázka zůstává pozastavená. Další jízda nebo práce, i v jiném vozidle, je jejím pokračováním.</li></ul><p>Pozastavená zakázka má označení <strong>Pozastaveno od</strong> s hodinou – v živém pohledu, v kalendáři i na hlavní obrazovce. Zbývající jízda a ostatní činnosti se tehdy nemění, ubývá pouze rezerva. Čas od ukončení do opětovného zahájení práce je uveden zvlášť jako <strong>Mimo službu</strong>.</p>"
+    },
+    "s6": {
+      "title": "Ukončení a zrušení zakázky",
+      "content": "<p>Aplikace nikdy neukončí zakázku sama. Lze to udělat kdykoli tlačítkem <strong>Dokončit zakázku</strong>. Když plánovaný čas zakázky uplynul a přestávka trvá už 15 minut, aplikace se zeptá, zda je zakázka dokončena, a navrhne hodinu poslední jízdy nebo práce. Hodinu lze opravit.</p><p><strong>Zrušit zakázku</strong> ponechá zakázku v kalendáři jako zrušenou a již vykonaná jízda se nadále počítá do limitů. Ukončení lze vrátit zpět (<strong>Vrátit dokončení</strong>) a zrušenou zakázku obnovit (<strong>Obnovit</strong>).</p><p>Zakázka, která nezačala včas, čeká jako zpožděná. Lze ji zahájit, přesunout v úpravách nebo zrušit.</p>"
+    },
+    "s7": {
+      "title": "Hlavní obrazovka a oznámení",
+      "content": "<p>V Nastavení → Obecné jsou dva přepínače:</p><ul><li><strong>Plánovač na hlavní obrazovce</strong> – aktuální zakázka pod počítadly. Ve výchozím stavu vypnuto.</li><li><strong>Oznámení plánovače</strong> (Premium) – zpoždění proti plánovanému ukončení, zakázka, která se nevejde do směny, a dotaz, zda je zakázka dokončena.</li></ul>"
+    },
+    "s8": {
+      "title": "Dovolená a souhrny",
+      "content": "<p>Menu v záhlaví kalendáře obsahuje:</p><ul><li><strong>Dovolená</strong> – dny dovolené a pracovní neschopnosti. Počítají se pouze do průměrné pracovní doby WTD: celý týden jako 48 h, jednotlivý den jako 8 h.</li><li><strong>Souhrn týdne</strong> – zakázky zpožděné, přesunuté a takové, které se do týdne nevejdou, a součty jízdy a práce po splnění plánu (součty – Premium).</li></ul><p>Ve verzi Premium lze po skončené směně otevřít porovnání <strong>Plán a skutečnost</strong>, které ukazuje, odkud rozdíl pochází.</p>"
+    },
+    "s9": {
+      "title": "Basic a Premium",
+      "content": "<ul><li><strong>Basic:</strong> přidávání a změna zakázek, šablony, dovolená, limity ve formuláři, plán na dnes a zítra, dotaz na dokončení zakázky v okně ukončení práce a v plánovači. U zahájené zakázky je vidět její začátek, stav a jízda.</li><li><strong>Premium:</strong> sledování živě s rezervou a předpokládaným koncem, hodiny a limity dalších dnů, zakázky na více směn, oznámení plánovače, porovnání plánu se skutečností.</li></ul>"
+    },
+    "s10": {
+      "title": "Důležité",
+      "content": "<p>Plánovač je pomůcka pro plánování. Hodiny jsou předpokládané a závisejí na zadaných časech a na záznamech na časové ose. O souladu s předpisy rozhodují záznamy tachografu a karty řidiče.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Zpět na Průvodce"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -58,6 +58,16 @@
       "description": "Conoce los elementos, la información y las acciones disponibles en la pantalla principal de TachoMobile 2.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planificador",
+      "description": "Planifica encargos en un calendario, sigue el encargo actual en directo y comprueba si cabe en los límites.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Descansos semanales",
+      "description": "El inicio más tardío del próximo descanso semanal, su duración exigida y las compensaciones pendientes.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Tarjeta de conductor: lectura e importación (.ddd)",
       "description": "Lectura de la tarjeta con lector USB o a través del tacógrafo, importación de archivos .ddd, archivo de lecturas, conductores.",

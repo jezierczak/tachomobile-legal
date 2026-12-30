@@ -10,7 +10,7 @@
   "sections": {
     "s1": {
       "title": "Permissions",
-      "content": "<ul><li><strong>Precise Location</strong> – speed and distance of driving (GPS), the place of an entry in the tachograph mode.</li><li><strong>Background location</strong> – driving detection while the app is closed (the “Allow all the time” option). Required in the GPS mode; recommended in the tachograph mode – for GPS recording during a connection failure and for the route map.</li><li><strong>Activity Recognition</strong> – recognises vehicle movement before GPS is switched on and saves the battery. In the tachograph mode it detects moving off and stopping between tachograph reads – important for Stoneridge tachographs, read less often.</li><li><strong>Nearby devices (Bluetooth)</strong> – required for the connection with the tachograph. Optional in the GPS mode: recognises the vehicle by its Bluetooth audio, so that a stop does not end the drive.</li><li><strong>Notifications</strong> – limits, violations, recording status and tachograph questions.</li><li><strong>Wake-up at the tachograph</strong> (tachograph mode, Android 13 and later) – the phone connects by itself when the paired tachograph is nearby, even with the app closed. It is switched on in the last step of pairing or here.</li></ul>"
+      "content": "<ul><li><strong>Precise Location</strong> – speed and distance of driving (GPS), the place of an entry in the tachograph mode.</li><li><strong>Background location</strong> – driving detection while the app is closed (the “Allow all the time” option). Required in the GPS mode; recommended in the tachograph mode – for GPS recording during a connection failure and for the route map. Also required in the <strong>GPS + Tachograph</strong> mode.</li><li><strong>Activity Recognition</strong> – recognises vehicle movement before GPS is switched on and saves the battery. In the tachograph mode it detects moving off and stopping between tachograph reads – important for Stoneridge tachographs, read less often.</li><li><strong>Nearby devices (Bluetooth)</strong> – required for the connection with the tachograph. Optional in the GPS mode: recognises the vehicle by its Bluetooth audio, so that a stop does not end the drive.</li><li><strong>Notifications</strong> – limits, violations, recording status and tachograph questions.</li><li><strong>Wake-up at the tachograph</strong> (tachograph mode, Android 13 and later) – the phone connects by itself when the paired tachograph is nearby, even with the app closed. It is switched on in the last step of pairing or here.</li></ul>"
     },
     "s2": {
       "title": "Battery",
@@ -18,11 +18,11 @@
     },
     "s3": {
       "title": "GPS signal",
-      "content": "<p>Signal quality: excellent, good, weak, very weak. In the tachograph mode GPS is not used for recording (except the GPS mode during a connection failure) – the “NOT USED” status is then correct.</p>"
+      "content": "<p>Signal quality: excellent, good, weak, very weak. In the tachograph mode GPS is not used for recording (except the GPS mode during a connection failure) – the “NOT USED” status is then correct. In the <strong>GPS + Tachograph</strong> mode GPS is used for recording.</p>"
     },
     "s4": {
       "title": "What is needed in which mode",
-      "content": "<ul><li><strong>GPS:</strong> precise location, background location, activity recognition, notifications, no battery optimisation; Bluetooth optional.</li><li><strong>Tachograph:</strong> required Nearby devices (Bluetooth) and notifications, no battery optimisation; recommended location all the time (“Allow all the time”) and activity recognition – without them recording works, but without GPS during a connection failure and with slower detection of moving off and stopping; Wake-up at the tachograph.</li></ul>"
+      "content": "<ul><li><strong>GPS:</strong> precise location, background location, activity recognition, notifications, no battery optimisation; Bluetooth optional.</li><li><strong>Tachograph:</strong> required Nearby devices (Bluetooth) and notifications, no battery optimisation; recommended location all the time (“Allow all the time”) and activity recognition – without them recording works, but without GPS during a connection failure and with slower detection of moving off and stopping; Wake-up at the tachograph.</li><li><strong>GPS + Tachograph:</strong> all the permissions of the GPS mode and Nearby devices (Bluetooth) are required.</li></ul>"
     },
     "s5": {
       "title": "When something does not work",

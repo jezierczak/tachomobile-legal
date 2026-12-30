@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "htmlLang": "pt"
+  },
+  "page": {
+    "title": "Planeador - TachoMobile 2",
+    "heading": "Planeador",
+    "intro": "O planeador coloca os serviços do condutor num calendário, verifica se cabem nos limites de condução e descanso e, durante o trabalho, mostra em direto quanto falta para o fim do serviço."
+  },
+  "sections": {
+    "s1": {
+      "title": "Ao vivo e Calendário",
+      "content": "<p>O planeador abre-se com o botão <strong>Planeador</strong> do menu inferior. Tem duas vistas:</p><ul><li><strong>Ao vivo</strong> – apenas o serviço atual e o seguinte (Premium).</li><li><strong>Calendário</strong> – os dias da semana com os serviços de hora a hora, os descansos entre eles e uma barra de todo o turno. Tocar num serviço abre os seus detalhes.</li></ul>"
+    },
+    "s2": {
+      "title": "Novo serviço",
+      "content": "<p>O botão <strong>Adicionar serviço</strong> no calendário abre o formulário. Para guardar basta indicar o início e o tempo de condução ou o tempo fora da condução.</p><ul><li><strong>Nome curto (opcional)</strong>.</li><li><strong>Início</strong> – data e hora. Se antes já houver trabalho ou outro serviço, o formulário sugere horas depois do descanso exigido.</li><li><strong>Fim previsto</strong> – opcional. A aplicação calcula então a margem até essa hora e avisa de um atraso.</li><li><strong>Condução</strong> – o tempo de condução previsto.</li><li><strong>Além da condução</strong> – trabalho, disponibilidade e pausas em conjunto. A aplicação garante que este tempo não é mais curto do que as pausas exigidas.</li><li><strong>Margem</strong> – tempo livre depois do serviço; disponível quando não há fim previsto.</li><li><strong>Percurso e detalhes (opcional)</strong> – origem, destino, paragens, quilómetros, empresa e nota.</li></ul><p>Um serviço que se repete pode ser guardado com <strong>Guardar como modelo</strong>. Da próxima vez basta escolher <strong>De um modelo</strong> e indicar o início.</p>"
+    },
+    "s3": {
+      "title": "Limites e descansos",
+      "content": "<p>A própria aplicação distribui os serviços por turnos e acrescenta os descansos diários, tendo em conta o que já está na linha temporal do condutor. O condutor decide apenas o que o plano pode usar: 10 h de condução e um descanso de 11 h, 9 h ou 3 h + 9 h.</p><p>Quando um serviço não cabe, o formulário diz porquê e propõe uma solução, por exemplo permitir 10 h de condução. A aplicação informa, mas não impede guardar o serviço.</p>"
+    },
+    "s4": {
+      "title": "O serviço atual em direto (Premium)",
+      "content": "<p>Um serviço começa sozinho após um minuto completo de condução ou trabalho. A hora de início pode ser corrigida. O serviço também pode ser iniciado com o botão <strong>Começar agora</strong>.</p><ul><li><strong>Condução</strong>, <strong>Outros</strong> e <strong>Margem</strong> – quanto resta de cada parte. Um sinal a rodar mostra qual está a decorrer. Um valor negativo significa que o plano foi excedido.</li><li><strong>Total com margem</strong> – todo o tempo que resta até ao fim do plano.</li><li><strong>Fim da condução</strong> e <strong>Fim do serviço</strong> – as horas previstas, recalculadas continuamente.</li><li>A indicação <strong>mais tarde</strong> só aparece quando o atraso é maior do que a margem.</li></ul><p>O botão <strong>Condução restante</strong> permite introduzir o tempo de condução indicado pela navegação. As restantes horas são recalculadas de imediato.</p><p>Se um serviço previsto para hoje precisar de 10 h de condução ou de um descanso de 9 h, a aplicação avisa com antecedência. Se nem isso chegar, informa que o resto ficará para depois do descanso diário.</p>"
+    },
+    "s5": {
+      "title": "Fim do trabalho e serviço: a pausa",
+      "content": "<p>O fim do trabalho não termina o serviço, apenas o deixa <strong>em pausa</strong>: retirar o cartão pode significar o fim do serviço, mas também uma simples mudança de veículo. A aplicação pergunta de imediato: <strong>O serviço está concluído?</strong> – na janela de fim do trabalho no telefone ou, por exemplo depois de retirar o cartão do tacógrafo, numa notificação (Premium). A pergunta aguarda também no planeador.</p><ul><li><strong>Concluído</strong> – o serviço termina à hora do fim do trabalho.</li><li><strong>Ainda não</strong> ou sem resposta – o serviço continua em pausa. A condução ou o trabalho seguinte, também noutro veículo, é a sua continuação.</li></ul><p>Um serviço em pausa tem a indicação <strong>Em pausa desde</strong> com a hora: na vista em direto, no calendário e no ecrã principal. A condução e as outras atividades restantes não mudam nessa altura, só diminui a margem. O tempo entre o fim do trabalho e o seu recomeço é mostrado em separado como <strong>Fora de serviço</strong>.</p>"
+    },
+    "s6": {
+      "title": "Terminar e cancelar um serviço",
+      "content": "<p>A aplicação nunca termina um serviço sozinha. Pode fazer-se a qualquer momento com o botão <strong>Concluir o serviço</strong>. Quando o tempo previsto do serviço passou e uma pausa já dura 15 minutos, a aplicação pergunta se o serviço terminou e sugere a hora da última condução ou do último trabalho. A hora pode ser corrigida.</p><p><strong>Cancelar o serviço</strong> deixa o serviço no calendário como cancelado, e a condução já feita continua a contar para os limites. O fim pode ser desfeito (<strong>Anular a conclusão</strong>) e um serviço cancelado pode ser reposto (<strong>Repor</strong>).</p><p>Um serviço que não começou a tempo aguarda como atrasado. Pode ser iniciado, mudado ao editá-lo ou cancelado.</p>"
+    },
+    "s7": {
+      "title": "Ecrã principal e notificações",
+      "content": "<p>Em Definições → Geral há dois interruptores:</p><ul><li><strong>Planeador no ecrã principal</strong> – o serviço atual por baixo dos contadores. Desativado por predefinição.</li><li><strong>Notificações do planeador</strong> (Premium) – atraso em relação ao fim previsto, um serviço que não cabe no turno e a pergunta se um serviço terminou.</li></ul>"
+    },
+    "s8": {
+      "title": "Férias e resumos",
+      "content": "<p>O menu no cabeçalho do calendário contém:</p><ul><li><strong>Férias</strong> – dias de férias e de baixa médica. Contam apenas para a média do tempo de trabalho WTD: uma semana inteira como 48 h, um dia isolado como 8 h.</li><li><strong>Resumo da semana</strong> – serviços atrasados, mudados ou que não cabem na semana, e os totais de condução e trabalho depois de cumprido o plano (totais – Premium).</li></ul><p>No Premium, depois de um turno terminado, pode abrir-se a comparação <strong>Plano e realizado</strong>, que mostra de onde vem a diferença.</p>"
+    },
+    "s9": {
+      "title": "Basic e Premium",
+      "content": "<ul><li><strong>Basic:</strong> adicionar e alterar serviços, modelos, férias, limites no formulário, plano para hoje e amanhã, a pergunta sobre o fim do serviço na janela de fim do trabalho e no planeador. De um serviço iniciado veem-se o início, o estado e a condução.</li><li><strong>Premium:</strong> acompanhamento em direto com a margem e o fim previsto, horas e limites dos dias seguintes, serviços em vários turnos, notificações do planeador, comparação do plano com o realizado.</li></ul>"
+    },
+    "s10": {
+      "title": "Importante",
+      "content": "<p>O planeador é uma ajuda ao planeamento. As horas são previsões e dependem dos tempos indicados e dos registos da linha temporal. Sobre o cumprimento das regras decidem os registos do tacógrafo e do cartão de condutor.</p>"
+    }
+  },
+  "navigation": {
+    "back": "← Voltar ao Guia"
+  },
+  "footer": "© TachoMobile 2"
+}

@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Weekly rest goals",
-        "text": "Weekly rest goals are shown below the daily goals: <strong>24 hours</strong> and <strong>45 hours</strong>. Each goal shows how much time remains, its deadline, and the day and time when the goal will be reached or expires."
+        "text": "Weekly rest goals are shown below the daily goals: <strong>24 hours</strong> and <strong>45 hours</strong>. Each goal shows how much time remains, its deadline, and the day and time when the goal will be reached or expires. The details of the weekly goals are shown in Premium. The <strong>Weekly rest analysis</strong> button opens the <a href=\"../weekly-rests/\">weekly rests</a> view."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Select a weekly rest",
-        "text": "Weekly rest goals have a <strong>Select</strong> action. Selecting one marks that rest as the intended weekly rest. If the resulting rest reaches the required duration, for example 24 hours for the 24-hour goal, it is counted directly as weekly rest instead of remaining only a candidate waiting for the end of the 144-hour window. See Related Content for more about weekly rest candidates."
+        "text": "Next to the heading <strong>Weekly Rests</strong> there is the <strong>Mark weekly rest</strong> button. It marks the current rest as an intended weekly rest and also works in Basic. Whether the rest meets the 24- or 45-hour requirement depends on its actual length. Without this mark the app itself decides which rest counts as the weekly one."
       },
       "alarm": {
         "title": "3. Set an alarm",
-        "text": "An alarm-clock icon appears next to each rest deadline. Tap it to open the system alarm/clock application and set an alarm for the time when the selected rest goal will be completed or reach its deadline. TachoMobile opens the system alarm functionality; it does not create a custom in-app alarm."
+        "text": "An alarm-clock icon appears next to each rest deadline. Tap it to open the system alarm/clock application and set an alarm for the time when the selected rest goal will be completed or reach its deadline. TachoMobile opens the system alarm functionality; it does not create a custom in-app alarm. Setting an alarm is available in Premium."
       }
     },
     "manual": {

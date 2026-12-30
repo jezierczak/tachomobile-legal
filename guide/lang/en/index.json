@@ -58,6 +58,16 @@
       "description": "Learn about the elements, information and actions available on the TachoMobile 2 main screen.",
       "url": "main-screen/"
     },
+    "planner": {
+      "title": "Planner",
+      "description": "Plan jobs in a calendar, follow the current job live and check whether it fits within the limits.",
+      "url": "planner/"
+    },
+    "weeklyRests": {
+      "title": "Weekly rests",
+      "description": "Check the latest start of the next weekly rest, how long it must be and which compensations are still to be taken.",
+      "url": "weekly-rests/"
+    },
     "importDdd": {
       "title": "Driver card: reading and import (.ddd)",
       "description": "Card read with a USB reader or through the tachograph, .ddd file import, read archive, drivers.",

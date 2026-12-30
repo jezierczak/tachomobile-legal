@@ -25,7 +25,7 @@
       },
       "weekly": {
         "title": "Obiettivi di riposo settimanale",
-        "text": "Gli obiettivi di riposo settimanale vengono visualizzati sotto gli obiettivi giornalieri: <strong>24 ore</strong> e <strong>45 ore</strong>. Ogni obiettivo mostra quanto tempo rimane, la sua scadenza, il giorno e l'ora in cui l'obiettivo verrà raggiunto o scadrà."
+        "text": "Gli obiettivi di riposo settimanale vengono visualizzati sotto gli obiettivi giornalieri: <strong>24 ore</strong> e <strong>45 ore</strong>. Ogni obiettivo mostra quanto tempo rimane, la sua scadenza, il giorno e l'ora in cui l'obiettivo verrà raggiunto o scadrà. I dettagli degli obiettivi settimanali sono mostrati in Premium. Il pulsante <strong>Analisi dei riposi settimanali</strong> apre la vista dei <a href=\"../weekly-rests/\">riposi settimanali</a>."
       }
     },
     "interactions": {
@@ -36,11 +36,11 @@
       },
       "weekly": {
         "title": "2. Selezionare un riposo settimanale",
-        "text": "Gli obiettivi di riposo settimanale hanno un'azione Seleziona. Selezionandolo si contrassegna il riposo corrente come riposo settimanale previsto. Non sceglie tra l'obiettivo di 24 ore e quello di 45 ore. La durata raggiunta durante il riposo determina se soddisfa il requisito di 24 ore o 45 ore. La selezione tratta semplicemente il riposo come riposo settimanale se la durata richiesta viene soddisfatta, invece di lasciarlo solo come candidato in attesa della fine della finestra di 144 ore."
+        "text": "Accanto al titolo <strong>Riposi settimanali</strong> c'è il pulsante <strong>Seleziona</strong>. Segna il riposo in corso come riposo settimanale previsto e funziona anche in Basic. Se il riposo soddisfa il requisito di 24 o 45 ore dipende dalla sua durata effettiva. Senza questo segno è l'app a stabilire quale riposo conta come settimanale."
       },
       "alarm": {
         "title": "3. Imposta una sveglia",
-        "text": "Accanto a ciascuna scadenza di riposo viene visualizzata l'icona di una sveglia. Toccalo per aprire l'applicazione sveglia/orologio di sistema e impostare una sveglia per l'ora in cui l'obiettivo di riposo selezionato verrà completato o raggiungerà la scadenza. TachoMobile apre la funzionalità di allarme del sistema; non crea un allarme in-app personalizzato."
+        "text": "Accanto a ciascuna scadenza di riposo viene visualizzata l'icona di una sveglia. Toccalo per aprire l'applicazione sveglia/orologio di sistema e impostare una sveglia per l'ora in cui l'obiettivo di riposo selezionato verrà completato o raggiungerà la scadenza. TachoMobile apre la funzionalità di allarme del sistema; non crea un allarme in-app personalizzato. L'impostazione della sveglia è disponibile in Premium."
       }
     },
     "manual": {
