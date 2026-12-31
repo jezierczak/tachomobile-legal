@@ -99,27 +99,46 @@
             transform: translateY(-2px);
             box-shadow: 0 6px 24px rgba(124, 58, 237, 0.4);
         }
-                .guide-button {
-            display: inline-flex;
+        .guide-links {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 18px;
+            max-width: 540px;
+        }
+
+        .guide-link {
+            display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            margin-top: 14px;
-            padding: 14px 32px;
-            border-radius: 10px;
-            border: 2px solid var(--accent-purple);
-            color: var(--accent-purple);
+            gap: 8px;
+            padding: 16px 10px;
+            border-radius: 14px;
+            border: 1px solid rgba(124, 58, 237, 0.35);
+            background: rgba(124, 58, 237, 0.08);
+            color: #e9e4ff;
             text-decoration: none;
+            text-align: center;
             font-weight: 600;
-            font-size: 1.05rem;
+            font-size: 0.95rem;
+            line-height: 1.3;
             transition: all 0.2s ease;
-            background: transparent;
         }
-        
-        .guide-button:hover {
-            background: var(--accent-purple);
-            color: white;
+
+        .guide-link span { font-size: 1.5rem; line-height: 1; }
+
+        .guide-link:hover {
+            background: rgba(124, 58, 237, 0.22);
+            border-color: var(--accent-purple);
             transform: translateY(-2px);
-            box-shadow: 0 6px 24px rgba(124, 58, 237, 0.3);
+        }
+
+        @media (max-width: 768px) { .guide-links { margin-left: auto; margin-right: auto; } }
+        @media (max-width: 480px) {
+            .guide-links { grid-template-columns: 1fr; }
+            .guide-link { flex-direction: row; padding: 13px 16px; }
+            .guide-link span { font-size: 1.2rem; }
         }
 
         .hero-mockup {
@@ -305,11 +324,11 @@
             <a href="https://play.google.com/store/apps/details?id=com.productive.jarek.tachomobile" target="_blank" class="play-button">
                 Google Play'den edinin
             </a>
-            <a href="guide/" class="guide-button">
-                🚀 TachoMobile Kılavuzu
-            </a>
-            <a href="compliance/" class="guide-button">📋 Uyum Kuralları</a>
-            <a href="guide/whats-new/" class="guide-button">🆕 Yenilikler</a>
+            <div class="guide-links">
+                <a href="guide/" class="guide-link"><span aria-hidden="true">🚀</span>TachoMobile Kılavuzu</a>
+                <a href="compliance/" class="guide-link"><span aria-hidden="true">📋</span>Uyum Kuralları</a>
+                <a href="guide/whats-new/" class="guide-link"><span aria-hidden="true">✨</span>Yenilikler</a>
+            </div>
         </div>
         <div class="hero-mockup">
             <img src="../Screenshot_20260514_224612.png" alt="TachoMobile 2 App Interface" class="app-screenshot" />
