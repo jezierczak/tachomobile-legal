@@ -8,6 +8,11 @@
     "description": "See juhend sisaldab teavet, mis aitab Sul TachoMobile 2 rakendust õigesti seadistada ja kasutada."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Mis on uut",
+      "description": "Uuendused ja parandused rakenduse eri versioonides.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Varundamine ja sünkroonimine",
       "description": "Kaitse oma rakenduse andmeid krüptitud kohaliku faili või pilvevarunduse abil.",

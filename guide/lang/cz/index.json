@@ -8,6 +8,11 @@
     "description": "Tento průvodce obsahuje informace, které vám pomohou správně nastavit a používat TachoMobile 2."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Co je nového",
+      "description": "Novinky a opravy v jednotlivých verzích aplikace.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Zálohování a synchronizace",
       "description": "Chraňte data své aplikace pomocí šifrovaného místního souboru nebo cloudové zálohy.",

@@ -8,6 +8,11 @@
     "description": "Ez az útmutató segítséget nyújt a TachoMobile 2 megfelelő beállításához és használatához."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Újdonságok",
+      "description": "Újdonságok és javítások az alkalmazás egyes verzióiban.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Biztonsági mentés és szinkronizálás",
       "description": "Védje meg alkalmazásadatait titkosított helyi fájllal vagy felhőalapú biztonsági mentéssel.",

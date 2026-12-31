@@ -8,6 +8,11 @@
     "description": "Dieser Leitfaden enthält Informationen zur richtigen Einrichtung und Nutzung von TachoMobile 2."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Neuigkeiten",
+      "description": "Neuerungen und Korrekturen in den einzelnen App-Versionen.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Sicherung und Synchronisierung",
       "description": "Schützen Sie Ihre App-Daten mit einer verschlüsselten lokalen Datei oder einem Cloud-Backup.",

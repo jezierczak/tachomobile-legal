@@ -8,6 +8,11 @@
     "description": "Przewodnik zawiera informacje pomagające prawidłowo skonfigurować i korzystać z TachoMobile 2."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Co nowego",
+      "description": "Nowości i poprawki w kolejnych wersjach aplikacji.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Kopia zapasowa i synchronizacja",
       "description": "Chroń dane swojej aplikacji za pomocą zaszyfrowanego pliku lokalnego lub kopii zapasowej w chmurze.",

@@ -8,6 +8,11 @@
     "description": "Esta guía contiene información para ayudarte a configurar y utilizar TachoMobile 2 correctamente."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Novedades",
+      "description": "Novedades y correcciones de cada versión de la aplicación.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Copia de seguridad y sincronización",
       "description": "Proteja los datos de su aplicación con un archivo local cifrado o una copia de seguridad en la nube.",

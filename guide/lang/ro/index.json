@@ -8,6 +8,11 @@
     "description": "Acest ghid conține informații care vă ajută să configurați și să utilizați corect TachoMobile 2."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Noutăți",
+      "description": "Noutăți și corecturi în fiecare versiune a aplicației.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Backup și sincronizare",
       "description": "Protejați-vă datele aplicației cu un fișier local criptat sau o copie de rezervă în cloud.",

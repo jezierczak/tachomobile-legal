@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tachomobile.app/</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/cz/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/cz/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/cz/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/cz/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/cz/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -10,13 +10,13 @@
   <url><loc>https://tachomobile.app/cz/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/cz/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/cz/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/cz/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/cz/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/cz/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/cz/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -32,9 +32,10 @@
   <url><loc>https://tachomobile.app/cz/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/cz/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/cz/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/cz/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/cz/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/de/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/de/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/de/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/de/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/de/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -43,13 +44,13 @@
   <url><loc>https://tachomobile.app/de/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/de/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/de/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/de/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/de/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/de/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/de/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -65,9 +66,10 @@
   <url><loc>https://tachomobile.app/de/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/de/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/de/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/de/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/de/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/en/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/en/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/en/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/en/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/en/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -76,13 +78,13 @@
   <url><loc>https://tachomobile.app/en/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/en/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/en/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/en/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/en/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/en/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/en/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -98,9 +100,10 @@
   <url><loc>https://tachomobile.app/en/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/en/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/en/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/en/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/en/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/es/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/es/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/es/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/es/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/es/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -109,13 +112,13 @@
   <url><loc>https://tachomobile.app/es/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/es/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/es/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/es/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/es/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/es/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/es/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -131,9 +134,10 @@
   <url><loc>https://tachomobile.app/es/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/es/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/es/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/es/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/es/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/et/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/et/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/et/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/et/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/et/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -142,13 +146,13 @@
   <url><loc>https://tachomobile.app/et/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/et/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/et/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/et/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/et/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/et/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/et/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -164,9 +168,10 @@
   <url><loc>https://tachomobile.app/et/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/et/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/et/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/et/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/et/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/fr/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/fr/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/fr/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/fr/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/fr/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -175,13 +180,13 @@
   <url><loc>https://tachomobile.app/fr/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/fr/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/fr/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/fr/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/fr/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/fr/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/fr/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -197,9 +202,10 @@
   <url><loc>https://tachomobile.app/fr/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/fr/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/fr/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/fr/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/fr/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/hu/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/hu/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/hu/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/hu/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/hu/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -208,13 +214,13 @@
   <url><loc>https://tachomobile.app/hu/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/hu/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/hu/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/hu/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/hu/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/hu/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/hu/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -230,9 +236,10 @@
   <url><loc>https://tachomobile.app/hu/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/hu/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/hu/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/hu/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/hu/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/it/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/it/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/it/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/it/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/it/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -241,13 +248,13 @@
   <url><loc>https://tachomobile.app/it/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/it/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/it/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/it/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/it/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/it/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/it/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -263,9 +270,10 @@
   <url><loc>https://tachomobile.app/it/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/it/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/it/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/it/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/it/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/lt/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/lt/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/lt/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/lt/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/lt/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -274,13 +282,13 @@
   <url><loc>https://tachomobile.app/lt/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/lt/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/lt/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/lt/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/lt/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/lt/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/lt/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -296,9 +304,10 @@
   <url><loc>https://tachomobile.app/lt/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/lt/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/lt/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/lt/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/lt/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/pl/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pl/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pl/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pl/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pl/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -307,13 +316,13 @@
   <url><loc>https://tachomobile.app/pl/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pl/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pl/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/pl/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pl/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/pl/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pl/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -329,9 +338,10 @@
   <url><loc>https://tachomobile.app/pl/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pl/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pl/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pl/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pl/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/pt/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pt/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pt/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pt/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pt/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -340,13 +350,13 @@
   <url><loc>https://tachomobile.app/pt/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pt/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/pt/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/pt/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pt/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/pt/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pt/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -362,9 +372,10 @@
   <url><loc>https://tachomobile.app/pt/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pt/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/pt/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/pt/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/pt/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ro/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ro/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ro/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ro/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ro/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -373,13 +384,13 @@
   <url><loc>https://tachomobile.app/ro/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ro/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ro/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ro/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ro/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/ro/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ro/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -395,9 +406,10 @@
   <url><loc>https://tachomobile.app/ro/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ro/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ro/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ro/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ro/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ru/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ru/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ru/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ru/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ru/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -406,13 +418,13 @@
   <url><loc>https://tachomobile.app/ru/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ru/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ru/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ru/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ru/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/ru/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ru/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -428,9 +440,10 @@
   <url><loc>https://tachomobile.app/ru/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ru/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ru/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ru/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ru/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/sk/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/sk/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/sk/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/sk/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/sk/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -439,13 +452,13 @@
   <url><loc>https://tachomobile.app/sk/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/sk/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/sk/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/sk/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/sk/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/sk/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/sk/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -461,9 +474,10 @@
   <url><loc>https://tachomobile.app/sk/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/sk/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/sk/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/sk/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/sk/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/tr/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/tr/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/tr/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/tr/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/tr/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -472,13 +486,13 @@
   <url><loc>https://tachomobile.app/tr/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/tr/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/tr/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/tr/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/tr/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/tr/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/tr/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -494,9 +508,10 @@
   <url><loc>https://tachomobile.app/tr/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/tr/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/tr/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/tr/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/tr/terms.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ua/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ua/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ua/compliance/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ua/compliance/daily-driving-9-10/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ua/compliance/daily-rest-11-9/</loc><lastmod>2026-10-18</lastmod></url>
@@ -505,13 +520,13 @@
   <url><loc>https://tachomobile.app/ua/compliance/weekly-rest-45-24/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ua/delete-account.html</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://tachomobile.app/ua/disclaimer.html</loc><lastmod>2026-10-18</lastmod></url>
-  <url><loc>https://tachomobile.app/ua/guide/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ua/guide/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/activity-entry/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/backup-and-sync/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/driving-detection/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/first-steps/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/gps-mode/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://tachomobile.app/ua/guide/import-ddd/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ua/guide/import-ddd/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/journal-adding-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/journal-editing-removing-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/log-screen/</loc><lastmod>2026-11-26</lastmod></url>
@@ -527,6 +542,7 @@
   <url><loc>https://tachomobile.app/ua/guide/tachograph-pending-entries/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/tachograph/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ua/guide/weekly-rests/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://tachomobile.app/ua/guide/whats-new/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://tachomobile.app/ua/privacy-policy.html</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://tachomobile.app/ua/terms.html</loc><lastmod>2026-10-18</lastmod></url>
 </urlset>

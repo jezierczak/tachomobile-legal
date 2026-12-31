@@ -8,6 +8,11 @@
     "description": "Bu kılavuz, TachoMobile 2'yi doğru şekilde yapılandırmanıza ve kullanmanıza yardımcı olacak bilgiler içerir."
   },
   "modules": {
+    "whatsNew": {
+      "title": "Yenilikler",
+      "description": "Uygulamanın her sürümündeki yenilikler ve düzeltmeler.",
+      "url": "whats-new/"
+    },
     "backupAndSync": {
       "title": "Yedekleme ve senkronizasyon",
       "description": "Uygulama verilerinizi şifrelenmiş bir yerel dosya veya bulut yedeklemesiyle koruyun.",
